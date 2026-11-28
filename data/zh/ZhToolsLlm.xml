@@ -337,4 +337,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The server (${reportedContextSource}) ${reportedContextKind == 'running' ? 'runs this model with' : 'can load this model with at most'} ${reportedContext} tokens; the configured context is ${effective.contextWindow ?? 'not set'}." locale="zh" localized="服务器（${reportedContextSource}）${reportedContextKind == 'running' ? '运行此模型时使用' : '加载此模型时最多可用'} ${reportedContext} 个令牌；配置的上下文为 ${effective.contextWindow ?? '未设置'}。"/>
     <moqui.basic.LocalizedMessage original="Use ${reportedContext} tokens as the context" locale="zh" localized="使用 ${reportedContext} 个令牌作为上下文"/>
     <moqui.basic.LocalizedMessage original="Store ${reportedContext} tokens as this model's context? Its row then overrides the configuration's." locale="zh" localized="要将 ${reportedContext} 个令牌保存为此模型的上下文吗？之后其数据行会覆盖配置中的值。"/>
+    <moqui.basic.LocalizedMessage original="Make a key" locale="zh" localized="生成密钥"/>
+    <moqui.basic.LocalizedMessage original="Make a new gateway key for this client? It is shown once; a key made here before stops working." locale="zh" localized="要为此客户端生成新的网关密钥吗？它只显示一次；之前在此生成的密钥将失效。"/>
+    <moqui.basic.LocalizedMessage original="The client's new key, shown this once: copy it into the client now. It opens the LLM gateway alone, as the client's user." locale="zh" localized="客户端的新密钥，仅显示这一次：请立即复制到客户端。它只能以该客户端用户的身份访问 LLM 网关。"/>
+    <moqui.basic.LocalizedMessage original="Make a key gives the client a key of its user that opens the gateway alone; a key of another user than you needs ADMIN_LOGIN_AS. Or set one of the user's login keys below." locale="zh" localized="“生成密钥”会为客户端生成其用户的密钥，只能访问网关；为您以外的用户生成密钥需要 ADMIN_LOGIN_AS。也可以在下面设置该用户的某个登录密钥。"/>
 </entity-facade-xml>
