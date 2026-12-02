@@ -174,3 +174,4 @@ Shared product, order, and inventory screens:
 - ${['Stock request ' + requestId, 'for ' + stockRequest.facilityName, stockRequest.requesterName ? 'by ' +
 
 Sales, Marketing, Commerce, Maintenance, People, Insights, Admin, and PASS (Account, the customer and supplier portals, Smithy, Forum, and Shop) had no user-visible message over 255 characters in this pass. Code fragments the extractor joined across lines are not catalog keys and are not listed here.
+- Applies to Assist in the browser and the terminal from the next message. Tools turned off leave the tool list at the nex
