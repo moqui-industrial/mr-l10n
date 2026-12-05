@@ -27,7 +27,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${hasPhoto ? &apos;Change photo&apos; : &apos;Add a photo&apos;}" locale="zh" localized="${hasPhoto ? &apos;更换照片&apos; : &apos;添加照片&apos;}"/>
     <moqui.basic.LocalizedMessage original="${hasRecord ? &apos;A note on &apos; + recordLabel + &apos;, with its other notes and messages.&apos; : &apos;Saved in your notes, which only you see.&apos;}" locale="zh" localized="${hasRecord ? &apos;关于 &apos; + recordLabel + &apos; 的一条备注，连同其其他备注和消息。&apos; : &apos;保存在您的备注中，仅您可见。&apos;}"/>
     <moqui.basic.LocalizedMessage original="${hiddenCount} more record folders are not listed: open them from their records or search in the browser." locale="zh" localized="另有 ${hiddenCount} 个记录文件夹未列出：请从其记录打开，或在浏览器中搜索。"/>
-    <moqui.basic.LocalizedMessage original="${isUpdates ? &apos;Updates&apos; : &apos;Notifications&apos;}" locale="zh" localized="${isUpdates ? &apos;更新&apos; : &apos;通知&apos;}"/>
+    <moqui.basic.LocalizedMessage original="${topicFilter &amp;&amp; !isUpdates ? &apos;Other notifications of these kinds&apos; : (isUpdates ? &apos;Updates&apos; : &apos;Notifications&apos;)}" locale="zh" localized="${topicFilter &amp;&amp; !isUpdates ? &apos;这些类型的其他通知&apos; : (isUpdates ? &apos;更新&apos; : &apos;通知&apos;)}"/>
     <moqui.basic.LocalizedMessage original="${name}${isMe ? &apos; (you)&apos; : &apos;&apos;}" locale="zh" localized="${name}${isMe ? &apos;（您）&apos; : &apos;&apos;}"/>
     <moqui.basic.LocalizedMessage original="${optional ? &apos;Make required&apos; : &apos;Make optional&apos;}" locale="zh" localized="${optional ? &apos;设为必填&apos; : &apos;设为可选&apos;}"/>
     <moqui.basic.LocalizedMessage original="${pagePath || &apos;Home&apos;}" locale="zh" localized="${pagePath || &apos;首页&apos;}"/>
@@ -119,7 +119,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A space holds the pages of a team, a project or a help center." locale="zh" localized="空间存放团队、项目或帮助中心的页面。"/>
     <moqui.basic.LocalizedMessage original="A space in the database; one in a repository is set up in the browser." locale="zh" localized="数据库中的空间；代码库中的空间在浏览器里设置。"/>
     <moqui.basic.LocalizedMessage original="A space keeps at least one administrator" locale="zh" localized="空间至少保留一名管理员"/>
-    <moqui.basic.LocalizedMessage original="A task in Commons cannot be set to ${toStatusId}" locale="zh" localized="共享中的任务不能设为 ${toStatusId}"/>
+    <moqui.basic.LocalizedMessage original="A task in Commons cannot be set to ${refusedStatusLabel}; that is done in Projects" locale="zh" localized="共享中的任务不能设为 ${refusedStatusLabel}；这需要在项目中完成"/>
     <moqui.basic.LocalizedMessage original="A task needs a name" locale="zh" localized="任务需要名称"/>
     <moqui.basic.LocalizedMessage original="A vCard file (.vcf) from a phone, Apple Contacts or Thunderbird, or a CSV file exported from Google Contacts, Outlook or a spreadsheet. Nothing is imported until the last step." locale="zh" localized="来自手机、Apple Contacts 或 Thunderbird 的 vCard 文件（.vcf），或从 Google Contacts、Outlook 或表格导出的 CSV。直到最后一步才导入。"/>
     <moqui.basic.LocalizedMessage original="A week" locale="zh" localized="一周"/>

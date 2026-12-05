@@ -17,7 +17,7 @@ ${folderTitle || ec.l10n.localize('Folder')}
 ${hasAttendees || isRecurring ? 'Cancel event' : 'Delete'}
 ${hasPhoto ? 'Change photo' : 'Add a photo'}
 ${hasRecord ? 'A note on ' + recordLabel + ', with its other notes and messages.' : 'Saved in your notes, which only you see.'}
-${isUpdates ? 'Updates' : 'Notifications'}
+${topicFilter && !isUpdates ? 'Other notifications of these kinds' : (isUpdates ? 'Updates' : 'Notifications')}
 ${name}${isMe ? ' (' + ec.l10n.localize('you') + ')' : ''}
 ${name}${isMe ? ' (you)' : ''}
 ${optional ? 'Make required' : 'Make optional'}

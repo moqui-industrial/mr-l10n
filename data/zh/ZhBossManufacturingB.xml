@@ -54,7 +54,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="ORDER_NOT_DRAFT: Order ${orderId} is not a draft" locale="zh" localized="ORDER_NOT_DRAFT: 订单 ${orderId} 不是草稿"/>
     <moqui.basic.LocalizedMessage original="Of what is left to produce; all of it for a backorder when empty" locale="zh" localized="剩余待生产的部分；为空时缺货订单取全部"/>
     <moqui.basic.LocalizedMessage original="Offline reason" locale="zh" localized="离线原因"/>
-    <moqui.basic.LocalizedMessage original="On hand ${reversal.onHand} of ${reversal.kitsReceived} received" locale="zh" localized="现有 ${reversal.onHand}，已接收 ${reversal.kitsReceived}"/>
+    <moqui.basic.LocalizedMessage original="On hand ${onHandText} of ${kitsReceivedText} received" locale="zh" localized="现有 ${onHandText}，已接收 ${kitsReceivedText}"/>
     <moqui.basic.LocalizedMessage original="Only a production planner creates work orders." locale="zh" localized="只有生产计划员可以创建工单。"/>
     <moqui.basic.LocalizedMessage original="Open inspection" locale="zh" localized="未结检验"/>
     <moqui.basic.LocalizedMessage original="Open stops" locale="zh" localized="未结停机"/>
@@ -116,7 +116,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Policy Group" locale="zh" localized="策略组"/>
     <moqui.basic.LocalizedMessage original="Preview Key" locale="zh" localized="预览键"/>
     <moqui.basic.LocalizedMessage original="Preview move" locale="zh" localized="预览移动"/>
-    <moqui.basic.LocalizedMessage original="Preview: ${reversal.quantity} of ${reversal.productName} from ${reversal.workEffortName}" locale="zh" localized="预览：${reversal.quantity} / ${reversal.productName}，来自 ${reversal.workEffortName}"/>
+    <moqui.basic.LocalizedMessage original="Preview: ${quantityText} of ${reversal.productName} from ${reversal.workEffortName}" locale="zh" localized="预览：${quantityText} / ${reversal.productName}，来自 ${reversal.workEffortName}"/>
     <moqui.basic.LocalizedMessage original="Price basis" locale="zh" localized="价格基准"/>
     <moqui.basic.LocalizedMessage original="Print dispatch instructions" locale="zh" localized="打印派工说明"/>
     <moqui.basic.LocalizedMessage original="Print pick sheet" locale="zh" localized="打印拣货单"/>
@@ -209,8 +209,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Restarted at" locale="zh" localized="重新开始于"/>
     <moqui.basic.LocalizedMessage original="Resumed" locale="zh" localized="已恢复"/>
     <moqui.basic.LocalizedMessage original="Return Unused" locale="zh" localized="退回未用"/>
-    <moqui.basic.LocalizedMessage original="Reverse ${reversal.quantity} of kit ${reversal.assetId}" locale="zh" localized="还原 ${reversal.quantity}（套件 ${reversal.assetId}）"/>
-    <moqui.basic.LocalizedMessage original="Reverse ${reversal.quantity} of kit ${reversal.assetId} into its components?" locale="zh" localized="把 ${reversal.quantity}（套件 ${reversal.assetId}）还原为其组件？"/>
+    <moqui.basic.LocalizedMessage original="Reverse ${quantityText} of kit ${reversal.assetId}" locale="zh" localized="还原 ${quantityText}（套件 ${reversal.assetId}）"/>
+    <moqui.basic.LocalizedMessage original="Reverse ${quantityText} of kit ${reversal.assetId} into its components?" locale="zh" localized="把 ${quantityText}（套件 ${reversal.assetId}）还原为其组件？"/>
     <moqui.basic.LocalizedMessage original="Reverse the kit" locale="zh" localized="冲回套件"/>
     <moqui.basic.LocalizedMessage original="Reverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here." locale="zh" localized="将仍在现有的拣货装配套件按装配成本冲回为组件。此处不做产出的一般拆解。"/>
     <moqui.basic.LocalizedMessage original="Review: ${quantity} ${product?.productName || productId} at ${facility?.facilityName || facilityId}" locale="zh" localized="审核：${quantity} ${product?.productName || productId} 于 ${facility?.facilityName || facilityId}"/>
