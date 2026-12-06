@@ -40,7 +40,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="ORDER_NOT_DRAFT: Order ${orderId} is not a draft" locale="es" localized="ORDER_NOT_DRAFT: La orden ${orderId} no es un borrador"/>
     <moqui.basic.LocalizedMessage original="Of what is left to produce; all of it for a backorder when empty" locale="es" localized="De lo que queda por producir; todo para un pedido pendiente cuando está vacío"/>
     <moqui.basic.LocalizedMessage original="Offline reason" locale="es" localized="Motivo de fuera de línea"/>
-    <moqui.basic.LocalizedMessage original="On hand ${reversal.onHand} of ${reversal.kitsReceived} received" locale="es" localized="En existencia ${reversal.onHand} de ${reversal.kitsReceived} recibido"/>
+    <moqui.basic.LocalizedMessage original="On hand ${onHandText} of ${kitsReceivedText} received" locale="es" localized="En existencia ${onHandText} de ${kitsReceivedText} recibido"/>
     <moqui.basic.LocalizedMessage original="Only a production planner creates work orders." locale="es" localized="Solo un planificador de producción crea órdenes de trabajo."/>
     <moqui.basic.LocalizedMessage original="Open inspection" locale="es" localized="Inspección abierta"/>
     <moqui.basic.LocalizedMessage original="Open stops" locale="es" localized="Paradas abiertas"/>
@@ -102,7 +102,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Policy Group" locale="es" localized="Grupo de políticas"/>
     <moqui.basic.LocalizedMessage original="Preview Key" locale="es" localized="Clave de vista previa"/>
     <moqui.basic.LocalizedMessage original="Preview move" locale="es" localized="Previsualizar movimiento"/>
-    <moqui.basic.LocalizedMessage original="Preview: ${reversal.quantity} of ${reversal.productName} from ${reversal.workEffortName}" locale="es" localized="Vista previa: ${reversal.quantity} de ${reversal.productName} desde ${reversal.workEffortName}"/>
+    <moqui.basic.LocalizedMessage original="Preview: ${quantityText} of ${reversal.productName} from ${reversal.workEffortName}" locale="es" localized="Vista previa: ${quantityText} de ${reversal.productName} desde ${reversal.workEffortName}"/>
     <moqui.basic.LocalizedMessage original="Price basis" locale="es" localized="Base de precio"/>
     <moqui.basic.LocalizedMessage original="Print dispatch instructions" locale="es" localized="Imprimir instrucciones de despacho"/>
     <moqui.basic.LocalizedMessage original="Print pick sheet" locale="es" localized="Imprimir hoja de surtido"/>
@@ -195,8 +195,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Restarted at" locale="es" localized="Reiniciado a las"/>
     <moqui.basic.LocalizedMessage original="Resumed" locale="es" localized="Reanudado"/>
     <moqui.basic.LocalizedMessage original="Return Unused" locale="es" localized="Devolver no usado"/>
-    <moqui.basic.LocalizedMessage original="Reverse ${reversal.quantity} of kit ${reversal.assetId}" locale="es" localized="Revertir ${reversal.quantity} del kit ${reversal.assetId}"/>
-    <moqui.basic.LocalizedMessage original="Reverse ${reversal.quantity} of kit ${reversal.assetId} into its components?" locale="es" localized="¿Revertir ${reversal.quantity} del kit ${reversal.assetId} a sus componentes?"/>
+    <moqui.basic.LocalizedMessage original="Reverse ${quantityText} of kit ${reversal.assetId}" locale="es" localized="Revertir ${quantityText} del kit ${reversal.assetId}"/>
+    <moqui.basic.LocalizedMessage original="Reverse ${quantityText} of kit ${reversal.assetId} into its components?" locale="es" localized="¿Revertir ${quantityText} del kit ${reversal.assetId} a sus componentes?"/>
     <moqui.basic.LocalizedMessage original="Reverse the kit" locale="es" localized="Revertir el kit"/>
     <moqui.basic.LocalizedMessage original="Reverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here." locale="es" localized="Revierte en sus componentes un kit de ensamble de surtido que sigue en existencia, al costo de su ensamble. Aquí no se hace el desensamble general de la salida producida."/>
     <moqui.basic.LocalizedMessage original="Review: ${quantity} ${product?.productName || productId} at ${facility?.facilityName || facilityId}" locale="es" localized="Revisión: ${quantity} ${product?.productName || productId} en ${facility?.facilityName || facilityId}"/>

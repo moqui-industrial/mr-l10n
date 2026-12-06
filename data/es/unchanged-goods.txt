@@ -260,7 +260,6 @@ ${words.historyEmpty || 'Nothing is issued to this kit yet.'}
 ${words.historyTitle || 'Issues and kit receipts'} · ${movementRows.length}
 ${workEffortId || ''}${operationName ? ' · ' + operationName : ''}
 ${{FAILED: 'Failed: ' + (errorCode || '').replace(/_/g, ' ').toLowerCase(),                                                             PENDING_APPROVAL: 'Waiting for the award approval', REFUSED: 'Refused'}[resultStatus] || ''}
-${{TO_SEND: 'Will be sent', RECIPIENT_REQUIRED: 'No address: not sent',                                                             RECIPIENT_INVALID: 'Invalid address: not sent'}[resultStatus] || resultStatus}
 45 min
 6 (normal)
 Actor

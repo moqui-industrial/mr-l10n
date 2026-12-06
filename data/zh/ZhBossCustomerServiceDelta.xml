@@ -124,6 +124,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Back to Returns" locale="zh" localized="返回退货"/>
     <moqui.basic.LocalizedMessage original="Back to warranty claims" locale="zh" localized="返回质保索赔"/>
     <moqui.basic.LocalizedMessage original="Breached" locale="zh" localized="已违反"/>
+    <moqui.basic.LocalizedMessage original="Missed##Sla" locale="zh" localized="已违反"/>
+    <moqui.basic.LocalizedMessage original="Case Missed Its Due Time" locale="zh" localized="案例已超过到期时间"/>
     <moqui.basic.LocalizedMessage original="Bulk reply" locale="zh" localized="批量回复"/>
     <moqui.basic.LocalizedMessage original="Business time counts each clock on its calendar, less its pauses; elapsed time is the clock on the wall. Median and p90 are of the clocks done in the period, with their count." locale="zh" localized="业务时间按各计时的日历计算，并扣除暂停；经过时间是墙上的时钟。中位数和 p90 取本期间已完成的计时及其数量。"/>
     <moqui.basic.LocalizedMessage original="By id, name or code" locale="zh" localized="按 id、名称或代码"/>
@@ -693,7 +695,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Window ends" locale="zh" localized="期限结束"/>
     <moqui.basic.LocalizedMessage original="with ${name}" locale="zh" localized="经办 ${name}"/>
     <moqui.basic.LocalizedMessage original="With an improvement, what the task is to do" locale="zh" localized="若有改进，任务要做什么"/>
-    <moqui.basic.LocalizedMessage original="With no policy a return is reviewed by a person; a return keeps the policy row it was evaluated against." locale="zh" localized="没有策略时由人审核退货；退货保留其评估所对照的策略行。"/>
+    <moqui.basic.LocalizedMessage original="With no policy, or a policy with no return window, a person reviews a return. A return is evaluated again when it is authorized, under the policy in effect then, and keeps that one." locale="zh" localized="没有策略或策略未设定退货期限时，由人审核退货。退货在授权时会按当时生效的策略重新评估，并保留该策略。"/>
     <moqui.basic.LocalizedMessage original="Work order ${id} · ${status}" locale="zh" localized="工单 ${id} · ${status}"/>
     <moqui.basic.LocalizedMessage original="Work routing" locale="zh" localized="工作路由"/>
     <moqui.basic.LocalizedMessage original="Working hours of ${team.teamName}" locale="zh" localized="${team.teamName} 的工作小时"/>
@@ -702,4 +704,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="You do not enter returns here." locale="zh" localized="您不在此处录入退货。"/>
     <moqui.basic.LocalizedMessage original="You work no queue yet: a service manager adds you to a team." locale="zh" localized="您尚未在任何队列中工作：服务经理会将您加入一个团队。"/>
     <moqui.basic.LocalizedMessage original="In effect since ${from}: ${form}, ${types}, ${queues}." locale="zh" localized="自 ${from} 起生效：${form}、${types}、${queues}。"/>
+    <moqui.basic.LocalizedMessage original="Another agent&apos;s case: a service manager may change it" locale="zh" localized="其他客服的案例：服务经理可以更改"/>
+    <moqui.basic.LocalizedMessage original="The reply hands the case to a colleague and closes it: a service manager does both" locale="zh" localized="该回复会把案例交给同事并将其关闭：这两项由服务经理完成"/>
+    <moqui.basic.LocalizedMessage original="A support case is not converted to a project; link its work to a project instead" locale="zh" localized="支持案例不会转换为项目；请改为将其工作关联到项目"/>
+    <moqui.basic.LocalizedMessage original="CASE_IN_CUSTOMER_SERVICE: Request ${requestId} is a support case: it is assigned in Customer Service" locale="zh" localized="CASE_IN_CUSTOMER_SERVICE: 请求 ${requestId} 是支持案例：在客户服务中分配"/>
+    <moqui.basic.LocalizedMessage original="The return policy sets no return window: a person reviews this return" locale="zh" localized="退货策略未设定退货期限：由人审核此退货"/>
+    <moqui.basic.LocalizedMessage original="End this policy now? Returns already authorized keep it; one not yet authorized is evaluated under the policy in effect when it is." locale="zh" localized="立即结束此策略？已授权的退货保留它；尚未授权的退货在授权时按当时生效的策略评估。"/>
+    <moqui.basic.LocalizedMessage original="not read just now" locale="zh" localized="暂时未读取"/>
 </entity-facade-xml>
