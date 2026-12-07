@@ -13,6 +13,7 @@ database.
 |---|---|---|
 | Spanish: neutral international Spanish, with a short overlay for Spain (`es_ES`) | `es` | `data/es/` |
 | Simplified Chinese | `zh` | `data/zh/` |
+| Italian: accounting (chart of accounts, XBRL statements, fixed assets) and moqui-math | `it` | `data/it/` |
 
 ## Coverage
 
@@ -23,6 +24,7 @@ database.
 | [mr-marble](https://github.com/moqui/mr-marble) | Screens, email and print | |
 | [mr-boss](https://github.com/moqui/mr-boss) | All sixteen apps, and the shared screens they mount | |
 | [mr-pass](https://github.com/moqui/mr-pass) | Account, Billing, Forum, Marketing, Members, Sales, Shop, Sites, Smithy, Supplier, and Support | |
+| [moqui-math](https://github.com/moqui-industrial/moqui-math) | Italian only: the messages of the `.math` translator, the engines and the MathServices | Spanish, Simplified Chinese |
 
 Texts longer than 255 characters stay in English; they are listed in
 [docs/Strings-Left-In-English.md](docs/Strings-Left-In-English.md).

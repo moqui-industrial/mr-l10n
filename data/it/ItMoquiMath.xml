@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+This software is in the public domain under CC0 1.0 Universal plus a
+Grant of Patent License.
+-->
+<entity-facade-xml type="it">
+    <!-- moqui-math: messages of the .math translator, the engines and the MathServices (Language.md 6.1) -->
+    <moqui.basic.LocalizedMessage original="${function} of the unknowns: not a polynomial of degree 2" locale="it" localized="${function} delle incognite: non è un polinomio di grado 2"/>
+    <moqui.basic.LocalizedMessage original="${id} is not a symbol of the model" locale="it" localized="${id} non è un simbolo del modello"/>
+    <moqui.basic.LocalizedMessage original="${id} not found" locale="it" localized="${id} non trovato"/>
+    <moqui.basic.LocalizedMessage original="${kind} ${id} is computed by ${count} transformations: ${transformations}" locale="it" localized="${kind} ${id} è calcolato da ${count} transformation: ${transformations}"/>
+    <moqui.basic.LocalizedMessage original="${member} is missing" locale="it" localized="manca ${member}"/>
+    <moqui.basic.LocalizedMessage original="${member} is not a member of ${set}" locale="it" localized="${member} non è un membro di ${set}"/>
+    <moqui.basic.LocalizedMessage original="${method} found no solution" locale="it" localized="${method} senza soluzione"/>
+    <moqui.basic.LocalizedMessage original="${name} has ${given} values but ${set} has ${count} members (${members})" locale="it" localized="${name} ha ${given} valori ma ${set} ha ${count} membri (${members})"/>
+    <moqui.basic.LocalizedMessage original="${name} has shape ${given} but ${sets} wants ${want}" locale="it" localized="${name} ha forma ${given} ma ${sets} vuole ${want}"/>
+    <moqui.basic.LocalizedMessage original="${operation} of an expression of the unknowns is not supported" locale="it" localized="${operation} di un'espressione delle incognite non è supportata"/>
+    <moqui.basic.LocalizedMessage original="${operation}: ${parameter} not given and without a default in the seed" locale="it" localized="${operation}: ${parameter} non dato e senza default nel seed"/>
+    <moqui.basic.LocalizedMessage original="${operation}: ${role} is missing" locale="it" localized="${operation}: manca ${role}"/>
+    <moqui.basic.LocalizedMessage original="${operation}: the operand ${role} is missing" locale="it" localized="${operation}: manca l'operando ${role}"/>
+    <moqui.basic.LocalizedMessage original="${operation}: the operand TotSingle is missing" locale="it" localized="${operation}: manca l'operando TotSingle"/>
+    <moqui.basic.LocalizedMessage original="${problem}; methods with an available engine: ${alternatives}" locale="it" localized="${problem}; metodi con un'engine disponibile: ${alternatives}"/>
+    <moqui.basic.LocalizedMessage original="${records} already exists: use replace=true to replace it" locale="it" localized="${records} esiste già: usa replace=true per sostituirlo"/>
+    <moqui.basic.LocalizedMessage original="${record} ${id} does not exist" locale="it" localized="${record} ${id} non esiste"/>
+    <moqui.basic.LocalizedMessage original="${set}: ${member} repeated" locale="it" localized="${set}: ${member} ripetuto"/>
+    <moqui.basic.LocalizedMessage original="${symbol}: axis ${axis} is indexed by ${axis_set}, not by ${set}" locale="it" localized="${symbol}: l'asse ${axis} è indicizzato da ${axis_set}, non da ${set}"/>
+    <moqui.basic.LocalizedMessage original="${symbol}_{${member}}: ${member} is not a member of ${set} (${members})" locale="it" localized="${symbol}_{${member}}: ${member} non è un membro di ${set} (${members})"/>
+    <moqui.basic.LocalizedMessage original="${what} ${value} is not an integer: Pumpkin takes integer coefficients" locale="it" localized="${what} ${value} non è un intero: Pumpkin accetta coefficienti interi"/>
+    <moqui.basic.LocalizedMessage original="`${file}` is not a path inside the run directory" locale="it" localized="`${file}` non è un percorso dentro la directory della run"/>
+    <moqui.basic.LocalizedMessage original="`${file}` leaves the run directory" locale="it" localized="`${file}` esce dalla directory della run"/>
+    <moqui.basic.LocalizedMessage original="`${name}` has ${given} values but its shape [${shape}] wants ${want}" locale="it" localized="`${name}` ha ${given} valori ma la sua forma [${shape}] ne vuole ${want}"/>
+    <moqui.basic.LocalizedMessage original="`${name}` has a bounded domain: ${method} takes no bounds (use MmsmSimAnn or MmsmInteriorPoint)" locale="it" localized="`${name}` ha un dominio limitato: ${method} non gestisce limiti (usare MmsmSimAnn o MmsmInteriorPoint)"/>
+    <moqui.basic.LocalizedMessage original="`${name}` has no numeric value" locale="it" localized="`${name}` non ha un valore numerico"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is a scalar: given ${shape}" locale="it" localized="`${name}` è uno scalare: dato ${shape}"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is a set, not a value" locale="it" localized="`${name}` è un insieme, non un valore"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is an integer: Clarabel solves continuous problems (use a MILP or CP method)" locale="it" localized="`${name}` è intera: Clarabel risolve problemi continui (usare un metodo MILP o CP)"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is an unknown: an optimization engine finds it, not the direct executor" locale="it" localized="`${name}` è un'incognita: lo trova un'engine di ottimizzazione, non l'esecutore diretto"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is continuous: Pumpkin solves integer problems (ℤ, ℕ, 𝔹)" locale="it" localized="`${name}` è continua: Pumpkin risolve problemi interi (ℤ, ℕ, 𝔹)"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is over ${set}, whose members this where does not give: write `${set} = {…}` before `${name}`" locale="it" localized="`${name}` è su ${set}, i cui membri questo where non dà: scrivi `${set} = {…}` prima di `${name}`"/>
+    <moqui.basic.LocalizedMessage original="`${name}` without an index: a sum is `${name}_{j∈J} …`; `${name}` alone is a symbol to declare" locale="it" localized="`${name}` senza indice: una somma è `${name}_{j∈J} …`; `${name}` da solo è un simbolo da dichiarare"/>
+    <moqui.basic.LocalizedMessage original="`${name}`: ${levels} levels of names, the sets are ${sets}" locale="it" localized="`${name}`: ${levels} livelli di nomi, gli insiemi sono ${sets}"/>
+    <moqui.basic.LocalizedMessage original="`${name}`: `${value}` is not a number" locale="it" localized="`${name}`: `${value}` non è un numero"/>
+    <moqui.basic.LocalizedMessage original="`${name}`: a map by member name is only for data indexed by sets" locale="it" localized="`${name}`: una mappa per nome di membro vale solo per i dati indicizzati da insiemi"/>
+    <moqui.basic.LocalizedMessage original="`${name}`: expected shape ${want}, given ${given}" locale="it" localized="`${name}`: attesa forma ${want}, data ${given}"/>
+    <moqui.basic.LocalizedMessage original="`${set}` has fixed members in the definition: the where does not change them" locale="it" localized="`${set}` ha i membri fissi nella definizione: il where non li cambia"/>
+    <moqui.basic.LocalizedMessage original="`${set}` is a set: its members go in braces, `${set} = {a, b}`" locale="it" localized="`${set}` è un insieme: i suoi membri vanno tra graffe, `${set} = {a, b}`"/>
+    <moqui.basic.LocalizedMessage original="`${set}`: `${member}` is not a member name" locale="it" localized="`${set}`: `${member}` non è un nome di membro"/>
+    <moqui.basic.LocalizedMessage original="`${symbol}` has shape ${shape}, the worker declared ${declared}" locale="it" localized="`${symbol}` ha forma ${shape}, il worker ha dichiarato ${declared}"/>
+    <moqui.basic.LocalizedMessage original="`${word}` without unknowns: declare them in the subscript, as `${word}_{x, y ∈ ℝ} …`" locale="it" localized="`${word}` senza incognite: dichiarale nel pedice, come `${word}_{x, y ∈ ℝ} …`"/>
+    <moqui.basic.LocalizedMessage original="`let ${names} be ${kind}`: after `be` come `sets`, `an ordered set` or `coordinate systems`" locale="it" localized="`let ${names} be ${kind}`: dopo `be` vanno `sets`, `an ordered set` o `coordinate systems`"/>
+    <moqui.basic.LocalizedMessage original='`←` loads a file only in the `where in "dir"` of a model, not in a definition' locale="it" localized='`←` carica un file solo nel `where in "dir"` di un model, non in una definizione'/>
+    <moqui.basic.LocalizedMessage original="a block ∀ over ${set}, a set without members: unrolling at binding (Language.md 8.7) is not implemented yet; give the members in the definition, `let ${set} = (…)`" locale="it" localized="∀ a blocco su ${set}, un insieme senza membri: lo srotolamento al binding (Language.md 8.7) non è ancora implementato; dai i membri nella definizione, `let ${set} = (…)`"/>
+    <moqui.basic.LocalizedMessage original="a division by an expression of the unknowns" locale="it" localized="divisione per un'espressione delle incognite"/>
+    <moqui.basic.LocalizedMessage original="a lower and an upper bound" locale="it" localized="un limite inferiore e uno superiore"/>
+    <moqui.basic.LocalizedMessage original="a lower bound" locale="it" localized="un limite inferiore"/>
+    <moqui.basic.LocalizedMessage original="a matrix is needed, shape ${shape}" locale="it" localized="serve una matrice, forma ${shape}"/>
+    <moqui.basic.LocalizedMessage original="a polynomial of degree above 2" locale="it" localized="polinomio di grado maggiore di 2"/>
+    <moqui.basic.LocalizedMessage original="a right side of shape ${shape}: diffsol integrates scalar states" locale="it" localized="lato destro di forma ${shape}: diffsol integra stati scalari"/>
+    <moqui.basic.LocalizedMessage original="a vector over the set is needed, shape ${shape}" locale="it" localized="serve un vettore sull'insieme, forma ${shape}"/>
+    <moqui.basic.LocalizedMessage original="an answer that cannot be read `${line}`: ${problem}" locale="it" localized="risposta non leggibile `${line}`: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="an equation without a right side" locale="it" localized="equazione senza lato destro"/>
+    <moqui.basic.LocalizedMessage original="an equation without a time derivative on the left: diffsol integrates `ẋ = f(x, t)`" locale="it" localized="equazione senza derivata nel tempo a sinistra: diffsol integra `ẋ = f(x, t)`"/>
+    <moqui.basic.LocalizedMessage original="an objective of degree above 2" locale="it" localized="obiettivo di grado maggiore di 2"/>
+    <moqui.basic.LocalizedMessage original="an operand that is not numeric" locale="it" localized="operando non numerico"/>
+    <moqui.basic.LocalizedMessage original="an upper bound" locale="it" localized="un limite superiore"/>
+    <moqui.basic.LocalizedMessage original="argmin has no solver for the method ${method}" locale="it" localized="argmin non ha un solutore per il metodo ${method}"/>
+    <moqui.basic.LocalizedMessage original="argmin solves problems without constraints: use MmsmInteriorPoint (Clarabel) for a constrained problem" locale="it" localized="argmin risolve problemi senza vincoli: usare MmsmInteriorPoint (Clarabel) per un problema vincolato"/>
+    <moqui.basic.LocalizedMessage original="block ${block} outside ${rows}×${columns}" locale="it" localized="blocco ${block} fuori da ${rows}×${columns}"/>
+    <moqui.basic.LocalizedMessage original="Clarabel did not solve the problem: ${status}" locale="it" localized="Clarabel non ha risolto il problema: ${status}"/>
+    <moqui.basic.LocalizedMessage original="Clarabel settings: ${problem}" locale="it" localized="impostazioni Clarabel: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="constraint of type ${operation} not supported (Transformation ${id})" locale="it" localized="vincolo di tipo ${operation} non supportato (Transformation ${id})"/>
+    <moqui.basic.LocalizedMessage original="constraint of type ${operation} not supported (Transformation ${id}): a relation is needed" locale="it" localized="vincolo di tipo ${operation} non supportato (Transformation ${id}): serve una relazione"/>
+    <moqui.basic.LocalizedMessage original="cumulative: ${role} must be data ≥ 0" locale="it" localized="cumulative: ${role} deve essere un dato ≥ 0"/>
+    <moqui.basic.LocalizedMessage original="cumulative: ${starts} starts, ${durations} durations and ${demands} demands: there must be one of each per task" locale="it" localized="cumulative: ${starts} inizi, ${durations} durate e ${demands} richieste: devono essere tanti quanti le attività"/>
+    <moqui.basic.LocalizedMessage original="cumulative: the capacity is one number" locale="it" localized="cumulative: la capacità è un numero"/>
+    <moqui.basic.LocalizedMessage original="cumulative: the role ${role} is missing" locale="it" localized="cumulative: manca il ruolo ${role}"/>
+    <moqui.basic.LocalizedMessage original="cumulative: the starts must be an unknown of the model" locale="it" localized="cumulative: gli inizi devono essere un'incognita del modello"/>
+    <moqui.basic.LocalizedMessage original="cycle: ${path}" locale="it" localized="ciclo: ${path}"/>
+    <moqui.basic.LocalizedMessage original="data-root cannot be used: ${problem}" locale="it" localized="data-root non utilizzabile: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="decomposition ${operation} not supported by faer (`${name}`)" locale="it" localized="decomposizione ${operation} non supportata da faer (`${name}`)"/>
+    <moqui.basic.LocalizedMessage original="definition ${definition} not found: neither in the text nor in the database" locale="it" localized="definizione ${definition} non trovata: né nel testo né nel database"/>
+    <moqui.basic.LocalizedMessage original="definition name `${name}` too long (${length} characters, at most ${limit}): the ids of its constants would be cut before `${name}_`" locale="it" localized="nome di definizione `${name}` troppo lungo (${length} caratteri, al più ${limit}): gli id delle sue costanti verrebbero troncati prima di `${name}_`"/>
+    <moqui.basic.LocalizedMessage original="diffsol has no solver for the method ${method}" locale="it" localized="diffsol non ha un solutore per il metodo ${method}"/>
+    <moqui.basic.LocalizedMessage original="engine ${engine} (method ${method}) not available: ${problem}; alternatives: ${alternatives}" locale="it" localized="engine ${engine} (metodo ${method}) non disponibile: ${problem}; alternative: ${alternatives}"/>
+    <moqui.basic.LocalizedMessage original="engine ${engine} (method ${method}) not available: neither the server nor the worker offers it; alternatives: ${alternatives}" locale="it" localized="engine ${engine} (metodo ${method}) non disponibile: né il server né il worker la offrono; alternative: ${alternatives}"/>
+    <moqui.basic.LocalizedMessage original="engine ${engine} does not run ${operation} (Transformation ${id}, docs/Providers.md)" locale="it" localized="engine ${engine} non supporta ${operation} (Transformation ${id}, docs/Providers.md)"/>
+    <moqui.basic.LocalizedMessage original="global constraint of type ${operation} not supported (Transformation ${id})" locale="it" localized="vincolo globale di tipo ${operation} non supportato (Transformation ${id})"/>
+    <moqui.basic.LocalizedMessage original="Hello refused (${code}): ${message}" locale="it" localized="Hello rifiutato (${code}): ${message}"/>
+    <moqui.basic.LocalizedMessage original="Hello without an answer: ${problem}" locale="it" localized="Hello senza risposta: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="in the constraint ${constraint}" locale="it" localized="nel vincolo ${constraint}"/>
+    <moqui.basic.LocalizedMessage original="in the objective" locale="it" localized="nell'obiettivo"/>
+    <moqui.basic.LocalizedMessage original="index ${index} already bound at line ${line}, column ${column}" locale="it" localized="indice ${index} già legato alla riga ${line}, colonna ${column}"/>
+    <moqui.basic.LocalizedMessage original="index ${index} not bound ${where}: add ∀ ${index} ∈ … or Σ_{${index}∈…}" locale="it" localized="indice ${index} non legato ${where}: aggiungi ∀ ${index} ∈ … o Σ_{${index}∈…}"/>
+    <moqui.basic.LocalizedMessage original="inputs.${name}: ${bytes} bytes beyond max-tensor-bytes (${limit})" locale="it" localized="inputs.${name}: ${bytes} byte oltre max-tensor-bytes (${limit})"/>
+    <moqui.basic.LocalizedMessage original="inputs.${name}: a map by member wants numbers or maps of numbers (${path})" locale="it" localized="inputs.${name}: una mappa per membro vuole numeri o mappe di numeri (${path})"/>
+    <moqui.basic.LocalizedMessage original="inputs.${name}: a map must have a location" locale="it" localized="inputs.${name}: una mappa deve avere location"/>
+    <moqui.basic.LocalizedMessage original="inputs.${name}: a number, a list or a list of lists is expected" locale="it" localized="inputs.${name}: atteso un numero, una lista o una lista di liste"/>
+    <moqui.basic.LocalizedMessage original="inputs.${name}: rows of different lengths" locale="it" localized="inputs.${name}: righe di lunghezza diversa"/>
+    <moqui.basic.LocalizedMessage original="installed" locale="it" localized="installato"/>
+    <moqui.basic.LocalizedMessage original="mathModelId ${id} not found" locale="it" localized="mathModelId ${id} non trovato"/>
+    <moqui.basic.LocalizedMessage original="matrix product: left shape ${shape}" locale="it" localized="prodotto matriciale: forma sinistra ${shape}"/>
+    <moqui.basic.LocalizedMessage original="matrix product: right shape ${shape}" locale="it" localized="prodotto matriciale: forma destra ${shape}"/>
+    <moqui.basic.LocalizedMessage original="matrix product: shapes ${left} and ${right} do not fit" locale="it" localized="prodotto matriciale: forme ${left} e ${right} non compatibili"/>
+    <moqui.basic.LocalizedMessage original="member ${member} not found" locale="it" localized="membro ${member} non trovato"/>
+    <moqui.basic.LocalizedMessage original="model ${model} not found" locale="it" localized="model ${model} non trovato"/>
+    <moqui.basic.LocalizedMessage original="no engine for ${method}" locale="it" localized="nessuna engine per ${method}"/>
+    <moqui.basic.LocalizedMessage original="no equation gives the derivative of `${name}`" locale="it" localized="nessuna equazione dà la derivata di `${name}`"/>
+    <moqui.basic.LocalizedMessage original="no transformation computes `${name}`" locale="it" localized="nessuna transformation calcola `${name}`"/>
+    <moqui.basic.LocalizedMessage original="non-linear constraint (Transformation ${id}): Clarabel takes linear constraints" locale="it" localized="vincolo non lineare (Transformation ${id}): Clarabel accetta vincoli lineari"/>
+    <moqui.basic.LocalizedMessage original="non-linear constraint (Transformation ${id}): Pumpkin takes linear constraints" locale="it" localized="vincolo non lineare (Transformation ${id}): Pumpkin accetta vincoli lineari"/>
+    <moqui.basic.LocalizedMessage original="none" locale="it" localized="nessuna"/>
+    <moqui.basic.LocalizedMessage original="objective beyond the 32-bit integers" locale="it" localized="obiettivo fuori dagli interi a 32 bit"/>
+    <moqui.basic.LocalizedMessage original="objective Transformation ${id} of type ${operation}: the engine wants TtMinimize or TtMaximize" locale="it" localized="obiettivo Transformation ${id} di tipo ${operation}: l'engine vuole TtMinimize o TtMaximize"/>
+    <moqui.basic.LocalizedMessage original="objective without an expression" locale="it" localized="obiettivo senza espressione"/>
+    <moqui.basic.LocalizedMessage original="OdeSampleCount must be at least 2" locale="it" localized="OdeSampleCount deve essere almeno 2"/>
+    <moqui.basic.LocalizedMessage original="output `${name}` not declared in ${definition}" locale="it" localized="output `${name}` non dichiarato in ${definition}"/>
+    <moqui.basic.LocalizedMessage original="output `${output}` not declared in ${definition}" locale="it" localized="output `${output}` non dichiarato in ${definition}"/>
+    <moqui.basic.LocalizedMessage original="output `${output}` not produced by ${engine}" locale="it" localized="output `${output}` non prodotto da ${engine}"/>
+    <moqui.basic.LocalizedMessage original="Parameter ${id} has no value" locale="it" localized="Parameter ${id} senza valore"/>
+    <moqui.basic.LocalizedMessage original="parameter ${id} not found" locale="it" localized="parametro ${id} non trovato"/>
+    <moqui.basic.LocalizedMessage original="path `${path}` outside data-root: use a relative path without `..`" locale="it" localized="percorso `${path}` fuori da data-root: usa un percorso relativo senza `..`"/>
+    <moqui.basic.LocalizedMessage original="power ${exponent} of the unknowns: not a polynomial of degree 2" locale="it" localized="potenza ${exponent} delle incognite: non è un polinomio di grado 2"/>
+    <moqui.basic.LocalizedMessage original="process exited with ${status}" locale="it" localized="processo uscito con ${status}"/>
+    <moqui.basic.LocalizedMessage original="process no longer reachable: ${problem}" locale="it" localized="processo non più raggiungibile: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="ReductionDim ${dim} beyond the rank ${rank}" locale="it" localized="ReductionDim ${dim} oltre il rango ${rank}"/>
+    <moqui.basic.LocalizedMessage original="ReductionDim ${dim} is not a whole number" locale="it" localized="ReductionDim ${dim} non è un intero"/>
+    <moqui.basic.LocalizedMessage original="replace not possible: ${entity} ${ids} cannot be deleted: ${problem}" locale="it" localized="replace non possibile: ${entity} ${ids} non si può cancellare: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="replace not possible: the definition ${definitions} is also used by MathModel ${models}, which the text does not define" locale="it" localized="replace non possibile: la definizione ${definitions} è usata anche da MathModel ${models}, che il testo non definisce"/>
+    <moqui.basic.LocalizedMessage original="replace=true with mathModelId: there is no text to write" locale="it" localized="replace=true con mathModelId: non c'è un testo da scrivere"/>
+    <moqui.basic.LocalizedMessage original="replace=true without persist=true: a call that writes nothing replaces nothing" locale="it" localized="replace=true senza persist=true: una chiamata che non scrive non sostituisce nulla"/>
+    <moqui.basic.LocalizedMessage original="result ${name}: ${problem}" locale="it" localized="risultato ${name}: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="role ${role} repeated" locale="it" localized="ruolo ${role} ripetuto"/>
+    <moqui.basic.LocalizedMessage original="role `${role}` repeated in `${operation}`: each role or parameter is given once" locale="it" localized="ruolo `${role}` ripetuto in `${operation}`: ogni ruolo o parametro si dà una volta sola"/>
+    <moqui.basic.LocalizedMessage original="run directory ${path}: ${problem}" locale="it" localized="directory della run ${path}: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="run directory: ${problem}" locale="it" localized="directory della run: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="run stopped" locale="it" localized="run interrotta"/>
+    <moqui.basic.LocalizedMessage original="run#MathModel with async=true is not implemented yet (T4.6): use async=false" locale="it" localized="run#MathModel con async=true non è ancora implementato (T4.6): usare async=false"/>
+    <moqui.basic.LocalizedMessage original="run-root cannot be used: ${problem}" locale="it" localized="run-root non utilizzabile: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="set ${set} has no members: give them in the where or in the inputs" locale="it" localized="insieme ${set} senza membri: passalo nel where o negli inputs"/>
+    <moqui.basic.LocalizedMessage original="set ${set} is empty" locale="it" localized="insieme ${set} vuoto"/>
+    <moqui.basic.LocalizedMessage original="sets or data by member name in inputs: the worker takes tensors only (the lists of members stay in the server)" locale="it" localized="insiemi o dati per nome di membro in inputs: il worker riceve solo tensori (le liste di membri restano nel server)"/>
+    <moqui.basic.LocalizedMessage original="setting moqui-math/method-engine not valid: method and engine are needed" locale="it" localized="impostazione moqui-math/method-engine non valida: servono method ed engine"/>
+    <moqui.basic.LocalizedMessage original="setting moqui-math@${name} is empty" locale="it" localized="impostazione moqui-math@${name} vuota"/>
+    <moqui.basic.LocalizedMessage original="setting moqui-math@${name} not valid: `${value}` is not a positive integer" locale="it" localized="impostazione moqui-math@${name} non valida: `${value}` non è un numero intero positivo"/>
+    <moqui.basic.LocalizedMessage original="setting moqui-math@max-run-seconds not valid: it must be above 0" locale="it" localized="impostazione moqui-math@max-run-seconds non valida: deve essere maggiore di 0"/>
+    <moqui.basic.LocalizedMessage original="setting moqui-math@worker-processes not valid: it must be at least 1" locale="it" localized="impostazione moqui-math@worker-processes non valida: deve essere almeno 1"/>
+    <moqui.basic.LocalizedMessage original="sha256 of `${file}` (${symbol}) other than the one declared (${found} ≠ ${declared})" locale="it" localized="sha256 di `${file}` (${symbol}) diverso da quello dichiarato (${found} ≠ ${declared})"/>
+    <moqui.basic.LocalizedMessage original="shapes ${left} and ${right} do not fit" locale="it" localized="forme ${left} e ${right} non compatibili"/>
+    <moqui.basic.LocalizedMessage original="shapes ${left} and ${right} do not fit the matrix product" locale="it" localized="forme ${left} e ${right} non compatibili per il prodotto matriciale"/>
+    <moqui.basic.LocalizedMessage original="start of ${path}: ${problem}" locale="it" localized="avvio di ${path}: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="symbol `${name}` has no value: give it in the inputs or in the where" locale="it" localized="simbolo `${name}` senza valore: darlo negli inputs o nel where"/>
+    <moqui.basic.LocalizedMessage original="symbol `${name}` is a set: give its members as a list of names" locale="it" localized="simbolo `${name}` è un insieme: i suoi membri vanno dati come lista di nomi"/>
+    <moqui.basic.LocalizedMessage original="symbol `${name}` is computed by the model, it is not an input" locale="it" localized="simbolo `${name}` è calcolato dal modello, non è un ingresso"/>
+    <moqui.basic.LocalizedMessage original="symbol `${name}` is not a set" locale="it" localized="simbolo `${name}` non è un insieme"/>
+    <moqui.basic.LocalizedMessage original="symbol `${name}` not declared in ${definition}" locale="it" localized="simbolo `${name}` non dichiarato in ${definition}"/>
+    <moqui.basic.LocalizedMessage original="the capacity" locale="it" localized="la capacità"/>
+    <moqui.basic.LocalizedMessage original="the coefficient" locale="it" localized="il coefficiente"/>
+    <moqui.basic.LocalizedMessage original="the conf cannot be read: ${problem}" locale="it" localized="conf non leggibile: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="the constant term" locale="it" localized="il termine noto"/>
+    <moqui.basic.LocalizedMessage original="the demand" locale="it" localized="la richiesta"/>
+    <moqui.basic.LocalizedMessage original="the domain of `${name}` is not bounded: give its bounds in the domain or with a constraint" locale="it" localized="il dominio di `${name}` non è limitato: darne i limiti nel dominio o con un vincolo"/>
+    <moqui.basic.LocalizedMessage original="the duration" locale="it" localized="la durata"/>
+    <moqui.basic.LocalizedMessage original="the enum operand ${operand} has no value" locale="it" localized="l'operando enum ${operand} non ha un valore"/>
+    <moqui.basic.LocalizedMessage original="the independent variable is missing: declare `let t ∈ [t₀, t₁]`" locale="it" localized="manca la variabile indipendente: dichiarare `let t ∈ [t₀, t₁]`"/>
+    <moqui.basic.LocalizedMessage original="the initial state has ${given} values, the states are ${count}: ${states}" locale="it" localized="lo stato iniziale ha ${given} valori, gli stati sono ${count}: ${states}"/>
+    <moqui.basic.LocalizedMessage original="the initial state is missing: `starting from` with a value for each state" locale="it" localized="manca lo stato iniziale: `starting from` con un valore per ogni stato"/>
+    <moqui.basic.LocalizedMessage original="the integer unknown `${name}` lacks ${missing}: a constraint model (ConstraintProgramming) wants them finite, for instance `0 ≤ ${name} ≤ H` in the subscript or a constraint on `${name}` alone" locale="it" localized="l'incognita intera `${name}` non ha ${missing}: un modello a vincoli (ConstraintProgramming) li vuole finiti, per esempio `0 ≤ ${name} ≤ H` nel pedice o un vincolo su `${name}` sola"/>
+    <moqui.basic.LocalizedMessage original="the interval of `t` is empty: [${from}, ${to}]" locale="it" localized="intervallo di `t` vuoto: [${from}, ${to}]"/>
+    <moqui.basic.LocalizedMessage original="the interval of `t` is not closed: declare `let t ∈ [t₀, t₁]`" locale="it" localized="l'intervallo di `t` non è chiuso: dichiarare `let t ∈ [t₀, t₁]`"/>
+    <moqui.basic.LocalizedMessage original="the Matrix" locale="it" localized="la Matrix"/>
+    <moqui.basic.LocalizedMessage original="the model has no differential equations" locale="it" localized="il modello non ha equazioni differenziali"/>
+    <moqui.basic.LocalizedMessage original="the model has no objective" locale="it" localized="il modello non ha obiettivo"/>
+    <moqui.basic.LocalizedMessage original="the model has no unknowns (max_/min_ without a subscript)" locale="it" localized="il modello non ha incognite (max_/min_ senza pedice)"/>
+    <moqui.basic.LocalizedMessage original="the Parameter" locale="it" localized="il Parameter"/>
+    <moqui.basic.LocalizedMessage original="the reference executor does not run ${operation} (Transformation ${id})" locale="it" localized="l'esecutore di riferimento non supporta ${operation} (Transformation ${id})"/>
+    <moqui.basic.LocalizedMessage original="the run's thread: ${problem}" locale="it" localized="thread della run: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="the seed gives no default for ${parameter}" locale="it" localized="il seed non dà il default di ${parameter}"/>
+    <moqui.basic.LocalizedMessage original="the size of `${name}` is not given: give the set or the value in the inputs" locale="it" localized="la dimensione di `${name}` non è data: dare l'insieme o il valore negli inputs"/>
+    <moqui.basic.LocalizedMessage original="the source of ${definition} in ${location} does not match its contentHash (${hash}): save it again with persist=true, replace=true" locale="it" localized="il sorgente di ${definition} in ${location} non corrisponde al suo contentHash (${hash}): salvalo di nuovo con persist=true, replace=true"/>
+    <moqui.basic.LocalizedMessage original="the Tensor" locale="it" localized="il Tensor"/>
+    <moqui.basic.LocalizedMessage original="the text defines more than one model (${models}): say which one to run" locale="it" localized="il testo definisce più model (${models}): indicare quale eseguire"/>
+    <moqui.basic.LocalizedMessage original="the text defines no model" locale="it" localized="il testo non definisce nessun model"/>
+    <moqui.basic.LocalizedMessage original="the Transformation" locale="it" localized="la Transformation"/>
+    <moqui.basic.LocalizedMessage original="the Vector" locale="it" localized="il Vector"/>
+    <moqui.basic.LocalizedMessage original="the worker did not answer within ${millis} ms: process ended" locale="it" localized="il worker non ha risposto entro ${millis} ms: processo terminato"/>
+    <moqui.basic.LocalizedMessage original="the worker ended during the run: ${problem}" locale="it" localized="il worker è terminato durante la run: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="the worker refused the run (${code}): ${message}" locale="it" localized="il worker ha rifiutato la run (${code}): ${message}"/>
+    <moqui.basic.LocalizedMessage original="timeout: the run went beyond max-run-seconds (${seconds} s)" locale="it" localized="timeout: la run ha superato max-run-seconds (${seconds} s)"/>
+    <moqui.basic.LocalizedMessage original="timeout: the run went beyond max-run-seconds (${seconds} s), worker stopped" locale="it" localized="timeout: la run ha superato max-run-seconds (${seconds} s), worker terminato"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${operation}): shapes ${left} and ${right} cannot be compared" locale="it" localized="Transformation ${id} (${operation}): forme ${left} e ${right} non confrontabili"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${operation}): the role ${role} is missing" locale="it" localized="Transformation ${id} (${operation}): manca il ruolo ${role}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${operation}): two sides are needed" locale="it" localized="Transformation ${id} (${operation}): servono due lati"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtAnd): an operand is not a relation" locale="it" localized="Transformation ${id} (TtAnd): un operando non è una relazione"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtNorm): norm ${kind} not supported" locale="it" localized="Transformation ${id} (TtNorm): norma ${kind} non supportata"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorPow): the parameter PowExponent is missing" locale="it" localized="Transformation ${id} (TtTensorPow): manca il parametro PowExponent"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} has no type" locale="it" localized="Transformation ${id} senza tipo"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id}: the objective is not a scalar, shape ${shape}" locale="it" localized="Transformation ${id}: l'obiettivo non è uno scalare, forma ${shape}"/>
+    <moqui.basic.LocalizedMessage original="transpose of a tensor of shape ${shape}" locale="it" localized="trasposta di un tensore di forma ${shape}"/>
+    <moqui.basic.LocalizedMessage original="TtMultiHeadAttention: ${count} of the 4 projection biases; give all of them (bias=True) or none" locale="it" localized="TtMultiHeadAttention: ${count} dei 4 bias di proiezione; darli tutti (bias=True) o nessuno"/>
+    <moqui.basic.LocalizedMessage original="TtSvdTruncated without a MatrixDecomposition" locale="it" localized="TtSvdTruncated senza MatrixDecomposition"/>
+    <moqui.basic.LocalizedMessage original="TtSvdTruncated without an operand" locale="it" localized="TtSvdTruncated senza operando"/>
+    <moqui.basic.LocalizedMessage original="TtTensorElement: the operand TotIndex is missing" locale="it" localized="TtTensorElement: manca l'operando TotIndex"/>
+    <moqui.basic.LocalizedMessage original="two equations give the derivative of `${name}`" locale="it" localized="due equazioni danno la derivata di `${name}`"/>
+    <moqui.basic.LocalizedMessage original="unexpected answer to Hello: ${answer}" locale="it" localized="risposta inattesa a Hello: ${answer}"/>
+    <moqui.basic.LocalizedMessage original="unexpected answer: ${answer}" locale="it" localized="risposta inattesa: ${answer}"/>
+    <moqui.basic.LocalizedMessage original="unknown `${name}` without a declaration" locale="it" localized="incognita `${name}` senza dichiarazione"/>
+    <moqui.basic.LocalizedMessage original="unknown role ${role} for ${operation}" locale="it" localized="ruolo ${role} sconosciuto per ${operation}"/>
+    <moqui.basic.LocalizedMessage original="worker not available: ${problem}" locale="it" localized="worker non disponibile: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="worker not installed (${path} does not exist)" locale="it" localized="worker non installato (${path} non esiste)"/>
+    <moqui.basic.LocalizedMessage original="worker not installed (moqui-math@worker-path is empty)" locale="it" localized="worker non installato (moqui-math@worker-path è vuoto)"/>
+    <moqui.basic.LocalizedMessage original="worker output refused: ${problem}" locale="it" localized="output del worker rifiutato: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="worker protocol ${worker}, server protocol ${server}: different versions" locale="it" localized="protocollo del worker ${worker}, del server ${server}: versioni diverse"/>
+    <moqui.basic.LocalizedMessage original="≠ has no conic form: use a CP method" locale="it" localized="≠ non ha una forma conica: usare un metodo CP"/>
+</entity-facade-xml>

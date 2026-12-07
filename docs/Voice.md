@@ -99,6 +99,29 @@ Do not use 軟體, 資訊, 預設, 檔案, 設定, 網路, 程式 (程序 is the
 
 A `zh` row is stored only when the text differs from the English original. The omitted originals are listed in `data/zh/unchanged-*.txt`, which the loader ignores. This pack follows the Spanish key set. A name that is spelled the same in English and Spanish, such as China or a province written in English, has no row in either pack, so a `zh` user still sees that English name. Placeholders `${...}` and `{0}` `{1}` `{2}` `{3}` are copied unchanged, including a `{n,choice,...}` pattern. Natural-language words inside a `${}` string literal are translated (`'No Lot #'`, `'N/A'`). A `##` inside a number pattern such as `#,##0.00` or `###-###` stays. The localized value is at most 255 characters.
 
+## Italian (it)
+
+Locale `it`. The files are `ItAccounting.xml` (stored names of the Italian chart of accounts and statements, as
+`LocalizedEntityField`) and `ItMoquiMath.xml` (the messages of moqui-math, as `LocalizedMessage`).
+
+In the moqui-math messages the names of the `.math` language and of the component stay in English, as the user writes
+them: `where`, `inputs`, `model`, `persist`, `replace`, `run`, `engine`, `worker`, `seed`, entity names (`Transformation`,
+`Parameter`, `Matrix`) and enumeration ids. A hint addresses the reader with `tu` (`usa replace=true`) or, in an
+engine's message, with the infinitive (`usare MmsmInteriorPoint`).
+
+| English | it |
+| --- | --- |
+| set | insieme |
+| member | membro |
+| unknown | incognita |
+| shape | forma |
+| constraint | vincolo |
+| objective | obiettivo |
+| bound | limite |
+
+A row is stored only when the text differs from the English original; a template made of places alone
+(`run ${id}: ${message}`) has no row.
+
 ## Boss apps
 
 Commons, Comms, and Projects add these words. Use them for that sense wherever the English says so. Words already in the pack stay as stored: Party is Participante / 参与方, Work item is Elemento de trabajo / 工作项, Timesheet is Hoja de horas / 工时表, Milestone is Hito / 里程碑, Repository is Repositorio / 代码库, Task is Tarea / 任务, Request is Solicitud / 请求, Note is Nota / 备注, Notes is Notas / 备注, Contact is Contacto / 联系人, Chat is Conversación / 聊天, Comms is Comunicaciones / 通信, Inbox is Bandeja de entrada / 收件箱, Billable is Facturable / 可计费, Commit (a git commit) is Confirmación / 提交记录, Branch is Rama / 分支, and the verb Merge is Fusionar / 合并. Submit stays 提交. Wiki Space stays Espacio Wiki.
