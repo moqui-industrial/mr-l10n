@@ -5,6 +5,7 @@ Grant of Patent License.
 -->
 <entity-facade-xml type="it">
     <!-- moqui-math: messages of the .math translator, the engines and the MathServices (Language.md 6.1) -->
+    <moqui.basic.LocalizedMessage original="${count} elements do not fill the shape ${shape} of ${record}" locale="it" localized="${count} elementi non riempiono la forma ${shape} di ${record}"/>
     <moqui.basic.LocalizedMessage original="${function} of the unknowns: not a polynomial of degree 2" locale="it" localized="${function} delle incognite: non è un polinomio di grado 2"/>
     <moqui.basic.LocalizedMessage original="${id} is not a symbol of the model" locale="it" localized="${id} non è un simbolo del modello"/>
     <moqui.basic.LocalizedMessage original="${id} not found" locale="it" localized="${id} non trovato"/>
@@ -45,12 +46,15 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`${name}` is an integer: Clarabel solves continuous problems (use a MILP or CP method)" locale="it" localized="`${name}` è intera: Clarabel risolve problemi continui (usare un metodo MILP o CP)"/>
     <moqui.basic.LocalizedMessage original="`${name}` is an unknown: an optimization engine finds it, not the direct executor" locale="it" localized="`${name}` è un'incognita: lo trova un'engine di ottimizzazione, non l'esecutore diretto"/>
     <moqui.basic.LocalizedMessage original="`${name}` is continuous: Pumpkin solves integer problems (ℤ, ℕ, 𝔹)" locale="it" localized="`${name}` è continua: Pumpkin risolve problemi interi (ℤ, ℕ, 𝔹)"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is not declared as a vector, matrix or tensor: `reshape` gives it its declared shape (`let ${name} ∈ ℝ^{…}`)" locale="it" localized="`${name}` non è dichiarato come vettore, matrice o tensore: `reshape` gli dà la forma dichiarata (`let ${name} ∈ ℝ^{…}`)"/>
     <moqui.basic.LocalizedMessage original="`${name}` is over ${set}, whose members this where does not give: write `${set} = {…}` before `${name}`" locale="it" localized="`${name}` è su ${set}, i cui membri questo where non dà: scrivi `${set} = {…}` prima di `${name}`"/>
     <moqui.basic.LocalizedMessage original="`${name}` without an index: a sum is `${name}_{j∈J} …`; `${name}` alone is a symbol to declare" locale="it" localized="`${name}` senza indice: una somma è `${name}_{j∈J} …`; `${name}` da solo è un simbolo da dichiarare"/>
     <moqui.basic.LocalizedMessage original="`${name}`: ${levels} levels of names, the sets are ${sets}" locale="it" localized="`${name}`: ${levels} livelli di nomi, gli insiemi sono ${sets}"/>
     <moqui.basic.LocalizedMessage original="`${name}`: `${value}` is not a number" locale="it" localized="`${name}`: `${value}` non è un numero"/>
     <moqui.basic.LocalizedMessage original="`${name}`: a map by member name is only for data indexed by sets" locale="it" localized="`${name}`: una mappa per nome di membro vale solo per i dati indicizzati da insiemi"/>
     <moqui.basic.LocalizedMessage original="`${name}`: expected shape ${want}, given ${given}" locale="it" localized="`${name}`: attesa forma ${want}, data ${given}"/>
+    <moqui.basic.LocalizedMessage original="`${operation}` needs the tensor it changes" locale="it" localized="`${operation}` richiede il tensore che modifica"/>
+    <moqui.basic.LocalizedMessage original="`${operation}` takes one data argument before `;`" locale="it" localized="`${operation}` prende un solo argomento dati prima di `;`"/>
     <moqui.basic.LocalizedMessage original="`${operation}` takes one data argument before `;`: give the others by role after it, as `${example}`" locale="it" localized="`${operation}` accetta un solo argomento di dati prima di `;`: gli altri si danno per ruolo dopo, come `${example}`"/>
     <moqui.basic.LocalizedMessage original="`${set}` has fixed members in the definition: the where does not change them" locale="it" localized="`${set}` ha i membri fissi nella definizione: il where non li cambia"/>
     <moqui.basic.LocalizedMessage original="`${set}` is a set: its members go in braces, `${set} = {a, b}`" locale="it" localized="`${set}` è un insieme: i suoi membri vanno tra graffe, `${set} = {a, b}`"/>
@@ -58,6 +62,11 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`${symbol}` has shape ${shape}, the worker declared ${declared}" locale="it" localized="`${symbol}` ha forma ${shape}, il worker ha dichiarato ${declared}"/>
     <moqui.basic.LocalizedMessage original="`${word}` without unknowns: declare them in the subscript, as `${word}_{x, y ∈ ℝ} …`" locale="it" localized="`${word}` senza incognite: dichiarale nel pedice, come `${word}_{x, y ∈ ℝ} …`"/>
     <moqui.basic.LocalizedMessage original="`let ${names} be ${kind}`: after `be` come `sets`, `an ordered set` or `coordinate systems`" locale="it" localized="`let ${names} be ${kind}`: dopo `be` vanno `sets`, `an ordered set` o `coordinate systems`"/>
+    <moqui.basic.LocalizedMessage original="`permute` of `${source}`, which has ${rank} axes, takes ${rank} axes, not ${count}" locale="it" localized="`permute` di `${source}`, che ha ${rank} assi, prende ${rank} assi, non ${count}"/>
+    <moqui.basic.LocalizedMessage original="`permute` takes `axes = (…)` with each axis from 1 to their number once, as `axes = (1, 3, 2, 4)`: given ${given}" locale="it" localized="`permute` prende `axes = (…)` con ogni asse da 1 al loro numero una sola volta, come `axes = (1, 3, 2, 4)`: dato ${given}"/>
+    <moqui.basic.LocalizedMessage original="`permute` takes only `axes = (…)`" locale="it" localized="`permute` prende solo `axes = (…)`"/>
+    <moqui.basic.LocalizedMessage original="`reshape(…)` is the whole right side of `s ≔ reshape(…)`, with `s` declared: its shape is that of `s`" locale="it" localized="`reshape(…)` è l'intero lato destro di `s ≔ reshape(…)`, con `s` dichiarato: la sua forma è quella di `s`"/>
+    <moqui.basic.LocalizedMessage original="`reshape` takes no role or parameter: its shape is the declared one" locale="it" localized="`reshape` non prende ruoli né parametri: la sua forma è quella dichiarata"/>
     <moqui.basic.LocalizedMessage original='`←` loads a file only in the `where in "dir"` of a model, not in a definition' locale="it" localized='`←` carica un file solo nel `where in "dir"` di un model, non in una definizione'/>
     <moqui.basic.LocalizedMessage original="a block ∀ over ${set}, a set without members: unrolling at binding (Language.md 8.7) is not implemented yet; give the members in the definition, `let ${set} = (…)`" locale="it" localized="∀ a blocco su ${set}, un insieme senza membri: lo srotolamento al binding (Language.md 8.7) non è ancora implementato; dai i membri nella definizione, `let ${set} = (…)`"/>
     <moqui.basic.LocalizedMessage original="a division by an expression of the unknowns" locale="it" localized="divisione per un'espressione delle incognite"/>
@@ -157,12 +166,15 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="sha256 of `${file}` (${symbol}) other than the one declared (${found} ≠ ${declared})" locale="it" localized="sha256 di `${file}` (${symbol}) diverso da quello dichiarato (${found} ≠ ${declared})"/>
     <moqui.basic.LocalizedMessage original="shapes ${left} and ${right} do not fit" locale="it" localized="forme ${left} e ${right} non compatibili"/>
     <moqui.basic.LocalizedMessage original="shapes ${left} and ${right} do not fit the matrix product" locale="it" localized="forme ${left} e ${right} non compatibili per il prodotto matriciale"/>
+    <moqui.basic.LocalizedMessage original="slice ${from}:${to} outside axis ${axis} of `${target}` (1 to ${size})" locale="it" localized="slice ${from}:${to} fuori dall'asse ${axis} di `${target}` (da 1 a ${size})"/>
     <moqui.basic.LocalizedMessage original="start of ${path}: ${problem}" locale="it" localized="avvio di ${path}: ${problem}"/>
     <moqui.basic.LocalizedMessage original="symbol `${name}` has no value: give it in the inputs or in the where" locale="it" localized="simbolo `${name}` senza valore: darlo negli inputs o nel where"/>
     <moqui.basic.LocalizedMessage original="symbol `${name}` is a set: give its members as a list of names" locale="it" localized="simbolo `${name}` è un insieme: i suoi membri vanno dati come lista di nomi"/>
     <moqui.basic.LocalizedMessage original="symbol `${name}` is computed by the model, it is not an input" locale="it" localized="simbolo `${name}` è calcolato dal modello, non è un ingresso"/>
     <moqui.basic.LocalizedMessage original="symbol `${name}` is not a set" locale="it" localized="simbolo `${name}` non è un insieme"/>
     <moqui.basic.LocalizedMessage original="symbol `${name}` not declared in ${definition}" locale="it" localized="simbolo `${name}` non dichiarato in ${definition}"/>
+    <moqui.basic.LocalizedMessage original="the axes ${axes} are not a permutation of the ${rank} axes of the operand" locale="it" localized="gli assi ${axes} non sono una permutazione dei ${rank} assi dell'operando"/>
+    <moqui.basic.LocalizedMessage original="the bound `${bound}` of a slice is not a whole number known in the definition" locale="it" localized="il limite `${bound}` di una slice non è un numero intero noto nella definizione"/>
     <moqui.basic.LocalizedMessage original="the capacity" locale="it" localized="la capacità"/>
     <moqui.basic.LocalizedMessage original="the coefficient" locale="it" localized="il coefficiente"/>
     <moqui.basic.LocalizedMessage original="the conf cannot be read: ${problem}" locale="it" localized="conf non leggibile: ${problem}"/>
@@ -183,10 +195,14 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="the model has no unknowns (max_/min_ without a subscript)" locale="it" localized="il modello non ha incognite (max_/min_ senza pedice)"/>
     <moqui.basic.LocalizedMessage original="the Parameter" locale="it" localized="il Parameter"/>
     <moqui.basic.LocalizedMessage original="the reference executor does not run ${operation} (Transformation ${id})" locale="it" localized="l'esecutore di riferimento non supporta ${operation} (Transformation ${id})"/>
+    <moqui.basic.LocalizedMessage original="the reshape has no declared result to take its shape from" locale="it" localized="il reshape non ha un risultato dichiarato da cui prendere la forma"/>
     <moqui.basic.LocalizedMessage original="the run's thread: ${problem}" locale="it" localized="thread della run: ${problem}"/>
     <moqui.basic.LocalizedMessage original="the seed gives no default for ${parameter}" locale="it" localized="il seed non dà il default di ${parameter}"/>
     <moqui.basic.LocalizedMessage original="the size of `${name}` is not given: give the set or the value in the inputs" locale="it" localized="la dimensione di `${name}` non è data: dare l'insieme o il valore negli inputs"/>
+    <moqui.basic.LocalizedMessage original="the slice ${slice} is not read: ${problem}" locale="it" localized="la slice ${slice} non è leggibile: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="the slice ${slice} is outside the shape ${shape}" locale="it" localized="la slice ${slice} è fuori dalla forma ${shape}"/>
     <moqui.basic.LocalizedMessage original="the source of ${definition} in ${location} does not match its contentHash (${hash}): save it again with persist=true, replace=true" locale="it" localized="il sorgente di ${definition} in ${location} non corrisponde al suo contentHash (${hash}): salvalo di nuovo con persist=true, replace=true"/>
+    <moqui.basic.LocalizedMessage original="the split has no TensorSlice" locale="it" localized="lo split non ha un TensorSlice"/>
     <moqui.basic.LocalizedMessage original="the Tensor" locale="it" localized="il Tensor"/>
     <moqui.basic.LocalizedMessage original="the text defines more than one model (${models}): say which one to run" locale="it" localized="il testo definisce più model (${models}): indicare quale eseguire"/>
     <moqui.basic.LocalizedMessage original="the text defines no model" locale="it" localized="il testo non definisce nessun model"/>
