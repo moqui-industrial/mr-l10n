@@ -24,11 +24,13 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="${records} already exists: use replace=true to replace it" locale="it" localized="${records} esiste già: usa replace=true per sostituirlo"/>
     <moqui.basic.LocalizedMessage original="${record} ${id} does not exist" locale="it" localized="${record} ${id} non esiste"/>
     <moqui.basic.LocalizedMessage original="${record}: ${location} cannot be read under data-root: ${problem}" locale="it" localized="${record}: ${location} non si può leggere sotto data-root: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="${record}: ${location} has no tensor ${name}" locale="it" localized="${record}: ${location} non ha il tensore ${name}"/>
     <moqui.basic.LocalizedMessage original="${record}: ${location} has sha256 ${found}, its arrayChecksum says ${expected}" locale="it" localized="${record}: ${location} ha sha256 ${found}, il suo arrayChecksum dice ${expected}"/>
     <moqui.basic.LocalizedMessage original="${record}: ${location} has sha256 ${found}, its manifest ${manifest} says ${expected}" locale="it" localized="${record}: ${location} ha sha256 ${found}, il suo manifest ${manifest} dice ${expected}"/>
     <moqui.basic.LocalizedMessage original="${record}: ${location} holds ${file}, ${symbol} is ${declared}" locale="it" localized="${record}: ${location} contiene ${file}, ${symbol} è ${declared}"/>
     <moqui.basic.LocalizedMessage original="${record}: ${location} holds an element type that is not read: ${problem}" locale="it" localized="${record}: ${location} contiene un tipo di elemento che non si legge: ${problem}"/>
     <moqui.basic.LocalizedMessage original="${record}: ${location} is not a .npy file that can be read: ${problem}" locale="it" localized="${record}: ${location} non è un file .npy leggibile: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="${record}: ${location} is not a .safetensors file that can be read: ${problem}" locale="it" localized="${record}: ${location} non è un file .safetensors leggibile: ${problem}"/>
     <moqui.basic.LocalizedMessage original="${record}: ${location} is not in its manifest ${manifest}" locale="it" localized="${record}: ${location} non è nel suo manifest ${manifest}"/>
     <moqui.basic.LocalizedMessage original="${record}: ${location}: ${bytes} bytes beyond max-tensor-bytes (${limit})" locale="it" localized="${record}: ${location}: ${bytes} byte oltre max-tensor-bytes (${limit})"/>
     <moqui.basic.LocalizedMessage original="${record}: ${manifest} is not a JSON object of sha256 by file name" locale="it" localized="${record}: ${manifest} non è un oggetto JSON di sha256 per nome di file"/>
@@ -36,6 +38,8 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="${symbol}: axis ${axis} is indexed by ${axis_set}, not by ${set}" locale="it" localized="${symbol}: l'asse ${axis} è indicizzato da ${axis_set}, non da ${set}"/>
     <moqui.basic.LocalizedMessage original="${symbol}_{${member}}: ${member} is not a member of ${set} (${members})" locale="it" localized="${symbol}_{${member}}: ${member} non è un membro di ${set} (${members})"/>
     <moqui.basic.LocalizedMessage original="${what} ${value} is not an integer: Pumpkin takes integer coefficients" locale="it" localized="${what} ${value} non è un intero: Pumpkin accetta coefficienti interi"/>
+    <moqui.basic.LocalizedMessage original="`${file}` holds several tensors: name the one to load, as `&quot;${file}&quot;[&quot;name&quot;]`" locale="it" localized="`${file}` contiene più tensori: indicare quello da caricare, come `&quot;${file}&quot;[&quot;nome&quot;]`"/>
+    <moqui.basic.LocalizedMessage original="`${file}` is not a .safetensors file: a tensor name in brackets is only for one" locale="it" localized="`${file}` non è un file .safetensors: il nome di un tensore tra parentesi quadre vale solo per quelli"/>
     <moqui.basic.LocalizedMessage original="`${file}` is not a path inside the run directory" locale="it" localized="`${file}` non è un percorso dentro la directory della run"/>
     <moqui.basic.LocalizedMessage original="`${file}` leaves the run directory" locale="it" localized="`${file}` esce dalla directory della run"/>
     <moqui.basic.LocalizedMessage original="`${name}` has ${given} values but its shape [${shape}] wants ${want}" locale="it" localized="`${name}` ha ${given} valori ma la sua forma [${shape}] ne vuole ${want}"/>
