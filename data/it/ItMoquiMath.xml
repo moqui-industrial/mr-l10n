@@ -34,6 +34,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="${record}: ${location} is not in its manifest ${manifest}" locale="it" localized="${record}: ${location} non è nel suo manifest ${manifest}"/>
     <moqui.basic.LocalizedMessage original="${record}: ${location}: ${bytes} bytes beyond max-tensor-bytes (${limit})" locale="it" localized="${record}: ${location}: ${bytes} byte oltre max-tensor-bytes (${limit})"/>
     <moqui.basic.LocalizedMessage original="${record}: ${manifest} is not a JSON object of sha256 by file name" locale="it" localized="${record}: ${manifest} non è un oggetto JSON di sha256 per nome di file"/>
+    <moqui.basic.LocalizedMessage original="${setting} is a setting of ${owner}, the model runs on ${engine}" locale="it" localized="${setting} è un'impostazione di ${owner}, il modello gira su ${engine}"/>
     <moqui.basic.LocalizedMessage original="${set}: ${member} repeated" locale="it" localized="${set}: ${member} ripetuto"/>
     <moqui.basic.LocalizedMessage original="${symbol}: axis ${axis} is indexed by ${axis_set}, not by ${set}" locale="it" localized="${symbol}: l'asse ${axis} è indicizzato da ${axis_set}, non da ${set}"/>
     <moqui.basic.LocalizedMessage original="${symbol}_{${member}}: ${member} is not a member of ${set} (${members})" locale="it" localized="${symbol}_{${member}}: ${member} non è un membro di ${set} (${members})"/>
@@ -47,9 +48,12 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`${name}` has no numeric value" locale="it" localized="`${name}` non ha un valore numerico"/>
     <moqui.basic.LocalizedMessage original="`${name}` is a scalar: given ${shape}" locale="it" localized="`${name}` è uno scalare: dato ${shape}"/>
     <moqui.basic.LocalizedMessage original="`${name}` is a set, not a value" locale="it" localized="`${name}` è un insieme, non un valore"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is a setting of ${engine}, the method ${method} runs on ${method_engine}" locale="it" localized="`${name}` è un'impostazione di ${engine}, il metodo ${method} gira su ${method_engine}"/>
     <moqui.basic.LocalizedMessage original="`${name}` is an integer: Clarabel solves continuous problems (use a MILP or CP method)" locale="it" localized="`${name}` è intera: Clarabel risolve problemi continui (usare un metodo MILP o CP)"/>
     <moqui.basic.LocalizedMessage original="`${name}` is an unknown: an optimization engine finds it, not the direct executor" locale="it" localized="`${name}` è un'incognita: lo trova un'engine di ottimizzazione, non l'esecutore diretto"/>
     <moqui.basic.LocalizedMessage original="`${name}` is continuous: Pumpkin solves integer problems (ℤ, ℕ, 𝔹)" locale="it" localized="`${name}` è continua: Pumpkin risolve problemi interi (ℤ, ℕ, 𝔹)"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is not an engine setting of the seed" locale="it" localized="`${name}` non è un'impostazione di engine del seed"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is not an engine setting: its class is not PcEngine nor under it" locale="it" localized="`${name}` non è un'impostazione di engine: la sua classe non è PcEngine né sotto di essa"/>
     <moqui.basic.LocalizedMessage original="`${name}` is not declared as a vector, matrix or tensor: `reshape` gives it its declared shape (`let ${name} ∈ ℝ^{…}`)" locale="it" localized="`${name}` non è dichiarato come vettore, matrice o tensore: `reshape` gli dà la forma dichiarata (`let ${name} ∈ ℝ^{…}`)"/>
     <moqui.basic.LocalizedMessage original="`${name}` is over ${set}, whose members this where does not give: write `${set} = {…}` before `${name}`" locale="it" localized="`${name}` è su ${set}, i cui membri questo where non dà: scrivi `${set} = {…}` prima di `${name}`"/>
     <moqui.basic.LocalizedMessage original="`${name}` without an index: a sum is `${name}_{j∈J} …`; `${name}` alone is a symbol to declare" locale="it" localized="`${name}` senza indice: una somma è `${name}_{j∈J} …`; `${name}` da solo è un simbolo da dichiarare"/>
@@ -186,6 +190,12 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="the demand" locale="it" localized="la richiesta"/>
     <moqui.basic.LocalizedMessage original="the domain of `${name}` is not bounded: give its bounds in the domain or with a constraint" locale="it" localized="il dominio di `${name}` non è limitato: darne i limiti nel dominio o con un vincolo"/>
     <moqui.basic.LocalizedMessage original="the duration" locale="it" localized="la durata"/>
+    <moqui.basic.LocalizedMessage original="the engine setting `${name}` does not take a number" locale="it" localized="l'impostazione di engine `${name}` non vuole un numero"/>
+    <moqui.basic.LocalizedMessage original="the engine setting `${name}` is ${value}, above its maximum ${max}" locale="it" localized="l'impostazione di engine `${name}` è ${value}, sopra il suo massimo ${max}"/>
+    <moqui.basic.LocalizedMessage original="the engine setting `${name}` is ${value}, below its minimum ${min}" locale="it" localized="l'impostazione di engine `${name}` è ${value}, sotto il suo minimo ${min}"/>
+    <moqui.basic.LocalizedMessage original="the engine setting `${name}` is given twice" locale="it" localized="l'impostazione di engine `${name}` è data due volte"/>
+    <moqui.basic.LocalizedMessage original="the engine setting `${name}` takes a number" locale="it" localized="l'impostazione di engine `${name}` vuole un numero"/>
+    <moqui.basic.LocalizedMessage original="the engine setting `${name}` takes a whole number: given ${value}" locale="it" localized="l'impostazione di engine `${name}` vuole un numero intero: dato ${value}"/>
     <moqui.basic.LocalizedMessage original="the enum operand ${operand} has no value" locale="it" localized="l'operando enum ${operand} non ha un valore"/>
     <moqui.basic.LocalizedMessage original="the independent variable is missing: declare `let t ∈ [t₀, t₁]`" locale="it" localized="manca la variabile indipendente: dichiarare `let t ∈ [t₀, t₁]`"/>
     <moqui.basic.LocalizedMessage original="the initial state has ${given} values, the states are ${count}: ${states}" locale="it" localized="lo stato iniziale ha ${given} valori, gli stati sono ${count}: ${states}"/>
