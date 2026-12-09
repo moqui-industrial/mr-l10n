@@ -15,6 +15,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="${method} found no solution" locale="it" localized="${method} senza soluzione"/>
     <moqui.basic.LocalizedMessage original="${name} has ${given} values but ${set} has ${count} members (${members})" locale="it" localized="${name} ha ${given} valori ma ${set} ha ${count} membri (${members})"/>
     <moqui.basic.LocalizedMessage original="${name} has shape ${given} but ${sets} wants ${want}" locale="it" localized="${name} ha forma ${given} ma ${sets} vuole ${want}"/>
+    <moqui.basic.LocalizedMessage original="${operation} is not linear algebra" locale="it" localized="${operation} non è algebra lineare"/>
     <moqui.basic.LocalizedMessage original="${operation} of an array that is not a matrix" locale="it" localized="${operation} di un array che non è una matrice"/>
     <moqui.basic.LocalizedMessage original="${operation} of an expression of the unknowns is not supported" locale="it" localized="${operation} di un'espressione delle incognite non è supportata"/>
     <moqui.basic.LocalizedMessage original="${operation} without a MatrixDecomposition" locale="it" localized="${operation} senza MatrixDecomposition"/>
@@ -74,6 +75,8 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`${set}`: `${member}` is not a member name" locale="it" localized="`${set}`: `${member}` non è un nome di membro"/>
     <moqui.basic.LocalizedMessage original="`${symbol}` has shape ${shape}, the worker declared ${declared}" locale="it" localized="`${symbol}` ha forma ${shape}, il worker ha dichiarato ${declared}"/>
     <moqui.basic.LocalizedMessage original="`${word}` without unknowns: declare them in the subscript, as `${word}_{x, y ∈ ℝ} …`" locale="it" localized="`${word}` senza incognite: dichiarale nel pedice, come `${word}_{x, y ∈ ℝ} …`"/>
+    <moqui.basic.LocalizedMessage original="`\` needs as many rows on both sides: A has ${rows}, B ${b_rows}" locale="it" localized="`\` vuole lo stesso numero di righe dai due lati: A ne ha ${rows}, B ${b_rows}"/>
+    <moqui.basic.LocalizedMessage original="`\` with fewer equations than unknowns: A is ${rows} × ${cols}" locale="it" localized="`\` con meno equazioni che incognite: A è ${rows} × ${cols}"/>
     <moqui.basic.LocalizedMessage original="`let ${names} be ${kind}`: after `be` come `sets`, `an ordered set` or `coordinate systems`" locale="it" localized="`let ${names} be ${kind}`: dopo `be` vanno `sets`, `an ordered set` o `coordinate systems`"/>
     <moqui.basic.LocalizedMessage original="`permute` of `${source}`, which has ${rank} axes, takes ${rank} axes, not ${count}" locale="it" localized="`permute` di `${source}`, che ha ${rank} assi, prende ${rank} assi, non ${count}"/>
     <moqui.basic.LocalizedMessage original="`permute` takes `axes = (…)` with each axis from 1 to their number once, as `axes = (1, 3, 2, 4)`: given ${given}" locale="it" localized="`permute` prende `axes = (…)` con ogni asse da 1 al loro numero una sola volta, come `axes = (1, 3, 2, 4)`: dato ${given}"/>
@@ -86,6 +89,8 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="a lower and an upper bound" locale="it" localized="un limite inferiore e uno superiore"/>
     <moqui.basic.LocalizedMessage original="a lower bound" locale="it" localized="un limite inferiore"/>
     <moqui.basic.LocalizedMessage original="a matrix is needed, shape ${shape}" locale="it" localized="serve una matrice, forma ${shape}"/>
+    <moqui.basic.LocalizedMessage original="A must be a matrix: its shape is ${shape}" locale="it" localized="A deve essere una matrice: la sua forma è ${shape}"/>
+    <moqui.basic.LocalizedMessage original="A must be square: it is ${rows} × ${cols}" locale="it" localized="A deve essere quadrata: è ${rows} × ${cols}"/>
     <moqui.basic.LocalizedMessage original="a polynomial of degree above 2" locale="it" localized="polinomio di grado maggiore di 2"/>
     <moqui.basic.LocalizedMessage original="a right side of shape ${shape}: diffsol integrates scalar states" locale="it" localized="lato destro di forma ${shape}: diffsol integra stati scalari"/>
     <moqui.basic.LocalizedMessage original="a vector over the set is needed, shape ${shape}" locale="it" localized="serve un vettore sull'insieme, forma ${shape}"/>
@@ -98,6 +103,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="an upper bound" locale="it" localized="un limite superiore"/>
     <moqui.basic.LocalizedMessage original="argmin has no solver for the method ${method}" locale="it" localized="argmin non ha un solutore per il metodo ${method}"/>
     <moqui.basic.LocalizedMessage original="argmin solves problems without constraints: use MmsmInteriorPoint (Clarabel) for a constrained problem" locale="it" localized="argmin risolve problemi senza vincoli: usare MmsmInteriorPoint (Clarabel) per un problema vincolato"/>
+    <moqui.basic.LocalizedMessage original="B must be a vector or a matrix: its shape is ${shape}" locale="it" localized="B deve essere un vettore o una matrice: la sua forma è ${shape}"/>
     <moqui.basic.LocalizedMessage original="block ${block} outside ${rows}×${columns}" locale="it" localized="blocco ${block} fuori da ${rows}×${columns}"/>
     <moqui.basic.LocalizedMessage original="Clarabel did not solve the problem: ${status}" locale="it" localized="Clarabel non ha risolto il problema: ${status}"/>
     <moqui.basic.LocalizedMessage original="Clarabel settings: ${problem}" locale="it" localized="impostazioni Clarabel: ${problem}"/>
@@ -191,6 +197,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="the bound `${bound}` of a slice is not a whole number known in the definition" locale="it" localized="il limite `${bound}` di una slice non è un numero intero noto nella definizione"/>
     <moqui.basic.LocalizedMessage original="the capacity" locale="it" localized="la capacità"/>
     <moqui.basic.LocalizedMessage original="the coefficient" locale="it" localized="il coefficiente"/>
+    <moqui.basic.LocalizedMessage original="the columns of the matrix are dependent: no unique least-squares solution" locale="it" localized="le colonne della matrice sono dipendenti: nessuna soluzione unica ai minimi quadrati"/>
     <moqui.basic.LocalizedMessage original="the conf cannot be read: ${problem}" locale="it" localized="conf non leggibile: ${problem}"/>
     <moqui.basic.LocalizedMessage original="the constant term" locale="it" localized="il termine noto"/>
     <moqui.basic.LocalizedMessage original="the demand" locale="it" localized="la richiesta"/>
@@ -213,6 +220,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="the matrix has a value that is not finite" locale="it" localized="la matrice ha un valore non finito"/>
     <moqui.basic.LocalizedMessage original="the matrix is not positive definite" locale="it" localized="la matrice non è definita positiva"/>
     <moqui.basic.LocalizedMessage original="the matrix is not symmetric" locale="it" localized="la matrice non è simmetrica"/>
+    <moqui.basic.LocalizedMessage original="the matrix is singular" locale="it" localized="la matrice è singolare"/>
     <moqui.basic.LocalizedMessage original="the model has no differential equations" locale="it" localized="il modello non ha equazioni differenziali"/>
     <moqui.basic.LocalizedMessage original="the model has no objective" locale="it" localized="il modello non ha obiettivo"/>
     <moqui.basic.LocalizedMessage original="the model has no unknowns (max_/min_ without a subscript)" locale="it" localized="il modello non ha incognite (max_/min_ senza pedice)"/>
@@ -234,6 +242,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="the worker did not answer within ${millis} ms: process ended" locale="it" localized="il worker non ha risposto entro ${millis} ms: processo terminato"/>
     <moqui.basic.LocalizedMessage original="the worker ended during the run: ${problem}" locale="it" localized="il worker è terminato durante la run: ${problem}"/>
     <moqui.basic.LocalizedMessage original="the worker refused the run (${code}): ${message}" locale="it" localized="il worker ha rifiutato la run (${code}): ${message}"/>
+    <moqui.basic.LocalizedMessage original="this engine does not solve linear systems (MmsmFaer does)" locale="it" localized="questa engine non risolve sistemi lineari (MmsmFaer sì)"/>
     <moqui.basic.LocalizedMessage original="timeout: the run went beyond max-run-seconds (${seconds} s)" locale="it" localized="timeout: la run ha superato max-run-seconds (${seconds} s)"/>
     <moqui.basic.LocalizedMessage original="timeout: the run went beyond max-run-seconds (${seconds} s), worker stopped" locale="it" localized="timeout: la run ha superato max-run-seconds (${seconds} s), worker terminato"/>
     <moqui.basic.LocalizedMessage original="Transformation ${id} (${operation}): shapes ${left} and ${right} cannot be compared" locale="it" localized="Transformation ${id} (${operation}): forme ${left} e ${right} non confrontabili"/>
