@@ -49,7 +49,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`${file}` is not a path inside the run directory" locale="it" localized="`${file}` non è un percorso dentro la directory della run"/>
     <moqui.basic.LocalizedMessage original="`${file}` leaves the run directory" locale="it" localized="`${file}` esce dalla directory della run"/>
     <moqui.basic.LocalizedMessage original="`${name}` has ${given} values but its shape [${shape}] wants ${want}" locale="it" localized="`${name}` ha ${given} valori ma la sua forma [${shape}] ne vuole ${want}"/>
-    <moqui.basic.LocalizedMessage original="`${name}` has a bounded domain: ${method} takes no bounds (use MmsmSimAnn or MmsmInteriorPoint)" locale="it" localized="`${name}` ha un dominio limitato: ${method} non gestisce limiti (usare MmsmSimAnn o MmsmInteriorPoint)"/>
+    <moqui.basic.LocalizedMessage original="`${name}` has a bounded domain: ${method} takes no bounds (use MmsmSimAnn, MmsmParticleSwarm or MmsmInteriorPoint)" locale="it" localized="`${name}` ha un dominio limitato: ${method} non gestisce limiti (usare MmsmSimAnn, MmsmParticleSwarm o MmsmInteriorPoint)"/>
     <moqui.basic.LocalizedMessage original="`${name}` has no numeric value" locale="it" localized="`${name}` non ha un valore numerico"/>
     <moqui.basic.LocalizedMessage original="`${name}` is a scalar: given ${shape}" locale="it" localized="`${name}` è uno scalare: dato ${shape}"/>
     <moqui.basic.LocalizedMessage original="`${name}` is a set, not a value" locale="it" localized="`${name}` è un insieme, non un valore"/>
@@ -61,6 +61,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`${name}` is not an engine setting: its class is not PcEngine nor under it" locale="it" localized="`${name}` non è un'impostazione di engine: la sua classe non è PcEngine né sotto di essa"/>
     <moqui.basic.LocalizedMessage original="`${name}` is not declared as a vector, matrix or tensor: `reshape` gives it its declared shape (`let ${name} ∈ ℝ^{…}`)" locale="it" localized="`${name}` non è dichiarato come vettore, matrice o tensore: `reshape` gli dà la forma dichiarata (`let ${name} ∈ ℝ^{…}`)"/>
     <moqui.basic.LocalizedMessage original="`${name}` is over ${set}, whose members this where does not give: write `${set} = {…}` before `${name}`" locale="it" localized="`${name}` è su ${set}, i cui membri questo where non dà: scrivi `${set} = {…}` prima di `${name}`"/>
+    <moqui.basic.LocalizedMessage original="`${name}` needs a finite lower and upper bound: ${method} searches the box of the domains, `${name} ∈ [a, b]`" locale="it" localized="`${name}` vuole un limite inferiore e uno superiore finiti: ${method} cerca nel box dei domini, `${name} ∈ [a, b]`"/>
     <moqui.basic.LocalizedMessage original="`${name}` without an index: a sum is `${name}_{j∈J} …`; `${name}` alone is a symbol to declare" locale="it" localized="`${name}` senza indice: una somma è `${name}_{j∈J} …`; `${name}` da solo è un simbolo da dichiarare"/>
     <moqui.basic.LocalizedMessage original="`${name}`: ${levels} levels of names, the sets are ${sets}" locale="it" localized="`${name}`: ${levels} livelli di nomi, gli insiemi sono ${sets}"/>
     <moqui.basic.LocalizedMessage original="`${name}`: `${value}` is not a number" locale="it" localized="`${name}`: `${value}` non è un numero"/>
@@ -147,6 +148,8 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="matrix product: right shape ${shape}" locale="it" localized="prodotto matriciale: forma destra ${shape}"/>
     <moqui.basic.LocalizedMessage original="matrix product: shapes ${left} and ${right} do not fit" locale="it" localized="prodotto matriciale: forme ${left} e ${right} non compatibili"/>
     <moqui.basic.LocalizedMessage original="member ${member} not found" locale="it" localized="membro ${member} non trovato"/>
+    <moqui.basic.LocalizedMessage original="MmsmBrent takes one scalar unknown: the model has ${count} values to find" locale="it" localized="MmsmBrent vuole una sola incognita scalare: il modello ha ${count} valori da trovare"/>
+    <moqui.basic.LocalizedMessage original="MmsmGaussNewton minimizes a squared norm of residuals: the objective must be min ‖E‖²" locale="it" localized="MmsmGaussNewton minimizza una norma al quadrato di residui: l'obiettivo deve essere min ‖E‖²"/>
     <moqui.basic.LocalizedMessage original="model ${model} not found" locale="it" localized="model ${model} non trovato"/>
     <moqui.basic.LocalizedMessage original="no engine for ${method}" locale="it" localized="nessuna engine per ${method}"/>
     <moqui.basic.LocalizedMessage original="no equation gives the derivative of `${name}`" locale="it" localized="nessuna equazione dà la derivata di `${name}`"/>
