@@ -7,6 +7,7 @@ Grant of Patent License.
     <!-- moqui-math: messages of the .math translator, the engines and the MathServices (Language.md 6.1) -->
     <moqui.basic.LocalizedMessage original="${count} elements do not fill the shape ${shape} of ${record}" locale="it" localized="${count} elementi non riempiono la forma ${shape} di ${record}"/>
     <moqui.basic.LocalizedMessage original="${function} of the unknowns: not a polynomial of degree 2" locale="it" localized="${function} delle incognite: non è un polinomio di grado 2"/>
+    <moqui.basic.LocalizedMessage original="${function} of the unknowns: Pumpkin takes sums, products and |·| of them" locale="it" localized="${function} delle incognite: Pumpkin ne accetta somme, prodotti e |·|"/>
     <moqui.basic.LocalizedMessage original="${id} is not a symbol of the model" locale="it" localized="${id} non è un simbolo del modello"/>
     <moqui.basic.LocalizedMessage original="${id} not found" locale="it" localized="${id} non trovato"/>
     <moqui.basic.LocalizedMessage original="${kind} ${id} is computed by ${count} transformations: ${transformations}" locale="it" localized="${kind} ${id} è calcolato da ${count} transformation: ${transformations}"/>
@@ -91,6 +92,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`⪰` and `⪯` take square matrices: a side is not a matrix" locale="it" localized="`⪰` e `⪯` vogliono matrici quadrate: un lato non è una matrice"/>
     <moqui.basic.LocalizedMessage original="a block ∀ over ${set}, a set without members: unrolling at binding (Language.md 8.7) is not implemented yet; give the members in the definition, `let ${set} = (…)`" locale="it" localized="∀ a blocco su ${set}, un insieme senza membri: lo srotolamento al binding (Language.md 8.7) non è ancora implementato; dai i membri nella definizione, `let ${set} = (…)`"/>
     <moqui.basic.LocalizedMessage original="a division by an expression of the unknowns" locale="it" localized="divisione per un'espressione delle incognite"/>
+    <moqui.basic.LocalizedMessage original="a division by zero" locale="it" localized="una divisione per zero"/>
     <moqui.basic.LocalizedMessage original="a lower and an upper bound" locale="it" localized="un limite inferiore e uno superiore"/>
     <moqui.basic.LocalizedMessage original="a lower bound" locale="it" localized="un limite inferiore"/>
     <moqui.basic.LocalizedMessage original="a matrix is needed, shape ${shape}" locale="it" localized="serve una matrice, forma ${shape}"/>
@@ -102,9 +104,11 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="a right side of shape ${shape}: diffsol integrates scalar states" locale="it" localized="lato destro di forma ${shape}: diffsol integra stati scalari"/>
     <moqui.basic.LocalizedMessage original="a vector over the set is needed, shape ${shape}" locale="it" localized="serve un vettore sull'insieme, forma ${shape}"/>
     <moqui.basic.LocalizedMessage original="a zero pivot: the matrix has no LDLᵀ without pivoting" locale="it" localized="un pivot nullo: la matrice non ha LDLᵀ senza pivoting"/>
+    <moqui.basic.LocalizedMessage original="all_different: the argument must be an unknown of the model" locale="it" localized="all_different: l'argomento deve essere un'incognita del modello"/>
     <moqui.basic.LocalizedMessage original="an answer that cannot be read `${line}`: ${problem}" locale="it" localized="risposta non leggibile `${line}`: ${problem}"/>
     <moqui.basic.LocalizedMessage original="an equation without a right side" locale="it" localized="equazione senza lato destro"/>
     <moqui.basic.LocalizedMessage original="an equation without a time derivative on the left: diffsol integrates `ẋ = f(x, t)`" locale="it" localized="equazione senza derivata nel tempo a sinistra: diffsol integra `ẋ = f(x, t)`"/>
+    <moqui.basic.LocalizedMessage original="an intermediate value beyond the 32-bit integers: ${value}" locale="it" localized="un valore intermedio fuori dagli interi a 32 bit: ${value}"/>
     <moqui.basic.LocalizedMessage original="an objective of degree above 2" locale="it" localized="obiettivo di grado maggiore di 2"/>
     <moqui.basic.LocalizedMessage original="an operand that is not numeric" locale="it" localized="operando non numerico"/>
     <moqui.basic.LocalizedMessage original="an upper bound" locale="it" localized="un limite superiore"/>
@@ -127,6 +131,10 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="definition ${definition} not found: neither in the text nor in the database" locale="it" localized="definizione ${definition} non trovata: né nel testo né nel database"/>
     <moqui.basic.LocalizedMessage original="definition name `${name}` too long (${length} characters, at most ${limit}): the ids of its constants would be cut before `${name}_`" locale="it" localized="nome di definizione `${name}` troppo lungo (${length} caratteri, al più ${limit}): gli id delle sue costanti verrebbero troncati prima di `${name}_`"/>
     <moqui.basic.LocalizedMessage original="diffsol has no solver for the method ${method}" locale="it" localized="diffsol non ha un solutore per il metodo ${method}"/>
+    <moqui.basic.LocalizedMessage original="disjunctive: ${role} must be data ≥ 0" locale="it" localized="disjunctive: ${role} deve essere un dato ≥ 0"/>
+    <moqui.basic.LocalizedMessage original="disjunctive: ${starts} starts and ${durations} durations: there must be one of each per task" locale="it" localized="disjunctive: ${starts} inizi e ${durations} durate: ne serve uno di ciascuno per attività"/>
+    <moqui.basic.LocalizedMessage original="disjunctive: the role ${role} is missing" locale="it" localized="disjunctive: manca il ruolo ${role}"/>
+    <moqui.basic.LocalizedMessage original="disjunctive: the starts must be an unknown of the model" locale="it" localized="disjunctive: gli inizi devono essere un'incognita del modello"/>
     <moqui.basic.LocalizedMessage original="engine ${engine} (method ${method}) not available: ${problem}; alternatives: ${alternatives}" locale="it" localized="engine ${engine} (metodo ${method}) non disponibile: ${problem}; alternative: ${alternatives}"/>
     <moqui.basic.LocalizedMessage original="engine ${engine} (method ${method}) not available: neither the server nor the worker offers it; alternatives: ${alternatives}" locale="it" localized="engine ${engine} (metodo ${method}) non disponibile: né il server né il worker la offrono; alternative: ${alternatives}"/>
     <moqui.basic.LocalizedMessage original="engine ${engine} does not run ${operation} (Transformation ${id}, docs/Providers.md)" locale="it" localized="engine ${engine} non supporta ${operation} (Transformation ${id}, docs/Providers.md)"/>
@@ -155,9 +163,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="no equation gives the derivative of `${name}`" locale="it" localized="nessuna equazione dà la derivata di `${name}`"/>
     <moqui.basic.LocalizedMessage original="no transformation computes `${name}`" locale="it" localized="nessuna transformation calcola `${name}`"/>
     <moqui.basic.LocalizedMessage original="non-linear constraint (Transformation ${id}): Clarabel takes linear constraints" locale="it" localized="vincolo non lineare (Transformation ${id}): Clarabel accetta vincoli lineari"/>
-    <moqui.basic.LocalizedMessage original="non-linear constraint (Transformation ${id}): Pumpkin takes linear constraints" locale="it" localized="vincolo non lineare (Transformation ${id}): Pumpkin accetta vincoli lineari"/>
     <moqui.basic.LocalizedMessage original="none" locale="it" localized="nessuna"/>
-    <moqui.basic.LocalizedMessage original="objective beyond the 32-bit integers" locale="it" localized="obiettivo fuori dagli interi a 32 bit"/>
     <moqui.basic.LocalizedMessage original="objective Transformation ${id} of type ${operation}: the engine wants TtMinimize or TtMaximize" locale="it" localized="obiettivo Transformation ${id} di tipo ${operation}: l'engine vuole TtMinimize o TtMaximize"/>
     <moqui.basic.LocalizedMessage original="objective without an expression" locale="it" localized="obiettivo senza espressione"/>
     <moqui.basic.LocalizedMessage original="OdeSampleCount must be at least 2" locale="it" localized="OdeSampleCount deve essere almeno 2"/>
@@ -170,6 +176,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="power ${exponent} of the unknowns: not a polynomial of degree 2" locale="it" localized="potenza ${exponent} delle incognite: non è un polinomio di grado 2"/>
     <moqui.basic.LocalizedMessage original="process exited with ${status}" locale="it" localized="processo uscito con ${status}"/>
     <moqui.basic.LocalizedMessage original="process no longer reachable: ${problem}" locale="it" localized="processo non più raggiungibile: ${problem}"/>
+    <moqui.basic.LocalizedMessage original="Pumpkin takes whole powers of the unknowns: given ${exponent}" locale="it" localized="Pumpkin accetta potenze intere delle incognite: dato ${exponent}"/>
     <moqui.basic.LocalizedMessage original="ReductionDim ${dim} beyond the rank ${rank}" locale="it" localized="ReductionDim ${dim} oltre il rango ${rank}"/>
     <moqui.basic.LocalizedMessage original="ReductionDim ${dim} is not a whole number" locale="it" localized="ReductionDim ${dim} non è un intero"/>
     <moqui.basic.LocalizedMessage original="replace not possible: ${entity} ${ids} cannot be deleted: ${problem}" locale="it" localized="replace non possibile: ${entity} ${ids} non si può cancellare: ${problem}"/>
