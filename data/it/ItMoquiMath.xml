@@ -32,6 +32,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="${operation}: the operand ${role} is missing" locale="it" localized="${operation}: manca l'operando ${role}"/>
     <moqui.basic.LocalizedMessage original="${operation}: the operand TotSingle is missing" locale="it" localized="${operation}: manca l'operando TotSingle"/>
     <moqui.basic.LocalizedMessage original="${parameter} ${dim} is not an axis of an operand of rank ${rank}" locale="it" localized="${parameter} ${dim} non è un asse di un operando di rango ${rank}"/>
+    <moqui.basic.LocalizedMessage original="${parameter} ${values} does not fit an operand of shape ${shape}" locale="it" localized="${parameter} ${values} non è adatto a un operando di forma ${shape}"/>
     <moqui.basic.LocalizedMessage original="${problem}; methods with an available engine: ${alternatives}" locale="it" localized="${problem}; metodi con un'engine disponibile: ${alternatives}"/>
     <moqui.basic.LocalizedMessage original="${records} already exists: use replace=true to replace it" locale="it" localized="${records} esiste già: usa replace=true per sostituirlo"/>
     <moqui.basic.LocalizedMessage original="${record} ${id} does not exist" locale="it" localized="${record} ${id} non esiste"/>
@@ -75,15 +76,19 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`${name}`: `${value}` is not a number" locale="it" localized="`${name}`: `${value}` non è un numero"/>
     <moqui.basic.LocalizedMessage original="`${name}`: a map by member name is only for data indexed by sets" locale="it" localized="`${name}`: una mappa per nome di membro vale solo per i dati indicizzati da insiemi"/>
     <moqui.basic.LocalizedMessage original="`${name}`: expected shape ${want}, given ${given}" locale="it" localized="`${name}`: attesa forma ${want}, data ${given}"/>
+    <moqui.basic.LocalizedMessage original="`${operation}` needs `${parameter}`, as `${example}`" locale="it" localized="`${operation}` richiede `${parameter}`, come `${example}`"/>
     <moqui.basic.LocalizedMessage original="`${operation}` needs `k`, how many elements it keeps, as `${operation}(x; k = 3)`" locale="it" localized="`${operation}` vuole `k`, quanti elementi tiene, come `${operation}(x; k = 3)`"/>
     <moqui.basic.LocalizedMessage original="`${operation}` needs the tensor it changes" locale="it" localized="`${operation}` richiede il tensore che modifica"/>
     <moqui.basic.LocalizedMessage original="`${operation}` takes a square matrix: `${operand}` is ${rows} × ${cols}" locale="it" localized="`${operation}` vuole una matrice quadrata: `${operand}` è ${rows} × ${cols}"/>
     <moqui.basic.LocalizedMessage original="`${operation}` takes one data argument before `;`" locale="it" localized="`${operation}` prende un solo argomento dati prima di `;`"/>
     <moqui.basic.LocalizedMessage original="`${operation}` takes one data argument before `;`: give the others by role after it, as `${example}`" locale="it" localized="`${operation}` accetta un solo argomento di dati prima di `;`: gli altri si danno per ruolo dopo, come `${example}`"/>
+    <moqui.basic.LocalizedMessage original="`${operation}` takes pairs of widths (before, after), one pair for each of the last axes: ${count} widths for an operand with ${rank} axes" locale="it" localized="`${operation}` vuole coppie di ampiezze (prima, dopo), una coppia per ciascuno degli ultimi assi: ${count} ampiezze per un operando con ${rank} assi"/>
     <moqui.basic.LocalizedMessage original="`${operation}` takes three operands, as `${operation}(c, a, b)`" locale="it" localized="`${operation}` prende tre operandi, come `${operation}(c, a, b)`"/>
     <moqui.basic.LocalizedMessage original="`${operation}` takes two operands, as `${operation}(a, b)`" locale="it" localized="`${operation}` prende due operandi, come `${operation}(a, b)`"/>
+    <moqui.basic.LocalizedMessage original="`${operation}`: the widths ${before} and ${after} do not fit axis ${axis}, of length ${length}" locale="it" localized="`${operation}`: le ampiezze ${before} e ${after} non sono adatte all'asse ${axis}, di lunghezza ${length}"/>
     <moqui.basic.LocalizedMessage original="`${output}`: `${name}` is not a scalar symbol with a value of the model" locale="it" localized="`${output}`: `${name}` non è un simbolo scalare con un valore del modello"/>
     <moqui.basic.LocalizedMessage original="`${output}`: `${name}` is not a state of the model" locale="it" localized="`${output}`: `${name}` non è uno stato del modello"/>
+    <moqui.basic.LocalizedMessage original="`${parameter}` takes whole numbers known in the definition" locale="it" localized="`${parameter}` vuole numeri interi noti nella definizione"/>
     <moqui.basic.LocalizedMessage original="`${set}` has fixed members in the definition: the where does not change them" locale="it" localized="`${set}` ha i membri fissi nella definizione: il where non li cambia"/>
     <moqui.basic.LocalizedMessage original="`${set}` is a set: its members go in braces, `${set} = {a, b}`" locale="it" localized="`${set}` è un insieme: i suoi membri vanno tra graffe, `${set} = {a, b}`"/>
     <moqui.basic.LocalizedMessage original="`${set}`: `${member}` is not a member name" locale="it" localized="`${set}`: `${member}` non è un nome di membro"/>
@@ -92,14 +97,27 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`${word}` without unknowns: declare them in the subscript, as `${word}_{x, y ∈ ℝ} …`" locale="it" localized="`${word}` senza incognite: dichiarale nel pedice, come `${word}_{x, y ∈ ℝ} …`"/>
     <moqui.basic.LocalizedMessage original="`\` needs as many rows on both sides: A has ${rows}, B ${b_rows}" locale="it" localized="`\` vuole lo stesso numero di righe dai due lati: A ne ha ${rows}, B ${b_rows}"/>
     <moqui.basic.LocalizedMessage original="`\` with fewer equations than unknowns: A is ${rows} × ${cols}" locale="it" localized="`\` con meno equazioni che incognite: A è ${rows} × ${cols}"/>
+    <moqui.basic.LocalizedMessage original="`cat` takes its operands in order, and `dim = k` after `;`" locale="it" localized="`cat` prende gli operandi in ordine, e `dim = k` dopo `;`"/>
+    <moqui.basic.LocalizedMessage original="`cat` takes only `dim = k`, an axis known in the definition" locale="it" localized="`cat` accetta solo `dim = k`, un asse noto nella definizione"/>
+    <moqui.basic.LocalizedMessage original="`cat`: operand ${operand} has ${count} axes, the first ${rank}: the operands have one rank" locale="it" localized="`cat`: l'operando ${operand} ha ${count} assi, il primo ${rank}: gli operandi hanno un solo rango"/>
+    <moqui.basic.LocalizedMessage original="`cat`: operand ${operand} has length ${length} on axis ${axis}, the first ${first}: only axis ${dim} differs" locale="it" localized="`cat`: l'operando ${operand} ha lunghezza ${length} sull'asse ${axis}, il primo ${first}: solo l'asse ${dim} può differire"/>
     <moqui.basic.LocalizedMessage original="`dim = ${dim}` is not an axis of the operand of `${operation}`: its ${rank} axes are 1 to ${rank}, or −1 back from the last" locale="it" localized="`dim = ${dim}` non è un asse dell'operando di `${operation}`: i suoi ${rank} assi vanno da 1 a ${rank}, o −1 indietro dall'ultimo"/>
+    <moqui.basic.LocalizedMessage original="`dims` holds ${dim}, which is not an axis of the operand of `${operation}`: its ${rank} axes are 1 to ${rank}, or −1 back from the last" locale="it" localized="`dims` contiene ${dim}, che non è un asse dell'operando di `${operation}`: i suoi ${rank} assi vanno da 1 a ${rank}, o −1 a ritroso dall'ultimo"/>
+    <moqui.basic.LocalizedMessage original="`expand` cannot make axis ${axis}, of length ${have}, of length ${length}: only an axis of length 1 is repeated" locale="it" localized="`expand` non può portare l'asse ${axis}, di lunghezza ${have}, a lunghezza ${length}: si ripete solo un asse di lunghezza 1"/>
+    <moqui.basic.LocalizedMessage original="`expand` of an operand with ${rank} axes takes at least ${rank} lengths, not ${count}" locale="it" localized="`expand` di un operando con ${rank} assi vuole almeno ${rank} lunghezze, non ${count}"/>
+    <moqui.basic.LocalizedMessage original="`expand`: a new leading axis needs its length, not ${length}" locale="it" localized="`expand`: un nuovo asse iniziale richiede la sua lunghezza, non ${length}"/>
     <moqui.basic.LocalizedMessage original="`k = ${k}` in `${operation}`: it keeps a whole number of elements, from 1 to the length of the axis" locale="it" localized="`k = ${k}` in `${operation}`: tiene un numero intero di elementi, da 1 alla lunghezza dell'asse"/>
     <moqui.basic.LocalizedMessage original="`let ${names} be ${kind}`: after `be` come `sets`, `an ordered set` or `coordinate systems`" locale="it" localized="`let ${names} be ${kind}`: dopo `be` vanno `sets`, `an ordered set` o `coordinate systems`"/>
     <moqui.basic.LocalizedMessage original="`permute` of `${source}`, which has ${rank} axes, takes ${rank} axes, not ${count}" locale="it" localized="`permute` di `${source}`, che ha ${rank} assi, prende ${rank} assi, non ${count}"/>
     <moqui.basic.LocalizedMessage original="`permute` takes `axes = (…)` with each axis from 1 to their number once, as `axes = (1, 3, 2, 4)`: given ${given}" locale="it" localized="`permute` prende `axes = (…)` con ogni asse da 1 al loro numero una sola volta, come `axes = (1, 3, 2, 4)`: dato ${given}"/>
     <moqui.basic.LocalizedMessage original="`permute` takes only `axes = (…)`" locale="it" localized="`permute` prende solo `axes = (…)`"/>
+    <moqui.basic.LocalizedMessage original="`repeat` of an operand with ${rank} axes takes at least ${rank} counts from 0, not ${counts}" locale="it" localized="`repeat` di un operando con ${rank} assi vuole almeno ${rank} conteggi da 0, non ${counts}"/>
     <moqui.basic.LocalizedMessage original="`reshape(…)` is the whole right side of `s ≔ reshape(…)`, with `s` declared: its shape is that of `s`" locale="it" localized="`reshape(…)` è l'intero lato destro di `s ≔ reshape(…)`, con `s` dichiarato: la sua forma è quella di `s`"/>
     <moqui.basic.LocalizedMessage original="`reshape` takes no role or parameter: its shape is the declared one" locale="it" localized="`reshape` non prende ruoli né parametri: la sua forma è quella dichiarata"/>
+    <moqui.basic.LocalizedMessage original="`split` gives one result per size: write it as `a b ≔ split(x; sizes = (2, 3))`" locale="it" localized="`split` dà un risultato per ogni dimensione: scriverlo come `a b ≔ split(x; sizes = (2, 3))`"/>
+    <moqui.basic.LocalizedMessage original="`split` into ${names} names takes as many sizes, each at least 1, that sum to the length ${length} of axis ${axis}: ${sizes}" locale="it" localized="`split` in ${names} nomi vuole altrettante dimensioni, ciascuna almeno 1, con somma pari alla lunghezza ${length} dell'asse ${axis}: ${sizes}"/>
+    <moqui.basic.LocalizedMessage original="`split` takes `sizes = (…)` and `dim = k`, whole numbers known in the definition" locale="it" localized="`split` accetta `sizes = (…)` e `dim = k`, numeri interi noti nella definizione"/>
+    <moqui.basic.LocalizedMessage original="`split` takes one operand, as `a b ≔ split(x; sizes = (2, 3))`" locale="it" localized="`split` prende un solo operando, come `a b ≔ split(x; sizes = (2, 3))`"/>
     <moqui.basic.LocalizedMessage original='`←` loads a file only in the `where in "dir"` of a model, not in a definition' locale="it" localized='`←` carica un file solo nel `where in "dir"` di un model, non in una definizione'/>
     <moqui.basic.LocalizedMessage original="`⪰` and `⪯` take no chain" locale="it" localized="`⪰` e `⪯` non ammettono catene"/>
     <moqui.basic.LocalizedMessage original="`⪰` and `⪯` take square matrices of one order: ${left} and ${right}" locale="it" localized="`⪰` e `⪯` vogliono matrici quadrate dello stesso ordine: ${left} e ${right}"/>
@@ -201,9 +219,11 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="objective Transformation ${id} of type ${operation}: the engine wants TtMinimize or TtMaximize" locale="it" localized="obiettivo Transformation ${id} di tipo ${operation}: l'engine vuole TtMinimize o TtMaximize"/>
     <moqui.basic.LocalizedMessage original="objective without an expression" locale="it" localized="obiettivo senza espressione"/>
     <moqui.basic.LocalizedMessage original="OdeSampleCount must be at least 2" locale="it" localized="OdeSampleCount deve essere almeno 2"/>
+    <moqui.basic.LocalizedMessage original="operands of shapes ${left} and ${right} do not follow one another along axis ${axis}" locale="it" localized="operandi di forma ${left} e ${right} non si accodano lungo l'asse ${axis}"/>
     <moqui.basic.LocalizedMessage original="output `${name}` not declared in ${definition}" locale="it" localized="output `${name}` non dichiarato in ${definition}"/>
     <moqui.basic.LocalizedMessage original="output `${output}` not declared in ${definition}" locale="it" localized="output `${output}` non dichiarato in ${definition}"/>
     <moqui.basic.LocalizedMessage original="output `${output}` not produced by ${engine}" locale="it" localized="output `${output}` non prodotto da ${engine}"/>
+    <moqui.basic.LocalizedMessage original="PadWidth ${widths} does not fit ${operation} of an operand of shape ${shape}" locale="it" localized="PadWidth ${widths} non è adatto a ${operation} di un operando di forma ${shape}"/>
     <moqui.basic.LocalizedMessage original="Parameter ${id} has no value" locale="it" localized="Parameter ${id} senza valore"/>
     <moqui.basic.LocalizedMessage original="parameter ${id} not found" locale="it" localized="parametro ${id} non trovato"/>
     <moqui.basic.LocalizedMessage original="path `${path}` outside data-root: use a relative path without `..`" locale="it" localized="percorso `${path}` fuori da data-root: usa un percorso relativo senza `..`"/>
@@ -294,6 +314,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="the text defines more than one model (${models}): name the one to run with modelName" locale="it" localized="il testo definisce più model (${models}): indicare quale eseguire con modelName"/>
     <moqui.basic.LocalizedMessage original="the text defines no model" locale="it" localized="il testo non definisce nessun model"/>
     <moqui.basic.LocalizedMessage original="the Transformation" locale="it" localized="la Transformation"/>
+    <moqui.basic.LocalizedMessage original="the unsqueeze has no UnsqueezeDim" locale="it" localized="l'unsqueeze non ha UnsqueezeDim"/>
     <moqui.basic.LocalizedMessage original="the Vector" locale="it" localized="il Vector"/>
     <moqui.basic.LocalizedMessage original="the worker did not answer within ${millis} ms: process ended" locale="it" localized="il worker non ha risposto entro ${millis} ms: processo terminato"/>
     <moqui.basic.LocalizedMessage original="the worker ended during the run: ${problem}" locale="it" localized="il worker è terminato durante la run: ${problem}"/>
