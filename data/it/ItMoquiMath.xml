@@ -60,6 +60,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="${symbol}_{${member}}: ${member} is not a member of ${set} (${members})" locale="it" localized="${symbol}_{${member}}: ${member} non è un membro di ${set} (${members})"/>
     <moqui.basic.LocalizedMessage original="${tuples}: ${member} is not a member of ${set} (${members})" locale="it" localized="${tuples}: ${member} non è un membro di ${set} (${members})"/>
     <moqui.basic.LocalizedMessage original="${what} ${value} is not an integer: Pumpkin takes integer coefficients" locale="it" localized="${what} ${value} non è un intero: Pumpkin accetta coefficienti interi"/>
+    <moqui.basic.LocalizedMessage original="`${expr}` (${shape}, declared at line ${line})" locale="it" localized="`${expr}` (${shape}, dichiarato alla riga ${line})"/>
     <moqui.basic.LocalizedMessage original="`${file}` holds several tensors: name the one to load, as `&quot;${file}&quot;[&quot;name&quot;]`" locale="it" localized="`${file}` contiene più tensori: indicare quello da caricare, come `&quot;${file}&quot;[&quot;nome&quot;]`"/>
     <moqui.basic.LocalizedMessage original="`${file}` is not a .safetensors file: a tensor name in brackets is only for one" locale="it" localized="`${file}` non è un file .safetensors: il nome di un tensore tra parentesi quadre vale solo per quelli"/>
     <moqui.basic.LocalizedMessage original="`${file}` is not a path inside the run directory" locale="it" localized="`${file}` non è un percorso dentro la directory della run"/>
@@ -234,11 +235,17 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="expected `∈`, `⊆` or `=` in `let` declaration" locale="it" localized="atteso `∈`, `⊆` o `=` nella dichiarazione `let`"/>
     <moqui.basic.LocalizedMessage original="expected a set name: a tuple set is `E ⊆ I × J`" locale="it" localized="atteso il nome di un insieme: un insieme di tuple è `E ⊆ I × J`"/>
     <moqui.basic.LocalizedMessage original="expected an index of the tuple" locale="it" localized="atteso un indice della tupla"/>
+    <moqui.basic.LocalizedMessage original="for a function write `${name}(…) ≔ …` in the place of its declaration" locale="it" localized="per una funzione scrivere `${name}(…) ≔ …` al posto della sua dichiarazione"/>
+    <moqui.basic.LocalizedMessage original="for the product of the elements write `${product}`" locale="it" localized="per il prodotto degli elementi scrivere `${product}`"/>
     <moqui.basic.LocalizedMessage original="global constraint of type ${operation} not supported (Transformation ${id})" locale="it" localized="vincolo globale di tipo ${operation} non supportato (Transformation ${id})"/>
     <moqui.basic.LocalizedMessage original="Hello refused (${code}): ${message}" locale="it" localized="Hello rifiutato (${code}): ${message}"/>
     <moqui.basic.LocalizedMessage original="Hello without an answer: ${problem}" locale="it" localized="Hello senza risposta: ${problem}"/>
     <moqui.basic.LocalizedMessage original="in the constraint ${constraint}" locale="it" localized="nel vincolo ${constraint}"/>
     <moqui.basic.LocalizedMessage original="in the objective" locale="it" localized="nell'obiettivo"/>
+    <moqui.basic.LocalizedMessage original="incompatible shapes for matrix product: (${rows}x${cols}) * (${rows2}x${cols2})" locale="it" localized="forme incompatibili per il prodotto fra matrici: (${rows}x${cols}) * (${rows2}x${cols2})"/>
+    <moqui.basic.LocalizedMessage original="incompatible shapes for matrix-vector product: (${rows}x${cols}) * (${length})" locale="it" localized="forme incompatibili per il prodotto matrice per vettore: (${rows}x${cols}) * (${length})"/>
+    <moqui.basic.LocalizedMessage original="incompatible shapes for the product of two vectors: (${length}) * (${length2})" locale="it" localized="forme incompatibili per il prodotto di due vettori: (${length}) * (${length2})"/>
+    <moqui.basic.LocalizedMessage original="incompatible shapes for vector-matrix product: (${length}) * (${rows}x${cols})" locale="it" localized="forme incompatibili per il prodotto vettore per matrice: (${length}) * (${rows}x${cols})"/>
     <moqui.basic.LocalizedMessage original="index ${index} already bound at line ${line}, column ${column}" locale="it" localized="indice ${index} già legato alla riga ${line}, colonna ${column}"/>
     <moqui.basic.LocalizedMessage original="index ${index} not bound ${where}: add ∀ ${index} ∈ … or Σ_{${index}∈…}" locale="it" localized="indice ${index} non legato ${where}: aggiungi ∀ ${index} ∈ … o Σ_{${index}∈…}"/>
     <moqui.basic.LocalizedMessage original="inputs.${name}: ${bytes} bytes beyond max-tensor-bytes (${limit})" locale="it" localized="inputs.${name}: ${bytes} byte oltre max-tensor-bytes (${limit})"/>
@@ -282,6 +289,12 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="process exited with ${status}" locale="it" localized="processo uscito con ${status}"/>
     <moqui.basic.LocalizedMessage original="process no longer reachable: ${problem}" locale="it" localized="processo non più raggiungibile: ${problem}"/>
     <moqui.basic.LocalizedMessage original="Pumpkin takes whole powers of the unknowns: given ${exponent}" locale="it" localized="Pumpkin accetta potenze intere delle incognite: dato ${exponent}"/>
+    <moqui.basic.LocalizedMessage original="read as a function or an operation: no value, function or operation of the catalog is named `${name}`" locale="it" localized="letto come una funzione o un'operazione: nessun valore, funzione o operazione del catalogo si chiama `${name}`"/>
+    <moqui.basic.LocalizedMessage original="read as a matrix product: ${left} and ${right}" locale="it" localized="letto come prodotto fra matrici: ${left} e ${right}"/>
+    <moqui.basic.LocalizedMessage original="read as a product: `${name}` is a value, not a function" locale="it" localized="letto come un prodotto: `${name}` è un valore, non una funzione"/>
+    <moqui.basic.LocalizedMessage original="read as a product: `${name}` is the value declared at line ${line}, not a function" locale="it" localized="letto come un prodotto: `${name}` è il valore dichiarato alla riga ${line}, non una funzione"/>
+    <moqui.basic.LocalizedMessage original="read as the product of the elements of `${left}` and `${right}`" locale="it" localized="letto come prodotto degli elementi di `${left}` e `${right}`"/>
+    <moqui.basic.LocalizedMessage original="read as the value of `${name}`, the function declared at line ${line}" locale="it" localized="letto come il valore di `${name}`, la funzione dichiarata alla riga ${line}"/>
     <moqui.basic.LocalizedMessage original="reduce ${kind} is not known" locale="it" localized="la riduzione ${kind} non è nota"/>
     <moqui.basic.LocalizedMessage original="replace not possible: ${entity} ${ids} cannot be deleted: ${problem}" locale="it" localized="replace non possibile: ${entity} ${ids} non si può cancellare: ${problem}"/>
     <moqui.basic.LocalizedMessage original="replace not possible: the definition ${definitions} is also used by MathModel ${models}, which the text does not define" locale="it" localized="replace non possibile: la definizione ${definitions} è usata anche da MathModel ${models}, che il testo non definisce"/>
@@ -407,6 +420,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="unexpected answer to Hello: ${answer}" locale="it" localized="risposta inattesa a Hello: ${answer}"/>
     <moqui.basic.LocalizedMessage original="unexpected answer: ${answer}" locale="it" localized="risposta inattesa: ${answer}"/>
     <moqui.basic.LocalizedMessage original="unknown `${name}` without a declaration" locale="it" localized="incognita `${name}` senza dichiarazione"/>
+    <moqui.basic.LocalizedMessage original="unknown operation `${name}`" locale="it" localized="operazione `${name}` sconosciuta"/>
     <moqui.basic.LocalizedMessage original="unknown role ${role} for ${operation}" locale="it" localized="ruolo ${role} sconosciuto per ${operation}"/>
     <moqui.basic.LocalizedMessage original="values of shape ${given} do not broadcast to ${shape}" locale="it" localized="valori di forma ${given} non si estendono per broadcast a ${shape}"/>
     <moqui.basic.LocalizedMessage original="worker not available: ${problem}" locale="it" localized="worker non disponibile: ${problem}"/>
