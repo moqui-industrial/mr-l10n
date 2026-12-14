@@ -195,11 +195,13 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No facility left: other schedules plan every warehouse and plant." locale="es" localized="No queda ninguna instalación: otras programaciones planifican todos los almacenes y plantas."/>
     <moqui.basic.LocalizedMessage original="Other schedules" locale="es" localized="Otras programaciones"/>
     <moqui.basic.LocalizedMessage original="Plan schedule removed" locale="es" localized="Programación del plan quitada"/>
-    <moqui.basic.LocalizedMessage original="Plans ${schedule.facilityNames}${schedule.plansRest ? &apos; (every facility no other schedule names)&apos; : &apos;&apos;}" locale="es" localized="Planifica ${schedule.facilityNames}${schedule.plansRest ? &apos; (todas las instalaciones que ninguna otra programación nombra)&apos; : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Plans ${schedule.facilityNames}${schedule.plansRest ? &apos; &apos; + ec.l10n.localize(&apos;(every facility no other schedule names)&apos;) : &apos;&apos;}" locale="es" localized="Planifica ${schedule.facilityNames}${schedule.plansRest ? &apos; &apos; + ec.l10n.localize(&apos;(every facility no other schedule names)&apos;) : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="(every facility no other schedule names)" locale="es" localized="(todas las instalaciones que ninguna otra programación nombra)"/>
+    <moqui.basic.LocalizedMessage original="No facility left" locale="es" localized="No queda ninguna instalación"/>
+    <moqui.basic.LocalizedMessage original="Runs every ${hours} hours, next ${nextRun}" locale="es" localized="Se ejecuta cada ${hours} horas, próxima ${nextRun}"/>
+    <moqui.basic.LocalizedMessage original="Schedule paused" locale="es" localized="Programación en pausa"/>
     <moqui.basic.LocalizedMessage original="Remove this plan schedule? The plans it made stay." locale="es" localized="¿Quitar esta programación del plan? Los planes que hizo se conservan."/>
     <moqui.basic.LocalizedMessage original="This facility" locale="es" localized="Esta instalación"/>
-    <moqui.basic.LocalizedMessage original="${other.facilityNames || &apos;No facility left&apos;}" locale="es" localized="${other.facilityNames || &apos;No queda ninguna instalación&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${other.active == &apos;Y&apos; ? &apos;Runs every &apos; + other.intervalHours + &apos; hours, next &apos; + other.nextRunText : &apos;Schedule paused&apos;}" locale="es" localized="${other.active == &apos;Y&apos; ? &apos;Se ejecuta cada &apos; + other.intervalHours + &apos; horas, próxima &apos; + other.nextRunText : &apos;Programación en pausa&apos;}"/>
     <moqui.basic.LocalizedMessage original="Facilities to plan" locale="es" localized="Instalaciones que planificar"/>
     <moqui.basic.LocalizedMessage original="Schedule ${planContext.facilityName} on its own" locale="es" localized="Programar ${planContext.facilityName} por separado"/>
     <moqui.basic.LocalizedMessage original="Start a schedule for ${planContext.facilityName}, paused until you turn it on? The one that plans it now leaves it." locale="es" localized="¿Iniciar una programación para ${planContext.facilityName}, en pausa hasta que la active? La que la planifica ahora la deja."/>
