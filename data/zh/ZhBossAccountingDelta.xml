@@ -43,8 +43,18 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="All payments" locale="zh" localized="全部付款"/>
     <moqui.basic.LocalizedMessage original="All sales" locale="zh" localized="全部销售"/>
     <moqui.basic.LocalizedMessage original="Allocate receipts and credits" locale="zh" localized="分配收据和贷项"/>
+    <moqui.basic.LocalizedMessage original="Between organizations" locale="zh" localized="组织之间"/>
+    <moqui.basic.LocalizedMessage original="Choose a balance from the report to settle it." locale="zh" localized="从报表中选择一项余额进行结算。"/>
     <moqui.basic.LocalizedMessage original="Choose a customer and currency. Balances are current; the dates limit the documents listed." locale="zh" localized="选择一个客户和一种货币。余额为当前余额；日期限制列出的单据。"/>
     <moqui.basic.LocalizedMessage original="Choose a supplier and currency. Balances are current; a bill's discount is open through its date." locale="zh" localized="选择一个供应商和一种货币。余额为当前余额；账单的折扣在其日期之前有效。"/>
+    <moqui.basic.LocalizedMessage original="Due from it" locale="zh" localized="对方应付"/>
+    <moqui.basic.LocalizedMessage original="Due to it" locale="zh" localized="应付对方"/>
+    <moqui.basic.LocalizedMessage original="Empty reverses it on the day it posted" locale="zh" localized="留空则在其过账当日冲销"/>
+    <moqui.basic.LocalizedMessage original="Empty settles all that is due" locale="zh" localized="留空则结算全部到期金额"/>
+    <moqui.basic.LocalizedMessage original="Net in the base currency" locale="zh" localized="以本位币计的净额"/>
+    <moqui.basic.LocalizedMessage original="Nothing is due between this organization and another." locale="zh" localized="此组织与其他组织之间没有到期款项。"/>
+    <moqui.basic.LocalizedMessage original="Paid from" locale="zh" localized="付款方"/>
+    <moqui.basic.LocalizedMessage original="Payment ${review.paymentId}" locale="zh" localized="付款 ${review.paymentId}"/>
     <moqui.basic.LocalizedMessage original="Receipts##cash" locale="zh" localized="收款"/>
     <moqui.basic.LocalizedMessage original="An accepted capture delivers and posts this payment." locale="zh" localized="已接受的请款会交付并过账此付款。"/>
     <moqui.basic.LocalizedMessage original="An accepted refund delivers and posts a refund payment applied to this payment." locale="zh" localized="已接受的退款会交付并过账一笔核销到此付款的退款付款。"/>
@@ -238,11 +248,18 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Retained earnings at the start, net income, distributions." locale="zh" localized="期初留存收益、净利润和分配。"/>
     <moqui.basic.LocalizedMessage original="Return on assets" locale="zh" localized="资产收益率"/>
     <moqui.basic.LocalizedMessage original="Return on equity" locale="zh" localized="净资产收益率"/>
+    <moqui.basic.LocalizedMessage original="Reverse settlement ${paymentId}" locale="zh" localized="冲销结算 ${paymentId}"/>
+    <moqui.basic.LocalizedMessage original="Reverse the settlement of ${amountText}? Both books post its reversal and the amount is due again." locale="zh" localized="冲销 ${amountText} 的结算？双方账簿都将过账冲销，该金额重新到期应付。"/>
+    <moqui.basic.LocalizedMessage original="Review settlement" locale="zh" localized="审核结算"/>
     <moqui.basic.LocalizedMessage original="Sales / net fixed assets" locale="zh" localized="销售额 / 固定资产净值"/>
     <moqui.basic.LocalizedMessage original="Sales / total assets" locale="zh" localized="销售额 / 总资产"/>
     <moqui.basic.LocalizedMessage original="Schedule ${stored.invoiceScheduleId} saved" locale="zh" localized="计划 ${stored.invoiceScheduleId} 已保存"/>
     <moqui.basic.LocalizedMessage original="Select no more than 100 invoices" locale="zh" localized="最多选择 100 张发票"/>
     <moqui.basic.LocalizedMessage original="Self-billed" locale="zh" localized="自开票"/>
+    <moqui.basic.LocalizedMessage original="Settle between organizations" locale="zh" localized="组织间结算"/>
+    <moqui.basic.LocalizedMessage original="Settled and posted in both books." locale="zh" localized="已结算并在双方账簿中过账。"/>
+    <moqui.basic.LocalizedMessage original="Settlement of ${review.amountText}" locale="zh" localized="${review.amountText} 的结算"/>
+    <moqui.basic.LocalizedMessage original="Settlements" locale="zh" localized="结算记录"/>
     <moqui.basic.LocalizedMessage original="Setup health is unavailable" locale="zh" localized="初始设置状况不可用"/>
     <moqui.basic.LocalizedMessage original="Some payment choices are unavailable" locale="zh" localized="部分付款选项不可用"/>
     <moqui.basic.LocalizedMessage original="Some provider choices are unavailable" locale="zh" localized="部分提供方选项不可用"/>
@@ -260,6 +277,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The invoice output is not available" locale="zh" localized="发票输出不可用"/>
     <moqui.basic.LocalizedMessage original="The job has not run yet" locale="zh" localized="作业尚未运行"/>
     <moqui.basic.LocalizedMessage original="The largest residual, in the base currency, a receivables or payables user writes off or credits without an approver; empty or 0, every write-off needs one" locale="zh" localized="以本位币计，应收或应付用户可不经审批人核销或贷记的最大尾差；留空或 0 表示每笔核销都需要审批人"/>
+    <moqui.basic.LocalizedMessage original="The last accounting day to count; every posted entry without one" locale="zh" localized="计入的最后一个会计日；留空则计入所有已过账分录"/>
     <moqui.basic.LocalizedMessage original="The organization has no recurring orders. A sales order repeats from Recurring orders in                                     Sales." locale="zh" localized="本组织没有循环订单。销售订单从销售中的循环订单重复。"/>
     <moqui.basic.LocalizedMessage original="The override is ended; the broader row applies from now" locale="zh" localized="覆盖已结束；此后适用更广的那一行"/>
     <moqui.basic.LocalizedMessage original="The posted lines of each account, with a running balance." locale="zh" localized="每个账户的已过账行及其滚动余额。"/>
@@ -274,6 +292,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="This invoice is not available" locale="zh" localized="此发票不可用"/>
     <moqui.basic.LocalizedMessage original="This payment has no gateway." locale="zh" localized="此付款没有网关。"/>
     <moqui.basic.LocalizedMessage original="This review belongs to the other workbench" locale="zh" localized="此复核属于另一个工作台"/>
+    <moqui.basic.LocalizedMessage original="This review expired or is not yours. Review the settlement again." locale="zh" localized="此审核已过期或不属于您。请重新审核结算。"/>
     <moqui.basic.LocalizedMessage original="Times interest earned" locale="zh" localized="利息保障倍数"/>
     <moqui.basic.LocalizedMessage original="Total asset turnover" locale="zh" localized="总资产周转率"/>
     <moqui.basic.LocalizedMessage original="Total assets" locale="zh" localized="总资产"/>

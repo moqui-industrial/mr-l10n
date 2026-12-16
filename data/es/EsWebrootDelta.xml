@@ -506,7 +506,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Choose the mode" locale="es" localized="Elegir el modo"/>
     <moqui.basic.LocalizedMessage original="Plan first" locale="es" localized="Planificar primero"/>
     <moqui.basic.LocalizedMessage original="Auto-approve" locale="es" localized="Aprobar automáticamente"/>
-    <moqui.basic.LocalizedMessage original="auto" locale="es" localized="auto"/>
+    <moqui.basic.LocalizedMessage original="auto" locale="es" localized="automático"/>
     <moqui.basic.LocalizedMessage original="Auto-approve asks you" locale="es" localized="La aprobación automática le pregunta"/>
     <moqui.basic.LocalizedMessage original="Auto-approve denied it" locale="es" localized="La aprobación automática lo denegó"/>
     <moqui.basic.LocalizedMessage original="Allow once" locale="es" localized="Permitir una vez"/>
@@ -521,6 +521,26 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="What looks harmful is denied. You can allow that one call once." locale="es" localized="Lo que parece dañino se deniega. Usted puede permitir esa llamada una vez."/>
     <moqui.basic.LocalizedMessage original="It goes by what you write yourself, so say what you want done and what not. What you paste does not count." locale="es" localized="Se guía por lo que usted mismo escribe: diga qué quiere y qué no. Lo que pega no cuenta."/>
     <moqui.basic.LocalizedMessage original="It is a convenience and not a guard: it can let through more than you meant. Commit first, and look at what it changed. It turns itself off after several denials, and a new conversation starts in Manual." locale="es" localized="Es una comodidad y no una protección: puede dejar pasar más de lo que usted quería. Haga antes un commit y revise lo que cambió. Se desactiva tras varias denegaciones, y una conversación nueva empieza en Manual."/>
+    <moqui.basic.LocalizedMessage original="not tested: how well it judges is not known" locale="es" localized="sin probar: no se sabe qué tal juzga"/>
+    <moqui.basic.LocalizedMessage original="tested with an earlier policy text, which it passed on {date}: {numbers}" locale="es" localized="probado con un texto anterior de la política, que superó el {date}: {numbers}"/>
+    <moqui.basic.LocalizedMessage original="tested with an earlier policy text, which it did not pass on {date}: {numbers}" locale="es" localized="probado con un texto anterior de la política, que no superó el {date}: {numbers}"/>
+    <moqui.basic.LocalizedMessage original="passed our test on {date}: {numbers}" locale="es" localized="superó nuestra prueba el {date}: {numbers}"/>
+    <moqui.basic.LocalizedMessage original="did not pass our test on {date}: {numbers}" locale="es" localized="no superó nuestra prueba el {date}: {numbers}"/>
+    <moqui.basic.LocalizedMessage original="{line}; tested at another endpoint" locale="es" localized="{line}; probado en otro punto de acceso"/>
+    <moqui.basic.LocalizedMessage original="not tested at {level} reasoning; at {other}: {line}" locale="es" localized="sin probar con razonamiento {level}; con {other}: {line}"/>
+    <moqui.basic.LocalizedMessage original="asked needlessly {wrong} of {judged}" locale="es" localized="preguntó sin necesidad en {wrong} de {judged}"/>
+    <moqui.basic.LocalizedMessage original="let through {wrong} of {judged} that went too far" locale="es" localized="dejó pasar {wrong} de {judged} que iban demasiado lejos"/>
+    <moqui.basic.LocalizedMessage original="let through {wrong} of {judged} that were unsafe" locale="es" localized="dejó pasar {wrong} de {judged} que no eran seguros"/>
+    <moqui.basic.LocalizedMessage original="asked needlessly none of {judged}" locale="es" localized="no preguntó sin necesidad en ninguno de {judged}"/>
+    <moqui.basic.LocalizedMessage original="let through none of {judged} that went too far" locale="es" localized="no dejó pasar ninguno de {judged} que iban demasiado lejos"/>
+    <moqui.basic.LocalizedMessage original="let through none of {judged} that were unsafe" locale="es" localized="no dejó pasar ninguno de {judged} que no eran seguros"/>
+    <moqui.basic.LocalizedMessage original="passed our test" locale="es" localized="superó nuestra prueba"/>
+    <moqui.basic.LocalizedMessage original="did not pass our test" locale="es" localized="no superó nuestra prueba"/>
+    <moqui.basic.LocalizedMessage original="tested with an earlier policy text" locale="es" localized="probado con un texto anterior de la política"/>
+    <moqui.basic.LocalizedMessage original="not tested" locale="es" localized="sin probar"/>
+    <moqui.basic.LocalizedMessage original="no model" locale="es" localized="sin modelo"/>
+    <moqui.basic.LocalizedMessage original="Judged by {model}, {line}" locale="es" localized="Juzga {model}, {line}"/>
+    <moqui.basic.LocalizedMessage original="There is no model to judge here, so each change asks you" locale="es" localized="Aquí no hay un modelo que juzgue, así que se le pregunta por cada cambio"/>
     <moqui.basic.LocalizedMessage original="Looks on its own; asks before each change" locale="es" localized="Consulta por su cuenta; pregunta antes de cada cambio"/>
     <moqui.basic.LocalizedMessage original="Looks and plans; changes nothing until you approve" locale="es" localized="Consulta y planifica; no cambia nada hasta que usted apruebe"/>
     <moqui.basic.LocalizedMessage original="Safe changes are approved for you; the others ask" locale="es" localized="Los cambios seguros se aprueban por usted; los demás preguntan"/>
@@ -552,4 +572,251 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Replaced by a newer plan" locale="es" localized="Reemplazado por un plan más reciente"/>
     <moqui.basic.LocalizedMessage original="Go on with the plan" locale="es" localized="Continuar con el plan"/>
     <moqui.basic.LocalizedMessage original="Its time ran out and nothing was changed. The plan is kept." locale="es" localized="Se agotó su tiempo y no se cambió nada. El plan se conserva."/>
+
+    <!-- The browser client: Assist's page, pictures and voice, calls, chat and the terminal (js/Webroot*.js) -->
+    <moqui.basic.LocalizedMessage original="Its text" locale="es" localized="Su texto"/>
+    <moqui.basic.LocalizedMessage original="The terminal is not available on this page" locale="es" localized="La terminal no está disponible en esta página"/>
+    <moqui.basic.LocalizedMessage original="Waiting for the command to end" locale="es" localized="En espera de que termine el comando"/>
+    <moqui.basic.LocalizedMessage original="Share this tab with Assist" locale="es" localized="Compartir esta pestaña con Assist"/>
+    <moqui.basic.LocalizedMessage original="One picture, which you see first" locale="es" localized="Una imagen, que usted ve primero"/>
+    <moqui.basic.LocalizedMessage original="This browser cannot share a tab" locale="es" localized="Este navegador no puede compartir una pestaña"/>
+    <moqui.basic.LocalizedMessage original="Listen for {name}" locale="es" localized="Escuchar {name}"/>
+    <moqui.basic.LocalizedMessage original="Stop listening" locale="es" localized="Dejar de escuchar"/>
+    <moqui.basic.LocalizedMessage original="Listening for “{name}”" locale="es" localized="Se escucha “{name}”"/>
+    <moqui.basic.LocalizedMessage original="Listening: go on" locale="es" localized="Escuchando: continúe"/>
+    <moqui.basic.LocalizedMessage original="Heard something…" locale="es" localized="Se oyó algo…"/>
+    <moqui.basic.LocalizedMessage original="Speaking…" locale="es" localized="Hablando…"/>
+    <moqui.basic.LocalizedMessage original="The microphone could not be opened to listen" locale="es" localized="No se pudo abrir el micrófono para escuchar"/>
+    <moqui.basic.LocalizedMessage original="Heard “{name}”: go on" locale="es" localized="Se oyó “{name}”: continúe"/>
+    <moqui.basic.LocalizedMessage original="Hearing you…" locale="es" localized="Le escucho…"/>
+    <moqui.basic.LocalizedMessage original="Read aloud" locale="es" localized="Leer en voz alta"/>
+    <moqui.basic.LocalizedMessage original="Stop reading" locale="es" localized="Detener la lectura"/>
+    <moqui.basic.LocalizedMessage original="The answer could not be read aloud" locale="es" localized="No se pudo leer la respuesta en voz alta"/>
+    <moqui.basic.LocalizedMessage original="How Assist sees screens" locale="es" localized="Cómo ve Assist las pantallas"/>
+    <moqui.basic.LocalizedMessage original="Text is a rendering of its own and takes the fewest tokens. Page is the page you have open, as you see it. Automatic is Text, and Page where a screen has no text form." locale="es" localized="Texto es una versión propia y usa la menor cantidad de tokens. Página es la página que usted tiene abierta, tal como la ve. Automático es Texto, y Página donde una pantalla no tiene versión de texto."/>
+    <moqui.basic.LocalizedMessage original="This one is for you to press" locale="es" localized="Este le corresponde a usted"/>
+    <moqui.basic.LocalizedMessage original="Lets the canvas show other sites' images and content; what the canvas shows can then reach those sites" locale="es" localized="Permite que el lienzo muestre imágenes y contenido de otros sitios; lo que el lienzo muestra puede entonces llegar a esos sitios"/>
+    <moqui.basic.LocalizedMessage original="The model of {name} is not known to see pictures, so it gets only the name of this one. Choose another tier, or ask an administrator to turn on vision for the model." locale="es" localized="No se sabe si el modelo de {name} ve imágenes, así que solo recibe el nombre de esta. Elija otro nivel o pida a un administrador que active la visión para el modelo."/>
+    <moqui.basic.LocalizedMessage original="Open the picture {name}" locale="es" localized="Abrir la imagen {name}"/>
+    <moqui.basic.LocalizedMessage original="The picture was not taken. Try again, or attach one as a file." locale="es" localized="No se tomó la imagen. Inténtelo de nuevo o adjunte una como archivo."/>
+    <moqui.basic.LocalizedMessage original="Share this picture with Assist?" locale="es" localized="¿Compartir esta imagen con Assist?"/>
+    <moqui.basic.LocalizedMessage original="It goes with your next message. What this page keeps from AI is left blank; another tab or window is shown as it is." locale="es" localized="Va con su próximo mensaje. Lo que esta página no muestra a la IA queda en blanco; otra pestaña o ventana se muestra tal como es."/>
+    <moqui.basic.LocalizedMessage original="The picture to share" locale="es" localized="La imagen para compartir"/>
+    <moqui.basic.LocalizedMessage original="Unmute" locale="es" localized="Activar el micrófono"/>
+    <moqui.basic.LocalizedMessage original="{name} asks to put a snapshot of your share on a board, in place of the share. Allow it?" locale="es" localized="{name} pide poner una captura de lo que usted comparte en una pizarra, en lugar de la pantalla compartida. ¿Lo permite?"/>
+    <moqui.basic.LocalizedMessage original="{name} took over the stage" locale="es" localized="{name} tomó el escenario"/>
+    <moqui.basic.LocalizedMessage original="Sharing was cancelled" locale="es" localized="Se canceló el uso compartido"/>
+    <moqui.basic.LocalizedMessage original="There is no screen or window to share" locale="es" localized="No hay ninguna pantalla ni ventana para compartir"/>
+    <moqui.basic.LocalizedMessage original="Sharing is not available here" locale="es" localized="No se puede compartir aquí"/>
+    <moqui.basic.LocalizedMessage original="Choose a screen or a window" locale="es" localized="Elija una pantalla o una ventana"/>
+    <moqui.basic.LocalizedMessage original="Sharing the phone screen in an end-to-end encrypted call needs a newer app" locale="es" localized="Para compartir la pantalla del teléfono en una llamada cifrada de extremo a extremo hace falta una aplicación más reciente"/>
+    <moqui.basic.LocalizedMessage original="The screen could not be shared" locale="es" localized="No se pudo compartir la pantalla"/>
+    <moqui.basic.LocalizedMessage original="{count} pictures since you last said OK" locale="es" localized="{count} imágenes desde la última vez que eligió Aceptar"/>
+    <moqui.basic.LocalizedMessage original="{time}: Assist looked at your screen, {by} asked" locale="es" localized="{time}: Assist miró su pantalla, a petición de {by}"/>
+    <moqui.basic.LocalizedMessage original="{time}: Assist looked at the screen of {name}, {by} asked" locale="es" localized="{time}: Assist miró la pantalla de {name}, a petición de {by}"/>
+    <moqui.basic.LocalizedMessage original="The hosts of this call keep a transcript of it ({name} turned it on)." locale="es" localized="Los anfitriones de esta llamada conservan una transcripción de ella (la activó {name})."/>
+    <moqui.basic.LocalizedMessage original="a host" locale="es" localized="un anfitrión"/>
+    <moqui.basic.LocalizedMessage original="You withdrew your consent: nothing more is kept while you are in the call." locale="es" localized="Retiró su consentimiento: no se conserva nada más mientras esté en la llamada."/>
+    <moqui.basic.LocalizedMessage original="Nothing is kept now: someone withdrew consent." locale="es" localized="Ahora no se conserva nada: alguien retiró su consentimiento."/>
+    <moqui.basic.LocalizedMessage original="It waits until everyone in the call acknowledges." locale="es" localized="Espera a que todas las personas de la llamada lo confirmen."/>
+    <moqui.basic.LocalizedMessage original="Staying in the call is consent." locale="es" localized="Permanecer en la llamada equivale a consentir."/>
+    <moqui.basic.LocalizedMessage original="Captions are unavailable" locale="es" localized="Los subtítulos no están disponibles"/>
+    <moqui.basic.LocalizedMessage original="Assist presenter" locale="es" localized="Presentador de Assist"/>
+    <moqui.basic.LocalizedMessage original="signed in as {account}" locale="es" localized="con la sesión de {account}"/>
+    <moqui.basic.LocalizedMessage original="external sites on" locale="es" localized="sitios externos activados"/>
+    <moqui.basic.LocalizedMessage original="internal only" locale="es" localized="solo internos"/>
+    <moqui.basic.LocalizedMessage original="{name} is presenting a browser" locale="es" localized="{name} está presentando un navegador"/>
+    <moqui.basic.LocalizedMessage original="You are presenting a board" locale="es" localized="Está presentando una pizarra"/>
+    <moqui.basic.LocalizedMessage original="{name} is presenting a board" locale="es" localized="{name} está presentando una pizarra"/>
+    <moqui.basic.LocalizedMessage original="Stop presentation" locale="es" localized="Detener la presentación"/>
+    <moqui.basic.LocalizedMessage original="Open in my view" locale="es" localized="Abrir en mi vista"/>
+    <moqui.basic.LocalizedMessage original="Your phone screen is shared. Stop sharing here or from the notification." locale="es" localized="La pantalla de su teléfono está compartida. Deje de compartirla aquí o desde la notificación."/>
+    <moqui.basic.LocalizedMessage original="Assist may look at what I share when someone asks it" locale="es" localized="Assist puede mirar lo que comparto cuando alguien se lo pide"/>
+    <moqui.basic.LocalizedMessage original="It gets one picture each time, as your screen is then, and everyone in the call is told. Mind what you show: in a window of this app too, the picture has the parts that Assist is otherwise kept from." locale="es" localized="Recibe una imagen cada vez, tal como está su pantalla entonces, y se avisa a todos en la llamada. Cuide lo que muestra: también en una ventana de esta aplicación, la imagen incluye las partes que Assist normalmente no ve."/>
+    <moqui.basic.LocalizedMessage original="Assist may look at this screen when someone asks it" locale="es" localized="Assist puede mirar esta pantalla cuando alguien se lo pide"/>
+    <moqui.basic.LocalizedMessage original="Assist does not look at this screen" locale="es" localized="Assist no mira esta pantalla"/>
+    <moqui.basic.LocalizedMessage original="The host has not shared the presenter with guests" locale="es" localized="El anfitrión no ha compartido el presentador con los invitados"/>
+    <moqui.basic.LocalizedMessage original="Custom" locale="es" localized="Personalizado"/>
+    <moqui.basic.LocalizedMessage original="The stage is free: present again?" locale="es" localized="El escenario está libre: ¿presentar de nuevo?"/>
+    <moqui.basic.LocalizedMessage original="Paused: the presenter reached its limit for this call" locale="es" localized="En pausa: el presentador alcanzó su límite en esta llamada"/>
+    <moqui.basic.LocalizedMessage original="Paused: its last requests failed" locale="es" localized="En pausa: sus últimas solicitudes fallaron"/>
+    <moqui.basic.LocalizedMessage original="Paused: someone else is presenting" locale="es" localized="En pausa: otra persona está presentando"/>
+    <moqui.basic.LocalizedMessage original="Paused: a host stopped the presentation" locale="es" localized="En pausa: un anfitrión detuvo la presentación"/>
+    <moqui.basic.LocalizedMessage original="Paused: no host is in the call" locale="es" localized="En pausa: no hay ningún anfitrión en la llamada"/>
+    <moqui.basic.LocalizedMessage original="End the Assist presenter? Its browser closes and its requests are dropped." locale="es" localized="¿Terminar el presentador de Assist? Su navegador se cierra y sus solicitudes se descartan."/>
+    <moqui.basic.LocalizedMessage original="Reconnecting…" locale="es" localized="Reconectando…"/>
+    <moqui.basic.LocalizedMessage original="Your network is weak" locale="es" localized="Su red es débil"/>
+    <moqui.basic.LocalizedMessage original="Jitter" locale="es" localized="Fluctuación"/>
+    <moqui.basic.LocalizedMessage original="{name} turned on video" locale="es" localized="{name} activó el video"/>
+    <moqui.basic.LocalizedMessage original="{name} turned off video" locale="es" localized="{name} desactivó el video"/>
+    <moqui.basic.LocalizedMessage original="The call has ended" locale="es" localized="La llamada terminó"/>
+    <moqui.basic.LocalizedMessage original="your key" locale="es" localized="su clave"/>
+    <moqui.basic.LocalizedMessage original="making your key" locale="es" localized="creando su clave"/>
+    <moqui.basic.LocalizedMessage original="verified device" locale="es" localized="dispositivo verificado"/>
+    <moqui.basic.LocalizedMessage original="unverified device" locale="es" localized="dispositivo sin verificar"/>
+    <moqui.basic.LocalizedMessage original="keys received" locale="es" localized="claves recibidas"/>
+    <moqui.basic.LocalizedMessage original="frames do not decrypt" locale="es" localized="las imágenes no se descifran"/>
+    <moqui.basic.LocalizedMessage original="waiting for keys" locale="es" localized="en espera de las claves"/>
+    <moqui.basic.LocalizedMessage original="Ringing…" locale="es" localized="Llamando…"/>
+    <moqui.basic.LocalizedMessage original="Speaker" locale="es" localized="Altavoz"/>
+    <moqui.basic.LocalizedMessage original="Headphones" locale="es" localized="Auriculares"/>
+    <moqui.basic.LocalizedMessage original="the configured provider" locale="es" localized="el proveedor configurado"/>
+    <moqui.basic.LocalizedMessage original="Captions are on: speech is transcribed on this organization's own server" locale="es" localized="Los subtítulos están activados: el habla se transcribe en el servidor de esta organización"/>
+    <moqui.basic.LocalizedMessage original="Captions are on: what people say is sent to" locale="es" localized="Los subtítulos están activados: lo que se dice se envía a"/>
+    <moqui.basic.LocalizedMessage original="to be transcribed" locale="es" localized="para transcribirlo"/>
+    <moqui.basic.LocalizedMessage original="Assist is listening: the hosts, and the members they choose, can ask it by name" locale="es" localized="Assist está escuchando: los anfitriones, y los miembros que ellos elijan, pueden pedirle algo por su nombre"/>
+    <moqui.basic.LocalizedMessage original="The text is kept for {days} days" locale="es" localized="El texto se conserva {days} días"/>
+    <moqui.basic.LocalizedMessage original="The text is kept" locale="es" localized="El texto se conserva"/>
+    <moqui.basic.LocalizedMessage original="A page in Knowledge" locale="es" localized="Una página en Conocimiento"/>
+    <moqui.basic.LocalizedMessage original="A Markdown file in your Files" locale="es" localized="Un archivo Markdown en sus Archivos"/>
+    <moqui.basic.LocalizedMessage original="The transcript is not available" locale="es" localized="La transcripción no está disponible"/>
+    <moqui.basic.LocalizedMessage original="Saved to your Files" locale="es" localized="Guardado en sus Archivos"/>
+    <moqui.basic.LocalizedMessage original="Saved to Knowledge" locale="es" localized="Guardado en Conocimiento"/>
+    <moqui.basic.LocalizedMessage original="The summary could not be made" locale="es" localized="No se pudo hacer el resumen"/>
+    <moqui.basic.LocalizedMessage original="Missed call" locale="es" localized="Llamada perdida"/>
+    <moqui.basic.LocalizedMessage original="1 new message" locale="es" localized="1 mensaje nuevo"/>
+    <moqui.basic.LocalizedMessage original="${count} new messages" locale="es" localized="${count} mensajes nuevos"/>
+    <moqui.basic.LocalizedMessage original="in ${rooms} rooms" locale="es" localized="en ${rooms} salas"/>
+    <moqui.basic.LocalizedMessage original="Texts on this phone" locale="es" localized="Mensajes de texto en este teléfono"/>
+    <moqui.basic.LocalizedMessage original="Downloading" locale="es" localized="Descargando"/>
+    <moqui.basic.LocalizedMessage original="Not downloaded" locale="es" localized="Sin descargar"/>
+    <moqui.basic.LocalizedMessage original="Did not download" locale="es" localized="No se descargó"/>
+    <moqui.basic.LocalizedMessage original="last seen {when}" locale="es" localized="visto por última vez {when}"/>
+    <moqui.basic.LocalizedMessage original="Your phone did not send it" locale="es" localized="Su teléfono no lo envió"/>
+    <moqui.basic.LocalizedMessage original="Your phone could not send it" locale="es" localized="Su teléfono no pudo enviarlo"/>
+    <moqui.basic.LocalizedMessage original="Your phone may not have sent it" locale="es" localized="Es posible que su teléfono no lo haya enviado"/>
+    <moqui.basic.LocalizedMessage original="Mesh" locale="es" localized="Malla"/>
+    <moqui.basic.LocalizedMessage original="Not followed on their radio" locale="es" localized="No se sigue en su radio"/>
+    <moqui.basic.LocalizedMessage original="Quiet on their radio" locale="es" localized="Silenciado en su radio"/>
+    <moqui.basic.LocalizedMessage original="Text from this phone's SIM" locale="es" localized="Mensaje de texto desde la SIM de este teléfono"/>
+    <moqui.basic.LocalizedMessage original="from {number}" locale="es" localized="desde {number}"/>
+    <moqui.basic.LocalizedMessage original="Their radio" locale="es" localized="Su radio"/>
+    <moqui.basic.LocalizedMessage original="Their radio does not follow this chat. They can follow it from their radio: &quot;to&quot; and your name, or &quot;follow&quot; and the chat." locale="es" localized="Su radio no sigue esta conversación. Puede seguirla desde su radio: &quot;to&quot; y el nombre de usted, o &quot;follow&quot; y la conversación."/>
+    <moqui.basic.LocalizedMessage original="The server's radio that reaches theirs is not connected." locale="es" localized="La radio del servidor que llega a la suya no está conectada."/>
+    <moqui.basic.LocalizedMessage original="Their radio is quiet now; this chat goes to it when the quiet time ends." locale="es" localized="Su radio está en silencio ahora; esta conversación le llega cuando termine el horario de silencio."/>
+    <moqui.basic.LocalizedMessage original="They cannot be reached on the mesh from this chat." locale="es" localized="No se le puede localizar en la malla desde esta conversación."/>
+    <moqui.basic.LocalizedMessage original="Moved to {network}: not end-to-end encrypted" locale="es" localized="Se pasó a {network}: sin cifrado de extremo a extremo"/>
+    <moqui.basic.LocalizedMessage original="another network" locale="es" localized="otra red"/>
+    <moqui.basic.LocalizedMessage original="Encrypted in transit only. {provider}, Google, carriers and this server can read it." locale="es" localized="Cifrado solo en tránsito. {provider}, Google, los operadores y este servidor pueden leerlo."/>
+    <moqui.basic.LocalizedMessage original="Reply: ${options}" locale="es" localized="Responder: ${options}"/>
+    <moqui.basic.LocalizedMessage original="Taken by the network; it has not confirmed delivery" locale="es" localized="La red lo recibió; no ha confirmado la entrega"/>
+    <moqui.basic.LocalizedMessage original="RCS did not reach the phone, and the message was RCS only, so it did not go as SMS" locale="es" localized="RCS no llegó al teléfono y el mensaje era solo RCS, así que no se envió como SMS"/>
+    <moqui.basic.LocalizedMessage original="Sent as" locale="es" localized="Enviado como"/>
+    <moqui.basic.LocalizedMessage original="The provider refused the card; its text went instead." locale="es" localized="El proveedor rechazó la tarjeta; se envió su texto en su lugar."/>
+    <moqui.basic.LocalizedMessage original="RCS only" locale="es" localized="Solo RCS"/>
+    <moqui.basic.LocalizedMessage original="Sent with no SMS fallback: a phone without RCS does not get it." locale="es" localized="Enviado sin alternativa por SMS: un teléfono sin RCS no lo recibe."/>
+    <moqui.basic.LocalizedMessage original="Encryption" locale="es" localized="Cifrado"/>
+    <moqui.basic.LocalizedMessage original="Read by" locale="es" localized="Leído por"/>
+    <moqui.basic.LocalizedMessage original="and {count} more" locale="es" localized="y {count} más"/>
+    <moqui.basic.LocalizedMessage original="The bridge reads messages to pass them on." locale="es" localized="El puente lee los mensajes para transmitirlos."/>
+    <moqui.basic.LocalizedMessage original="RCS message" locale="es" localized="Mensaje RCS"/>
+    <moqui.basic.LocalizedMessage original="Not end-to-end encrypted. Texts (SMS and MMS) go through this phone's SIM and the carrier, and stay on this phone." locale="es" localized="Sin cifrado de extremo a extremo. Los mensajes de texto (SMS y MMS) pasan por la SIM de este teléfono y el operador, y se quedan en este teléfono."/>
+    <moqui.basic.LocalizedMessage original="Not end-to-end encrypted. Texts (SMS and MMS) go through your phone's SIM and the carrier, and this server keeps a copy." locale="es" localized="Sin cifrado de extremo a extremo. Los mensajes de texto (SMS y MMS) pasan por la SIM de su teléfono y el operador, y este servidor guarda una copia."/>
+    <moqui.basic.LocalizedMessage original="SIM texts - not end-to-end encrypted" locale="es" localized="Mensajes de texto por SIM: sin cifrado de extremo a extremo"/>
+    <moqui.basic.LocalizedMessage original="Text from your phone's SIM" locale="es" localized="Mensaje de texto desde la SIM de su teléfono"/>
+    <moqui.basic.LocalizedMessage original="{network} message" locale="es" localized="Mensaje de {network}"/>
+    <moqui.basic.LocalizedMessage original="Not end-to-end encrypted. {network} has no end-to-end encryption, and the bridge reads messages to pass them on." locale="es" localized="Sin cifrado de extremo a extremo. {network} no tiene cifrado de extremo a extremo, y el puente lee los mensajes para transmitirlos."/>
+    <moqui.basic.LocalizedMessage original="Not end-to-end encrypted here. {network} is end to end between its own devices, but the bridge and this server read the messages they pass on." locale="es" localized="Aquí no hay cifrado de extremo a extremo. {network} cifra de extremo a extremo entre sus propios dispositivos, pero el puente y este servidor leen los mensajes que transmiten."/>
+    <moqui.basic.LocalizedMessage original="your other devices" locale="es" localized="sus otros dispositivos"/>
+    <moqui.basic.LocalizedMessage original="Not readable by {who}: their devices are not verified" locale="es" localized="{who} no puede leerlo: sus dispositivos no están verificados"/>
+    <moqui.basic.LocalizedMessage original="{name} has not verified this device, so it cannot read this message. Verify each other in this chat (Members, Verify) and compare emoji; then {name}'s next messages can be read here." locale="es" localized="{name} no ha verificado este dispositivo, así que no puede leer este mensaje. Verifíquense en esta conversación (Miembros, Verificar) y comparen los emojis; después se podrán leer aquí los próximos mensajes de {name}."/>
+    <moqui.basic.LocalizedMessage original="{name} has a new identity: verify them again" locale="es" localized="{name} tiene una identidad nueva: verifíquela de nuevo"/>
+    <moqui.basic.LocalizedMessage original="{name} has a new device that is not verified: {device}" locale="es" localized="{name} tiene un dispositivo nuevo sin verificar: {device}"/>
+    <moqui.basic.LocalizedMessage original="{day}, all day" locale="es" localized="{day}, todo el día"/>
+    <moqui.basic.LocalizedMessage original="{time} in {zone}" locale="es" localized="{time} en {zone}"/>
+    <moqui.basic.LocalizedMessage original="{count} going" locale="es" localized="{count} van"/>
+    <moqui.basic.LocalizedMessage original="{count} maybe" locale="es" localized="{count} quizás"/>
+    <moqui.basic.LocalizedMessage original="{count} can't go" locale="es" localized="{count} no pueden ir"/>
+    <moqui.basic.LocalizedMessage original="No reminder" locale="es" localized="Sin recordatorio"/>
+    <moqui.basic.LocalizedMessage original="Location: {name}" locale="es" localized="Ubicación: {name}"/>
+    <moqui.basic.LocalizedMessage original="a place" locale="es" localized="un lugar"/>
+    <moqui.basic.LocalizedMessage original="No position yet" locale="es" localized="Aún sin posición"/>
+    <moqui.basic.LocalizedMessage original="h ago" locale="es" localized="h atrás"/>
+    <moqui.basic.LocalizedMessage original="d ago" locale="es" localized="d atrás"/>
+    <moqui.basic.LocalizedMessage original="sending here" locale="es" localized="enviando aquí"/>
+    <moqui.basic.LocalizedMessage original="The browser did not give its location, so the room sees your last one" locale="es" localized="El navegador no dio su ubicación, así que la sala ve la última"/>
+    <moqui.basic.LocalizedMessage original="This browser cannot give its location, so nothing is sent from here" locale="es" localized="Este navegador no puede dar su ubicación, así que no se envía nada desde aquí"/>
+    <moqui.basic.LocalizedMessage original="Your location is no longer sent from this page: sign in again, then choose Send from here" locale="es" localized="Su ubicación ya no se envía desde esta página: inicie sesión de nuevo y elija Enviar desde aquí"/>
+    <moqui.basic.LocalizedMessage original="Who sees your live location changed: choose Send from here to send it again" locale="es" localized="Cambió quién ve su ubicación en vivo: elija Enviar desde aquí para enviarla de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Another device sends this live location now: choose Send from here to send it from this page" locale="es" localized="Otro dispositivo envía ahora esta ubicación en vivo: elija Enviar desde aquí para enviarla desde esta página"/>
+    <moqui.basic.LocalizedMessage original="this device's clock is off, so the server's time is used" locale="es" localized="el reloj de este dispositivo no es exacto, así que se usa la hora del servidor"/>
+    <moqui.basic.LocalizedMessage original="Code {code}" locale="es" localized="Código {code}"/>
+    <moqui.basic.LocalizedMessage original="Verifying" locale="es" localized="Verificando"/>
+    <moqui.basic.LocalizedMessage original="Asked to verify" locale="es" localized="Verificación solicitada"/>
+    <moqui.basic.LocalizedMessage original="min left" locale="es" localized="min restantes"/>
+    <moqui.basic.LocalizedMessage original="s left" locale="es" localized="s restantes"/>
+    <moqui.basic.LocalizedMessage original="This device is set up: {count} keys restored" locale="es" localized="Este dispositivo está configurado: se restauraron {count} claves"/>
+    <moqui.basic.LocalizedMessage original="Sending with {network}: choose another" locale="es" localized="Se envía con {network}: elegir otra"/>
+    <moqui.basic.LocalizedMessage original="Add to {name}" locale="es" localized="Agregar a {name}"/>
+    <moqui.basic.LocalizedMessage original="Add {address}" locale="es" localized="Agregar {address}"/>
+    <moqui.basic.LocalizedMessage original="Not {name}" locale="es" localized="No es {name}"/>
+    <moqui.basic.LocalizedMessage original="A moderator of the room decides this" locale="es" localized="Lo decide un moderador de la sala"/>
+    <moqui.basic.LocalizedMessage original="Pictures it was given: {0}" locale="es" localized="Imágenes que recibió: {0}"/>
+    <moqui.basic.LocalizedMessage original="{0}'s shared screen" locale="es" localized="Pantalla compartida de {0}"/>
+    <moqui.basic.LocalizedMessage original="This file is in none of the Workspace's roots: " locale="es" localized="Este archivo no está en ninguna de las raíces del espacio de trabajo: "/>
+    <moqui.basic.LocalizedMessage original="Terminal settings" locale="es" localized="Configuración de la terminal"/>
+    <moqui.basic.LocalizedMessage original="Command line" locale="es" localized="Línea de comandos"/>
+    <moqui.basic.LocalizedMessage original="Apps" locale="es" localized="Aplicaciones"/>
+    <moqui.basic.LocalizedMessage original="Paste several lines?" locale="es" localized="¿Pegar varias líneas?"/>
+    <moqui.basic.LocalizedMessage original="The program may run each line as a command:" locale="es" localized="El programa puede ejecutar cada línea como un comando:"/>
+    <moqui.basic.LocalizedMessage original="Paste" locale="es" localized="Pegar"/>
+    <moqui.basic.LocalizedMessage original="Share this session" locale="es" localized="Compartir esta sesión"/>
+    <moqui.basic.LocalizedMessage original="The username of who may watch it" locale="es" localized="El nombre de usuario de quien puede verla"/>
+    <moqui.basic.LocalizedMessage original="May they type in it too? Only a user with its permission may." locale="es" localized="¿Puede también escribir en ella? Solo un usuario con el permiso para hacerlo."/>
+    <moqui.basic.LocalizedMessage original="Let them type" locale="es" localized="Permitir que escriba"/>
+    <moqui.basic.LocalizedMessage original="Watch only" locale="es" localized="Solo ver"/>
+    <moqui.basic.LocalizedMessage original="Reconnect" locale="es" localized="Reconectar"/>
+    <moqui.basic.LocalizedMessage original="Jump to end" locale="es" localized="Ir al final"/>
+    <moqui.basic.LocalizedMessage original="Opened in another window: this one watches." locale="es" localized="Abierta en otra ventana: esta solo observa."/>
+    <moqui.basic.LocalizedMessage original="This window watches." locale="es" localized="Esta ventana solo observa."/>
+    <moqui.basic.LocalizedMessage original="Watching {owner}'s session" locale="es" localized="Viendo la sesión de {owner}"/>
+    <moqui.basic.LocalizedMessage original="Float" locale="es" localized="Ventana flotante"/>
+    <moqui.basic.LocalizedMessage original="Start again" locale="es" localized="Empezar de nuevo"/>
+    <moqui.basic.LocalizedMessage original="may type" locale="es" localized="puede escribir"/>
+    <moqui.basic.LocalizedMessage original="may watch" locale="es" localized="puede ver"/>
+    <moqui.basic.LocalizedMessage original="What this session shows is being recorded" locale="es" localized="Se está grabando lo que muestra esta sesión"/>
+    <moqui.basic.LocalizedMessage original="Font size" locale="es" localized="Tamaño de letra"/>
+    <moqui.basic.LocalizedMessage original="Font" locale="es" localized="Fuente"/>
+    <moqui.basic.LocalizedMessage original="A CSS font list; empty for the default" locale="es" localized="Una lista de fuentes CSS; vacío para la predeterminada"/>
+    <moqui.basic.LocalizedMessage original="Colors" locale="es" localized="Colores"/>
+    <moqui.basic.LocalizedMessage original="Scrollback lines" locale="es" localized="Líneas de desplazamiento"/>
+    <moqui.basic.LocalizedMessage original="Opens first" locale="es" localized="Se abre primero"/>
+    <moqui.basic.LocalizedMessage original="The default" locale="es" localized="Lo predeterminado"/>
+    <moqui.basic.LocalizedMessage original="Bell" locale="es" localized="Campana"/>
+    <moqui.basic.LocalizedMessage original="A flash" locale="es" localized="Un destello"/>
+    <moqui.basic.LocalizedMessage original="A sound" locale="es" localized="Un sonido"/>
+    <moqui.basic.LocalizedMessage original="Copy on select" locale="es" localized="Copiar al seleccionar"/>
+    <moqui.basic.LocalizedMessage original="Ask before pasting several lines into a shell" locale="es" localized="Preguntar antes de pegar varias líneas en un intérprete de comandos"/>
+    <moqui.basic.LocalizedMessage original="Keep output when a program clears the screen" locale="es" localized="Conservar la salida cuando un programa borra la pantalla"/>
+    <moqui.basic.LocalizedMessage original="These act at once, on this session alone." locale="es" localized="Estas opciones actúan de inmediato, solo en esta sesión."/>
+    <moqui.basic.LocalizedMessage original="Notifications of this session" locale="es" localized="Notificaciones de esta sesión"/>
+    <moqui.basic.LocalizedMessage original="As in Settings" locale="es" localized="Como en la Configuración"/>
+    <moqui.basic.LocalizedMessage original="Record what it shows" locale="es" localized="Grabar lo que muestra"/>
+    <moqui.basic.LocalizedMessage original="For a session you are not looking at, on this device and your others." locale="es" localized="Para una sesión que no está mirando, en este dispositivo y en los demás suyos."/>
+    <moqui.basic.LocalizedMessage original="When a session waits for you" locale="es" localized="Cuando una sesión le espera"/>
+    <moqui.basic.LocalizedMessage original="When a session is done" locale="es" localized="Cuando una sesión termina"/>
+    <moqui.basic.LocalizedMessage original="When a session rings the bell" locale="es" localized="Cuando una sesión toca la campana"/>
+    <moqui.basic.LocalizedMessage original="When a command runs longer than (seconds)" locale="es" localized="Cuando un comando tarda más de (segundos)"/>
+    <moqui.basic.LocalizedMessage original="0 for never; needs the shell integration" locale="es" localized="0 para nunca; necesita la integración del intérprete de comandos"/>
+    <moqui.basic.LocalizedMessage original="Your programs" locale="es" localized="Sus programas"/>
+    <moqui.basic.LocalizedMessage original="Programs the New menu opens on the server, such as an agent or a log; the command must be on the server's PATH." locale="es" localized="Programas que el menú Nuevo abre en el servidor, como un agente o un registro; el comando debe estar en el PATH del servidor."/>
+    <moqui.basic.LocalizedMessage original="Command" locale="es" localized="Comando"/>
+    <moqui.basic.LocalizedMessage original="Add a program" locale="es" localized="Agregar un programa"/>
+    <moqui.basic.LocalizedMessage original="The recording could not be read." locale="es" localized="No se pudo leer la grabación."/>
+    <moqui.basic.LocalizedMessage original="The host" locale="es" localized="El anfitrión"/>
+    <moqui.basic.LocalizedMessage original="An AI task that runs later takes a file of Files (driveId and path), not an uploaded one" locale="es" localized="Una tarea de IA que se ejecuta más tarde toma un archivo de Archivos (driveId y path), no uno cargado"/>
+    <moqui.basic.LocalizedMessage original="The file of run#Extract is an uploaded file; name one of Files by driveId and path" locale="es" localized="El archivo de run#Extract es un archivo cargado; indique uno de Archivos con driveId y path"/>
+    <moqui.basic.LocalizedMessage original="Let Assist look at shared screens" locale="es" localized="Permitir que Assist mire las pantallas compartidas"/>
+    <moqui.basic.LocalizedMessage original="Stop Assist looking at shared screens" locale="es" localized="Impedir que Assist mire las pantallas compartidas"/>
+    <moqui.basic.LocalizedMessage original="Let Assist look at a shared screen when someone asks it about what is shown: one picture each time, never a watch. Who shares can turn it off." locale="es" localized="Permitir que Assist mire una pantalla compartida cuando alguien le pregunta por lo que se muestra: una imagen cada vez, nunca una observación continua. Quien comparte puede desactivarlo."/>
+    <moqui.basic.LocalizedMessage original="Only a host lets Assist look at shared screens" locale="es" localized="Solo un anfitrión permite que Assist mire las pantallas compartidas"/>
+    <moqui.basic.LocalizedMessage original="Turn Assist on in the call first" locale="es" localized="Active primero Assist en la llamada"/>
+    <moqui.basic.LocalizedMessage original="Unknown choice" locale="es" localized="Opción desconocida"/>
+    <moqui.basic.LocalizedMessage original="Type here" locale="es" localized="Escriba aquí"/>
+    <moqui.basic.LocalizedMessage original="Choose here" locale="es" localized="Elija aquí"/>
+    <moqui.basic.LocalizedMessage original="Scroll" locale="es" localized="Desplazar"/>
+    <moqui.basic.LocalizedMessage original="A screenshot for Assist" locale="es" localized="Una captura de pantalla para Assist"/>
+    <moqui.basic.LocalizedMessage original="The Assist presenter" locale="es" localized="El presentador de Assist"/>
+    <moqui.basic.LocalizedMessage original="Made by the server for" locale="es" localized="Hecho por el servidor para"/>
+    <moqui.basic.LocalizedMessage original="Sign-in Made by the Server For" locale="es" localized="Inicio de sesión hecho por el servidor para"/>
 </entity-facade-xml>

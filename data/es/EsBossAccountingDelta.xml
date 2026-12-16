@@ -43,8 +43,18 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="All payments" locale="es" localized="Todos los pagos"/>
     <moqui.basic.LocalizedMessage original="All sales" locale="es" localized="Todas las ventas"/>
     <moqui.basic.LocalizedMessage original="Allocate receipts and credits" locale="es" localized="Asignar recibos y créditos"/>
+    <moqui.basic.LocalizedMessage original="Between organizations" locale="es" localized="Entre organizaciones"/>
+    <moqui.basic.LocalizedMessage original="Choose a balance from the report to settle it." locale="es" localized="Elija un saldo del informe para liquidarlo."/>
     <moqui.basic.LocalizedMessage original="Choose a customer and currency. Balances are current; the dates limit the documents listed." locale="es" localized="Elija un cliente y una moneda. Los saldos son los actuales; las fechas limitan los documentos listados."/>
     <moqui.basic.LocalizedMessage original="Choose a supplier and currency. Balances are current; a bill's discount is open through its date." locale="es" localized="Elija un proveedor y una moneda. Los saldos son los actuales; el descuento de una factura recibida sigue abierto hasta su fecha."/>
+    <moqui.basic.LocalizedMessage original="Due from it" locale="es" localized="Adeudado por ella"/>
+    <moqui.basic.LocalizedMessage original="Due to it" locale="es" localized="Adeudado a ella"/>
+    <moqui.basic.LocalizedMessage original="Empty reverses it on the day it posted" locale="es" localized="Vacío la revierte el día en que se contabilizó"/>
+    <moqui.basic.LocalizedMessage original="Empty settles all that is due" locale="es" localized="Vacío liquida todo lo adeudado"/>
+    <moqui.basic.LocalizedMessage original="Net in the base currency" locale="es" localized="Neto en la moneda base"/>
+    <moqui.basic.LocalizedMessage original="Nothing is due between this organization and another." locale="es" localized="No hay nada adeudado entre esta organización y otra."/>
+    <moqui.basic.LocalizedMessage original="Paid from" locale="es" localized="Pagado desde"/>
+    <moqui.basic.LocalizedMessage original="Payment ${review.paymentId}" locale="es" localized="Pago ${review.paymentId}"/>
     <moqui.basic.LocalizedMessage original="Receipts##cash" locale="es" localized="Cobros"/>
     <moqui.basic.LocalizedMessage original="An accepted capture delivers and posts this payment." locale="es" localized="Una captura aceptada entrega y contabiliza este pago."/>
     <moqui.basic.LocalizedMessage original="An accepted refund delivers and posts a refund payment applied to this payment." locale="es" localized="Un reembolso aceptado entrega y contabiliza un pago de reembolso aplicado a este pago."/>
@@ -238,11 +248,18 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Retained earnings at the start, net income, distributions." locale="es" localized="Ganancias retenidas al inicio, resultado neto y distribuciones."/>
     <moqui.basic.LocalizedMessage original="Return on assets" locale="es" localized="Rentabilidad del activo"/>
     <moqui.basic.LocalizedMessage original="Return on equity" locale="es" localized="Rentabilidad del patrimonio"/>
+    <moqui.basic.LocalizedMessage original="Reverse settlement ${paymentId}" locale="es" localized="Revertir la liquidación ${paymentId}"/>
+    <moqui.basic.LocalizedMessage original="Reverse the settlement of ${amountText}? Both books post its reversal and the amount is due again." locale="es" localized="¿Revertir la liquidación de ${amountText}? Ambos libros contabilizan su reversión y el importe vuelve a adeudarse."/>
+    <moqui.basic.LocalizedMessage original="Review settlement" locale="es" localized="Revisar la liquidación"/>
     <moqui.basic.LocalizedMessage original="Sales / net fixed assets" locale="es" localized="Ventas / activos fijos netos"/>
     <moqui.basic.LocalizedMessage original="Sales / total assets" locale="es" localized="Ventas / activos totales"/>
     <moqui.basic.LocalizedMessage original="Schedule ${stored.invoiceScheduleId} saved" locale="es" localized="Programación ${stored.invoiceScheduleId} guardada"/>
     <moqui.basic.LocalizedMessage original="Select no more than 100 invoices" locale="es" localized="Seleccione como máximo 100 facturas"/>
     <moqui.basic.LocalizedMessage original="Self-billed" locale="es" localized="Autofacturado"/>
+    <moqui.basic.LocalizedMessage original="Settle between organizations" locale="es" localized="Liquidar entre organizaciones"/>
+    <moqui.basic.LocalizedMessage original="Settled and posted in both books." locale="es" localized="Liquidado y contabilizado en ambos libros."/>
+    <moqui.basic.LocalizedMessage original="Settlement of ${review.amountText}" locale="es" localized="Liquidación de ${review.amountText}"/>
+    <moqui.basic.LocalizedMessage original="Settlements" locale="es" localized="Liquidaciones"/>
     <moqui.basic.LocalizedMessage original="Setup health is unavailable" locale="es" localized="El estado de la configuración inicial no está disponible"/>
     <moqui.basic.LocalizedMessage original="Some payment choices are unavailable" locale="es" localized="Algunas opciones de pago no están disponibles"/>
     <moqui.basic.LocalizedMessage original="Some provider choices are unavailable" locale="es" localized="Algunas opciones del proveedor no están disponibles"/>
@@ -260,6 +277,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The invoice output is not available" locale="es" localized="La salida de la factura no está disponible"/>
     <moqui.basic.LocalizedMessage original="The job has not run yet" locale="es" localized="El trabajo aún no se ha ejecutado"/>
     <moqui.basic.LocalizedMessage original="The largest residual, in the base currency, a receivables or payables user writes off or credits without an approver; empty or 0, every write-off needs one" locale="es" localized="El residual mayor, en la moneda base, que un usuario de por cobrar o por pagar da de baja o acredita sin aprobador; vacío o 0, cada baja lo necesita"/>
+    <moqui.basic.LocalizedMessage original="The last accounting day to count; every posted entry without one" locale="es" localized="El último día contable que se cuenta; sin él, todos los asientos contabilizados"/>
     <moqui.basic.LocalizedMessage original="The organization has no recurring orders. A sales order repeats from Recurring orders in                                     Sales." locale="es" localized="La organización no tiene órdenes recurrentes. Una orden de venta se repite desde Órdenes recurrentes en Ventas."/>
     <moqui.basic.LocalizedMessage original="The override is ended; the broader row applies from now" locale="es" localized="La excepción finalizó; desde ahora se aplica la fila más amplia"/>
     <moqui.basic.LocalizedMessage original="The posted lines of each account, with a running balance." locale="es" localized="Las líneas contabilizadas de cada cuenta, con saldo acumulado."/>
@@ -274,6 +292,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="This invoice is not available" locale="es" localized="Esta factura no está disponible"/>
     <moqui.basic.LocalizedMessage original="This payment has no gateway." locale="es" localized="Este pago no tiene pasarela."/>
     <moqui.basic.LocalizedMessage original="This review belongs to the other workbench" locale="es" localized="Esta revisión pertenece a la otra mesa de trabajo"/>
+    <moqui.basic.LocalizedMessage original="This review expired or is not yours. Review the settlement again." locale="es" localized="Esta revisión caducó o no es suya. Revise la liquidación de nuevo."/>
     <moqui.basic.LocalizedMessage original="Times interest earned" locale="es" localized="Cobertura de intereses"/>
     <moqui.basic.LocalizedMessage original="Total asset turnover" locale="es" localized="Rotación del activo total"/>
     <moqui.basic.LocalizedMessage original="Total assets" locale="es" localized="Activos totales"/>
