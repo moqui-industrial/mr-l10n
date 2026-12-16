@@ -253,7 +253,7 @@ ${thruDateText || 'In effect'}
 ${thruDateText || 'Open'}
 ${thruDateText || (inEffect ? 'In effect' : '')}
 ${txDescription || 'Journal entry ' + acctgTransId}
-${valueText}${passIndicator == 'N' ? ' (fail)' : ''}
+${valueText}${passed == 'N' ? ' (fail)' : ''}
 ${words.doneTitle || 'Packed'}
 ${words.groupTitle || 'Kit'}
 ${words.historyEmpty || 'Nothing is issued to this kit yet.'}
