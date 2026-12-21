@@ -20,7 +20,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${ec.resource.expand('ProductNameTemplate', '', sid)} - ${ec.l10n.format(sid.quantityTotal ?? 0, '0.##')} of ${ec.l10n.format(sid.quantity, '0.##')} packed" locale="zh" localized="${ec.resource.expand('ProductNameTemplate', '', sid)} - 已包装 ${ec.l10n.format(sid.quantityTotal ?? 0, '0.##')} / ${ec.l10n.format(sid.quantity, '0.##')}"/>
     <moqui.basic.LocalizedMessage original="${isIncoming ? 'Incoming' : (isOutgoing ? 'Outgoing' : (isTransfer ? 'Transfer' : 'Unknown Type'))} Shipment #${shipmentId}" locale="zh" localized="${isIncoming ? '入库' : (isOutgoing ? '出库' : (isTransfer ? '调拨' : '未知类型'))}发货单 #${shipmentId}"/>
     <moqui.basic.LocalizedMessage original="${validationError.message} (for field ${validationError.fieldPretty})" locale="zh" localized="${validationError.message}（字段 ${validationError.fieldPretty}）"/>
-    <moqui.basic.LocalizedMessage original="(only if QZ Print setup)" locale="zh" localized="（仅当已设置 QZ Print）"/>
     <moqui.basic.LocalizedMessage original="Active Package ${activePackageAndRouteSeg.shipmentPackageSeqId}" locale="zh" localized="有效包裹 ${activePackageAndRouteSeg.shipmentPackageSeqId}"/>
     <moqui.basic.LocalizedMessage original="Actual Arrival" locale="zh" localized="实际到达"/>
     <moqui.basic.LocalizedMessage original="Actual Complete" locale="zh" localized="实际完成"/>
