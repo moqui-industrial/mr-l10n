@@ -15,20 +15,20 @@ along with this software (see the LICENSE.md file). If not, see
 
 <entity-facade-xml type="zh">
     <moqui.basic.LocalizedMessage original="${caseCount} case(s) on the article" locale="zh" localized="${caseCount} 个案例关联此文章"/>
-    <moqui.basic.LocalizedMessage original="${chargeText}${chargeText ? ' · ' + (customerConsentRef ? 'agreed: ' + customerConsentRef : 'not agreed yet') : ''}" locale="zh" localized="${chargeText}${chargeText ? ' · ' + (customerConsentRef ? '已同意：' + customerConsentRef : '尚未同意') : ''}"/>
-    <moqui.basic.LocalizedMessage original="${claim.isClaim ? 'Warranty claim' : 'Case'} ${requestId}" locale="zh" localized="${claim.isClaim ? '质保索赔' : '案例'} ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="${chargeText}${chargeText ? ' · ' + (customerConsentRef ? 'agreed: ' + customerConsentRef : 'not agreed yet') : ''}" locale="zh" localized="${chargeText}${chargeText ? ' · ' + (customerConsentRef ? 'agreed: ' + customerConsentRef : 'not agreed yet') : ''}"/>
+    <moqui.basic.LocalizedMessage original="${claim.isClaim ? 'Warranty claim' : 'Case'} ${requestId}" locale="zh" localized="${claim.isClaim ? 'Warranty claim' : 'Case'} ${requestId}"/>
     <moqui.basic.LocalizedMessage original="${closedLines.length} more line(s) of the order have nothing left to return." locale="zh" localized="该订单另有 ${closedLines.length} 行已没有可退数量。"/>
     <moqui.basic.LocalizedMessage original="${count} (${customer} customer-visible, ${internal} internal)" locale="zh" localized="${count}（${customer} 条客户可见，${internal} 条内部）"/>
-    <moqui.basic.LocalizedMessage original="${customerFields.length ? '' : 'No customer-visible field: customers see only the subject and description. '}${internalCount} internal field(s) are never shown or sent to the customer." locale="zh" localized="${customerFields.length ? '' : '没有客户可见字段：客户只能看到主题和描述。'}${internalCount} 个内部字段从不向客户显示或发送。"/>
-    <moqui.basic.LocalizedMessage original="${decidedByName}${approverName ? ' (approved by ' + approverName + ')' : ''}" locale="zh" localized="${decidedByName}${approverName ? '（批准人 ' + approverName + '）' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${customerFields.length ? '' : 'No customer-visible field: customers see only the subject and description. '}${internalCount} internal field(s) are never shown or sent to the customer." locale="zh" localized="${customerFields.length ? '' : 'No customer-visible field: customers see only the subject and description. '}${internalCount} 个内部字段从不向客户显示或发送。"/>
+    <moqui.basic.LocalizedMessage original="${decidedByName}${approverName ? ' (approved by ' + approverName + ')' : ''}" locale="zh" localized="${decidedByName}${approverName ? ' (approved by ' + approverName + ')' : ''}"/>
     <moqui.basic.LocalizedMessage original="${description}, stored ${stored}" locale="zh" localized="${description}，存储于 ${stored}"/>
-    <moqui.basic.LocalizedMessage original="${expireText}${expired ? ' · expired' : ''}" locale="zh" localized="${expireText}${expired ? ' · 已过期' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${expireText}${expired ? ' · expired' : ''}" locale="zh" localized="${expireText}${expired ? ' · expired' : ''}"/>
     <moqui.basic.LocalizedMessage original="${open} running" locale="zh" localized="${open} 个进行中"/>
     <moqui.basic.LocalizedMessage original="${open} running, ${breached} breached" locale="zh" localized="${open} 个进行中，${breached} 个已违反"/>
     <moqui.basic.LocalizedMessage original="${orderId} · rev ${orderRevision}" locale="zh" localized="${orderId} · 修订 ${orderRevision}"/>
     <moqui.basic.LocalizedMessage original="${prepared.customerName} has ${prepared.duplicates.length} open case(s): is this one of them?" locale="zh" localized="${prepared.customerName} 有 ${prepared.duplicates.length} 个未结案例：是其中之一吗？"/>
     <moqui.basic.LocalizedMessage original="${prepared.internalCount} internal note(s) or message(s) of the case are left out: they are never put in an article." locale="zh" localized="${prepared.internalCount} 条案例的内部备注或消息被排除：它们从不写入文章。"/>
-    <moqui.basic.LocalizedMessage original="${reply.title} · ${reply.scopeText}${reply.isOwner ? '' : ' · from ' + reply.ownerName}" locale="zh" localized="${reply.title} · ${reply.scopeText}${reply.isOwner ? '' : ' · 来自 ' + reply.ownerName}"/>
+    <moqui.basic.LocalizedMessage original="${reply.title} · ${reply.scopeText}${reply.isOwner ? '' : ' · from ' + reply.ownerName}" locale="zh" localized="${reply.title} · ${reply.scopeText}${reply.isOwner ? '' : ' · from ' + reply.ownerName}"/>
     <moqui.basic.LocalizedMessage original="${sim.policyName}, ${sim.bandText}: received ${sim.receivedText}, on ${sim.calendarText} (${sim.hoursText})" locale="zh" localized="${sim.policyName}，${sim.bandText}：接收于 ${sim.receivedText}，在 ${sim.calendarText}（${sim.hoursText}）"/>
     <moqui.basic.LocalizedMessage original="${splitPreview.chosenCount} item(s) chosen." locale="zh" localized="已选择 ${splitPreview.chosenCount} 项。"/>
     <moqui.basic.LocalizedMessage original="${team.teamName} · ${team.memberCount} members" locale="zh" localized="${team.teamName} · ${team.memberCount} 名成员"/>
@@ -171,7 +171,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Conditions: a case must meet all of them" locale="zh" localized="条件：案例必须全部满足"/>
     <moqui.basic.LocalizedMessage original="Coverage until" locale="zh" localized="覆盖至"/>
     <moqui.basic.LocalizedMessage original="Coverage until ${coverage.coverageEndText}: ${coverage.coverageEndSourceText}" locale="zh" localized="覆盖至 ${coverage.coverageEndText}：${coverage.coverageEndSourceText}"/>
-    <moqui.basic.LocalizedMessage original="Coverage · ${coverage.covered ? 'covered' : 'not covered'} · ${coverage.basisText}" locale="zh" localized="覆盖 · ${coverage.covered ? '已覆盖' : '未覆盖'} · ${coverage.basisText}"/>
+    <moqui.basic.LocalizedMessage original="Coverage · ${coverage.covered ? 'covered' : 'not covered'} · ${coverage.basisText}" locale="zh" localized="覆盖 · ${coverage.covered ? 'covered' : 'not covered'} · ${coverage.basisText}"/>
     <moqui.basic.LocalizedMessage original="Create case" locale="zh" localized="新建案例"/>
     <moqui.basic.LocalizedMessage original="Create queue" locale="zh" localized="新建队列"/>
     <moqui.basic.LocalizedMessage original="Create reply" locale="zh" localized="新建回复"/>
@@ -716,6 +716,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A manual override of the lookup's end, with its reason; covering what the lookup found ended waits for another approver" locale="zh" localized="人工改写查询到的结束日，并注明原因；覆盖查询认定已过期的部分需等待另一位审批人"/>
     <moqui.basic.LocalizedMessage original="Exception of claim ${requestId}" locale="zh" localized="索赔 ${requestId} 的例外"/>
     <moqui.basic.LocalizedMessage original="Decide the exception of claim ${requestId}?" locale="zh" localized="判定索赔 ${requestId} 的例外？"/>
-    <moqui.basic.LocalizedMessage original="The exception of claim ${requestId} is ${decision == 'refuse' ? 'refused' : 'approved'}" locale="zh" localized="索赔 ${requestId} 的例外已${decision == 'refuse' ? '拒绝' : '批准'}"/>
+    <moqui.basic.LocalizedMessage original="The exception of claim ${requestId} is ${decision == 'refuse' ? 'refused' : 'approved'}" locale="zh" localized="索赔 ${requestId} 的例外已${decision == 'refuse' ? 'refused' : 'approved'}"/>
     <moqui.basic.LocalizedMessage original="Exception waiting for an approver" locale="zh" localized="例外等待审批人"/>
 </entity-facade-xml>
