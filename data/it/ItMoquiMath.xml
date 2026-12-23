@@ -719,7 +719,7 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="`over ${set}`: the examples are an axis of the data and of no unknown" locale="it" localized="`over ${set}`: gli esempi sono un asse dei dati e di nessuna incognita"/>
     <moqui.basic.LocalizedMessage original="`starting from ${names}` takes a number or, for an unknown, a symbol of the definition that has a value" locale="it" localized="`starting from ${names}` vuole un numero o, per un'incognita, un simbolo della definizione che ha un valore"/>
     <moqui.basic.LocalizedMessage original="${reduction} is not a reduction of a loss" locale="it" localized="${reduction} non è una riduzione di una funzione di perdita"/>
-    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtLossCrossEntropy): the target ${bad} is not the position of a class, from 1 to ${count}" locale="it" localized="Transformation ${id} (TtLossCrossEntropy): il valore atteso ${bad} non è la posizione di una classe, da 1 a ${count}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtLossCrossEntropy): the target ${bad} is not the position of a class, from ${first} to ${last}" locale="it" localized="Transformation ${id} (TtLossCrossEntropy): il valore atteso ${bad} non è la posizione di una classe, da ${first} a ${last}"/>
     <moqui.basic.LocalizedMessage original="`${operation}`: shapes ${a} and ${b} are not the same: one target for each value" locale="it" localized="`${operation}`: le forme ${a} e ${b} non sono uguali: serve un valore atteso per ogni valore"/>
     <moqui.basic.LocalizedMessage original="`cross_entropy` takes the score of each class: an operand without axes has none" locale="it" localized="`cross_entropy` vuole il punteggio di ogni classe: un operando senza assi non ne ha"/>
     <moqui.basic.LocalizedMessage original="`cross_entropy`: a target of shape ${target} for scores of shape ${scores}: it has the shape ${rest}, the position of each class, or that of the scores, their probabilities" locale="it" localized="`cross_entropy`: valore atteso di forma ${target} per punteggi di forma ${scores}: vuole la forma ${rest}, con la posizione di ogni classe, o quella dei punteggi, con le probabilità"/>
@@ -914,4 +914,107 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="the type of the sums of squares is ${kind}: 1, 2 or 3" locale="it" localized="il tipo delle somme dei quadrati è ${kind}: 1, 2 o 3"/>
     <moqui.basic.LocalizedMessage original="the member ${member} is a number past 2⁵³, which is not exact: give the members as names" locale="it" localized="il membro ${member} è un numero oltre 2⁵³, che non è esatto: dai i membri come nomi"/>
     <moqui.basic.LocalizedMessage original="the members of ${set} are not known at the run and now: they are to be the same" locale="it" localized="i membri di ${set} non sono noti all'esecuzione e ora: devono essere gli stessi"/>
+    <moqui.basic.LocalizedMessage original="Candle CUDA backend requested (cuda:${ord}) but `candle-cuda` feature is not enabled" locale="it" localized="Backend CUDA di Candle richiesto (cuda:${ord}), ma la feature `candle-cuda` non è attiva"/>
+    <moqui.basic.LocalizedMessage original="Candle CUDA device ${ord} unavailable: ${err}" locale="it" localized="Dispositivo CUDA ${ord} di Candle non disponibile: ${err}"/>
+    <moqui.basic.LocalizedMessage original="Candle Metal backend requested (metal:${ord}) but `candle-metal` feature is not enabled" locale="it" localized="Backend Metal di Candle richiesto (metal:${ord}), ma la feature `candle-metal` non è attiva"/>
+    <moqui.basic.LocalizedMessage original="Candle Metal device ${ord} unavailable: ${err}" locale="it" localized="Dispositivo Metal ${ord} di Candle non disponibile: ${err}"/>
+    <moqui.basic.LocalizedMessage original="Candle Vulkan backend requested (vulkan:${ord}) but `candle-vulkan` feature is not enabled" locale="it" localized="Backend Vulkan di Candle richiesto (vulkan:${ord}), ma la feature `candle-vulkan` non è attiva"/>
+    <moqui.basic.LocalizedMessage original="Candle Vulkan device ${ord} unavailable: ${err}" locale="it" localized="Dispositivo Vulkan ${ord} di Candle non disponibile: ${err}"/>
+    <moqui.basic.LocalizedMessage original="Unsupported Candle backend in resourceDescriptor: ${other}" locale="it" localized="Backend di Candle non supportato nel resourceDescriptor: ${other}"/>
+    <moqui.basic.LocalizedMessage original="Unsupported Candle dtype in resourceDescriptor: ${other}" locale="it" localized="Tipo di dato di Candle non supportato nel resourceDescriptor: ${other}"/>
+    <moqui.basic.LocalizedMessage original="Candle backend ${b} does not support float64; select float32 or bfloat16" locale="it" localized="Il backend ${b} di Candle non supporta float64: scegli float32 o bfloat16"/>
+    <moqui.basic.LocalizedMessage original="MmsmCandle does not support complex numbers" locale="it" localized="MmsmCandle non supporta i numeri complessi"/>
+    <moqui.basic.LocalizedMessage original="Tensor ${tid}: device ${other} is not available in Candle" locale="it" localized="Tensor ${tid}: il dispositivo ${other} non è disponibile in Candle"/>
+    <moqui.basic.LocalizedMessage original="Tensor ${tid}: unsupported data type ${other}" locale="it" localized="Tensor ${tid}: tipo di dato ${other} non supportato"/>
+    <moqui.basic.LocalizedMessage original="Candle does not support complex tensors" locale="it" localized="Candle non supporta i tensori complessi"/>
+    <moqui.basic.LocalizedMessage original="output `${name}` not declared in ${def}" locale="it" localized="l'uscita `${name}` non è dichiarata in ${def}"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is an unknown requiring a training or optimization method" locale="it" localized="`${name}` è un'incognita che richiede un metodo di training o di ottimizzazione"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is a set, not a numeric tensor" locale="it" localized="`${name}` è un insieme, non un tensore numerico"/>
+    <moqui.basic.LocalizedMessage original="unexpected enum operand ${e} in numeric context" locale="it" localized="operando enumerazione ${e} inatteso in un contesto numerico"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtFunctionValue): arity mismatch" locale="it" localized="Transformation ${id} (TtFunctionValue): numero di argomenti errato"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id}: formal variable must be a symbol record" locale="it" localized="Transformation ${id}: la variabile formale deve essere un record di simbolo"/>
+    <moqui.basic.LocalizedMessage original="Missing parameter ${def}" locale="it" localized="Manca il parametro ${def}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id}: index ${v} out of range 1..=${axis_len}" locale="it" localized="Transformation ${id}: indice ${v} fuori dall'intervallo 1..=${axis_len}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id}: dim ${dim_ir} out of range for rank ${rank}" locale="it" localized="Transformation ${id}: asse ${dim_ir} fuori dall'intervallo per il rango ${rank}"/>
+    <moqui.basic.LocalizedMessage original="missing transformation ${id}" locale="it" localized="manca la transformation ${id}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${ty}): missing ${what}" locale="it" localized="Transformation ${id} (${ty}): manca ${what}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorPow): missing exponent" locale="it" localized="Transformation ${id} (TtTensorPow): manca l'esponente"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtMatrixTranspose): expected rank &lt;= 2, got ${r}" locale="it" localized="Transformation ${id} (TtMatrixTranspose): atteso rango &lt;= 2, trovato ${r}"/>
+    <moqui.basic.LocalizedMessage original="Unsupported norm ${k}" locale="it" localized="Norma ${k} non supportata"/>
+    <moqui.basic.LocalizedMessage original="Missing VarCorrection" locale="it" localized="Manca VarCorrection"/>
+    <moqui.basic.LocalizedMessage original="TtLayerNorm: a gain or a bias with elementwiseAffine = 0" locale="it" localized="TtLayerNorm: un guadagno o un bias con elementwiseAffine = 0"/>
+    <moqui.basic.LocalizedMessage original="LayerNorm requires rank &gt;= 1" locale="it" localized="LayerNorm richiede rango &gt;= 1"/>
+    <moqui.basic.LocalizedMessage original="RMSNorm requires rank &gt;= 1" locale="it" localized="RMSNorm richiede rango &gt;= 1"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtEmbedding): id ${bad} out of range 0..${rows}" locale="it" localized="Transformation ${id} (TtEmbedding): id ${bad} fuori dall'intervallo 0..${rows}"/>
+    <moqui.basic.LocalizedMessage original="SDPA requires rank &gt;= 2" locale="it" localized="SDPA richiede rango &gt;= 2"/>
+    <moqui.basic.LocalizedMessage original="TtMultiHeadAttention expects rank 2 or 3 input" locale="it" localized="TtMultiHeadAttention richiede un ingresso di rango 2 o 3"/>
+    <moqui.basic.LocalizedMessage original="TtMultiHeadAttention: NumHeads is missing" locale="it" localized="TtMultiHeadAttention: manca NumHeads"/>
+    <moqui.basic.LocalizedMessage original="TtMultiHeadAttention: embedding dim must be divisible by NumHeads" locale="it" localized="TtMultiHeadAttention: la dimensione dell'embedding deve essere divisibile per NumHeads"/>
+    <moqui.basic.LocalizedMessage original="TtMultiHeadAttention requires all 4 projection biases or none" locale="it" localized="TtMultiHeadAttention richiede tutti e 4 i bias delle proiezioni o nessuno"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id}: invalid loss reduction" locale="it" localized="Transformation ${id}: riduzione della loss non valida"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorReshape): missing declared result shape" locale="it" localized="Transformation ${id} (TtTensorReshape): manca la forma dichiarata del risultato"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorReshape): element count mismatch" locale="it" localized="Transformation ${id} (TtTensorReshape): il numero di elementi non corrisponde"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorConcat): no operands" locale="it" localized="Transformation ${id} (TtTensorConcat): nessun operando"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorConcat): tuple items must be scalars or vectors" locale="it" localized="Transformation ${id} (TtTensorConcat): gli elementi della tupla devono essere scalari o vettori"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorElement): expected vector over set" locale="it" localized="Transformation ${id} (TtTensorElement): atteso un vettore su un insieme"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorElement): invalid index count for operand rank" locale="it" localized="Transformation ${id} (TtTensorElement): numero di indici non valido per il rango dell'operando"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorElement): expected scalar index" locale="it" localized="Transformation ${id} (TtTensorElement): atteso un indice scalare"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id}: index ${idx_val} out of range 1..=${len} on axis ${axis_i}" locale="it" localized="Transformation ${id}: indice ${idx_val} fuori dall'intervallo 1..=${len} sull'asse ${axis_i}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtMatrixUpperTriang): expected 2D matrix" locale="it" localized="Transformation ${id} (TtMatrixUpperTriang): attesa una matrice 2D"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtPositionalEncoding): expected [B, T, D]" locale="it" localized="Transformation ${id} (TtPositionalEncoding): atteso [B, T, D]"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtRotaryEmbedding): expected [B, H, T, d]" locale="it" localized="Transformation ${id} (TtRotaryEmbedding): atteso [B, H, T, d]"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtRotaryEmbedding): head dimension ${d} must be even" locale="it" localized="Transformation ${id} (TtRotaryEmbedding): la dimensione della testa ${d} deve essere pari"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorPermute): invalid permutation axes" locale="it" localized="Transformation ${id} (TtTensorPermute): assi della permutazione non validi"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorPermute): expected ${rank} axes" locale="it" localized="Transformation ${id} (TtTensorPermute): attesi ${rank} assi"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorSplit): missing TensorSlice" locale="it" localized="Transformation ${id} (TtTensorSplit): manca TensorSlice"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorSplit): malformed slice JSON" locale="it" localized="Transformation ${id} (TtTensorSplit): JSON della sezione malformato"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorSplit): slice out of bounds" locale="it" localized="Transformation ${id} (TtTensorSplit): sezione fuori dai limiti"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorUnsqueeze): missing UnsqueezeDim" locale="it" localized="Transformation ${id} (TtTensorUnsqueeze): manca UnsqueezeDim"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorExpand): invalid ExpandSize" locale="it" localized="Transformation ${id} (TtTensorExpand): ExpandSize non valido"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorExpand): incompatible ExpandSize" locale="it" localized="Transformation ${id} (TtTensorExpand): ExpandSize incompatibile"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorRepeat): invalid RepeatCount" locale="it" localized="Transformation ${id} (TtTensorRepeat): RepeatCount non valido"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorFlip): non-integer FlipDim" locale="it" localized="Transformation ${id} (TtTensorFlip): FlipDim non intero"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorPad): invalid PadWidth" locale="it" localized="Transformation ${id} (TtTensorPad): PadWidth non valido"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorPad): negative padded axis length" locale="it" localized="Transformation ${id} (TtTensorPad): lunghezza negativa dell'asse dopo il padding"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id}: missing ${def}" locale="it" localized="Transformation ${id}: manca ${def}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorIndexAdd): missing TotSource" locale="it" localized="Transformation ${id} (TtTensorIndexAdd): manca TotSource"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${ty}): missing TotSource or ScatterValue" locale="it" localized="Transformation ${id} (${ty}): manca TotSource o ScatterValue"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${ty}): invalid input rank" locale="it" localized="Transformation ${id} (${ty}): rango dell'ingresso non valido"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id}: invalid ${def}" locale="it" localized="Transformation ${id}: ${def} non valido"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id}: wrong arity for ${def}" locale="it" localized="Transformation ${id}: numero di valori errato per ${def}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtConv2d): anisotropic stride or dilation is not supported by Candle" locale="it" localized="Transformation ${id} (TtConv2d): stride o dilatazione diversi per asse non sono supportati da Candle"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${ty}): expected rank 3 or 4" locale="it" localized="Transformation ${id} (${ty}): atteso rango 3 o 4"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${ty}): missing PoolKernelSize" locale="it" localized="Transformation ${id} (${ty}): manca PoolKernelSize"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${ty}): ceil_mode is not supported by Candle" locale="it" localized="Transformation ${id} (${ty}): ceil_mode non è supportato da Candle"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtMaxPool2d): dilation != 1 is not supported by Candle" locale="it" localized="Transformation ${id} (TtMaxPool2d): dilatazione != 1 non è supportata da Candle"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtMatrixIdentity): expected square matrix" locale="it" localized="Transformation ${id} (TtMatrixIdentity): attesa una matrice quadrata"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtMatrixIdentity): expected square matrix, got ${n}x${m}" locale="it" localized="Transformation ${id} (TtMatrixIdentity): attesa una matrice quadrata, trovata ${n}x${m}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtMatrixLowerTriang): expected 2D matrix" locale="it" localized="Transformation ${id} (TtMatrixLowerTriang): attesa una matrice 2D"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorReplicationPad): invalid PadWidth" locale="it" localized="Transformation ${id} (TtTensorReplicationPad): PadWidth non valido"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtTensorReplicationPad): empty axis" locale="it" localized="Transformation ${id} (TtTensorReplicationPad): asse vuoto"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${ty}): expected rank &gt;= 2" locale="it" localized="Transformation ${id} (${ty}): atteso rango &gt;= 2"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (${ty}): channel parameter must have length ${c}" locale="it" localized="Transformation ${id} (${ty}): il parametro dei canali deve avere lunghezza ${c}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtGroupNorm): groups ${g} does not divide channels ${c}" locale="it" localized="Transformation ${id} (TtGroupNorm): i gruppi ${g} non dividono i canali ${c}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtUpsample): expected rank 3..=5, got ${rank}" locale="it" localized="Transformation ${id} (TtUpsample): atteso rango 3..=5, trovato ${rank}"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtUpsample): specify exactly one of UpsampleSize or UpsampleScale" locale="it" localized="Transformation ${id} (TtUpsample): indica esattamente uno tra UpsampleSize e UpsampleScale"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtUpsample): invalid UpsampleSize" locale="it" localized="Transformation ${id} (TtUpsample): UpsampleSize non valido"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtUpsample): invalid UpsampleScale" locale="it" localized="Transformation ${id} (TtUpsample): UpsampleScale non valido"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtUpsample): zero output length" locale="it" localized="Transformation ${id} (TtUpsample): lunghezza di uscita nulla"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtUpsample): fractional nearest scale is not supported by Candle" locale="it" localized="Transformation ${id} (TtUpsample): una scala frazionaria con nearest non è supportata da Candle"/>
+    <moqui.basic.LocalizedMessage original="Transformation ${id} (TtUpsample): mode ${m} on ${k}D is not supported by Candle" locale="it" localized="Transformation ${id} (TtUpsample): la modalità ${m} in ${k}D non è supportata da Candle"/>
+    <moqui.basic.LocalizedMessage original="Candle does not run ${other} (Transformation ${id})" locale="it" localized="Candle non esegue ${other} (Transformation ${id})"/>
+    <moqui.basic.LocalizedMessage original="Missing training setting ${key}" locale="it" localized="Manca l'impostazione di training ${key}"/>
+    <moqui.basic.LocalizedMessage original="OneCycle requires EngineLrDivFactor &gt; 0 and EngineLrFinalDivFactor &gt; 0" locale="it" localized="OneCycle richiede EngineLrDivFactor &gt; 0 e EngineLrFinalDivFactor &gt; 0"/>
+    <moqui.basic.LocalizedMessage original="OneCycle requires 0 &lt; pct_start * total_steps - 1 &lt; total_steps - 1" locale="it" localized="OneCycle richiede 0 &lt; pct_start * total_steps - 1 &lt; total_steps - 1"/>
+    <moqui.basic.LocalizedMessage original="Unsupported LR schedule ${other}" locale="it" localized="Schedule del learning rate ${other} non supportato"/>
+    <moqui.basic.LocalizedMessage original="set ${name} has no members" locale="it" localized="l'insieme ${name} non ha membri"/>
+    <moqui.basic.LocalizedMessage original="Unsupported optimizer ${other}" locale="it" localized="Ottimizzatore ${other} non supportato"/>
+    <moqui.basic.LocalizedMessage original="A training takes no constraints; put them in the loss" locale="it" localized="Un training non accetta vincoli: mettili nella loss"/>
+    <moqui.basic.LocalizedMessage original="`${name}` is discrete; training requires continuous parameters" locale="it" localized="`${name}` è discreto: il training richiede parametri continui"/>
+    <moqui.basic.LocalizedMessage original="Training model has no objective" locale="it" localized="Il modello di training non ha un obiettivo"/>
+    <moqui.basic.LocalizedMessage original="the loss is not finite at step ${step_num} of epoch ${epoch_num}" locale="it" localized="la loss non è finita al passo ${step_num} dell'epoca ${epoch_num}"/>
+    <moqui.basic.LocalizedMessage original="the loss does not depend on `${name}` through operations that have a gradient" locale="it" localized="la loss non dipende da `${name}` tramite operazioni che hanno un gradiente"/>
+    <moqui.basic.LocalizedMessage original="the loss is not finite at step ${executed_batches} of epoch ${epoch}" locale="it" localized="la loss non è finita al passo ${executed_batches} dell'epoca ${epoch}"/>
+    <moqui.basic.LocalizedMessage original="`${name}` and its alias `${alias}` cannot both be set on the same model" locale="it" localized="`${name}` e il suo alias `${alias}` non possono essere impostati entrambi sullo stesso modello"/>
+    <moqui.basic.LocalizedMessage original="`over ${set}` requires a training method" locale="it" localized="`over ${set}` richiede un metodo di training"/>
 </entity-facade-xml>
