@@ -1017,4 +1017,38 @@ Grant of Patent License.
     <moqui.basic.LocalizedMessage original="the loss is not finite at step ${executed_batches} of epoch ${epoch}" locale="it" localized="la loss non è finita al passo ${executed_batches} dell'epoca ${epoch}"/>
     <moqui.basic.LocalizedMessage original="`${name}` and its alias `${alias}` cannot both be set on the same model" locale="it" localized="`${name}` e il suo alias `${alias}` non possono essere impostati entrambi sullo stesso modello"/>
     <moqui.basic.LocalizedMessage original="`over ${set}` requires a training method" locale="it" localized="`over ${set}` richiede un metodo di training"/>
+    <!-- moqui-math: the catalog of design patterns and the types of a composition (Language.md 11.9) -->
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="modelName" pkValue="PatternGreyBox" locale="it" localized="Scatola grigia"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="description" pkValue="PatternGreyBox" locale="it" localized="Un modello della fisica e un residuo appreso dai dati, F(x) = M(x) + R̂(x): la fisica dà la forma, i dati quello che le manca"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="modelName" pkValue="PatternEncoderDecoder" locale="it" localized="Encoder–decoder"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="description" pkValue="PatternEncoderDecoder" locale="it" localized="Un encoder porta l'ingresso in una rappresentazione più piccola e un decoder la riporta indietro, o a un'altra uscita"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="modelName" pkValue="PatternResidualBlock" locale="it" localized="Blocco residuo"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="description" pkValue="PatternResidualBlock" locale="it" localized="Un blocco la cui uscita è l'ingresso più una correzione, y = x + f(x), ripetuto sugli strati"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="modelName" pkValue="PatternEnsemble" locale="it" localized="Ensemble"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="description" pkValue="PatternEnsemble" locale="it" localized="Più modelli dello stesso problema le cui uscite si combinano: media, voto o pesi"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="modelName" pkValue="PatternStateEstimator" locale="it" localized="Stimatore dello stato"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="description" pkValue="PatternStateEstimator" locale="it" localized="Un modello del sistema e una correzione dalle misure che ne stima lo stato, come un filtro di Kalman o un osservatore"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="modelName" pkValue="PatternModelPredictiveControl" locale="it" localized="Controllo predittivo"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="description" pkValue="PatternModelPredictiveControl" locale="it" localized="Un modello del sistema e un'ottimizzazione dei suoi ingressi su un orizzonte, ripetuta a ogni passo con il nuovo stato"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="modelName" pkValue="PatternSurrogate" locale="it" localized="Surrogato"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="description" pkValue="PatternSurrogate" locale="it" localized="Un modello economico appreso dalle run di uno costoso, usato al suo posto entro un errore noto"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="modelName" pkValue="PatternPipeline" locale="it" localized="Pipeline"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="description" pkValue="PatternPipeline" locale="it" localized="Modelli uno dopo l'altro, ciascuno legge le uscite di quelli prima"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="modelName" pkValue="PatternIdentification" locale="it" localized="Identificazione"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.math.MathModelDef" fieldName="description" pkValue="PatternIdentification" locale="it" localized="Un modello i cui parametri si adattano ai dati misurati, poi usato per prevedere"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.basic.Enumeration" fieldName="description" pkValue="MmtDesignPattern" locale="it" localized="Design pattern: un modello di riferimento che le definizioni seguono, senza istanze (Language.md 11.9)"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.basic.Enumeration" fieldName="description" pkValue="MdctComponent" locale="it" localized="Componente: usato come parte, una volta per ogni occorrenza"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.basic.Enumeration" fieldName="description" pkValue="MdctImplements" locale="it" localized="Implementa: una delle forme di un design pattern"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.basic.Enumeration" fieldName="description" pkValue="MdctVariant" locale="it" localized="Variante: lo stesso problema, un'altra formulazione"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.basic.Enumeration" fieldName="description" pkValue="MdctAlternative" locale="it" localized="Alternativa: può prenderne il posto, con gli stessi ingressi e uscite"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.basic.Enumeration" fieldName="description" pkValue="MdctReplacement" locale="it" localized="Sostituzione: una nuova versione, con un altro nome"/>
+    <moqui.basic.LocalizedMessage original="${type} is not a type of MathModelDefComposition" locale="it" localized="${type} non è un tipo di MathModelDefComposition"/>
+    <moqui.basic.LocalizedMessage original="the definition ${definition} is not there" locale="it" localized="la definizione ${definition} non c'è"/>
+    <moqui.basic.LocalizedMessage original="the definition ${definition} cannot be linked to itself" locale="it" localized="la definizione ${definition} non può essere collegata a sé stessa"/>
+    <moqui.basic.LocalizedMessage original="${definition} is not a design pattern: only a pattern is implemented" locale="it" localized="${definition} non è un design pattern: si implementa solo un pattern"/>
+    <moqui.basic.LocalizedMessage original="the design pattern ${definition} is only the target of MdctImplements" locale="it" localized="il design pattern ${definition} può essere solo la destinazione di MdctImplements"/>
+    <moqui.basic.LocalizedMessage original="the design pattern ${definition} does not implement another pattern" locale="it" localized="il design pattern ${definition} non implementa un altro pattern"/>
+    <moqui.basic.LocalizedMessage original="cycle of definitions: ${path}" locale="it" localized="ciclo di definizioni: ${path}"/>
+    <moqui.basic.LocalizedMessage original="the definition ${definition} already has a component in the role ${role}" locale="it" localized="la definizione ${definition} ha già un componente nel ruolo ${role}"/>
+    <moqui.basic.LocalizedMessage original="give mathModelDefId for the bill or toMathModelDefId for where it is used" locale="it" localized="indica mathModelDefId per la distinta o toMathModelDefId per dove è usata"/>
 </entity-facade-xml>
