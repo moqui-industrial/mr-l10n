@@ -14,30 +14,20 @@ along with this software (see the LICENSE.md file). If not, see
 -->
 
 <entity-facade-xml type="zh">
-    <moqui.basic.LocalizedMessage original="${change.path}${change.changedOnDisk ? ' (changed on disk since: Save will ask)' : ''}" locale="zh" localized="${change.path}${change.changedOnDisk ? '（自打开后已在磁盘上更改：保存时会询问）' : ''}"/>
     <moqui.basic.LocalizedMessage original="${change.path}, staged against the disk" locale="zh" localized="${change.path}，相对磁盘已暂存"/>
-    <moqui.basic.LocalizedMessage original="${component}${site ? ' · site' : ''}" locale="zh" localized="${component}${site ? ' · 站点' : ''}"/>
-    <moqui.basic.LocalizedMessage original="${component}${upstream ? '' : ' · site'}" locale="zh" localized="${component}${upstream ? '' : ' · 站点'}"/>
     <moqui.basic.LocalizedMessage original="${conflict.path} changed on disk since the edits started" locale="zh" localized="${conflict.path} 自开始编辑后已在磁盘上更改"/>
     <moqui.basic.LocalizedMessage original="${dataCount} rows; the first ${dataRows.length}:" locale="zh" localized="${dataCount} 行；前 ${dataRows.length} 行："/>
-    <moqui.basic.LocalizedMessage original="${entityCount} entities${entityCount &gt; 500 ? ', the first 500 shown' : ''}" locale="zh" localized="${entityCount} 个实体${entityCount &gt; 500 ? '，仅显示前 500 个' : ''}"/>
-    <moqui.basic.LocalizedMessage original="${fileCount} data files${fileCount &gt; 1000 ? ', the first 1000 shown' : ''}" locale="zh" localized="${fileCount} 个数据文件${fileCount &gt; 1000 ? '，仅显示前 1000 个' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${entityCount} entities${entityCount &gt; 500 ? ', the first 500 shown' : ''}" locale="zh" localized="${entityCount} 个实体${entityCount &gt; 500 ? ', the first 500 shown' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${fileCount} data files${fileCount &gt; 1000 ? ', the first 1000 shown' : ''}" locale="zh" localized="${fileCount} 个数据文件${fileCount &gt; 1000 ? ', the first 1000 shown' : ''}"/>
     <moqui.basic.LocalizedMessage original="${hitRows.length}${hitsTruncated ? '+' : ''} lines hold ${query}" locale="zh" localized="有 ${hitRows.length}${hitsTruncated ? '+' : ''} 行包含 ${query}"/>
-    <moqui.basic.LocalizedMessage original="${kind == 'git' ? 'git' : 'Not a git repository'}${upstream ? ' · upstream' : ' · site'}" locale="zh" localized="${kind == 'git' ? 'git' : '不是 git 代码库'}${upstream ? ' · 上游' : ' · 站点'}"/>
-    <moqui.basic.LocalizedMessage original="${kind}${replacedBy ? ' (replaced)' : ''}" locale="zh" localized="${kind}${replacedBy ? '（已替换）' : ''}"/>
-    <moqui.basic.LocalizedMessage original="${label} (${kind == 'git' ? 'git' : 'Not a git repository'}${upstream ? ', upstream' : ''})" locale="zh" localized="${label} (${kind == 'git' ? 'git' : '不是 git 代码库'}${upstream ? '，上游' : ''})"/>
-    <moqui.basic.LocalizedMessage original="${label}${upstream ? '' : ' (site)'}" locale="zh" localized="${label}${upstream ? '' : '（站点）'}"/>
-    <moqui.basic.LocalizedMessage original="${menuIndex == null ? '' : menuIndex}${menuInclude ? (menuIncludeWhen ? ' (when ' + menuIncludeWhen + ')' : '') : ' (hidden)'}${isDefault ? ' · default' : ''}" locale="zh" localized="${menuIndex == null ? '' : menuIndex}${menuInclude ? (menuIncludeWhen ? '（当 ' + menuIncludeWhen + '）' : '') : '（隐藏）'}${isDefault ? ' · 默认' : ''}"/>
-    <moqui.basic.LocalizedMessage original="${name}${resolved ? '' : ' (not found)'}" locale="zh" localized="${name}${resolved ? '' : '（未找到）'}"/>
     <moqui.basic.LocalizedMessage original="${path} changed on disk since it was opened" locale="zh" localized="${path} 自打开后已在磁盘上更改"/>
-    <moqui.basic.LocalizedMessage original="${plan.addons.present ? 'Replace' : 'Add'} the repository ${plan.addons.repositoryName}${plan.addons.writable ? '' : ' (the full tier, not on a shared server)'}" locale="zh" localized="${plan.addons.present ? '替换' : '添加'}代码库 ${plan.addons.repositoryName}${plan.addons.writable ? '' : '（完整级别，不在共享服务器上）'}"/>
-    <moqui.basic.LocalizedMessage original="${plan.taskSource.present ? 'Keep' : 'Add'} the server's tasks as your task source" locale="zh" localized="${plan.taskSource.present ? '保留' : '添加'}该服务器的任务作为您的任务来源"/>
-    <moqui.basic.LocalizedMessage original="${repositories.length} roots${found.gitAvailable ? '' : ': no git on the server, so every root is shown as plain'}" locale="zh" localized="${repositories.length} 个根${found.gitAvailable ? '' : '：服务器上没有 git，因此每个根都按普通目录显示'}"/>
+    <moqui.basic.LocalizedMessage original="${plan.addons.present ? 'Replace' : 'Add'} the repository ${plan.addons.repositoryName}${plan.addons.writable ? '' : ' (the full tier, not on a shared server)'}" locale="zh" localized="${plan.addons.present ? 'Replace' : 'Add'}代码库 ${plan.addons.repositoryName}${plan.addons.writable ? '' : ' (the full tier, not on a shared server)'}"/>
+    <moqui.basic.LocalizedMessage original="${plan.taskSource.present ? 'Keep' : 'Add'} the server's tasks as your task source" locale="zh" localized="${plan.taskSource.present ? 'Keep' : 'Add'}该服务器的任务作为您的任务来源"/>
+    <moqui.basic.LocalizedMessage original="${repositories.length} roots${found.gitAvailable ? '' : ': no git on the server, so every root is shown as plain'}" locale="zh" localized="${repositories.length} 个根${found.gitAvailable ? '' : ': no git on the server, so every root is shown as plain'}"/>
     <moqui.basic.LocalizedMessage original="${root.label} is not a git repository." locale="zh" localized="${root.label} 不是 git 代码库。"/>
     <moqui.basic.LocalizedMessage original="${ruleCount} active rules" locale="zh" localized="${ruleCount} 条有效规则"/>
-    <moqui.basic.LocalizedMessage original="${seedFile.path}${seedFile.missing ? ' (made on its first save)' : ''}${seedFile.staged ? ' · staged, loads after Save' : ''}" locale="zh" localized="${seedFile.path}${seedFile.missing ? '（首次保存时创建）' : ''}${seedFile.staged ? ' · 已暂存，保存后加载' : ''}"/>
-    <moqui.basic.LocalizedMessage original="${serviceCount} services${serviceCount &gt; 500 ? ', the first 500 shown' : ''}" locale="zh" localized="${serviceCount} 个服务${serviceCount &gt; 500 ? '，仅显示前 500 个' : ''}"/>
-    <moqui.basic.LocalizedMessage original="${staged == 'true' ? 'Staged changes' : 'Changes'} of ${changePath}" locale="zh" localized="${staged == 'true' ? '已暂存更改' : '更改'}，${changePath}"/>
+    <moqui.basic.LocalizedMessage original="${serviceCount} services${serviceCount &gt; 500 ? ', the first 500 shown' : ''}" locale="zh" localized="${serviceCount} 个服务${serviceCount &gt; 500 ? ', the first 500 shown' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${staged == 'true' ? 'Staged changes' : 'Changes'} of ${changePath}" locale="zh" localized="${staged == 'true' ? 'Staged changes' : 'Changes'}，${changePath}"/>
     <moqui.basic.LocalizedMessage original="A box" locale="zh" localized="一个框"/>
     <moqui.basic.LocalizedMessage original="A change needs a rebuild (./moq build) and a restart" locale="zh" localized="有一处更改需要重新构建（./moq build）并重启"/>
     <moqui.basic.LocalizedMessage original="A change needs a restart to apply" locale="zh" localized="有一处更改需要重启才能生效"/>
@@ -165,7 +155,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Insert at cursor" locale="zh" localized="插入到光标处"/>
     <moqui.basic.LocalizedMessage original="Inside ${path}" locale="zh" localized="在 ${path} 内"/>
     <moqui.basic.LocalizedMessage original="Inside it, last" locale="zh" localized="在其内部末尾"/>
-    <moqui.basic.LocalizedMessage original="Into ${formName}${extension ? ', through the site\'s form merge' : ''}" locale="zh" localized="到 ${formName}${extension ? '，经站点的表单合并' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Into ${formName}${extension ? ', through the site\'s form merge' : ''}" locale="zh" localized="到 ${formName}${extension ? ', through the site\'s form merge' : ''}"/>
     <moqui.basic.LocalizedMessage original="Into ${secasPath}, staged until Save." locale="zh" localized="写入 ${secasPath}，在保存之前保持暂存。"/>
     <moqui.basic.LocalizedMessage original="Into runtime/components/dev (dev only)" locale="zh" localized="放入 runtime/components/dev（仅开发）"/>
     <moqui.basic.LocalizedMessage original="Into runtime/components/test (test only)" locale="zh" localized="放入 runtime/components/test（仅测试）"/>
@@ -274,7 +264,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Return error" locale="zh" localized="返回错误"/>
     <moqui.basic.LocalizedMessage original="Row key field" locale="zh" localized="行的键字段"/>
     <moqui.basic.LocalizedMessage original="Row of two columns" locale="zh" localized="两列一行"/>
-    <moqui.basic.LocalizedMessage original="Rows it would write${tryResult.moreRows ? ' (the first ones)' : ''}" locale="zh" localized="将要写入的行${tryResult.moreRows ? '（只是开头的一些）' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Rows it would write${tryResult.moreRows ? ' (the first ones)' : ''}" locale="zh" localized="将要写入的行${tryResult.moreRows ? ' (the first ones)' : ''}"/>
     <moqui.basic.LocalizedMessage original="Run for real" locale="zh" localized="实际运行"/>
     <moqui.basic.LocalizedMessage original="Run in sim" locale="zh" localized="在模拟中运行"/>
     <moqui.basic.LocalizedMessage original="Run in the sim with the Try's values set" locale="zh" localized="用试运行中已填的值在模拟中运行"/>
@@ -353,7 +343,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The seed file has no records of that entity as staged: open Seed data again" locale="zh" localized="按当前暂存，种子文件里没有该实体的记录：请重新打开种子数据"/>
     <moqui.basic.LocalizedMessage original="The service is not defined in a file of its own here" locale="zh" localized="此服务在这里没有单独的定义文件"/>
     <moqui.basic.LocalizedMessage original="The site's" locale="zh" localized="站点的"/>
-    <moqui.basic.LocalizedMessage original="The site's ${extensionPath}${editFile.missing ? ' (made on its first save)' : ''}${editFile.staged ? ', staged' : ''}" locale="zh" localized="站点的 ${extensionPath}${editFile.missing ? '（首次保存时创建）' : ''}${editFile.staged ? '，已暂存' : ''}"/>
+    <moqui.basic.LocalizedMessage original="The site's ${extensionPath}${editFile.missing ? ' (made on its first save)' : ''}${editFile.staged ? ', staged' : ''}" locale="zh" localized="站点的 ${extensionPath}${editFile.missing ? ' (made on its first save)' : ''}${editFile.staged ? ', staged' : ''}"/>
     <moqui.basic.LocalizedMessage original="The site's own elements take Properties, Remove and Move: choose an element of the screen for the others" locale="zh" localized="站点自己的元素可以使用属性、移除和移动：其他操作请选择屏幕上的一个元素"/>
     <moqui.basic.LocalizedMessage original="The snippet failed in the sim: nothing kept" locale="zh" localized="片段在模拟中失败了：没有保留任何内容"/>
     <moqui.basic.LocalizedMessage original="The table matches the fields." locale="zh" localized="表与字段一致。"/>

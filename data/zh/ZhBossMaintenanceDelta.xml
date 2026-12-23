@@ -16,11 +16,10 @@ along with this software (see the LICENSE.md file). If not, see
 <entity-facade-xml type="zh">
     <moqui.basic.LocalizedMessage original="${amount} (parts ${parts}, labor ${labor} for ${hours} h)" locale="zh" localized="${amount}（零件 ${parts}，人工 ${labor}，${hours} h）"/>
     <moqui.basic.LocalizedMessage original="${amount} (parts ${parts}, labor ${labor})" locale="zh" localized="${amount}（零件 ${parts}，人工 ${labor}）"/>
-    <moqui.basic.LocalizedMessage original="${costs.workOrderCount} work orders as of ${costs.asOfText}${costs.capped ? '; only the first 2000 are counted: narrow the options' : ''}" locale="zh" localized="${costs.workOrderCount} 张工单，截至 ${costs.asOfText}${costs.capped ? '；只计前 2000 条：请缩小选项' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${costs.workOrderCount} work orders as of ${costs.asOfText}${costs.capped ? '; only the first 2000 are counted: narrow the options' : ''}" locale="zh" localized="${costs.workOrderCount} 张工单，截至 ${costs.asOfText}${costs.capped ? '; only the first 2000 are counted: narrow the options' : ''}"/>
     <moqui.basic.LocalizedMessage original="${count} open" locale="zh" localized="${count} 项未完成"/>
     <moqui.basic.LocalizedMessage original="${count} open; ${who} moves them in Maintenance" locale="zh" localized="${count} 项未完成；由 ${who} 在维护中移交"/>
     <moqui.basic.LocalizedMessage original="${count} part movements with no cost" locale="zh" localized="${count} 笔无成本的零件移动"/>
-    <moqui.basic.LocalizedMessage original="${decided.resourceName}: ${decision == 'approve' ? 'booking approved' : 'booking denied'}" locale="zh" localized="${decided.resourceName}: ${decision == 'approve' ? '预订已批准' : '预订已拒绝'}"/>
     <moqui.basic.LocalizedMessage original="${description} stays on the records that hold it (${useCount}) and is offered for no new choice." locale="zh" localized="${description} 仍留在持有它的记录上（${useCount}），不再供新的选择使用。"/>
     <moqui.basic.LocalizedMessage original="${due.meterName} reading" locale="zh" localized="${due.meterName} 读数"/>
     <moqui.basic.LocalizedMessage original="${hours} h approved with no costing rate" locale="zh" localized="${hours} h 已批准，无成本费率"/>
@@ -32,8 +31,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${pendingCount} request(s) waiting" locale="zh" localized="${pendingCount} 个请求等待中"/>
     <moqui.basic.LocalizedMessage original="${repair.blockerText}: Start and parts wait until Customer Service records it." locale="zh" localized="${repair.blockerText}：开始和零件需等到客户服务登记之后。"/>
     <moqui.basic.LocalizedMessage original="${team.teamName}: members" locale="zh" localized="${team.teamName}：成员"/>
-    <moqui.basic.LocalizedMessage original="${waiver.stepName} waived by ${waiver.byName}, ${waiver.waivedText}: ${waiver.reason}${waiver.active ? '' : ' (invalidated)'}" locale="zh" localized="${waiver.stepName} 由 ${waiver.byName} 于 ${waiver.waivedText} 豁免：${waiver.reason}${waiver.active ? '' : '（已失效）'}"/>
-    <moqui.basic.LocalizedMessage original="${whenText}${recurring ? ' (repeats)' : ''}" locale="zh" localized="${whenText}${recurring ? '（重复）' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${waiver.stepName} waived by ${waiver.byName}, ${waiver.waivedText}: ${waiver.reason}${waiver.active ? '' : ' (invalidated)'}" locale="zh" localized="${waiver.stepName} 由 ${waiver.byName} 于 ${waiver.waivedText} 豁免：${waiver.reason}${waiver.active ? '' : ' (invalidated)'}"/>
     <moqui.basic.LocalizedMessage original="${workOrder.repair?.blockerText}: the repair waits for Customer Service" locale="zh" localized="${workOrder.repair?.blockerText}：维修等待客户服务"/>
     <moqui.basic.LocalizedMessage original="1 is the most urgent" locale="zh" localized="1 为最紧急"/>
     <moqui.basic.LocalizedMessage original="A calendar due after it is left out; a meter's is listed" locale="zh" localized="之后的日历到期不列出；仪表的会列出"/>
@@ -226,7 +224,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Hours not approved" locale="zh" localized="未批准的小时"/>
     <moqui.basic.LocalizedMessage original="Hours with no costing rate" locale="zh" localized="无成本费率的小时"/>
     <moqui.basic.LocalizedMessage original="Id, name, serial or registration" locale="zh" localized="ID、名称、序列号或注册号"/>
-    <moqui.basic.LocalizedMessage original="In force since ${policy?.fromText}, set by ${policy?.createdByName}${policy?.changeReason ? ': ' + policy.changeReason : ''}" locale="zh" localized="自 ${policy?.fromText} 起生效，由 ${policy?.createdByName} 设置${policy?.changeReason ? '：' + policy.changeReason : ''}"/>
+    <moqui.basic.LocalizedMessage original="In force since ${policy?.fromText}, set by ${policy?.createdByName}${policy?.changeReason ? ': ' + policy.changeReason : ''}" locale="zh" localized="自 ${policy?.fromText} 起生效，由 ${policy?.createdByName} 设置${policy?.changeReason ? ': ' + policy.changeReason : ''}"/>
     <moqui.basic.LocalizedMessage original="Instruction: ${node.name}" locale="zh" localized="说明：${node.name}"/>
     <moqui.basic.LocalizedMessage original="Intake address tag" locale="zh" localized="接收地址标签"/>
     <moqui.basic.LocalizedMessage original="Intervention report" locale="zh" localized="维修报告"/>
@@ -446,7 +444,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Small (60 mm)" locale="zh" localized="小号（60 mm）"/>
     <moqui.basic.LocalizedMessage original="Source id" locale="zh" localized="来源 ID"/>
     <moqui.basic.LocalizedMessage original="Sources · ${sourceRows.length}" locale="zh" localized="来源 · ${sourceRows.length}"/>
-    <moqui.basic.LocalizedMessage original="Sources · ${sourceRows.length}${costs.sourcesCapped ? ' (the first 5000)' : ''}" locale="zh" localized="来源 · ${sourceRows.length}${costs.sourcesCapped ? '（前 5000 条）' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Sources · ${sourceRows.length}${costs.sourcesCapped ? ' (the first 5000)' : ''}" locale="zh" localized="来源 · ${sourceRows.length}${costs.sourcesCapped ? ' (the first 5000)' : ''}"/>
     <moqui.basic.LocalizedMessage original="Start this step" locale="zh" localized="开始此步骤"/>
     <moqui.basic.LocalizedMessage original="State at the end" locale="zh" localized="期末状态"/>
     <moqui.basic.LocalizedMessage original="Steps ${step.workEffortName} waits for" locale="zh" localized="${step.workEffortName} 所等待的步骤"/>
@@ -484,7 +482,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The row in force" locale="zh" localized="当前生效的行"/>
     <moqui.basic.LocalizedMessage original="The signed sheet or a photo of it; optional" locale="zh" localized="签字单或其照片；可选"/>
     <moqui.basic.LocalizedMessage original="The step changed or removed" locale="zh" localized="已更改或移除的步骤"/>
-    <moqui.basic.LocalizedMessage original="The step is complete without an accepted check; ${step.current ? 'its failed check stays on the record' : 'nothing was recorded on it'}." locale="zh" localized="该步骤在没有已接受的检查时即完成；${step.current ? '未通过的检查仍留在记录上' : '其上没有记录'}。"/>
+    <moqui.basic.LocalizedMessage original="The step is complete without an accepted check; ${step.current ? 'its failed check stays on the record' : 'nothing was recorded on it'}." locale="zh" localized="该步骤在没有已接受的检查时即完成；${step.current ? 'its failed check stays on the record' : 'nothing was recorded on it'}。"/>
     <moqui.basic.LocalizedMessage original="The terms in effect end at the effective time and stay in the history, with the work done under them." locale="zh" localized="现行条款在生效时间结束并留在历史中，连同在其下完成的工作。"/>
     <moqui.basic.LocalizedMessage original="The values maintenance work chooses from. A value in use is ended, never deleted: the records that hold it keep it." locale="zh" localized="维护工作从中选择的值。使用中的值被结束，从不删除：持有它的记录仍保留它。"/>
     <moqui.basic.LocalizedMessage original="The vendor's expert or another person; someone without an account needs an email address" locale="zh" localized="供应商的专家或其他人；没有账号的人需要一个电子邮件地址"/>

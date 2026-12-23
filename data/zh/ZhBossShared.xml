@@ -13,24 +13,9 @@ along with this software (see the LICENSE.md file). If not, see
 <http://creativecommons.org/publicdomain/zero/1.0/>.
 -->
 <entity-facade-xml type="zh">
-    <moqui.basic.LocalizedMessage original="${caseLocked == &apos;locked&apos; ? &apos;This request is a support case: it is resolved or cancelled in Customer Service.&apos; : &apos;This request is a support case: resolving or cancelling it here records it on the case.&apos;}" locale="zh" localized="${caseLocked == &apos;locked&apos; ? &apos;此请求是支持案例：已在客户服务中解决或取消。&apos; : &apos;此请求是支持案例：在此解决或取消会记入该案例。&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${inv.isDraft ? &apos;The draft is approved first. &apos; : &apos;&apos;}The invoice goes as a PDF with its time detail, and its lines are in the message." locale="zh" localized="${inv.isDraft ? &apos;先批准草稿。 &apos; : &apos;&apos;}发票以 PDF 发送，附带工时明细，行项目写在消息中。"/>
-    <moqui.basic.LocalizedMessage original="${inv.sendAgain ? &apos;Send again&apos; : &apos;Send&apos;}" locale="zh" localized="${inv.sendAgain ? &apos;再次发送&apos; : &apos;发送&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${mergedToPartyId ? &apos;This contact was merged into another one.&apos; : &apos;This contact was deleted.&apos;}" locale="zh" localized="${mergedToPartyId ? &apos;此联系人已合并到另一个联系人。&apos; : &apos;此联系人已删除。&apos;}"/>
+    <moqui.basic.LocalizedMessage original="${inv.isDraft ? &apos;The draft is approved first. &apos; : &apos;&apos;}The invoice goes as a PDF with its time detail, and its lines are in the message." locale="zh" localized="${inv.isDraft ? &apos;The draft is approved first. &apos; : &apos;&apos;}发票以 PDF 发送，附带工时明细，行项目写在消息中。"/>
     <moqui.basic.LocalizedMessage original="${name} (deleted)" locale="zh" localized="${name}（已删除）"/>
-    <moqui.basic.LocalizedMessage original="${productionTask.productionWork ? &apos;This is an operation of a work order, not a follow-up task; open it in Work orders.&apos; : &apos;Task &apos; + workEffortId + &apos; is not available in Manufacturing: it is not a follow-up task of a maintenance request of your plants.&apos;}" locale="zh" localized="${productionTask.productionWork ? &apos;这是工单工序，不是后续任务；请在工单中打开。&apos; : &apos;任务 &apos; + workEffortId + &apos; 在制造中不可用：不是您工厂维护请求的后续任务。&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${projectText ? ec.l10n.localize(&apos;Project&apos;) + &apos;: &apos; + projectText : &apos;&apos;}" locale="zh" localized="${projectText ? ec.l10n.localize(&apos;Project&apos;) + &apos;：&apos; + projectText : &apos;&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${projects ? &apos;Back to Work items&apos; : &apos;Back to Tasks&apos;}" locale="zh" localized="${projects ? &apos;返回工作项&apos; : &apos;返回任务&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${projects ? &apos;Start timer&apos; : &apos;Clock in&apos;}" locale="zh" localized="${projects ? &apos;开始计时&apos; : &apos;上班打卡&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${projects ? &apos;Stop timer&apos; : &apos;Clock out&apos;}" locale="zh" localized="${projects ? &apos;停止计时&apos; : &apos;下班打卡&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${projects ? &apos;Timer running since&apos; : &apos;Clocked in since&apos;} ${openTimeEntry.dateText} ${openTimeEntry.fromText}" locale="zh" localized="${projects ? &apos;计时开始于&apos; : &apos;上班打卡自&apos;} ${openTimeEntry.dateText} ${openTimeEntry.fromText}"/>
-    <moqui.basic.LocalizedMessage original="${projects ? &apos;Your timer runs on &apos; : &apos;You are clocked in on &apos;}" locale="zh" localized="${projects ? &apos;您的计时器正在 &apos; : &apos;您已上班打卡于 &apos;}"/>
-    <moqui.basic.LocalizedMessage original="${purpose.description || &apos;No purpose&apos;}" locale="zh" localized="${purpose.description || &apos;无用途&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${record.hasFaceImage ? &apos;Change photo&apos; : &apos;Add a photo&apos;}" locale="zh" localized="${record.hasFaceImage ? &apos;更换照片&apos; : &apos;添加照片&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${record.hasFaceImage ? &apos;New photo&apos; : &apos;Photo&apos;}" locale="zh" localized="${record.hasFaceImage ? &apos;新照片&apos; : &apos;照片&apos;}"/>
-    <moqui.basic.LocalizedMessage original="${record.isOrganization ? &apos;Organization&apos; : &apos;Name&apos;}" locale="zh" localized="${record.isOrganization ? &apos;组织&apos; : &apos;名称&apos;}"/>
     <moqui.basic.LocalizedMessage original="${record.name} is this of the other" locale="zh" localized="${record.name} 是对方的此关系"/>
-    <moqui.basic.LocalizedMessage original="${recurrence ? &apos;Repeat rule&apos; : &apos;Repeat&apos;}" locale="zh" localized="${recurrence ? &apos;重复规则&apos; : &apos;重复&apos;}"/>
     <moqui.basic.LocalizedMessage original="(no file)" locale="zh" localized="（无文件）"/>
     <moqui.basic.LocalizedMessage original="A branch for ${workEffortId}" locale="zh" localized="${workEffortId} 的分支"/>
     <moqui.basic.LocalizedMessage original="A file" locale="zh" localized="一个文件"/>
@@ -234,7 +219,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Remove ${record.name} from ${contactBookName}?" locale="zh" localized="将 ${record.name} 从 ${contactBookName} 移除？"/>
     <moqui.basic.LocalizedMessage original="Remove ${value}?" locale="zh" localized="移除 ${value}？"/>
     <moqui.basic.LocalizedMessage original="Remove from the book" locale="zh" localized="从通讯录移除"/>
-    <moqui.basic.LocalizedMessage original="Remove line ${invoiceItemSeqId}? ${isMilestone ? &apos;Its milestone share is due again.&apos; : &apos;Its time is unbilled again.&apos;}" locale="zh" localized="移除行 ${invoiceItemSeqId}？${isMilestone ? &apos;其里程碑份额再次到期。&apos; : &apos;其工时恢复为未开票。&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Remove line ${invoiceItemSeqId}? ${isMilestone ? &apos;Its milestone share is due again.&apos; : &apos;Its time is unbilled again.&apos;}" locale="zh" localized="移除行 ${invoiceItemSeqId}？${isMilestone ? &apos;Its milestone share is due again.&apos; : &apos;Its time is unbilled again.&apos;}"/>
     <moqui.basic.LocalizedMessage original="Remove the line; its time or milestone share is unbilled again" locale="zh" localized="移除该行；其工时或里程碑份额恢复为未开票"/>
     <moqui.basic.LocalizedMessage original="Remove the photo of ${record.name}?" locale="zh" localized="移除 ${record.name} 的照片？"/>
     <moqui.basic.LocalizedMessage original="Remove the purpose ${purpose.description}?" locale="zh" localized="移除用途 ${purpose.description}？"/>

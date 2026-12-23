@@ -17,13 +17,13 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${org} does not settle returns separately: its returns are received when the shipment is delivered, so there is no Receive here" locale="zh" localized="${org} 不单独结算退货：其退货在发货单送达时接收，因此不能在此收货"/>
     <moqui.basic.LocalizedMessage original="${org} does not settle returns separately: its returns are received when the shipment is delivered, so Warehouse does not receive this one" locale="zh" localized="${org} 不单独结算退货：其退货在发货单送达时接收，因此仓库不接收此退货"/>
     <moqui.basic.LocalizedMessage original="${picked.result.alreadyApplied ? 'Already picked' : 'Picked'} ${picked.result.quantity}
-                of ${picked.result.productId}; ${picked.result.remainingQuantity} left on the line" locale="zh" localized="${picked.result.alreadyApplied ? '已经拣货' : '已拣货'} ${picked.result.quantity}
+                of ${picked.result.productId}; ${picked.result.remainingQuantity} left on the line" locale="zh" localized="${picked.result.alreadyApplied ? 'Already picked' : 'Picked'} ${picked.result.quantity}
                 ，${picked.result.productId}；该行剩余 ${picked.result.remainingQuantity}"/>
     <moqui.basic.LocalizedMessage original="${received.result.alreadyApplied ? 'Already received' : 'Received'}
                 ${received.result.quantity} of ${received.result.productId} without an order
-                ${received.result.locationSeqId ? 'to ' + received.result.locationSeqId : ''}" locale="zh" localized="${received.result.alreadyApplied ? '已经接收' : '已接收'}
+                ${received.result.locationSeqId ? 'to ' + received.result.locationSeqId : ''}" locale="zh" localized="${received.result.alreadyApplied ? 'Already received' : 'Received'}
                 ${received.result.quantity}，${received.result.productId}，无订单
-                ${received.result.locationSeqId ? '到 ' + received.result.locationSeqId : ''}"/>
+                ${received.result.locationSeqId ? 'to ' + received.result.locationSeqId : ''}"/>
     <moqui.basic.LocalizedMessage original="${row.itemText}: no count planned" locale="zh" localized="${row.itemText}：未计划盘点"/>
     <moqui.basic.LocalizedMessage original="Address check" locale="zh" localized="地址检查"/>
     <moqui.basic.LocalizedMessage original="Annual count" locale="zh" localized="年度盘点"/>
@@ -58,8 +58,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Location labels" locale="zh" localized="位置标签"/>
     <moqui.basic.LocalizedMessage original="Lookup after a timeout" locale="zh" localized="超时后查询"/>
     <moqui.basic.LocalizedMessage original="Lot ${lotValue}: ${received.result.alreadyApplied ? 'already received' :
-                        'received'} ${received.result.quantityAccepted}" locale="zh" localized="批次 ${lotValue}：${received.result.alreadyApplied ? '已经接收' :
-                        '已接收'} ${received.result.quantityAccepted}"/>
+                        'received'} ${received.result.quantityAccepted}" locale="zh" localized="批次 ${lotValue}：${received.result.alreadyApplied ? 'already received' :
+                        'received'} ${received.result.quantityAccepted}"/>
     <moqui.basic.LocalizedMessage original="Lot correction" locale="zh" localized="批次更正"/>
     <moqui.basic.LocalizedMessage original="Lot labels" locale="zh" localized="批次标签"/>
     <moqui.basic.LocalizedMessage original="Map point" locale="zh" localized="地图点"/>
@@ -142,7 +142,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Needs the facility or Warehouse administrator role, which an administrator can grant." locale="zh" localized="需要设施管理员或仓库管理员角色，管理员可以授予。"/>
     <moqui.basic.LocalizedMessage original="Short of stock" locale="zh" localized="库存不足"/>
     <moqui.basic.LocalizedMessage original="Hide short of stock" locale="zh" localized="隐藏库存不足"/>
-    <moqui.basic.LocalizedMessage original="Short of stock${shortFound ? &apos; · &apos; + shortPartCount + &apos; order parts&apos; : &apos;&apos;}" locale="zh" localized="库存不足${shortFound ? &apos; · &apos; + shortPartCount + &apos; 个订单部分&apos; : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Short of stock${shortFound ? &apos; · &apos; + shortPartCount + &apos; order parts&apos; : &apos;&apos;}" locale="zh" localized="库存不足${shortFound ? &apos; · &apos; + shortPartCount + &apos; order parts&apos; : &apos;&apos;}"/>
     <moqui.basic.LocalizedMessage original="Only the first ${shortRowsCount} short lines are listed and counted; there are more." locale="zh" localized="仅列出并统计前 ${shortRowsCount} 条缺货行；还有更多。"/>
     <moqui.basic.LocalizedMessage original="No approved order at this facility is short of stock." locale="zh" localized="此设施没有库存不足的已批准订单。"/>
     <moqui.basic.LocalizedMessage original="Picking only: approved order parts short of stock" locale="zh" localized="仅拣货：库存不足的已批准订单部分"/>

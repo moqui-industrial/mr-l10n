@@ -14,7 +14,6 @@ along with this software (see the LICENSE.md file). If not, see
 -->
 
 <entity-facade-xml type="zh">
-    <moqui.basic.LocalizedMessage original="${chosenState.title}: ${chosenState.stateText}${chosenState.reason ? ' · ' + chosenState.reason : ''}${chosenState.listener ? ' · listening on ' + chosenState.listener : ''}" locale="zh" localized="${chosenState.title}: ${chosenState.stateText}${chosenState.reason ? ' · ' + chosenState.reason : ''}${chosenState.listener ? ' · 正在监听 ' + chosenState.listener : ''}"/>
     <moqui.basic.LocalizedMessage original="${componentName} is a working clone with changes; it was not removed" locale="zh" localized="${componentName} 是有更改的工作克隆，未移除"/>
     <moqui.basic.LocalizedMessage original="${componentName} is left out at the next start" locale="zh" localized="${componentName} 在下次启动时不加载"/>
     <moqui.basic.LocalizedMessage original="${componentName} is loaded at the next start, with its data" locale="zh" localized="${componentName} 在下次启动时加载，并带上其数据"/>
@@ -29,10 +28,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${hostName} is no longer renewed; its certificate stays until it runs out" locale="zh" localized="${hostName} 不再续订；其证书保留到到期"/>
     <moqui.basic.LocalizedMessage original="${hostName} is renewed again before it runs out" locale="zh" localized="${hostName} 会在到期前再次续订"/>
     <moqui.basic.LocalizedMessage original="${hostName} was not set up with ACME" locale="zh" localized="${hostName} 未用 ACME 设置"/>
-    <moqui.basic.LocalizedMessage original="${id}${sealed ? ' · sealed' : ''}" locale="zh" localized="${id}${sealed ? ' · 已密封' : ''}"/>
-    <moqui.basic.LocalizedMessage original="${kindLabel}${sealed ? ' · sealed' : ''}" locale="zh" localized="${kindLabel}${sealed ? ' · 已密封' : ''}"/>
     <moqui.basic.LocalizedMessage original="${protocolTitle} (${protocolStateText})" locale="zh" localized="${protocolTitle}（${protocolStateText}）"/>
-    <moqui.basic.LocalizedMessage original="${reconcileEligible ? 'Settle' : 'Close'} message ${emailMessageId}" locale="zh" localized="${reconcileEligible ? '结算' : '关闭'}消息 ${emailMessageId}"/>
+    <moqui.basic.LocalizedMessage original="${reconcileEligible ? 'Settle' : 'Close'} message ${emailMessageId}" locale="zh" localized="${reconcileEligible ? 'Settle' : 'Close'}消息 ${emailMessageId}"/>
     <moqui.basic.LocalizedMessage original="${userGroupId} · ${group.memberCount} current member(s)" locale="zh" localized="${userGroupId} · 当前成员 ${group.memberCount} 名"/>
     <moqui.basic.LocalizedMessage original="1. What to export" locale="zh" localized="1. 导出内容"/>
     <moqui.basic.LocalizedMessage original="2. Fields" locale="zh" localized="2. 字段"/>
@@ -326,7 +323,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Last output" locale="zh" localized="上次输出"/>
     <moqui.basic.LocalizedMessage original="Last Push Mirror" locale="zh" localized="上次推送镜像"/>
     <moqui.basic.LocalizedMessage original="Last run" locale="zh" localized="上次运行"/>
-    <moqui.basic.LocalizedMessage original="Last run: ${runLock?.lastRunTime ? ec.l10n.format(runLock.lastRunTime, '') : 'none recorded'}" locale="zh" localized="上次运行：${runLock?.lastRunTime ? ec.l10n.format(runLock.lastRunTime, '') : '无记录'}"/>
+    <moqui.basic.LocalizedMessage original="Last run: ${runLock?.lastRunTime ? ec.l10n.format(runLock.lastRunTime, '') : 'none recorded'}" locale="zh" localized="上次运行：${runLock?.lastRunTime ? ec.l10n.format(runLock.lastRunTime, '') : 'none recorded'}"/>
     <moqui.basic.LocalizedMessage original="Lease" locale="zh" localized="租约"/>
     <moqui.basic.LocalizedMessage original="Lease key" locale="zh" localized="租约密钥"/>
     <moqui.basic.LocalizedMessage original="Lease limit" locale="zh" localized="租约时限"/>
@@ -776,7 +773,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="What this instance is called and its defaults, and where each value of its configuration comes from. What belongs to one app or organization is set in that app's settings." locale="zh" localized="此实例的名称及其默认值，以及其配置的每个值从哪里来。属于某个应用或组织的内容在该应用的设置中设定。"/>
     <moqui.basic.LocalizedMessage original="What this node tells the edge node: starting, live, draining or stopping. Only a live member gets new work" locale="zh" localized="此节点告诉边缘节点的状态：启动中、运行中、排空中或停止中。只有活动成员获得新工作"/>
     <moqui.basic.LocalizedMessage original="What this server speaks besides the web: mail, calendars and files for other apps, SSH and Git, chat, calls and phones. Each is turned on in the deployment's configuration; this page says what each is doing. Checked ${checkedText}." locale="zh" localized="此服务器除 Web 之外还说什么：供其他应用使用的邮件、日历和文件，SSH 和 Git，聊天、通话和电话。每一项在部署配置中打开；此页说明每一项在做什么。已检查 ${checkedText}。"/>
-    <moqui.basic.LocalizedMessage original="What was recorded${run.errorLineCount &gt; errorLines.length ? ' (the first ' + errorLines.length + ' of ' + run.errorLineCount + ' lines)' : ''}; addresses, paths and tokens are struck out" locale="zh" localized="已记录的内容${run.errorLineCount &gt; errorLines.length ? '（前 ' + errorLines.length + ' 行，共 ' + run.errorLineCount + ' 行）' : ''}；地址、路径和令牌已划去"/>
+    <moqui.basic.LocalizedMessage original="What was recorded${run.errorLineCount &gt; errorLines.length ? ' (the first ' + errorLines.length + ' of ' + run.errorLineCount + ' lines)' : ''}; addresses, paths and tokens are struck out" locale="zh" localized="已记录的内容${run.errorLineCount &gt; errorLines.length ? ' (the first ' + errorLines.length + ' of ' + run.errorLineCount + ' lines)' : ''}；地址、路径和令牌已划去"/>
     <moqui.basic.LocalizedMessage original="When they reach it by another name" locale="zh" localized="当他们用另一个名称到达时"/>
     <moqui.basic.LocalizedMessage original="Where each value comes from" locale="zh" localized="每个值的来源"/>
     <moqui.basic.LocalizedMessage original="Where the authority writes about this account's certificates, if it does" locale="zh" localized="颁发机构在何处写此账号证书的说明，如果它会写的话"/>

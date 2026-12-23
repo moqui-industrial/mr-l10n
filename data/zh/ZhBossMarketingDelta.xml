@@ -14,21 +14,17 @@ along with this software (see the LICENSE.md file). If not, see
 -->
 
 <entity-facade-xml type="zh">
-    <moqui.basic.LocalizedMessage original="${can.canResume ? 'Resume' : 'Activate'} ${automation.automationName}" locale="zh" localized="${can.canResume ? '继续' : '激活'} ${automation.automationName}"/>
     <moqui.basic.LocalizedMessage original="${content.publicText}. Only the owner's published version is ever public; a campaign's planned date publishes nothing." locale="zh" localized="${content.publicText}。只有所有者的已发布版本才会公开；营销活动的计划日期不会发布任何内容。"/>
-    <moqui.basic.LocalizedMessage original="${content.stateText}${content.publishedVersionName ? ' · published version ' + content.publishedVersionName.substring(0, 10) : ''}${content.reviewText ? ' · review ' + content.reviewText.toLowerCase() : ''}" locale="zh" localized="${content.stateText}${content.publishedVersionName ? ' · 已发布版本 ' + content.publishedVersionName.substring(0, 10) : ''}${content.reviewText ? ' · 审阅 ' + content.reviewText.toLowerCase() : ''}"/>
     <moqui.basic.LocalizedMessage original="${decision.reasonText}${decision.leaderText ? ': ' + decision.leaderText : ''}. Nothing is chosen for you: give your reason." locale="zh" localized="${decision.reasonText}${decision.leaderText ? ': ' + decision.leaderText : ''}。不会替您选定：请给出理由。"/>
     <moqui.basic.LocalizedMessage original="${decision.reasonText}${decision.leaderText ? ': ' + decision.leaderText : ''}. Open rates are not a measure; a person chooses the winner." locale="zh" localized="${decision.reasonText}${decision.leaderText ? ': ' + decision.leaderText : ''}。打开率不是衡量标准；由人选择胜出方。"/>
     <moqui.basic.LocalizedMessage original="${delivery.waitingCount} recipients wait to be handed off." locale="zh" localized="${delivery.waitingCount} 位收件人等待被交出。"/>
-    <moqui.basic.LocalizedMessage original="${event.confirmedCount} confirmed · ${event.heldCount} held · ${event.waitlistedCount} waitlisted${event.online ? ' · online' : ''}" locale="zh" localized="${event.confirmedCount} 已确认 · ${event.heldCount} 已保留 · ${event.waitlistedCount} 等候${event.online ? ' · 在线' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${event.confirmedCount} confirmed · ${event.heldCount} held · ${event.waitlistedCount} waitlisted${event.online ? ' · online' : ''}" locale="zh" localized="${event.confirmedCount} 已确认 · ${event.heldCount} 已保留 · ${event.waitlistedCount} 等候${event.online ? ' · online' : ''}"/>
     <moqui.basic.LocalizedMessage original="${exp.winnerText}, chosen ${exp.winnerChosenDateText} by ${exp.winnerChosenByName}: ${exp.winnerReason}" locale="zh" localized="${exp.winnerText}，于 ${exp.winnerChosenDateText} 由 ${exp.winnerChosenByName} 选定：${exp.winnerReason}"/>
     <moqui.basic.LocalizedMessage original="${leadHandoffs?.captured} answers captured · ${leadHandoffs?.handedOff} handed to Sales" locale="zh" localized="${leadHandoffs?.captured} 份已捕获的回答 · ${leadHandoffs?.handedOff} 已移交到销售"/>
     <moqui.basic.LocalizedMessage original="${marketingContact.label}: engagement" locale="zh" localized="${marketingContact.label}：互动"/>
     <moqui.basic.LocalizedMessage original="${preview.carriedCount} members will be filed on ${preview.targetName}: ${totals.accepted} accepted with their evidence, ${totals.pending} pending confirmation. A withdrawal since this preview still wins." locale="zh" localized="${preview.carriedCount} 名成员将记入 ${preview.targetName}：${totals.accepted} 名已凭证据接受，${totals.pending} 名待确认。此预览之后的退出仍然有效。"/>
     <moqui.basic.LocalizedMessage original="${preview.conflictCount} members are not carried: they withdrew from a source or from the target." locale="zh" localized="${preview.conflictCount} 名成员不会转入：他们已从某个来源或从目标退出。"/>
-    <moqui.basic.LocalizedMessage original="${preview?.sampleText}: ${preview?.handedOff ? 'a lead in ' + preview?.queueText + '\'s queue' : 'not handed off'}" locale="zh" localized="${preview?.sampleText}: ${preview?.handedOff ? '线索在 ' + preview?.queueText + ' 的队列中' : '未移交'}"/>
     <moqui.basic.LocalizedMessage original="${preview?.sampleText}: a recipient's own first and last name take their place" locale="zh" localized="${preview?.sampleText}：由收件人自己的名和姓代替"/>
-    <moqui.basic.LocalizedMessage original="${recipient.addressText}${recipient.tracked ? '' : ' · untracked'}" locale="zh" localized="${recipient.addressText}${recipient.tracked ? '' : ' · 未跟踪'}"/>
     <moqui.basic.LocalizedMessage original="${report.fromText} – ${report.thruText}, as of ${report.asOfText}. ${report.basis}" locale="zh" localized="${report.fromText} – ${report.thruText}，截至 ${report.asOfText}。${report.basis}"/>
     <moqui.basic.LocalizedMessage original="${report.hiddenCount} orders you may not open in Sales or Commerce are counted above and not listed." locale="zh" localized="${report.hiddenCount} 笔您不能在销售或商务中打开的订单已计入上方，且未列出。"/>
     <moqui.basic.LocalizedMessage original="${send.eligibleCount} eligible recipients at revision ${send.sendRevision}." locale="zh" localized="${send.eligibleCount} 名符合条件的收件人，修订 ${send.sendRevision}。"/>
@@ -251,12 +247,12 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Delivered over accepted; not available without receipts" locale="zh" localized="已投递占已接受的比例；没有回执则不可用"/>
     <moqui.basic.LocalizedMessage original="Deliveries by organization" locale="zh" localized="按组织的投递"/>
     <moqui.basic.LocalizedMessage original="Deliveries by state" locale="zh" localized="按状态的投递"/>
-    <moqui.basic.LocalizedMessage original="Delivery ${recipient.deliveryId}: ${recipient.deliveryStateText} · ${recipient.attempts} attempts${recipient.providerMessageId ? ' · message ' + recipient.providerMessageId : ''}" locale="zh" localized="投递 ${recipient.deliveryId}：${recipient.deliveryStateText} · ${recipient.attempts} 次尝试${recipient.providerMessageId ? ' · 消息 ' + recipient.providerMessageId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Delivery ${recipient.deliveryId}: ${recipient.deliveryStateText} · ${recipient.attempts} attempts${recipient.providerMessageId ? ' · message ' + recipient.providerMessageId : ''}" locale="zh" localized="投递 ${recipient.deliveryId}：${recipient.deliveryStateText} · ${recipient.attempts} 次尝试${recipient.providerMessageId ? ' · message ' + recipient.providerMessageId : ''}"/>
     <moqui.basic.LocalizedMessage original="Delivery analysis" locale="zh" localized="投递分析"/>
     <moqui.basic.LocalizedMessage original="Delivery and recipients" locale="zh" localized="投递与收件人"/>
     <moqui.basic.LocalizedMessage original="Delivery by send" locale="zh" localized="按发送的投递"/>
     <moqui.basic.LocalizedMessage original="Delivery rate" locale="zh" localized="投递率"/>
-    <moqui.basic.LocalizedMessage original="Destination: ${link.destinationText}${link.pageText ? ' (' + link.pageText + ')' : ''}" locale="zh" localized="目标：${link.destinationText}${link.pageText ? '（' + link.pageText + '）' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Destination: ${link.destinationText}${link.pageText ? ' (' + link.pageText + ')' : ''}" locale="zh" localized="目标：${link.destinationText}${link.pageText ? ' (' + link.pageText + ')' : ''}"/>
     <moqui.basic.LocalizedMessage original="Dimension (all of them)" locale="zh" localized="维度（全部）"/>
     <moqui.basic.LocalizedMessage original="Distribution" locale="zh" localized="分发"/>
     <moqui.basic.LocalizedMessage original="Download error rows" locale="zh" localized="下载错误行"/>
@@ -314,7 +310,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Enrolls a subscriber of ${automation.topicName} who asked for it: their consent is checked now and before every step." locale="zh" localized="加入请求了它的 ${automation.topicName} 订阅者：现在以及每一步之前都会检查其同意。"/>
     <moqui.basic.LocalizedMessage original="Entry code" locale="zh" localized="入场码"/>
     <moqui.basic.LocalizedMessage original="Event ${workEffortId} is not available: it is not an event of your organizations, or its registration setup is for events managers." locale="zh" localized="活动 ${workEffortId} 不可用：不是您组织的活动，或其登记设置仅供活动管理员使用。"/>
-    <moqui.basic.LocalizedMessage original="Event: ${offer?.offerText} · ${offer?.whenText} · when they ${offer?.triggerEnumId == 'MltAttended' ? 'attend' : 'register'}" locale="zh" localized="活动：${offer?.offerText} · ${offer?.whenText} · 当他们${offer?.triggerEnumId == 'MltAttended' ? '出席' : '登记'}"/>
+    <moqui.basic.LocalizedMessage original="Event: ${offer?.offerText} · ${offer?.whenText} · when they ${offer?.triggerEnumId == 'MltAttended' ? 'attend' : 'register'}" locale="zh" localized="活动：${offer?.offerText} · ${offer?.whenText} · 当他们${offer?.triggerEnumId == 'MltAttended' ? 'attend' : 'register'}"/>
     <moqui.basic.LocalizedMessage original="Every campaign, list and segment belongs to an organization." locale="zh" localized="每个营销活动、列表和细分都属于一个组织。"/>
     <moqui.basic.LocalizedMessage original="Every row" locale="zh" localized="每一行"/>
     <moqui.basic.LocalizedMessage original="Evidence column" locale="zh" localized="证据列"/>
@@ -355,7 +351,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="For an order or cart trigger" locale="zh" localized="用于订单或购物车触发器"/>
     <moqui.basic.LocalizedMessage original="For before the start or after the end" locale="zh" localized="用于开始之前或结束之后"/>
     <moqui.basic.LocalizedMessage original="Found on" locale="zh" localized="发现于"/>
-    <moqui.basic.LocalizedMessage original="From ${link.fromDateText}${link.thruDateText ? ' until ' + link.thruDateText : ''}" locale="zh" localized="从 ${link.fromDateText}${link.thruDateText ? ' 直到 ' + link.thruDateText : ''}"/>
+    <moqui.basic.LocalizedMessage original="From ${link.fromDateText}${link.thruDateText ? ' until ' + link.thruDateText : ''}" locale="zh" localized="从 ${link.fromDateText}${link.thruDateText ? ' until ' + link.thruDateText : ''}"/>
     <moqui.basic.LocalizedMessage original="From ${resultsFound.fromText} to ${resultsFound.thruText}, its child campaigns counted once; amounts by currency." locale="zh" localized="从 ${resultsFound.fromText} 到 ${resultsFound.thruText}，其子营销活动只计一次；金额按货币。"/>
     <moqui.basic.LocalizedMessage original="From merges" locale="zh" localized="来自合并"/>
     <moqui.basic.LocalizedMessage original="From now on it admits by its trigger and runs each due step, checking each person's consent, suppression and the goal again before every step. Overdue steps run a page at a time, within the caps." locale="zh" localized="从现在起按其触发器准入，并运行每个到期步骤，每一步之前再次检查每个人的同意、抑制和目标。逾期步骤在上限内逐页运行。"/>
@@ -454,7 +450,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Marketing reports" locale="zh" localized="营销报表"/>
     <moqui.basic.LocalizedMessage original="Marketing settings" locale="zh" localized="营销设置"/>
     <moqui.basic.LocalizedMessage original="Marketing setup" locale="zh" localized="营销准备"/>
-    <moqui.basic.LocalizedMessage original="Match ${filter?.match == 'any' ? 'all' : 'any'} instead" locale="zh" localized="改为匹配${filter?.match == 'any' ? '全部' : '任一'}"/>
+    <moqui.basic.LocalizedMessage original="Match ${filter?.match == 'any' ? 'all' : 'any'} instead" locale="zh" localized="改为匹配${filter?.match == 'any' ? 'all' : 'any'}"/>
     <moqui.basic.LocalizedMessage original="Matches segment" locale="zh" localized="匹配细分"/>
     <moqui.basic.LocalizedMessage original="Members now" locale="zh" localized="当前成员"/>
     <moqui.basic.LocalizedMessage original="Merge into ${preview.targetName}" locale="zh" localized="合并到 ${preview.targetName}"/>
@@ -495,7 +491,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="New tracking link" locale="zh" localized="新建跟踪链接"/>
     <moqui.basic.LocalizedMessage original="New tracking link for ${campaign.campaignName}" locale="zh" localized="为 ${campaign.campaignName} 新建跟踪链接"/>
     <moqui.basic.LocalizedMessage original="Next try" locale="zh" localized="下次尝试"/>
-    <moqui.basic.LocalizedMessage original="Next: step ${enrollment.nextSequenceNum}, due ${enrollment.nextDueText}${enrollment.dueNote ? ' · waiting for: ' + enrollment.dueNote : ''}" locale="zh" localized="下一步：步骤 ${enrollment.nextSequenceNum}，到期 ${enrollment.nextDueText}${enrollment.dueNote ? ' · 等待：' + enrollment.dueNote : ''}"/>
+    <moqui.basic.LocalizedMessage original="Next: step ${enrollment.nextSequenceNum}, due ${enrollment.nextDueText}${enrollment.dueNote ? ' · waiting for: ' + enrollment.dueNote : ''}" locale="zh" localized="下一步：步骤 ${enrollment.nextSequenceNum}，到期 ${enrollment.nextDueText}${enrollment.dueNote ? ' · waiting for: ' + enrollment.dueNote : ''}"/>
     <moqui.basic.LocalizedMessage original="No A/B test" locale="zh" localized="无 A/B 测试"/>
     <moqui.basic.LocalizedMessage original="No answer has been handed off yet." locale="zh" localized="尚未移交任何回答。"/>
     <moqui.basic.LocalizedMessage original="No approval asked by then." locale="zh" localized="到那时尚未请求审批。"/>
@@ -511,12 +507,12 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No costs recorded by then." locale="zh" localized="到那时尚未记录成本。"/>
     <moqui.basic.LocalizedMessage original="No costs recorded yet." locale="zh" localized="尚无已记录的成本。"/>
     <moqui.basic.LocalizedMessage original="No event yet." locale="zh" localized="尚无活动。"/>
-    <moqui.basic.LocalizedMessage original="No explicit members${segment.segmentKindEnumId == 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}" locale="zh" localized="无明确成员${segment.segmentKindEnumId == 'MskExplicit' ? '：在您添加之前，此细分不匹配任何人。' : '。'}"/>
+    <moqui.basic.LocalizedMessage original="No explicit members${segment.segmentKindEnumId == 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}" locale="zh" localized="无明确成员${segment.segmentKindEnumId == 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}"/>
     <moqui.basic.LocalizedMessage original="No filter: the rules and the included members decide." locale="zh" localized="无筛选：由规则和已包含的成员决定。"/>
     <moqui.basic.LocalizedMessage original="No imports yet." locale="zh" localized="尚无导入。"/>
     <moqui.basic.LocalizedMessage original="No lead rule yet: its answers are not handed to Sales." locale="zh" localized="尚无线索规则：其回答不会移交到销售。"/>
     <moqui.basic.LocalizedMessage original="No lists or segments linked yet." locale="zh" localized="尚无已链接的列表或细分。"/>
-    <moqui.basic.LocalizedMessage original="No members here${can.canRequest ? ' · Add them with their evidence: Add members.' : '.'}" locale="zh" localized="此处没有成员${can.canRequest ? ' · 请凭其证据添加：添加成员。' : '。'}"/>
+    <moqui.basic.LocalizedMessage original="No members here${can.canRequest ? ' · Add them with their evidence: Add members.' : '.'}" locale="zh" localized="此处没有成员${can.canRequest ? ' · Add them with their evidence: Add members.' : '.'}"/>
     <moqui.basic.LocalizedMessage original="No more recipients are handed off until it is resumed; messages already with the delivery service may still go out." locale="zh" localized="在重新继续之前不再交出更多收件人；已经交给投递服务的消息仍可能发出。"/>
     <moqui.basic.LocalizedMessage original="No notice yet: a confirmation notice tells each registrant their place." locale="zh" localized="尚无通知：确认通知会告诉每位登记人其名额。"/>
     <moqui.basic.LocalizedMessage original="No offer" locale="zh" localized="无方案"/>
@@ -525,7 +521,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No one here. A segment finds people; it never subscribes them." locale="zh" localized="此处没有人。细分查找人员；从不订阅他们。"/>
     <moqui.basic.LocalizedMessage original="No order was placed in this period." locale="zh" localized="此期间没有下达订单。"/>
     <moqui.basic.LocalizedMessage original="No promotion linked yet." locale="zh" localized="尚无已链接的促销活动。"/>
-    <moqui.basic.LocalizedMessage original="No registration offer yet.${canAddOffer ? ' Add one with New offer: its seats, then its tickets, questions and notices.' : ''}" locale="zh" localized="尚无登记方案。${canAddOffer ? ' 请用新建方案添加：先是名额，然后是门票、问题和通知。' : ''}"/>
+    <moqui.basic.LocalizedMessage original="No registration offer yet.${canAddOffer ? ' Add one with New offer: its seats, then its tickets, questions and notices.' : ''}" locale="zh" localized="尚无登记方案。${canAddOffer ? ' Add one with New offer: its seats, then its tickets, questions and notices.' : ''}"/>
     <moqui.basic.LocalizedMessage original="No rows to show." locale="zh" localized="没有可显示的行。"/>
     <moqui.basic.LocalizedMessage original="No rules: the segment matches its filter and its included members." locale="zh" localized="无规则：细分匹配其筛选和已包含的成员。"/>
     <moqui.basic.LocalizedMessage original="No send carries it yet." locale="zh" localized="尚无发送承载它。"/>
@@ -677,8 +673,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Release ${exp.winnerText} to the remainder" locale="zh" localized="将 ${exp.winnerText} 发给其余受众"/>
     <moqui.basic.LocalizedMessage original="Release ${send.sendName}" locale="zh" localized="发出 ${send.sendName}"/>
     <moqui.basic.LocalizedMessage original="Release the winner" locale="zh" localized="发出胜出方"/>
-    <moqui.basic.LocalizedMessage original="Released ${delivery.releasedDateText} by ${delivery.releasedByName}${delivery.selfDispatch ? ' (one-person team)' : ''} to ${delivery.releasedCount} recipients." locale="zh" localized="于 ${delivery.releasedDateText} 由 ${delivery.releasedByName} 发出${delivery.selfDispatch ? '（单人团队）' : ''}，发给 ${delivery.releasedCount} 位收件人。"/>
-    <moqui.basic.LocalizedMessage original="Released ${exp.winnerReleasedDateText} by ${exp.winnerReleasedByName}${exp.winnerSelfDispatch ? ' (one-person team)' : ''} to ${exp.winnerReleaseCount} recipients; ${exp.winnerDroppedCount} left out (no longer in the audience, or sent already)." locale="zh" localized="于 ${exp.winnerReleasedDateText} 由 ${exp.winnerReleasedByName} 发出${exp.winnerSelfDispatch ? '（单人团队）' : ''}，发给 ${exp.winnerReleaseCount} 位收件人；${exp.winnerDroppedCount} 人未包括（已不在受众中，或已经发送）。"/>
+    <moqui.basic.LocalizedMessage original="Released ${delivery.releasedDateText} by ${delivery.releasedByName}${delivery.selfDispatch ? ' (one-person team)' : ''} to ${delivery.releasedCount} recipients." locale="zh" localized="于 ${delivery.releasedDateText} 由 ${delivery.releasedByName} 发出${delivery.selfDispatch ? ' (one-person team)' : ''}，发给 ${delivery.releasedCount} 位收件人。"/>
+    <moqui.basic.LocalizedMessage original="Released ${exp.winnerReleasedDateText} by ${exp.winnerReleasedByName}${exp.winnerSelfDispatch ? ' (one-person team)' : ''} to ${exp.winnerReleaseCount} recipients; ${exp.winnerDroppedCount} left out (no longer in the audience, or sent already)." locale="zh" localized="于 ${exp.winnerReleasedDateText} 由 ${exp.winnerReleasedByName} 发出${exp.winnerSelfDispatch ? ' (one-person team)' : ''}，发给 ${exp.winnerReleaseCount} 位收件人；${exp.winnerDroppedCount} 人未包括（已不在受众中，或已经发送）。"/>
     <moqui.basic.LocalizedMessage original="Remove ${assetLabel} from the message" locale="zh" localized="从消息中移除 ${assetLabel}"/>
     <moqui.basic.LocalizedMessage original="Remove ${label}" locale="zh" localized="移除 ${label}"/>
     <moqui.basic.LocalizedMessage original="Remove a condition" locale="zh" localized="移除一个条件"/>
@@ -800,7 +796,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The provider's record or what the investigation found" locale="zh" localized="服务商的记录，或调查所发现的情况"/>
     <moqui.basic.LocalizedMessage original="The public page" locale="zh" localized="公开页面"/>
     <moqui.basic.LocalizedMessage original="The recipients are the topic's subscribers whom these find, less those these leave out. A change ends an approval." locale="zh" localized="收件人是这些条件找到的话题订阅者，减去这些条件排除的人。更改会结束一项审批。"/>
-    <moqui.basic.LocalizedMessage original="The recipients not yet handed off are not sent. ${delivery.released ? delivery.inFlightCount + ' messages already with the delivery service may still go out.' : ''}" locale="zh" localized="尚未交出的收件人不会发送。${delivery.released ? delivery.inFlightCount + ' 条已交给投递服务的消息仍可能发出。' : ''}"/>
+    <moqui.basic.LocalizedMessage original="The recipients not yet handed off are not sent. ${delivery.released ? delivery.inFlightCount + ' messages already with the delivery service may still go out.' : ''}" locale="zh" localized="尚未交出的收件人不会发送。${delivery.released ? delivery.inFlightCount + ' messages already with the delivery service may still go out.' : ''}"/>
     <moqui.basic.LocalizedMessage original="The records awaiting adoption cannot be listed just now." locale="zh" localized="此刻无法列出等待归入的记录。"/>
     <moqui.basic.LocalizedMessage original="The remainder: ${remainderText}" locale="zh" localized="其余：${remainderText}"/>
     <moqui.basic.LocalizedMessage original="The rest is the send's content" locale="zh" localized="其余部分是发送的内容"/>
@@ -842,7 +838,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Tracking links" locale="zh" localized="跟踪链接"/>
     <moqui.basic.LocalizedMessage original="Tracking-enabled" locale="zh" localized="已启用跟踪"/>
     <moqui.basic.LocalizedMessage original="Trigger segment" locale="zh" localized="触发细分"/>
-    <moqui.basic.LocalizedMessage original="Trigger: ${automation.triggerText}${automation.triggerSegmentName ? ' · segment ' + automation.triggerSegmentName : ''}${automation.storeName ? ' · store ' + automation.storeName : ''}${automation.offerName ? ' · event ' + automation.offerName : ''}" locale="zh" localized="触发器：${automation.triggerText}${automation.triggerSegmentName ? ' · 细分 ' + automation.triggerSegmentName : ''}${automation.storeName ? ' · 商店 ' + automation.storeName : ''}${automation.offerName ? ' · 活动 ' + automation.offerName : ''}"/>
+    <moqui.basic.LocalizedMessage original="Trigger: ${automation.triggerText}${automation.triggerSegmentName ? ' · segment ' + automation.triggerSegmentName : ''}${automation.storeName ? ' · store ' + automation.storeName : ''}${automation.offerName ? ' · event ' + automation.offerName : ''}" locale="zh" localized="触发器：${automation.triggerText}${automation.triggerSegmentName ? ' · segment ' + automation.triggerSegmentName : ''}${automation.storeName ? ' · store ' + automation.storeName : ''}${automation.offerName ? ' · event ' + automation.offerName : ''}"/>
     <moqui.basic.LocalizedMessage original="Try the chosen handoffs again" locale="zh" localized="再次尝试所选移交"/>
     <moqui.basic.LocalizedMessage original="Two variants of the content go to equal samples; the rest of the prepared audience waits for the winner. Setting it up ends an approval." locale="zh" localized="内容的两个变体发往相等的样本；已准备受众的其余部分等待胜出方。设置它会结束一项审批。"/>
     <moqui.basic.LocalizedMessage original="Two variants of the content go to equal samples; the rest of the prepared audience waits until you choose the winner and a dispatcher releases it. Setting it up ends an approval." locale="zh" localized="内容的两个变体发往相等的样本；已准备受众的其余部分一直等待，直到您选定胜出方并由发送员发出。设置它会结束一项审批。"/>
