@@ -15,8 +15,10 @@ along with this software (see the LICENSE.md file). If not, see
 
 <entity-facade-xml type="es">
     <moqui.basic.LocalizedMessage original="${count} and others" locale="es" localized="${count} y otros"/>
+    <moqui.basic.LocalizedMessage original="${field} (as read only alone)" locale="es" localized="${field} (solo como de solo lectura)"/>
     <moqui.basic.LocalizedMessage original="${field} always has a value" locale="es" localized="${field} siempre tiene un valor"/>
     <moqui.basic.LocalizedMessage original="${field} is not a field that a rule is made for" locale="es" localized="${field} no es un campo para el que se creen reglas"/>
+    <moqui.basic.LocalizedMessage original="${field} is on no form of a work item, so it is not required" locale="es" localized="${field} no está en ningún formulario de un elemento de trabajo, así que no es obligatorio"/>
     <moqui.basic.LocalizedMessage original="${fromText} to ${toText}" locale="es" localized="${fromText} a ${toText}"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to} taken out" locale="es" localized="${from} a ${to} quitado"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to}: ${name}" locale="es" localized="${from} a ${to}: ${name}"/>
@@ -60,9 +62,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Act+rem/bgt" locale="es" localized="Real+rest/ppto"/>
     <moqui.basic.LocalizedMessage original="Act+rem/est" locale="es" localized="Real+rest/est"/>
     <moqui.basic.LocalizedMessage original="All organizations share the work statuses and flows: a Projects administrator not limited to one changes them" locale="es" localized="Todas las organizaciones comparten los estados y flujos de trabajo: los cambia un administrador de Proyectos no limitado a una"/>
-    <moqui.basic.LocalizedMessage original="An item that is open has no resolution, so this rule does nothing" locale="es" localized="Un elemento abierto no tiene resolución, así que esta regla no hace nada"/>
     <moqui.basic.LocalizedMessage original="Another rule has this field read only: where both hold, it is read only and not required" locale="es" localized="Otra regla hace este campo de solo lectura: donde se aplican ambas, es de solo lectura y no obligatorio"/>
-    <moqui.basic.LocalizedMessage original="Another type or project gives ${workEffortId} another status flow, and one of the two keeps a move for a role: once work on it has begun a manager of its project changes it" locale="es" localized="Otro tipo o proyecto da a ${workEffortId} otro flujo de estados, y uno de los dos reserva un movimiento para un rol: una vez empezado el trabajo lo cambia un gestor de su proyecto"/>
+    <moqui.basic.LocalizedMessage original="Another type or project gives ${workEffortId} other rules for its moves and fields: once work on it has begun a manager of its project changes it" locale="es" localized="Otro tipo o proyecto da a ${workEffortId} otras reglas para sus movimientos y campos: una vez empezado el trabajo lo cambia un gestor de su proyecto"/>
     <moqui.basic.LocalizedMessage original="Any project, every organization" locale="es" localized="Cualquier proyecto, todas las organizaciones"/>
     <moqui.basic.LocalizedMessage original="Anyone who may change an item can make themselves its assignee. While a move is kept for the reporter or the owner, a manager of the project says who that is." locale="es" localized="Quien pueda cambiar un elemento puede hacerse su responsable. Mientras un movimiento se reserve para el informador o el propietario, un gestor del proyecto dice quién es."/>
     <moqui.basic.LocalizedMessage original="Anyone who may change the item" locale="es" localized="Quien pueda cambiar el elemento"/>
@@ -145,12 +146,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Status Flow of Tasks" locale="es" localized="Flujo de estados de las tareas"/>
     <moqui.basic.LocalizedMessage original="The Default flow keeps its name and is always offered" locale="es" localized="El flujo predeterminado conserva su nombre y siempre se ofrece"/>
     <moqui.basic.LocalizedMessage original="The field has ended, so this rule does nothing" locale="es" localized="El campo ha finalizado, así que esta regla no hace nada"/>
-    <moqui.basic.LocalizedMessage original="The flow does not have this status, so this rule does nothing" locale="es" localized="El flujo no tiene este estado, así que esta regla no hace nada"/>
     <moqui.basic.LocalizedMessage original="The import runs on; this page shows how far it is" locale="es" localized="La importación sigue; esta página muestra hasta dónde va"/>
     <moqui.basic.LocalizedMessage original="The managers of the project may always. The others are told who may." locale="es" localized="Los gestores del proyecto siempre pueden. A los demás se les dice quién puede."/>
     <moqui.basic.LocalizedMessage original="The project's" locale="es" localized="El del proyecto"/>
     <moqui.basic.LocalizedMessage original="The rules of the project do not allow this change now" locale="es" localized="Las reglas del proyecto no permiten este cambio ahora"/>
-    <moqui.basic.LocalizedMessage original="The status flow keeps a move for the ${role} of an item, so a manager of the project says who that is" locale="es" localized="El flujo de estados reserva un movimiento para el ${role} de un elemento, así que un gestor del proyecto dice quién es"/>
+    <moqui.basic.LocalizedMessage original="The status flow has a rule for the ${role} of an item, so a manager of the project says who that is" locale="es" localized="El flujo de estados tiene una regla para el ${role} de un elemento, así que un gestor del proyecto dice quién es"/>
     <moqui.basic.LocalizedMessage original="The statuses an item goes through, and from which to which" locale="es" localized="Los estados por los que pasa un elemento, y de cuál a cuál"/>
     <moqui.basic.LocalizedMessage original="Their working schedule (People)" locale="es" localized="Su horario de trabajo (Personas)"/>
     <moqui.basic.LocalizedMessage original="There is no such rule" locale="es" localized="No existe esa regla"/>
