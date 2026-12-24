@@ -14,6 +14,7 @@ along with this software (see the LICENSE.md file). If not, see
 -->
 <entity-facade-xml type="es">
     <moqui.basic.LocalizedMessage original="A buyer releases it" locale="es" localized="La libera un comprador"/>
+    <moqui.basic.LocalizedMessage original="A card is still authorized that the completed order does not need; it is released once what was shipped is billed and paid another way, or Accounting releases it" locale="es" localized="Sigue autorizada una tarjeta que la orden completada no necesita; se libera cuando lo enviado esté facturado y pagado de otra forma, o la libera Contabilidad"/>
     <moqui.basic.LocalizedMessage original="A credit approver in Accounting releases it" locale="es" localized="La libera un aprobador de crédito de Contabilidad"/>
     <moqui.basic.LocalizedMessage original="A gateway approved a payment that was recorded as not done, after it was sent again or ended; release it at the gateway" locale="es" localized="Una pasarela aprobó un pago registrado como no realizado, después de enviarse de nuevo o de terminar; libérelo en la pasarela"/>
     <moqui.basic.LocalizedMessage original="A payment changed since it was sent to its gateway; authorize it again" locale="es" localized="Un pago cambió desde que se envió a su pasarela; autorícelo de nuevo"/>
@@ -250,8 +251,12 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The approver is someone on the project: a manager or a client contact" locale="es" localized="El aprobador es alguien del proyecto: un gestor o un contacto del cliente"/>
     <moqui.basic.LocalizedMessage original="The capacity is a number of 0 or more" locale="es" localized="La capacidad es un número de 0 o más"/>
     <moqui.basic.LocalizedMessage original="The card was not accepted" locale="es" localized="La tarjeta no fue aceptada"/>
+    <moqui.basic.LocalizedMessage original="The card&apos;s authorization is released once what was shipped is billed and paid another way." locale="es" localized="La autorización de la tarjeta se libera cuando lo enviado esté facturado y pagado de otra forma."/>
     <moqui.basic.LocalizedMessage original="The card&apos;s authorization is released." locale="es" localized="Se libera la autorización de la tarjeta."/>
+    <moqui.basic.LocalizedMessage original="The card&apos;s authorization of ${amountText} is released once what was shipped is billed and paid another way." locale="es" localized="La autorización de la tarjeta por ${amountText} se libera cuando lo enviado esté facturado y pagado de otra forma."/>
     <moqui.basic.LocalizedMessage original="The card&apos;s authorization of ${amountText} is released." locale="es" localized="Se libera la autorización de la tarjeta por ${amountText}."/>
+    <moqui.basic.LocalizedMessage original="The card&apos;s authorization of ${amountText} stays: its gateway has no release here, so Accounting releases it there." locale="es" localized="La autorización de la tarjeta por ${amountText} se mantiene: no se puede liberar en su pasarela desde aquí, así que Contabilidad la libera allí."/>
+    <moqui.basic.LocalizedMessage original="The card&apos;s authorization stays: its gateway has no release here, so Accounting releases it there." locale="es" localized="La autorización de la tarjeta se mantiene: no se puede liberar en su pasarela desde aquí, así que Contabilidad la libera allí."/>
     <moqui.basic.LocalizedMessage original="The carrier corrected the address to" locale="es" localized="El transportista corrigió la dirección a"/>
     <moqui.basic.LocalizedMessage original="The change adds a shipping charge" locale="es" localized="El cambio añade un cargo de envío"/>
     <moqui.basic.LocalizedMessage original="The client approves the project estimate through this milestone's gate." locale="es" localized="El cliente aprueba la estimación del proyecto por la compuerta de este hito."/>

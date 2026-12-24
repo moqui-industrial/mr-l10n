@@ -14,6 +14,7 @@ along with this software (see the LICENSE.md file). If not, see
 -->
 <entity-facade-xml type="zh">
     <moqui.basic.LocalizedMessage original="A buyer releases it" locale="zh" localized="由采购员解除"/>
+    <moqui.basic.LocalizedMessage original="A card is still authorized that the completed order does not need; it is released once what was shipped is billed and paid another way, or Accounting releases it" locale="zh" localized="仍有一张卡的授权是已完成的订单不需要的；已发货的部分开票并以其他方式付清后将被释放，或由会计释放"/>
     <moqui.basic.LocalizedMessage original="A credit approver in Accounting releases it" locale="zh" localized="由会计的信用审批人解除"/>
     <moqui.basic.LocalizedMessage original="A gateway approved a payment that was recorded as not done, after it was sent again or ended; release it at the gateway" locale="zh" localized="网关批准了一笔记录为未完成的付款，而它已重新发送或已结束；请在网关处释放"/>
     <moqui.basic.LocalizedMessage original="A payment changed since it was sent to its gateway; authorize it again" locale="zh" localized="付款在发送到网关后已变更；请重新授权"/>
@@ -250,8 +251,12 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The approver is someone on the project: a manager or a client contact" locale="zh" localized="审批人须是项目中的人：管理人员或客户联系人"/>
     <moqui.basic.LocalizedMessage original="The capacity is a number of 0 or more" locale="zh" localized="容量须为 0 或更大的数字"/>
     <moqui.basic.LocalizedMessage original="The card was not accepted" locale="zh" localized="卡未被接受"/>
+    <moqui.basic.LocalizedMessage original="The card&apos;s authorization is released once what was shipped is billed and paid another way." locale="zh" localized="已发货的部分开票并以其他方式付清后，卡的授权将被释放。"/>
     <moqui.basic.LocalizedMessage original="The card&apos;s authorization is released." locale="zh" localized="卡的授权将被释放。"/>
+    <moqui.basic.LocalizedMessage original="The card&apos;s authorization of ${amountText} is released once what was shipped is billed and paid another way." locale="zh" localized="已发货的部分开票并以其他方式付清后，卡的 ${amountText} 授权将被释放。"/>
     <moqui.basic.LocalizedMessage original="The card&apos;s authorization of ${amountText} is released." locale="zh" localized="卡的 ${amountText} 授权将被释放。"/>
+    <moqui.basic.LocalizedMessage original="The card&apos;s authorization of ${amountText} stays: its gateway has no release here, so Accounting releases it there." locale="zh" localized="卡的 ${amountText} 授权将保留：无法从此处在其网关释放，由会计在网关释放。"/>
+    <moqui.basic.LocalizedMessage original="The card&apos;s authorization stays: its gateway has no release here, so Accounting releases it there." locale="zh" localized="卡的授权将保留：无法从此处在其网关释放，由会计在网关释放。"/>
     <moqui.basic.LocalizedMessage original="The carrier corrected the address to" locale="zh" localized="承运商将地址更正为"/>
     <moqui.basic.LocalizedMessage original="The change adds a shipping charge" locale="zh" localized="此变更添加运费"/>
     <moqui.basic.LocalizedMessage original="The client approves the project estimate through this milestone's gate." locale="zh" localized="客户通过此里程碑的关口批准项目估算。"/>
