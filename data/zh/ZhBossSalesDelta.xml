@@ -74,6 +74,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="An account of the organization; none for a template" locale="zh" localized="组织的客户账户；模板则无"/>
     <moqui.basic.LocalizedMessage original="An approved sales order; it stays as it is and a copy holds the schedule" locale="zh" localized="已批准的销售订单；原单保持不变，副本承载计划"/>
     <moqui.basic.LocalizedMessage original="An order is made only while the agreement applies" locale="zh" localized="仅在协议有效期间生成订单"/>
+    <moqui.basic.LocalizedMessage original="Approval needed" locale="zh" localized="需要批准"/>
     <moqui.basic.LocalizedMessage original="Approval of quote ${orderId} · revision ${preview?.orderRevision}" locale="zh" localized="报价 ${orderId} 的审批 · 修订 ${preview?.orderRevision}"/>
     <moqui.basic.LocalizedMessage original="Approvals a quote needs" locale="zh" localized="报价所需的审批"/>
     <moqui.basic.LocalizedMessage original="As of ${report.asOfText} · ${report.openDealCount} open opportunities · ${report.openLeadCount} open leads" locale="zh" localized="截至 ${report.asOfText} · ${report.openDealCount} 个未结商机 · ${report.openLeadCount} 个未结线索"/>
@@ -82,6 +83,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Average age" locale="zh" localized="平均时长"/>
     <moqui.basic.LocalizedMessage original="Awaiting a response" locale="zh" localized="等待回复"/>
     <moqui.basic.LocalizedMessage original="Awaiting approval or on hold" locale="zh" localized="待审批或暂挂中"/>
+    <moqui.basic.LocalizedMessage original="Changes of quote ${orderId}" locale="zh" localized="报价 ${orderId} 的变更"/>
+    <moqui.basic.LocalizedMessage original="Customer and terms" locale="zh" localized="客户和条款"/>
     <moqui.basic.LocalizedMessage original="Declined or withdrawn" locale="zh" localized="已谢绝或已撤回"/>
     <moqui.basic.LocalizedMessage original="Back to contacts" locale="zh" localized="返回联系人"/>
     <moqui.basic.LocalizedMessage original="Back to duplicates" locale="zh" localized="返回重复项"/>
@@ -202,6 +205,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Invoice Discount %" locale="zh" localized="发票折扣 %"/>
     <moqui.basic.LocalizedMessage original="Invoice Discounts" locale="zh" localized="发票折扣"/>
     <moqui.basic.LocalizedMessage original="Items · ${templateLines.length}" locale="zh" localized="项目 · ${templateLines.length}"/>
+    <moqui.basic.LocalizedMessage original="Its approval was refused" locale="zh" localized="其审批被拒绝"/>
     <moqui.basic.LocalizedMessage original="Its items, prices and terms are copied" locale="zh" localized="复制其项目、价格和条款"/>
     <moqui.basic.LocalizedMessage original="Its memberships end with it; its members keep the work they did." locale="zh" localized="成员关系随之结束；成员保留自己做过的工作。"/>
     <moqui.basic.LocalizedMessage original="Keep mine" locale="zh" localized="保留我的"/>
@@ -276,6 +280,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No current team: add one in Teams to take mail." locale="zh" localized="没有当前团队：在团队中添加一个以接收邮件。"/>
     <moqui.basic.LocalizedMessage original="No deal of this forecast closes in the period." locale="zh" localized="此预测没有交易在本期间成交。"/>
     <moqui.basic.LocalizedMessage original="No defaults yet: a new quote's end is left open and unverified inquiries are kept 30 days. Publish the first with Publish new defaults." locale="zh" localized="尚无默认值：新报价的结束日期保持开放，未核实咨询保留 30 天。用发布新默认值发布第一套。"/>
+    <moqui.basic.LocalizedMessage original="No end set" locale="zh" localized="未设结束日期"/>
     <moqui.basic.LocalizedMessage original="No estimate" locale="zh" localized="无估计"/>
     <moqui.basic.LocalizedMessage original="No lead source yet: create one." locale="zh" localized="尚无线索来源：请新建一个。"/>
     <moqui.basic.LocalizedMessage original="No member: add the first." locale="zh" localized="没有成员：添加第一位。"/>
@@ -293,6 +298,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No target yet: set the first with New target." locale="zh" localized="尚无目标：用新建目标设置第一个。"/>
     <moqui.basic.LocalizedMessage original="No tracked link is mapped: its leads keep their form's or rule's source." locale="zh" localized="没有跟踪链接被映射：其线索保留表单或规则自己的来源。"/>
     <moqui.basic.LocalizedMessage original="Nobody is on the deal yet." locale="zh" localized="交易上还没有人。"/>
+    <moqui.basic.LocalizedMessage original="None: taxed through the seller" locale="zh" localized="无：通过卖方计税"/>
     <moqui.basic.LocalizedMessage original="Not allocated yet: allocate the forecast to products or categories." locale="zh" localized="尚未分配：将预测分配到产品或类别。"/>
     <moqui.basic.LocalizedMessage original="Not the default" locale="zh" localized="非默认"/>
     <moqui.basic.LocalizedMessage original="Nothing is assigned to you. New leads and opportunities you own show here, the soonest to close first." locale="zh" localized="没有分派给您的内容。您拥有的新线索和商机显示在这里，最先成交的在前。"/>
@@ -444,6 +450,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Targets" locale="zh" localized="目标"/>
     <moqui.basic.LocalizedMessage original="The author may approve" locale="zh" localized="作者可以批准"/>
     <moqui.basic.LocalizedMessage original="The cost and margin are shown to a reader of product costs: a finance reader who reads costs, or one who reads both prices and costs." locale="zh" localized="成本和毛利向可阅读产品成本的人显示：阅读成本的财务读者，或同时阅读价格和成本的人。"/>
+    <moqui.basic.LocalizedMessage original="The customer declined" locale="zh" localized="客户已拒绝"/>
     <moqui.basic.LocalizedMessage original="The lost reasons are shared by every organization; an administrator of every organization changes them." locale="zh" localized="丢单原因由所有组织共用；全部组织的管理员才能更改。"/>
     <moqui.basic.LocalizedMessage original="The one kept gets the other's contact details, contacts, relationships, opportunities, orders, agreements, files and history; the other is disabled. The one kept keeps its own name." locale="zh" localized="保留的一方获得另一方的联系方式、联系人、关系、商机、订单、协议、文件和历史；另一方被禁用。保留的一方保持自己的名称。"/>
     <moqui.basic.LocalizedMessage original="The orders due while it is paused are skipped" locale="zh" localized="暂停期间到期的订单会被跳过"/>
@@ -468,6 +475,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="This organization is not available to you, or its sources cannot be read just now." locale="zh" localized="此组织对您不可用，或此刻无法读取其来源。"/>
     <moqui.basic.LocalizedMessage original="This organization is not available to you, or its teams cannot be read just now." locale="zh" localized="此组织对您不可用，或此刻无法读取其团队。"/>
     <moqui.basic.LocalizedMessage original="This pipeline has no stages: add the first." locale="zh" localized="此管道没有阶段：请添加第一个。"/>
+    <moqui.basic.LocalizedMessage original="This quote has expired." locale="zh" localized="此报价已过期。"/>
     <moqui.basic.LocalizedMessage original="This quote needs no approval at its current revision." locale="zh" localized="此报价的当前修订不需要审批。"/>
     <moqui.basic.LocalizedMessage original="Time in each stage" locale="zh" localized="各阶段时长"/>
     <moqui.basic.LocalizedMessage original="Total ${totalsText}" locale="zh" localized="合计 ${totalsText}"/>
@@ -526,4 +534,5 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Finalized at ship: the invoice made at pack stays a draft, with no payment applied, until the shipment ships" locale="zh" localized="发货时最终确定：包装时生成的发票保持草稿状态，不应用付款，直到货运发出"/>
     <moqui.basic.LocalizedMessage original="As the parent organization, else stored when sent" locale="zh" localized="同上级组织；否则在发送时存储"/>
     <moqui.basic.LocalizedMessage original="As the parent organization, else finalized at pack" locale="zh" localized="同上级组织；否则在包装时最终确定"/>
+    <moqui.basic.LocalizedMessage original="revision" locale="zh" localized="修订版"/>
 </entity-facade-xml>
