@@ -14,9 +14,13 @@ along with this software (see the LICENSE.md file). If not, see
 -->
 
 <entity-facade-xml type="zh">
+    <moqui.basic.LocalizedMessage original="${field} always has a value" locale="zh" localized="${field}始终有值"/>
+    <moqui.basic.LocalizedMessage original="${field} is not a field that a rule is made for" locale="zh" localized="${field}不是可以设置规则的字段"/>
     <moqui.basic.LocalizedMessage original="${fromText} to ${toText}" locale="zh" localized="${fromText} 到 ${toText}"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to} taken out" locale="zh" localized="已移除从 ${from} 到 ${to} 的流转"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to}: ${name}" locale="zh" localized="${from} 到 ${to}：${name}"/>
+    <moqui.basic.LocalizedMessage original="${label} cannot be changed in status ${status}" locale="zh" localized="状态为“${status}”时不能更改${label}"/>
+    <moqui.basic.LocalizedMessage original="${label} is required in status ${status}" locale="zh" localized="状态为“${status}”时必须填写${label}"/>
     <moqui.basic.LocalizedMessage original="${name} deleted" locale="zh" localized="${name} 已删除"/>
     <moqui.basic.LocalizedMessage original="${name} is a status of a flow or of work: it stays" locale="zh" localized="${name} 是某个流程或工作的状态，不能删除"/>
     <moqui.basic.LocalizedMessage original="${name} is offered again" locale="zh" localized="${name} 重新提供选用"/>
@@ -25,13 +29,21 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${name} saved" locale="zh" localized="${name} 已保存"/>
     <moqui.basic.LocalizedMessage original="${purposeEnumId} is not a type of work item" locale="zh" localized="${purposeEnumId} 不是工作项类型"/>
     <moqui.basic.LocalizedMessage original="${roles} is not a role that a move is kept for" locale="zh" localized="${roles} 不是可限定流转的角色"/>
+    <moqui.basic.LocalizedMessage original="${roles} is not a role that a rule leaves out" locale="zh" localized="${roles}不是规则可以排除的角色"/>
     <moqui.basic.LocalizedMessage original="${role} of the item" locale="zh" localized="该项的${role}"/>
     <moqui.basic.LocalizedMessage original="${role} on the project" locale="zh" localized="项目中的${role}"/>
     <moqui.basic.LocalizedMessage original="${statusColor} is not a status color" locale="zh" localized="${statusColor} 不是状态颜色"/>
     <moqui.basic.LocalizedMessage original="${statusFlowId} is not a status flow that projects take" locale="zh" localized="${statusFlowId} 不是项目可选用的状态流程"/>
     <moqui.basic.LocalizedMessage original="${statusFlowId} is not a work item flow" locale="zh" localized="${statusFlowId} 不是工作项流程"/>
     <moqui.basic.LocalizedMessage original="${statusId} is not a work status" locale="zh" localized="${statusId} 不是工作状态"/>
+    <moqui.basic.LocalizedMessage original="${status} is not a status of the flow" locale="zh" localized="${status}不是该流程的状态"/>
     <moqui.basic.LocalizedMessage original="${status} is not an open status of the flow" locale="zh" localized="${status} 不是该流程的未完成状态"/>
+    <moqui.basic.LocalizedMessage original="${type} is not a type of work item" locale="zh" localized="${type}不是工作项类型"/>
+    <moqui.basic.LocalizedMessage original="${where}, ${field} is read only" locale="zh" localized="${where}，${field}只读"/>
+    <moqui.basic.LocalizedMessage original="${where}, ${field} is read only, but not for ${roles}" locale="zh" localized="${where}，${field}只读，但以下角色除外：${roles}"/>
+    <moqui.basic.LocalizedMessage original="${where}, ${field} is required" locale="zh" localized="${where}，${field}必填"/>
+    <moqui.basic.LocalizedMessage original="${where}, ${field} is required, but not for ${roles}" locale="zh" localized="${where}，${field}必填，但以下角色除外：${roles}"/>
+    <moqui.basic.LocalizedMessage original="A field that you may not see" locale="zh" localized="您无权查看的字段"/>
     <moqui.basic.LocalizedMessage original="A flow for projects" locale="zh" localized="用于项目的流程"/>
     <moqui.basic.LocalizedMessage original="A flow needs a status that new items start in" locale="zh" localized="流程需要一个新工作项的起始状态"/>
     <moqui.basic.LocalizedMessage original="A name has at most ${length} characters" locale="zh" localized="名称最多 ${length} 个字符"/>
@@ -40,25 +52,38 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A new item starts in one of the first statuses of its flow: ${names}" locale="zh" localized="新工作项从其流程的起始状态之一开始：${names}"/>
     <moqui.basic.LocalizedMessage original="A rate of no project shared by every organization is changed only by an administrator of every project" locale="zh" localized="由每个组织共享的无项目费率，只有管理所有项目的管理员才能更改"/>
     <moqui.basic.LocalizedMessage original="A relative path under runtime/git-export, of letters, digits, '.', '_' and '-' segments; an absolute path or '..' is refused" locale="zh" localized="runtime/git-export 下的相对路径，由字母、数字、'.'、'_' 和 '-' 组成的段；绝对路径或 '..' 会被拒绝"/>
+    <moqui.basic.LocalizedMessage original="A rule of a field in ${flowName}" locale="zh" localized="${flowName}的字段规则"/>
     <moqui.basic.LocalizedMessage original="A status of open work" locale="zh" localized="未完成工作的状态"/>
     <moqui.basic.LocalizedMessage original="A type may go through other statuses than the project's items do, such as a review for bug fixes alone." locale="zh" localized="某一类型可以经过与项目其他工作项不同的状态，例如只对缺陷修复进行评审。"/>
     <moqui.basic.LocalizedMessage original="Access token revoked" locale="zh" localized="访问令牌已撤销"/>
     <moqui.basic.LocalizedMessage original="Act+rem/bgt" locale="zh" localized="实际+剩余/预算"/>
     <moqui.basic.LocalizedMessage original="Act+rem/est" locale="zh" localized="实际+剩余/估计"/>
     <moqui.basic.LocalizedMessage original="All organizations share the work statuses and flows: a Projects administrator not limited to one changes them" locale="zh" localized="所有组织共用工作状态和流程：由不限于某一组织的项目管理员更改"/>
+    <moqui.basic.LocalizedMessage original="An item that is open has no resolution, so this rule does nothing" locale="zh" localized="未完成的工作项没有解决结果，因此此规则不起作用"/>
+    <moqui.basic.LocalizedMessage original="Another rule has this field read only: where both hold, it is read only and not required" locale="zh" localized="另一条规则将此字段设为只读：两者同时适用时，字段只读而非必填"/>
     <moqui.basic.LocalizedMessage original="Any project, every organization" locale="zh" localized="任意项目，每个组织"/>
     <moqui.basic.LocalizedMessage original="Anyone who may change the item" locale="zh" localized="可更改该项的任何人"/>
+    <moqui.basic.LocalizedMessage original="But not for (none: it holds for everyone)" locale="zh" localized="排除角色（不选：对所有人适用）"/>
     <moqui.basic.LocalizedMessage original="Changed in Admin" locale="zh" localized="已在 Admin 中更改"/>
     <moqui.basic.LocalizedMessage original="Choose the organization whose time the rate is for" locale="zh" localized="请选择该费率所对应工时的组织"/>
+    <moqui.basic.LocalizedMessage original="Choose whether the field is required or read only" locale="zh" localized="请选择该字段是必填还是只读"/>
     <moqui.basic.LocalizedMessage original="Code hosting is not in this build, so there is nothing to clone here; the SSH keys still serve SFTP (a token signs in to git only)." locale="zh" localized="此构建不含代码托管，因此这里没有可克隆的内容；SSH 密钥仍用于 SFTP（令牌只能登录 git）。"/>
+    <moqui.basic.LocalizedMessage original="Delete the rule: ${text}?" locale="zh" localized="删除此规则：${text}？"/>
     <moqui.basic.LocalizedMessage original="Delete the status ${description}?" locale="zh" localized="删除状态 ${description}？"/>
+    <moqui.basic.LocalizedMessage original="Deleted: ${rule}" locale="zh" localized="已删除：${rule}"/>
     <moqui.basic.LocalizedMessage original="Every employee keeps a weekly timesheet (managers see each report's week)" locale="zh" localized="每位员工保留一份每周工时表（经理可查看每位下属的那一周）"/>
     <moqui.basic.LocalizedMessage original="Export to a bare repository at runtime/git-export/ (empty: runtime/git/${repositoryId})" locale="zh" localized="导出到 runtime/git-export/ 的裸代码库（留空：runtime/git/${repositoryId}）"/>
     <moqui.basic.LocalizedMessage original="Flow ${name} made, with the moves of ${from}" locale="zh" localized="已创建流程 ${name}，沿用 ${from} 的流转"/>
     <moqui.basic.LocalizedMessage original="Flow ${statusFlowId} is not one of the projects' own; an administrator changes it in Tools" locale="zh" localized="流程 ${statusFlowId} 不是项目自己的流程；由管理员在“工具”中更改"/>
     <moqui.basic.LocalizedMessage original="Flow of each type" locale="zh" localized="各类型的流程"/>
+    <moqui.basic.LocalizedMessage original="For status ${status} it needs: ${fields}" locale="zh" localized="进入状态“${status}”需要填写：${fields}"/>
+    <moqui.basic.LocalizedMessage original="For type (none: every one)" locale="zh" localized="适用类型（不选：全部）"/>
     <moqui.basic.LocalizedMessage original="From ${from} to ${to} it is moved by: ${roles}, or a manager of the project" locale="zh" localized="从 ${from} 到 ${to} 由以下人员流转：${roles}，或项目经理"/>
     <moqui.basic.LocalizedMessage original="GitHub issues" locale="zh" localized="GitHub 议题"/>
+    <moqui.basic.LocalizedMessage original="In every status" locale="zh" localized="在所有状态中"/>
+    <moqui.basic.LocalizedMessage original="In status (none: every one)" locale="zh" localized="在状态（不选：全部）"/>
+    <moqui.basic.LocalizedMessage original="It holds for the managers of a project too, unless they are chosen here." locale="zh" localized="它同样适用于项目的管理者，除非在此选择他们。"/>
+    <moqui.basic.LocalizedMessage original="It is" locale="zh" localized="设为"/>
     <moqui.basic.LocalizedMessage original="It is not one of yours." locale="zh" localized="这不是您的。"/>
     <moqui.basic.LocalizedMessage original="It starts with the moves of another flow. A project then chooses it in its Settings, for all of its items or for a type." locale="zh" localized="它沿用另一流程的流转。之后项目可在其设置中为所有工作项或某一类型选用它。"/>
     <moqui.basic.LocalizedMessage original="Labor costing" locale="zh" localized="人工成本"/>
@@ -81,6 +106,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No labor costing rates: labor hours are unpriced" locale="zh" localized="没有人工成本费率：人工工时没有计价"/>
     <moqui.basic.LocalizedMessage original="No merge conflicts" locale="zh" localized="无合并冲突"/>
     <moqui.basic.LocalizedMessage original="No move leads out of: ${statuses}" locale="zh" localized="没有流转离开：${statuses}"/>
+    <moqui.basic.LocalizedMessage original="None: an item moves with any of its fields empty, and each is changed in every status." locale="zh" localized="无：工作项的任何字段为空时都可以流转，且每个字段在所有状态中都可以更改。"/>
     <moqui.basic.LocalizedMessage original="Not priced" locale="zh" localized="未计价"/>
     <moqui.basic.LocalizedMessage original="Nothing to schedule here." locale="zh" localized="此处没有可排程的事项。"/>
     <moqui.basic.LocalizedMessage original="Offer ${flowName} no more? Projects that have it keep it." locale="zh" localized="不再提供 ${flowName}？已使用它的项目保留它。"/>
@@ -91,14 +117,19 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Organization (for a rate of no project)" locale="zh" localized="组织（用于无项目的费率）"/>
     <moqui.basic.LocalizedMessage original="Other work follows the Default flow too, so an administrator changes it" locale="zh" localized="其他工作也遵循默认流程，因此由管理员更改"/>
     <moqui.basic.LocalizedMessage original="Other work follows the Default flow too, so it has no first statuses of its own" locale="zh" localized="其他工作也遵循默认流程，因此它没有自己的起始状态"/>
+    <moqui.basic.LocalizedMessage original="Other work follows the Default flow too, so it has no rules of fields: make a flow for projects" locale="zh" localized="其他工作也遵循默认流程，因此它没有字段规则：请为项目创建流程"/>
     <moqui.basic.LocalizedMessage original="Other work follows the Default flow too, so its moves are kept for no role: make a flow for projects" locale="zh" localized="其他工作也遵循默认流程，因此其流转不限定角色：请为项目创建流程"/>
     <moqui.basic.LocalizedMessage original="Owners only" locale="zh" localized="仅所有者"/>
     <moqui.basic.LocalizedMessage original="Paid by payroll: this week stays approved, and a correction pays any difference." locale="zh" localized="已由薪资支付：本周保持已批准，差额由更正支付。"/>
     <moqui.basic.LocalizedMessage original="Payroll sets the pay rate of an employee, on no project" locale="zh" localized="薪资设置员工的报酬费率，且不关联项目"/>
     <moqui.basic.LocalizedMessage original="Rates are for those who manage money or payroll" locale="zh" localized="费率供管理资金或薪资的人员使用"/>
     <moqui.basic.LocalizedMessage original="Rates are for those who manage money or payroll." locale="zh" localized="费率供管理资金或薪资的人员使用。"/>
+    <moqui.basic.LocalizedMessage original="Read only: it stays as it is in the status" locale="zh" localized="只读：在此状态中保持不变"/>
     <moqui.basic.LocalizedMessage original="Rem." locale="zh" localized="剩余"/>
     <moqui.basic.LocalizedMessage original="Rename ${flowName}" locale="zh" localized="重命名 ${flowName}"/>
+    <moqui.basic.LocalizedMessage original="Required: no item goes to the status without it" locale="zh" localized="必填：缺少该字段的工作项不能进入此状态"/>
+    <moqui.basic.LocalizedMessage original="Rule of a field" locale="zh" localized="字段规则"/>
+    <moqui.basic.LocalizedMessage original="Rules of fields" locale="zh" localized="字段规则"/>
     <moqui.basic.LocalizedMessage original="SSH key added" locale="zh" localized="SSH 密钥已添加"/>
     <moqui.basic.LocalizedMessage original="SSH key removed" locale="zh" localized="SSH 密钥已移除"/>
     <moqui.basic.LocalizedMessage original="Sequence (its place among the others)" locale="zh" localized="序列（在其他状态中的位置）"/>
@@ -106,11 +137,16 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Status (empty: the first of its flow)" locale="zh" localized="状态（留空：其流程的第一个）"/>
     <moqui.basic.LocalizedMessage original="Status Flow of Tasks" locale="zh" localized="任务的状态流程"/>
     <moqui.basic.LocalizedMessage original="The Default flow keeps its name and is always offered" locale="zh" localized="默认流程保留其名称并始终提供"/>
+    <moqui.basic.LocalizedMessage original="The field has ended, so this rule does nothing" locale="zh" localized="该字段已停用，因此此规则不起作用"/>
+    <moqui.basic.LocalizedMessage original="The flow does not have this status, so this rule does nothing" locale="zh" localized="该流程没有此状态，因此此规则不起作用"/>
     <moqui.basic.LocalizedMessage original="The import runs on; this page shows how far it is" locale="zh" localized="导入仍在进行；此页面显示进行到何处"/>
     <moqui.basic.LocalizedMessage original="The managers of the project may always. The others are told who may." locale="zh" localized="项目经理始终可以。其他人会被告知谁可以。"/>
     <moqui.basic.LocalizedMessage original="The project's" locale="zh" localized="项目的"/>
+    <moqui.basic.LocalizedMessage original="The rules of the project do not allow this change now" locale="zh" localized="项目的规则目前不允许此更改"/>
     <moqui.basic.LocalizedMessage original="The statuses an item goes through, and from which to which" locale="zh" localized="工作项经过的状态以及它们之间的流转"/>
     <moqui.basic.LocalizedMessage original="Their working schedule (People)" locale="zh" localized="其工作时间表（人员）"/>
+    <moqui.basic.LocalizedMessage original="There is no such rule" locale="zh" localized="没有这样的规则"/>
+    <moqui.basic.LocalizedMessage original="There is such a rule: delete it first, to leave out other roles" locale="zh" localized="已有这样的规则：如需排除其他角色，请先将其删除"/>
     <moqui.basic.LocalizedMessage original="This item is an issue: its text is the first post, edited on the issue's page" locale="zh" localized="此工作项是一个议题：其文本是第一条帖子，在议题页面上编辑"/>
     <moqui.basic.LocalizedMessage original="This move is kept for a permission in the flow of other work, so it is not added here" locale="zh" localized="此流转在其他工作的流程中限定了权限，因此不在此添加"/>
     <moqui.basic.LocalizedMessage original="This project is closed. Re-open it to change its settings." locale="zh" localized="此项目已关闭。请重新打开它，以更改其设置。"/>
@@ -121,4 +157,5 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Your comment is held for review: it shows here once a moderator approves it" locale="zh" localized="您的评论待审核：版主批准后会显示在这里"/>
     <moqui.basic.LocalizedMessage original="Your projects may take: ${offeredText}. A project's manager chooses in the project's Settings, for its items or for each type." locale="zh" localized="您的项目可选用：${offeredText}。项目经理在项目设置中为其工作项或各类型选择。"/>
     <moqui.basic.LocalizedMessage original="offered no more" locale="zh" localized="不再提供"/>
+    <moqui.basic.LocalizedMessage original="read only in status ${status}" locale="zh" localized="状态为“${status}”时只读"/>
 </entity-facade-xml>
