@@ -19,6 +19,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${fromText} to ${toText}" locale="es" localized="${fromText} a ${toText}"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to} taken out" locale="es" localized="${from} a ${to} quitado"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to}: ${name}" locale="es" localized="${from} a ${to}: ${name}"/>
+    <moqui.basic.LocalizedMessage original="${hours} h on ${workEffortId} not logged: ${reason}" locale="es" localized="${hours} h en ${workEffortId} no registradas: ${reason}"/>
     <moqui.basic.LocalizedMessage original="${name} deleted" locale="es" localized="${name} se ha eliminado"/>
     <moqui.basic.LocalizedMessage original="${name} is a status of a flow, of work or of its history: it stays" locale="es" localized="${name} es un estado de un flujo, de un trabajo o de su historial: se conserva"/>
     <moqui.basic.LocalizedMessage original="${name} is offered again" locale="es" localized="${name} se ofrece de nuevo"/>
@@ -35,6 +36,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${statusId} is not a work status" locale="es" localized="${statusId} no es un estado de trabajo"/>
     <moqui.basic.LocalizedMessage original="${status} is not a status of a work item" locale="es" localized="${status} no es un estado de un elemento de trabajo"/>
     <moqui.basic.LocalizedMessage original="${status} is not an open status of the flow" locale="es" localized="${status} no es un estado abierto del flujo"/>
+    <moqui.basic.LocalizedMessage original="${type} is not a work type" locale="es" localized="${type} no es un tipo de trabajo"/>
     <moqui.basic.LocalizedMessage original="${word} is not a word for commits: 2 to 30 letters" locale="es" localized="${word} no es una palabra para commits: de 2 a 30 letras"/>
     <moqui.basic.LocalizedMessage original="A flow for projects" locale="es" localized="Un flujo para proyectos"/>
     <moqui.basic.LocalizedMessage original="A flow needs a status that new items start in" locale="es" localized="Un flujo necesita un estado en el que empiecen los elementos nuevos"/>
@@ -61,6 +63,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Choose the status that the word asks for" locale="es" localized="Elija el estado que pide la palabra"/>
     <moqui.basic.LocalizedMessage original="Code hosting is not in this build, so there is nothing to clone here; the SSH keys still serve SFTP (a token signs in to git only)." locale="es" localized="El alojamiento de código no está en esta compilación, así que no hay nada que clonar aquí; las claves SSH siguen sirviendo para SFTP (un token solo inicia sesión en git)."/>
     <moqui.basic.LocalizedMessage original="Commit Command Not Done" locale="es" localized="Comando de commit no realizado"/>
+    <moqui.basic.LocalizedMessage original="Commits log time: PROJ-12 @2h is two hours of who wrote and pushed the commit" locale="es" localized="Los commits registran tiempo: PROJ-12 @2h son dos horas de quien escribió y envió el commit"/>
     <moqui.basic.LocalizedMessage original="Delete the status ${description}?" locale="es" localized="¿Eliminar el estado ${description}?"/>
     <moqui.basic.LocalizedMessage original="Every employee keeps a weekly timesheet (managers see each report's week)" locale="es" localized="Cada empleado lleva una hoja de horas semanal (los gerentes ven la semana de cada subordinado)"/>
     <moqui.basic.LocalizedMessage original="Export to a bare repository at runtime/git-export/ (empty: runtime/git/${repositoryId})" locale="es" localized="Exportar a un repositorio desnudo en runtime/git-export/ (vacío: runtime/git/${repositoryId})"/>
@@ -145,8 +148,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Words of commits saved" locale="es" localized="Palabras de los commits guardadas"/>
     <moqui.basic.LocalizedMessage original="Work in it is still open: done work is Complete, Closed or Cancelled. Add moves to it and from it in a flow." locale="es" localized="El trabajo en él sigue abierto: el trabajo hecho está Completado, Cerrado o Cancelado. Añada en un flujo movimientos hacia él y desde él."/>
     <moqui.basic.LocalizedMessage original="Work item ${workEffortId} is not available, or you may not change it" locale="es" localized="El elemento de trabajo ${workEffortId} no está disponible, o usted no puede cambiarlo"/>
+    <moqui.basic.LocalizedMessage original="Work type of that time" locale="es" localized="Tipo de trabajo de ese tiempo"/>
     <moqui.basic.LocalizedMessage original="Your comment is held for review: it shows here once a moderator approves it" locale="es" localized="Su comentario queda en espera de revisión: se muestra aquí cuando un moderador lo aprueba"/>
     <moqui.basic.LocalizedMessage original="Your projects may take: ${offeredText}. A project's manager chooses in the project's Settings, for its items or for each type." locale="es" localized="Sus proyectos pueden usar: ${offeredText}. El gestor de un proyecto elige en la Configuración del proyecto, para sus elementos o para cada tipo."/>
+    <moqui.basic.LocalizedMessage original="an agent made this change: log the time yourself" locale="es" localized="un agente hizo este cambio: registre usted el tiempo"/>
+    <moqui.basic.LocalizedMessage original="its author, ${author}, did not push it" locale="es" localized="no lo envió su autor, ${author}"/>
     <moqui.basic.LocalizedMessage original="offered no more" locale="es" localized="ya no se ofrece"/>
     <moqui.basic.LocalizedMessage original="the account may not sign in now" locale="es" localized="la cuenta no puede iniciar sesión ahora"/>
 </entity-facade-xml>

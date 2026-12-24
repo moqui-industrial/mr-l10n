@@ -19,6 +19,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${fromText} to ${toText}" locale="zh" localized="${fromText} 到 ${toText}"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to} taken out" locale="zh" localized="已移除从 ${from} 到 ${to} 的流转"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to}: ${name}" locale="zh" localized="${from} 到 ${to}：${name}"/>
+    <moqui.basic.LocalizedMessage original="${hours} h on ${workEffortId} not logged: ${reason}" locale="zh" localized="${workEffortId} 的 ${hours} 小时未登记：${reason}"/>
     <moqui.basic.LocalizedMessage original="${name} deleted" locale="zh" localized="${name} 已删除"/>
     <moqui.basic.LocalizedMessage original="${name} is a status of a flow, of work or of its history: it stays" locale="zh" localized="${name} 是某个流程、工作或其历史记录的状态，不能删除"/>
     <moqui.basic.LocalizedMessage original="${name} is offered again" locale="zh" localized="${name} 重新提供选用"/>
@@ -35,6 +36,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${statusId} is not a work status" locale="zh" localized="${statusId} 不是工作状态"/>
     <moqui.basic.LocalizedMessage original="${status} is not a status of a work item" locale="zh" localized="${status} 不是工作项的状态"/>
     <moqui.basic.LocalizedMessage original="${status} is not an open status of the flow" locale="zh" localized="${status} 不是该流程的未完成状态"/>
+    <moqui.basic.LocalizedMessage original="${type} is not a work type" locale="zh" localized="${type} 不是工作类型"/>
     <moqui.basic.LocalizedMessage original="${word} is not a word for commits: 2 to 30 letters" locale="zh" localized="${word} 不能用作提交中的词：须为 2 到 30 个字母"/>
     <moqui.basic.LocalizedMessage original="A flow for projects" locale="zh" localized="用于项目的流程"/>
     <moqui.basic.LocalizedMessage original="A flow needs a status that new items start in" locale="zh" localized="流程需要一个新工作项的起始状态"/>
@@ -61,6 +63,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Choose the status that the word asks for" locale="zh" localized="请选择该词对应的状态"/>
     <moqui.basic.LocalizedMessage original="Code hosting is not in this build, so there is nothing to clone here; the SSH keys still serve SFTP (a token signs in to git only)." locale="zh" localized="此构建不含代码托管，因此这里没有可克隆的内容；SSH 密钥仍用于 SFTP（令牌只能登录 git）。"/>
     <moqui.basic.LocalizedMessage original="Commit Command Not Done" locale="zh" localized="提交命令未执行"/>
+    <moqui.basic.LocalizedMessage original="Commits log time: PROJ-12 @2h is two hours of who wrote and pushed the commit" locale="zh" localized="提交可登记工时：PROJ-12 @2h 表示编写并推送该提交的人的两小时"/>
     <moqui.basic.LocalizedMessage original="Delete the status ${description}?" locale="zh" localized="删除状态 ${description}？"/>
     <moqui.basic.LocalizedMessage original="Every employee keeps a weekly timesheet (managers see each report's week)" locale="zh" localized="每位员工保留一份每周工时表（经理可查看每位下属的那一周）"/>
     <moqui.basic.LocalizedMessage original="Export to a bare repository at runtime/git-export/ (empty: runtime/git/${repositoryId})" locale="zh" localized="导出到 runtime/git-export/ 的裸代码库（留空：runtime/git/${repositoryId}）"/>
@@ -145,8 +148,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Words of commits saved" locale="zh" localized="提交中的词已保存"/>
     <moqui.basic.LocalizedMessage original="Work in it is still open: done work is Complete, Closed or Cancelled. Add moves to it and from it in a flow." locale="zh" localized="处于此状态的工作仍未完成：已完成的工作为完成、关闭或取消。请在流程中添加进入和离开它的流转。"/>
     <moqui.basic.LocalizedMessage original="Work item ${workEffortId} is not available, or you may not change it" locale="zh" localized="工作项 ${workEffortId} 不可用，或您无权更改"/>
+    <moqui.basic.LocalizedMessage original="Work type of that time" locale="zh" localized="该工时的工作类型"/>
     <moqui.basic.LocalizedMessage original="Your comment is held for review: it shows here once a moderator approves it" locale="zh" localized="您的评论待审核：版主批准后会显示在这里"/>
     <moqui.basic.LocalizedMessage original="Your projects may take: ${offeredText}. A project's manager chooses in the project's Settings, for its items or for each type." locale="zh" localized="您的项目可选用：${offeredText}。项目经理在项目设置中为其工作项或各类型选择。"/>
+    <moqui.basic.LocalizedMessage original="an agent made this change: log the time yourself" locale="zh" localized="此更改由智能体作出：请您自行登记工时"/>
+    <moqui.basic.LocalizedMessage original="its author, ${author}, did not push it" locale="zh" localized="推送者不是其作者 ${author}"/>
     <moqui.basic.LocalizedMessage original="offered no more" locale="zh" localized="不再提供"/>
     <moqui.basic.LocalizedMessage original="the account may not sign in now" locale="zh" localized="该帐户目前不能登录"/>
 </entity-facade-xml>
