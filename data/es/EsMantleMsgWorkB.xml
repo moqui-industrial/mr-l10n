@@ -22,6 +22,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A payment operator in Accounting releases it" locale="es" localized="La libera un operador de pagos de Contabilidad"/>
     <moqui.basic.LocalizedMessage original="A payment was sent to its gateway and the answer is not known; nothing more is sent until it is" locale="es" localized="Se envió un pago a su pasarela y no se conoce la respuesta; no se envía nada más hasta conocerla"/>
     <moqui.basic.LocalizedMessage original="A payment&apos;s authorization expired or was released; authorize it again" locale="es" localized="La autorización de un pago venció o se liberó; autorícelo de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Account disabled" locale="es" localized="Cuenta desactivada"/>
+    <moqui.basic.LocalizedMessage original="Account, email not verified" locale="es" localized="Cuenta, correo no verificado"/>
     <moqui.basic.LocalizedMessage original="Add a product first" locale="es" localized="Añada primero un producto"/>
     <moqui.basic.LocalizedMessage original="Ahead for short stock" locale="es" localized="Adelantada cuando falta existencia"/>
     <moqui.basic.LocalizedMessage original="An order approver or the order desk releases it" locale="es" localized="La libera un aprobador de órdenes o el mostrador de órdenes"/>
@@ -31,21 +33,30 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Another approver decides it too" locale="es" localized="Otro aprobador también lo decide"/>
     <moqui.basic.LocalizedMessage original="As changed" locale="es" localized="Como se cambió"/>
     <moqui.basic.LocalizedMessage original="Behind for short stock" locale="es" localized="Atrasada cuando falta existencia"/>
+    <moqui.basic.LocalizedMessage original="Calculated price" locale="es" localized="Precio calculado"/>
+    <moqui.basic.LocalizedMessage original="Current##Quote" locale="es" localized="Vigente"/>
     <moqui.basic.LocalizedMessage original="Discount at or beyond a set share" locale="es" localized="Descuento igual o superior a una parte fijada"/>
     <moqui.basic.LocalizedMessage original="Downloads held" locale="es" localized="Descargas retenidas"/>
     <moqui.basic.LocalizedMessage original="Downloads pending" locale="es" localized="Descargas pendientes"/>
     <moqui.basic.LocalizedMessage original="Downloads ready" locale="es" localized="Descargas listas"/>
     <moqui.basic.LocalizedMessage original="Downloads revoked" locale="es" localized="Descargas revocadas"/>
+    <moqui.basic.LocalizedMessage original="Entered amount" locale="es" localized="Importe indicado"/>
     <moqui.basic.LocalizedMessage original="Estimated delivery" locale="es" localized="Entrega estimada"/>
     <moqui.basic.LocalizedMessage original="Estimated ship date" locale="es" localized="Fecha de envío estimada"/>
     <moqui.basic.LocalizedMessage original="Files of this type are stored by the order&apos;s own services; choose another type" locale="es" localized="Los archivos de este tipo los guardan los propios servicios de la orden; elija otro tipo"/>
     <moqui.basic.LocalizedMessage original="Keep it for later orders." locale="es" localized="Conservarla para órdenes posteriores."/>
+    <moqui.basic.LocalizedMessage original="Manual price" locale="es" localized="Precio manual"/>
     <moqui.basic.LocalizedMessage original="Money taken is applied to no invoice while one is unpaid; Accounting applies it" locale="es" localized="Hay dinero cobrado sin aplicar a ninguna factura mientras una sigue sin pagar; Contabilidad lo aplica"/>
+    <moqui.basic.LocalizedMessage original="Money taken is in another currency than the order, so it pays no invoice yet and no other payment is charged for its part; Accounting settles or refunds it" locale="es" localized="Hay dinero cobrado en otra moneda que la orden, así que aún no paga ninguna factura y no se cobra otro pago por su parte; Contabilidad lo liquida o lo reembolsa"/>
     <moqui.basic.LocalizedMessage original="Money taken is left over; Accounting applies or refunds it" locale="es" localized="Sobra dinero cobrado; Contabilidad lo aplica o lo reembolsa"/>
     <moqui.basic.LocalizedMessage original="New line" locale="es" localized="Línea nueva"/>
     <moqui.basic.LocalizedMessage original="No answer yet" locale="es" localized="Aún sin respuesta"/>
+    <moqui.basic.LocalizedMessage original="No approval rule covers a free line here; it needs a sales approver (SALES_APPROVE)" locale="es" localized="Ninguna regla de aprobación cubre aquí una línea gratuita; necesita un aprobador de ventas (SALES_APPROVE)"/>
     <moqui.basic.LocalizedMessage original="No card was added" locale="es" localized="No se añadió ninguna tarjeta"/>
+    <moqui.basic.LocalizedMessage original="No price is set for this product and customer; enter a price with its reason" locale="es" localized="No hay precio fijado para este producto y cliente; indique un precio con su motivo"/>
+    <moqui.basic.LocalizedMessage original="No price set" locale="es" localized="Sin precio fijado"/>
     <moqui.basic.LocalizedMessage original="No ship-to address" locale="es" localized="Sin dirección de envío"/>
+    <moqui.basic.LocalizedMessage original="No tax: the seller has no tax gateway" locale="es" localized="Sin impuestos: el vendedor no tiene pasarela de impuestos"/>
     <moqui.basic.LocalizedMessage original="Not creating wage and text records for period ${ec.resource.expand('TimePeriodNameTemplate','',timePeriod)}, already closed." locale="es" localized="No se crean registros de salarios e impuestos del periodo ${ec.resource.expand('TimePeriodNameTemplate','',timePeriod)}, ya cerrado."/>
     <moqui.basic.LocalizedMessage original="Not deleting product ${product.pseudoId}: ${product.productName}, has records that use it" locale="es" localized="No se elimina el producto ${product.pseudoId}: ${product.productName}; hay registros que lo usan"/>
     <moqui.basic.LocalizedMessage original="Not everything on it is sold now" locale="es" localized="No todo lo que incluye está a la venta ahora"/>
@@ -62,11 +73,13 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Not reserving specified asset ${checkAsset.assetId} in pool ${checkAsset.assetPoolId} which is not available to this order" locale="es" localized="No se reserva el activo indicado ${checkAsset.assetId} del grupo ${checkAsset.assetPoolId} porque no está disponible para esta orden"/>
     <moqui.basic.LocalizedMessage original="Not reserving, order or part not in status that allows reservation" locale="es" localized="No se reserva: la orden o la parte no está en un estado que permita la reserva"/>
     <moqui.basic.LocalizedMessage original="Not sending email for order ${orderId}, no to address specified or found for customer ${customerPartyId}" locale="es" localized="No se envía el correo de la orden ${orderId}; no hay dirección de destino indicada ni encontrada para el cliente ${customerPartyId}"/>
+    <moqui.basic.LocalizedMessage original="Not settled" locale="es" localized="Sin liquidar"/>
     <moqui.basic.LocalizedMessage original="Not storing budget item details, no assetId or facilityId specified" locale="es" localized="No se guardan los detalles del elemento de presupuesto; no se indicó assetId ni facilityId"/>
     <moqui.basic.LocalizedMessage original="Not updating promotions, shipping, or tax for order ${orderId} in status ${orderHeader.status?.description}" locale="es" localized="No se actualizan promociones, envío ni impuesto de la orden ${orderId} en estado ${orderHeader.status?.description}"/>
     <moqui.basic.LocalizedMessage original="Not updating promotions, shipping, or tax for order part ${orderId}:${orderPartSeqId} in status ${orderPart.status?.description}" locale="es" localized="No se actualizan promociones, envío ni impuesto de la parte de orden ${orderId}:${orderPartSeqId} en estado ${orderPart.status?.description}"/>
     <moqui.basic.LocalizedMessage original="Not updating promotions, shipping, or tax for order part ${orderId}:${orderPartSeqId} with ${partBillingCount} OrderItemBilling records" locale="es" localized="No se actualizan promociones, envío ni impuesto de la parte de orden ${orderId}:${orderPartSeqId} con ${partBillingCount} registros de facturación de elemento de orden"/>
     <moqui.basic.LocalizedMessage original="Not updating shipping info, Shipment ${shipmentId} is ${shipment.status?.description}" locale="es" localized="No se actualiza la información de envío; el envío ${shipmentId} está ${shipment.status?.description}"/>
+    <moqui.basic.LocalizedMessage original="Note from Commerce" locale="es" localized="Nota de Comercio"/>
     <moqui.basic.LocalizedMessage original="Nothing has shipped yet" locale="es" localized="Aún no se ha enviado nada"/>
     <moqui.basic.LocalizedMessage original="Nothing is left to invoice" locale="es" localized="No queda nada por facturar"/>
     <moqui.basic.LocalizedMessage original="Nothing is left to ship" locale="es" localized="No queda nada por enviar"/>
@@ -96,6 +109,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Order ${baseOrderId} is not a recurring order (has no recur cron expression)" locale="es" localized="La orden ${baseOrderId} no es una orden recurrente (no tiene expresión cron de recurrencia)"/>
     <moqui.basic.LocalizedMessage original="Order ${baseOrderId} is not in the Approved status" locale="es" localized="La orden ${baseOrderId} no está en estado aprobado"/>
     <moqui.basic.LocalizedMessage original="Order ${orderId} already Cancelled" locale="es" localized="Orden ${orderId} ya cancelada"/>
+    <moqui.basic.LocalizedMessage original="Order ${orderId} cannot be placed with what is not sold now. ${lines}" locale="es" localized="La orden ${orderId} no se puede realizar con lo que ahora no está a la venta. ${lines}"/>
     <moqui.basic.LocalizedMessage original="Order ${orderId} has been invoiced (billed), cannot make recurring" locale="es" localized="La orden ${orderId} ya se facturó; no se puede hacer recurrente"/>
     <moqui.basic.LocalizedMessage original="Order ${orderId} has been shipped, cannot make recurring" locale="es" localized="La orden ${orderId} ya se despachó; no se puede hacer recurrente"/>
     <moqui.basic.LocalizedMessage original="Order ${orderId} item ${orderItemSeqId} not found" locale="es" localized="Orden ${orderId} elemento ${orderItemSeqId} no encontrado"/>
@@ -120,6 +134,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Party ${partyId} not found" locale="es" localized="Participante ${partyId} no encontrado"/>
     <moqui.basic.LocalizedMessage original="Party [${partyId}] is not a person, not creating user account." locale="es" localized="El participante [${partyId}] no es una persona; no se crea la cuenta de usuario."/>
     <moqui.basic.LocalizedMessage original="Payment declined" locale="es" localized="Pago rechazado"/>
+    <moqui.basic.LocalizedMessage original="Payment kept" locale="es" localized="Pago conservado"/>
     <moqui.basic.LocalizedMessage original="Payment method" locale="es" localized="Método de pago"/>
     <moqui.basic.LocalizedMessage original="Payment short, less is authorized than the order&apos;s total" locale="es" localized="Pago insuficiente, hay menos autorizado que el total de la orden"/>
     <moqui.basic.LocalizedMessage original="Payment short, the payments come to less than the order&apos;s total" locale="es" localized="Pago insuficiente, los pagos suman menos que el total de la orden"/>
@@ -137,6 +152,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Possible duplicate: the customer&apos;s reference is also on order" locale="es" localized="Posible duplicado: la referencia del cliente también está en la orden"/>
     <moqui.basic.LocalizedMessage original="Postal Address ${contactMechId} is not associated with party ${partyId}, not updating." locale="es" localized="La dirección postal ${contactMechId} no está asociada al participante ${partyId}; no se actualiza."/>
     <moqui.basic.LocalizedMessage original="Postal Address with ID [${contactMechId}] is not associated with Facility ID [${facilityId}] and purpose [${contactMechPurposeId||'N/A'}], not updating." locale="es" localized="La dirección postal con ID [${contactMechId}] no está asociada al ID de instalación [${facilityId}] ni al propósito [${contactMechPurposeId||'N/A'}]; no se actualiza."/>
+    <moqui.basic.LocalizedMessage original="Price reason" locale="es" localized="Motivo del precio"/>
     <moqui.basic.LocalizedMessage original="Printed label for package ${packageRouteSeg.shipmentPackageSeqId} route segment ${packageRouteSeg.shipmentRouteSegmentSeqId}, print job ${printOut.printJobId} CUPS job ${printOut.jobId}" locale="es" localized="Etiqueta impresa del paquete ${packageRouteSeg.shipmentPackageSeqId} segmento de ruta ${packageRouteSeg.shipmentRouteSegmentSeqId}, trabajo de impresión ${printOut.printJobId} trabajo CUPS ${printOut.jobId}"/>
     <moqui.basic.LocalizedMessage original="Processed pay for period ${ec.resource.expand('TimePeriodNameTemplate','',timePeriod)}: ${employmentList.length} employees, gross pay total: ${totalPayAmount}, net pay total: ${totalNetPayAmount}" locale="es" localized="Pago procesado del periodo ${ec.resource.expand('TimePeriodNameTemplate','',timePeriod)}: ${employmentList.length} empleados, total bruto: ${totalPayAmount}, total neto: ${totalNetPayAmount}"/>
     <moqui.basic.LocalizedMessage original="Product ${ec.resource.expand('ProductNameTemplate', null, componentProduct)} is not a component of assembly product ${ec.resource.expand('ProductNameTemplate', null, assemblyProduct)}" locale="es" localized="El producto ${ec.resource.expand('ProductNameTemplate', null, componentProduct)} no es componente del producto de ensamblaje ${ec.resource.expand('ProductNameTemplate', null, assemblyProduct)}"/>
@@ -169,6 +185,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Quantity to reserve ${quantityRemaining} is less than zero" locale="es" localized="La cantidad a reservar ${quantityRemaining} es menor que cero"/>
     <moqui.basic.LocalizedMessage original="Rates/amounts must be negative adjustments." locale="es" localized="Las tasas y los importes deben ser ajustes negativos."/>
     <moqui.basic.LocalizedMessage original="Re-opened period ${ec.resource.expand('TimePeriodNameTemplate','',timePeriod)}, deleted ${invoiceCount} payroll invoices" locale="es" localized="Se reabrió el periodo ${ec.resource.expand('TimePeriodNameTemplate','',timePeriod)}; se eliminaron ${invoiceCount} facturas de nómina"/>
+    <moqui.basic.LocalizedMessage original="Refunded" locale="es" localized="Reembolsado"/>
     <moqui.basic.LocalizedMessage original="Released" locale="es" localized="Lanzado"/>
     <moqui.basic.LocalizedMessage original="Released##Production" locale="es" localized="Liberado"/>
     <moqui.basic.LocalizedMessage original="Releases" locale="es" localized="Lanzamientos"/>
@@ -187,6 +204,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Return not found with ID ${returnId}" locale="es" localized="Devolución no encontrada con ID ${returnId}"/>
     <moqui.basic.LocalizedMessage original="Returned: fix and submit your week of ${week} (${hours} h)" locale="es" localized="Devuelta: corregir y presentar la semana de ${week} (${hours} h)"/>
     <moqui.basic.LocalizedMessage original="Rows already imported are skipped or updated, not ${policy}" locale="es" localized="Las filas ya importadas se omiten o se actualizan, no ${policy}"/>
+    <moqui.basic.LocalizedMessage original="Sales approval needed" locale="es" localized="Se requiere aprobación de ventas"/>
+    <moqui.basic.LocalizedMessage original="Sales order approval needed" locale="es" localized="Se requiere aprobación de la orden de venta"/>
     <moqui.basic.LocalizedMessage original="Say why the allocation is rejected" locale="es" localized="Indicar por qué se rechaza la asignación"/>
     <moqui.basic.LocalizedMessage original="Say why the week is returned" locale="es" localized="Indicar por qué se devuelve la semana"/>
     <moqui.basic.LocalizedMessage original="Scan succeeded but cannot clock out, no open time entry found" locale="es" localized="El escaneo tuvo éxito, pero no se puede registrar la salida; no hay un registro de tiempo abierto"/>
@@ -218,6 +237,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Task start date outside of project's start date." locale="es" localized="La fecha de inicio de la tarea está fuera de la fecha de inicio del proyecto."/>
     <moqui.basic.LocalizedMessage original="Tasks" locale="es" localized="Tareas"/>
     <moqui.basic.LocalizedMessage original="Tax Statement ${taxStatementId} not found" locale="es" localized="Declaración de impuestos ${taxStatementId} no encontrada"/>
+    <moqui.basic.LocalizedMessage original="Tax by the seller&apos;s gateway" locale="es" localized="Impuestos por la pasarela del vendedor"/>
+    <moqui.basic.LocalizedMessage original="Tax by the store&apos;s gateway" locale="es" localized="Impuestos por la pasarela de la tienda"/>
     <moqui.basic.LocalizedMessage original="Team ${ec.resource.expand('PartyNameTemplate', '', teamPartyDetail)} is disabled." locale="es" localized="El equipo ${ec.resource.expand('PartyNameTemplate', '', teamPartyDetail)} está desactivado."/>
     <moqui.basic.LocalizedMessage original="Team ${teamPartyId} not found or is not in the Team role" locale="es" localized="Equipo ${teamPartyId} no encontrado o no está en el rol Equipo"/>
     <moqui.basic.LocalizedMessage original="Telecom Number with ID ${contactMechId} is not associated with party ${partyId}, not updating." locale="es" localized="El número de telecomunicación con ID ${contactMechId} no está asociado al participante ${partyId}; no se actualiza."/>
@@ -253,6 +274,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The milestone is not open" locale="es" localized="El hito no está abierto"/>
     <moqui.basic.LocalizedMessage original="The milestone needs no approval: set its gate first" locale="es" localized="El hito no necesita aprobación: definir primero su compuerta"/>
     <moqui.basic.LocalizedMessage original="The notes of each release of the project." locale="es" localized="Las notas de cada lanzamiento del proyecto."/>
+    <moqui.basic.LocalizedMessage original="The order changed after it was paid" locale="es" localized="La orden cambió después de pagarse"/>
     <moqui.basic.LocalizedMessage original="The order desk or who applies changes in Sales releases it" locale="es" localized="La libera el mostrador de órdenes o quien aplica los cambios en Ventas"/>
     <moqui.basic.LocalizedMessage original="The order ended with a payment authorized or taken; Accounting voids or refunds it" locale="es" localized="La orden terminó con un pago autorizado o cobrado; Contabilidad lo anula o lo reembolsa"/>
     <moqui.basic.LocalizedMessage original="The order has not been placed" locale="es" localized="La orden no se ha realizado"/>
@@ -325,6 +347,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Updated Acquire Cost to ${acquireCost?.toString()} on ${assetList.length} Asset records for Product ${productId}, Facility ${facilityId||'*'}, Received From ${receivedDate_from||'*'} Thru ${receivedDate_thru||'*'}" locale="es" localized="Costo de adquisición actualizado a ${acquireCost?.toString()} en ${assetList.length} activos del producto ${productId}, instalación ${facilityId||'*'}, recibido de ${receivedDate_from||'*'} a ${receivedDate_thru||'*'}"/>
     <moqui.basic.LocalizedMessage original="Use it for this order only. It is removed when the order is paid in full or cancelled, after a day if no payment uses it, after 30 days if the order is not placed, and at the latest 60 days after the order is completed." locale="es" localized="Usarla solo para esta orden. Se quita al pagarse o cancelarse la orden, tras un día si ningún pago la usa, tras 30 días si la orden no se realiza y, a más tardar, 60 días después de completarse."/>
     <moqui.basic.LocalizedMessage original="Value ${settingValue} is not valid" locale="es" localized="El valor ${settingValue} no es válido"/>
+    <moqui.basic.LocalizedMessage original="Verified account" locale="es" localized="Cuenta verificada"/>
     <moqui.basic.LocalizedMessage original="Verify Location did not match move From Location" locale="es" localized="La ubicación de verificación no coincidió con la ubicación de origen del movimiento"/>
     <moqui.basic.LocalizedMessage original="Warning: salary amount ${amount} is greater than pay grade maximum amount (${payGradeSalary.maxAmount})" locale="es" localized="Advertencia: el salario ${amount} supera el máximo del grado salarial (${payGradeSalary.maxAmount})"/>
     <moqui.basic.LocalizedMessage original="Warning: salary amount ${amount} is less than pay grade minimum amount (${payGradeSalary.minAmount})" locale="es" localized="Advertencia: el salario ${amount} es menor que el mínimo del grado salarial (${payGradeSalary.minAmount})"/>
@@ -350,7 +373,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="You do not approve your own week" locale="es" localized="No se aprueba la propia semana"/>
     <moqui.basic.LocalizedMessage original="You do not return your own week" locale="es" localized="No se devuelve la propia semana"/>
     <moqui.basic.LocalizedMessage original="You may not change this allocation" locale="es" localized="No se puede cambiar esta asignación"/>
+    <moqui.basic.LocalizedMessage original="You may not hold orders" locale="es" localized="No puede retener órdenes"/>
+    <moqui.basic.LocalizedMessage original="You may not hold this order" locale="es" localized="No puede retener esta orden"/>
     <moqui.basic.LocalizedMessage original="You may not log time for ${name}" locale="es" localized="No se puede registrar tiempo de ${name}"/>
+    <moqui.basic.LocalizedMessage original="You may not release the holds of orders" locale="es" localized="No puede liberar las retenciones de las órdenes"/>
+    <moqui.basic.LocalizedMessage original="You may not release this order&apos;s hold" locale="es" localized="No puede liberar la retención de esta orden"/>
     <moqui.basic.LocalizedMessage original="a discount of" locale="es" localized="un descuento de"/>
     <moqui.basic.LocalizedMessage original="agreed." locale="es" localized="lo aceptó."/>
     <moqui.basic.LocalizedMessage original="allocated" locale="es" localized="asignado"/>
@@ -360,8 +387,10 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="does not keep cards" locale="es" localized="no guarda tarjetas"/>
     <moqui.basic.LocalizedMessage original="ending" locale="es" localized="terminada en"/>
     <moqui.basic.LocalizedMessage original="expires" locale="es" localized="vence"/>
+    <moqui.basic.LocalizedMessage original="free of charge" locale="es" localized="sin cargo"/>
     <moqui.basic.LocalizedMessage original="is not fully set up. Ask an administrator" locale="es" localized="no está configurada del todo. Pida ayuda a un administrador"/>
     <moqui.basic.LocalizedMessage original="merged" locale="es" localized="fusionado"/>
+    <moqui.basic.LocalizedMessage original="no end" locale="es" localized="sin fin"/>
     <moqui.basic.LocalizedMessage original="no rate" locale="es" localized="sin tarifa"/>
     <moqui.basic.LocalizedMessage original="no ship-to address" locale="es" localized="sin dirección de envío"/>
     <moqui.basic.LocalizedMessage original="nothing holds it back" locale="es" localized="nada la detiene"/>
@@ -375,14 +404,19 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="refused" locale="es" localized="rechazado"/>
     <moqui.basic.LocalizedMessage original="rejected" locale="es" localized="rechazado"/>
     <moqui.basic.LocalizedMessage original="requested" locale="es" localized="solicitado"/>
+    <moqui.basic.LocalizedMessage original="step ${number} of ${count}" locale="es" localized="paso ${number} de ${count}"/>
+    <moqui.basic.LocalizedMessage original="step ${number} of ${count}, ${quorum} approvers" locale="es" localized="paso ${number} de ${count}, ${quorum} aprobadores"/>
     <moqui.basic.LocalizedMessage original="stock is short" locale="es" localized="falta existencia"/>
     <moqui.basic.LocalizedMessage original="takes" locale="es" localized="acepta"/>
     <moqui.basic.LocalizedMessage original="the address is not confirmed" locale="es" localized="la dirección no está confirmada"/>
     <moqui.basic.LocalizedMessage original="the payment is not authorized" locale="es" localized="el pago no está autorizado"/>
     <moqui.basic.LocalizedMessage original="the payment&apos;s method" locale="es" localized="el método del pago"/>
+    <moqui.basic.LocalizedMessage original="the product&apos;s cost is not known" locale="es" localized="no se conoce el costo del producto"/>
     <moqui.basic.LocalizedMessage original="the project has no documentation space" locale="es" localized="el proyecto no tiene espacio de documentación"/>
     <moqui.basic.LocalizedMessage original="the project has no repository you may update" locale="es" localized="el proyecto no tiene un repositorio que se pueda actualizar"/>
+    <moqui.basic.LocalizedMessage original="the quote has no address: choose the customer&apos;s in Edit quote to tax at it" locale="es" localized="la cotización no tiene dirección: elija la del cliente en Editar cotización para calcular los impuestos con ella"/>
     <moqui.basic.LocalizedMessage original="this order is in" locale="es" localized="esta orden está en"/>
+    <moqui.basic.LocalizedMessage original="under its price floor" locale="es" localized="por debajo de su precio mínimo"/>
     <moqui.basic.LocalizedMessage original="withdrawn" locale="es" localized="retirado"/>
     <moqui.basic.LocalizedMessage original="${id} is not a ${what}" locale="es" localized="${id} no es válido como ${what}"/>
     <moqui.basic.LocalizedMessage original="mail account" locale="es" localized="cuenta de correo"/>
