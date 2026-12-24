@@ -17,10 +17,9 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${committer}, who committed it, did not push it" locale="zh" localized="提交者 ${committer} 并非推送者"/>
     <moqui.basic.LocalizedMessage original="${count} and others" locale="zh" localized="${count} 及其他"/>
     <moqui.basic.LocalizedMessage original="${count} words are the most" locale="zh" localized="最多 ${count} 个词"/>
-    <moqui.basic.LocalizedMessage original="${field} (as read only alone)" locale="zh" localized="${field}（仅可设为只读）"/>
     <moqui.basic.LocalizedMessage original="${field} always has a value" locale="zh" localized="${field}始终有值"/>
     <moqui.basic.LocalizedMessage original="${field} is not a field that a rule is made for" locale="zh" localized="${field}不是可以设置规则的字段"/>
-    <moqui.basic.LocalizedMessage original="${field} is on no form of a work item, so it is not required" locale="zh" localized="工作项的表单中没有${field}，因此不能设为必填"/>
+    <moqui.basic.LocalizedMessage original="${field} is not for this type of item; left out" locale="zh" localized="${field} 不适用于此类工作项；已略去"/>
     <moqui.basic.LocalizedMessage original="${fromText} to ${toText}" locale="zh" localized="${fromText} 到 ${toText}"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to} taken out" locale="zh" localized="已移除从 ${from} 到 ${to} 的流转"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to}: ${name}" locale="zh" localized="${from} 到 ${to}：${name}"/>
@@ -83,15 +82,18 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Choose the organization whose time the rate is for" locale="zh" localized="请选择该费率所对应工时的组织"/>
     <moqui.basic.LocalizedMessage original="Choose the status that the word asks for" locale="zh" localized="请选择该词对应的状态"/>
     <moqui.basic.LocalizedMessage original="Choose whether the field is required or read only" locale="zh" localized="请选择该字段是必填还是只读"/>
+    <moqui.basic.LocalizedMessage original="Clear these" locale="zh" localized="清空这些"/>
     <moqui.basic.LocalizedMessage original="Code hosting is not in this build, so there is nothing to clone here; the SSH keys still serve SFTP (a token signs in to git only)." locale="zh" localized="此构建不含代码托管，因此这里没有可克隆的内容；SSH 密钥仍用于 SFTP（令牌只能登录 git）。"/>
     <moqui.basic.LocalizedMessage original="Commit Command Not Done" locale="zh" localized="提交命令未执行"/>
     <moqui.basic.LocalizedMessage original="Commit Time Logged" locale="zh" localized="提交已记录工时"/>
     <moqui.basic.LocalizedMessage original="Commits log time: PROJ-12 @2h is two hours of who wrote and pushed the commit" locale="zh" localized="提交可登记工时：PROJ-12 @2h 表示编写并推送该提交的人的两小时"/>
+    <moqui.basic.LocalizedMessage original="Custom fields filled by a column of their name: ${fields}" locale="zh" localized="由同名列填充的自定义字段：${fields}"/>
     <moqui.basic.LocalizedMessage original="Delete the rule: ${text}?" locale="zh" localized="删除此规则：${text}？"/>
     <moqui.basic.LocalizedMessage original="Delete the status ${description}?" locale="zh" localized="删除状态 ${description}？"/>
     <moqui.basic.LocalizedMessage original="Deleted: ${rule}" locale="zh" localized="已删除：${rule}"/>
     <moqui.basic.LocalizedMessage original="Every employee keeps a weekly timesheet (managers see each report's week)" locale="zh" localized="每位员工保留一份每周工时表（经理可查看每位下属的那一周）"/>
     <moqui.basic.LocalizedMessage original="Export to a bare repository at runtime/git-export/ (empty: runtime/git/${repositoryId})" locale="zh" localized="导出到 runtime/git-export/ 的裸代码库（留空：runtime/git/${repositoryId}）"/>
+    <moqui.basic.LocalizedMessage original="Fields of your own on work items: what each holds, where it shows and who sees it." locale="zh" localized="在工作项上添加自己的字段：每个字段存放什么、显示在哪里、谁能看到。"/>
     <moqui.basic.LocalizedMessage original="Fixes PROJ-12, PROJ-13 in a commit on the default branch gives both items the word's status, once, for who pushed it when they may change the item and its flow has the move. Don't fix PROJ-12 does nothing." locale="zh" localized="默认分支上的提交中写有 Fixes PROJ-12, PROJ-13 时，若推送者可以更改该工作项且其流程有此步骤，则两个工作项都变为该词对应的状态，且仅一次。Don't fix PROJ-12 不起作用。"/>
     <moqui.basic.LocalizedMessage original="Flow ${name} made, with the moves of ${from}" locale="zh" localized="已创建流程 ${name}，沿用 ${from} 的流转"/>
     <moqui.basic.LocalizedMessage original="Flow ${statusFlowId} is not one of the projects' own; an administrator changes it in Tools" locale="zh" localized="流程 ${statusFlowId} 不是项目自己的流程；由管理员在“工具”中更改"/>
@@ -133,6 +135,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No merge conflicts" locale="zh" localized="无合并冲突"/>
     <moqui.basic.LocalizedMessage original="No move leads out of: ${statuses}" locale="zh" localized="没有流转离开：${statuses}"/>
     <moqui.basic.LocalizedMessage original="None: an item moves with any of its fields empty, and each is changed in every status." locale="zh" localized="无：工作项的任何字段为空时都可以流转，且每个字段在所有状态中都可以更改。"/>
+    <moqui.basic.LocalizedMessage original="Not added yet, as a work item needs: ${fields}" locale="zh" localized="尚未添加，因为工作项需要填写：${fields}"/>
     <moqui.basic.LocalizedMessage original="Not done by your change to ${repositoryId}: ${summary}" locale="zh" localized="您对 ${repositoryId} 的更改未能执行：${summary}"/>
     <moqui.basic.LocalizedMessage original="Not priced" locale="zh" localized="未计价"/>
     <moqui.basic.LocalizedMessage original="Nothing to schedule here." locale="zh" localized="此处没有可排程的事项。"/>
