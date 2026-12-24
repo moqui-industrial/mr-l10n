@@ -22,7 +22,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${compensation.currentSalary ? 'Change the salary' : 'Set the salary'} of ${overview.personName}" locale="zh" localized="${compensation.currentSalary ? 'Change the salary' : 'Set the salary'}：${overview.personName}"/>
     <moqui.basic.LocalizedMessage original="${ended == 'Y' ? 'Ended' : 'Saved'} the paid access; later purchases take it" locale="zh" localized="${ended == 'Y' ? 'Ended' : 'Saved'}付费访问；之后的购买采用它"/>
     <moqui.basic.LocalizedMessage original="${features.clearFields ? 'An empty cell preserves the existing value unless an optional field is explicitly selected for clearing. ' : ''}Validation changes nothing. Validate again after changing any mapping or option." locale="zh" localized="${features.clearFields ? 'An empty cell preserves the existing value unless an optional field is explicitly selected for clearing. ' : ''}校验不改动任何内容。更改映射或选项后请再次校验。"/>
-    <moqui.basic.LocalizedMessage original="${kind.title} of order ${orderId}" locale="zh" localized="订单 ${orderId} 的${kind.title}"/>
+    <moqui.basic.LocalizedMessage original="${kind.title} of order ${orderId}" locale="zh" localized="${kind.title}（订单 ${orderId}）"/>
     <moqui.basic.LocalizedMessage original="${manager.name} · since ${manager.fromText}" locale="zh" localized="${manager.name} · 自 ${manager.fromText}"/>
     <moqui.basic.LocalizedMessage original="${offlinePreview.facilityName} offline from ${offlinePreview.fromText} to ${offlinePreview.thruText}: ${offlinePreview.affectedCount} operations overlap it, ${offlinePreview.movableCount} would move." locale="zh" localized="${offlinePreview.facilityName} 自 ${offlinePreview.fromText} 至 ${offlinePreview.thruText} 离线：${offlinePreview.affectedCount} 项操作与之重叠，${offlinePreview.movableCount} 项会移动。"/>
     <moqui.basic.LocalizedMessage original="${organizationName ? organizationName + ' · ' : ''}${rowCount} rows · ${validCount} ready · ${appliedCount} applied · ${errorCount} need attention${skippedCount ? ' · ' + skippedCount + ' skipped' : ''}" locale="zh" localized="${organizationName ? organizationName + ' · ' : ''}${rowCount} 行 · ${validCount} 就绪 · ${appliedCount} 已应用 · ${errorCount} 需要处理${skippedCount ? ' · ' + skippedCount + ' skipped' : ''}"/>
@@ -166,8 +166,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="At most an hour" locale="zh" localized="最多一小时"/>
     <moqui.basic.LocalizedMessage original="Audience and report readers" locale="zh" localized="受众和报表读者"/>
     <moqui.basic.LocalizedMessage original="Audit score" locale="zh" localized="审计分数"/>
-    <moqui.basic.LocalizedMessage original="Authorize ${alert.payment?.amountText} by ${alert.payment?.methodText || alert.payment?.instrumentText}?" locale="zh" localized="通过 ${alert.payment?.methodText || alert.payment?.instrumentText} 授权 ${alert.payment?.amountText}？"/>
-    <moqui.basic.LocalizedMessage original="Authorize ${amountText} by ${methodText || instrumentText}?" locale="zh" localized="通过 ${methodText || instrumentText} 授权 ${amountText}？"/>
+    <moqui.basic.LocalizedMessage original="Authorize ${alert.payment?.amountText} by ${alert.payment?.methodText || alert.payment?.instrumentText}?" locale="zh" localized="授权 ${alert.payment?.amountText}，通过 ${alert.payment?.methodText || alert.payment?.instrumentText}？"/>
+    <moqui.basic.LocalizedMessage original="Authorize ${amountText} by ${methodText || instrumentText}?" locale="zh" localized="授权 ${amountText}，通过 ${methodText || instrumentText}？"/>
     <moqui.basic.LocalizedMessage original="Back to agreements" locale="zh" localized="返回协议"/>
     <moqui.basic.LocalizedMessage original="Back to assessment forms" locale="zh" localized="返回评估表单"/>
     <moqui.basic.LocalizedMessage original="Back to feedback forms" locale="zh" localized="返回反馈表单"/>
@@ -440,7 +440,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Items · ${lineView.all}" locale="zh" localized="商品 · ${lineView.all}"/>
     <moqui.basic.LocalizedMessage original="Kind of charge" locale="zh" localized="费用类型"/>
     <moqui.basic.LocalizedMessage original="Leave the line empty to add a product" locale="zh" localized="留空此行以添加产品"/>
-    <moqui.basic.LocalizedMessage original="Line ${orderItemSeqId} of order ${orderId}" locale="zh" localized="订单 ${orderId} 的行 ${orderItemSeqId}"/>
+    <moqui.basic.LocalizedMessage original="Line ${orderItemSeqId} of order ${orderId}" locale="zh" localized="第 ${orderItemSeqId} 行（订单 ${orderId}）"/>
     <moqui.basic.LocalizedMessage original="Line added" locale="zh" localized="行已添加"/>
     <moqui.basic.LocalizedMessage original="Line removed" locale="zh" localized="行已移除"/>
     <moqui.basic.LocalizedMessage original="Line saved" locale="zh" localized="行已保存"/>
@@ -519,7 +519,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="RFQs" locale="zh" localized="RFQ"/>
     <moqui.basic.LocalizedMessage original="Reason for a new price" locale="zh" localized="新单价的原因"/>
     <moqui.basic.LocalizedMessage original="Related orders" locale="zh" localized="相关订单"/>
-    <moqui.basic.LocalizedMessage original="Release the ${alert.hold?.typeText} hold of order ${orderId}" locale="zh" localized="解除订单 ${orderId} 的${alert.hold?.typeText}暂挂"/>
+    <moqui.basic.LocalizedMessage original="Release the ${alert.hold?.typeText} hold of order ${orderId}" locale="zh" localized="解除${alert.hold?.typeText}暂挂（订单 ${orderId}）"/>
     <moqui.basic.LocalizedMessage original="Remove ${description} from the order?" locale="zh" localized="从订单中移除 ${description}？"/>
     <moqui.basic.LocalizedMessage original="Reserved stock" locale="zh" localized="已预留库存"/>
     <moqui.basic.LocalizedMessage original="Same customer reference" locale="zh" localized="相同的客户参考号"/>
@@ -1327,7 +1327,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="was not sent: the order or the payment changed since you opened this. Close this to see it as it is now" locale="zh" localized="未发送：您打开此处后订单或付款已变更。请关闭以查看当前状态"/>
     <moqui.basic.LocalizedMessage original="was sent and has no answer yet; nothing more is sent until it has" locale="zh" localized="已发送但尚无答复；在得到答复之前不再发送"/>
     <moqui.basic.LocalizedMessage original="worked out" locale="zh" localized="计算得出"/>
-    <moqui.basic.LocalizedMessage original="${records} in ${app}" locale="zh" localized="${app}中的${records}"/>
+    <moqui.basic.LocalizedMessage original="${records} in ${app}" locale="zh" localized="${records}（${app}）"/>
     <moqui.basic.LocalizedMessage original="Customer or contact" locale="zh" localized="客户或联系人"/>
     <moqui.basic.LocalizedMessage original="Other details" locale="zh" localized="其他详情"/>
     <moqui.basic.LocalizedMessage original="Other details of the employment at ${organization}" locale="zh" localized="在 ${organization} 的雇佣的其他详情"/>
