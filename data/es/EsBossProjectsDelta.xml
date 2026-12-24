@@ -14,7 +14,9 @@ along with this software (see the LICENSE.md file). If not, see
 -->
 
 <entity-facade-xml type="es">
+    <moqui.basic.LocalizedMessage original="${committer}, who committed it, did not push it" locale="es" localized="${committer}, que hizo el commit, no lo envió"/>
     <moqui.basic.LocalizedMessage original="${count} and others" locale="es" localized="${count} y otros"/>
+    <moqui.basic.LocalizedMessage original="${count} words are the most" locale="es" localized="${count} palabras son el máximo"/>
     <moqui.basic.LocalizedMessage original="${field} (as read only alone)" locale="es" localized="${field} (solo como de solo lectura)"/>
     <moqui.basic.LocalizedMessage original="${field} always has a value" locale="es" localized="${field} siempre tiene un valor"/>
     <moqui.basic.LocalizedMessage original="${field} is not a field that a rule is made for" locale="es" localized="${field} no es un campo para el que se creen reglas"/>
@@ -22,6 +24,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${fromText} to ${toText}" locale="es" localized="${fromText} a ${toText}"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to} taken out" locale="es" localized="${from} a ${to} quitado"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to}: ${name}" locale="es" localized="${from} a ${to}: ${name}"/>
+    <moqui.basic.LocalizedMessage original="${hours} h on ${workEffortId} not logged: ${reason}" locale="es" localized="${hours} h en ${workEffortId} no registradas: ${reason}"/>
     <moqui.basic.LocalizedMessage original="${label} cannot be changed in status ${status}" locale="es" localized="El campo ${label} no se puede cambiar en el estado ${status}"/>
     <moqui.basic.LocalizedMessage original="${label} is required in status ${status}" locale="es" localized="El campo ${label} es obligatorio en el estado ${status}"/>
     <moqui.basic.LocalizedMessage original="${name} deleted" locale="es" localized="${name} se ha eliminado"/>
@@ -39,13 +42,18 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${statusFlowId} is not a status flow that projects take" locale="es" localized="${statusFlowId} no es un flujo de estados que usen los proyectos"/>
     <moqui.basic.LocalizedMessage original="${statusFlowId} is not a work item flow" locale="es" localized="${statusFlowId} no es un flujo de elementos de trabajo"/>
     <moqui.basic.LocalizedMessage original="${statusId} is not a work status" locale="es" localized="${statusId} no es un estado de trabajo"/>
+    <moqui.basic.LocalizedMessage original="${status} is not a status of a work item" locale="es" localized="${status} no es un estado de un elemento de trabajo"/>
     <moqui.basic.LocalizedMessage original="${status} is not a status of the flow" locale="es" localized="${status} no es un estado del flujo"/>
     <moqui.basic.LocalizedMessage original="${status} is not an open status of the flow" locale="es" localized="${status} no es un estado abierto del flujo"/>
     <moqui.basic.LocalizedMessage original="${type} is not a type of work item" locale="es" localized="${type} no es un tipo de elemento de trabajo"/>
+    <moqui.basic.LocalizedMessage original="${type} is not a work type" locale="es" localized="${type} no es un tipo de trabajo"/>
     <moqui.basic.LocalizedMessage original="${where}, ${field} is read only" locale="es" localized="${where}, el campo ${field} es de solo lectura"/>
     <moqui.basic.LocalizedMessage original="${where}, ${field} is read only, but not for ${roles}" locale="es" localized="${where}, el campo ${field} es de solo lectura, pero no para ${roles}"/>
     <moqui.basic.LocalizedMessage original="${where}, ${field} is required" locale="es" localized="${where}, el campo ${field} es obligatorio"/>
     <moqui.basic.LocalizedMessage original="${where}, ${field} is required, but not for ${roles}" locale="es" localized="${where}, el campo ${field} es obligatorio, pero no para ${roles}"/>
+    <moqui.basic.LocalizedMessage original="${word} is not a word for commits: 2 to 30 letters" locale="es" localized="${word} no es una palabra para commits: de 2 a 30 letras"/>
+    <moqui.basic.LocalizedMessage original="${workEffortId} is left as it is: a push merged the merge request, and who named the item there may not change it" locale="es" localized="${workEffortId} queda como está: un envío fusionó la solicitud, y quien nombró allí el elemento no puede cambiarlo"/>
+    <moqui.basic.LocalizedMessage original="@${time} on ${workEffortId} not logged: it is no time (as @2h, @1h30, @90m or @1:30)" locale="es" localized="@${time} en ${workEffortId} no se registró: no es un tiempo (como @2h, @1h30, @90m o @1:30)"/>
     <moqui.basic.LocalizedMessage original="A field that you may not see" locale="es" localized="Un campo que no puede ver"/>
     <moqui.basic.LocalizedMessage original="A flow for projects" locale="es" localized="Un flujo para proyectos"/>
     <moqui.basic.LocalizedMessage original="A flow needs a status that new items start in" locale="es" localized="Un flujo necesita un estado en el que empiecen los elementos nuevos"/>
@@ -62,6 +70,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Act+rem/bgt" locale="es" localized="Real+rest/ppto"/>
     <moqui.basic.LocalizedMessage original="Act+rem/est" locale="es" localized="Real+rest/est"/>
     <moqui.basic.LocalizedMessage original="All organizations share the work statuses and flows: a Projects administrator not limited to one changes them" locale="es" localized="Todas las organizaciones comparten los estados y flujos de trabajo: los cambia un administrador de Proyectos no limitado a una"/>
+    <moqui.basic.LocalizedMessage original="An agent made this change, so ${workEffortId} is left as it is: change its status yourself" locale="es" localized="Un agente hizo este cambio, así que ${workEffortId} queda como está: cambie usted su estado"/>
     <moqui.basic.LocalizedMessage original="An item that is ${status} has no resolution, so it is not required there" locale="es" localized="Un elemento ${status} no tiene resolución, así que no es obligatoria ahí"/>
     <moqui.basic.LocalizedMessage original="Another rule has this field read only: where both hold, it is read only and not required" locale="es" localized="Otra regla hace este campo de solo lectura: donde se aplican ambas, es de solo lectura y no obligatorio"/>
     <moqui.basic.LocalizedMessage original="Another type or project gives ${workEffortId} other rules for its moves and fields: once work on it has begun a manager of its project changes it" locale="es" localized="Otro tipo o proyecto da a ${workEffortId} otras reglas para sus movimientos y campos: una vez empezado el trabajo lo cambia un gestor de su proyecto"/>
@@ -72,14 +81,18 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="But not for (none: it holds for everyone)" locale="es" localized="Pero no para (ninguno: se aplica a todos)"/>
     <moqui.basic.LocalizedMessage original="Changed in Admin" locale="es" localized="Cambiado en Admin"/>
     <moqui.basic.LocalizedMessage original="Choose the organization whose time the rate is for" locale="es" localized="Elija la organización a cuyo tiempo se aplica la tarifa"/>
+    <moqui.basic.LocalizedMessage original="Choose the status that the word asks for" locale="es" localized="Elija el estado que pide la palabra"/>
     <moqui.basic.LocalizedMessage original="Choose whether the field is required or read only" locale="es" localized="Elija si el campo es obligatorio o de solo lectura"/>
     <moqui.basic.LocalizedMessage original="Code hosting is not in this build, so there is nothing to clone here; the SSH keys still serve SFTP (a token signs in to git only)." locale="es" localized="El alojamiento de código no está en esta compilación, así que no hay nada que clonar aquí; las claves SSH siguen sirviendo para SFTP (un token solo inicia sesión en git)."/>
     <moqui.basic.LocalizedMessage original="Commit Command Not Done" locale="es" localized="Comando de commit no realizado"/>
+    <moqui.basic.LocalizedMessage original="Commit Time Logged" locale="es" localized="Tiempo de commits registrado"/>
+    <moqui.basic.LocalizedMessage original="Commits log time: PROJ-12 @2h is two hours of who wrote and pushed the commit" locale="es" localized="Los commits registran tiempo: PROJ-12 @2h son dos horas de quien escribió y envió el commit"/>
     <moqui.basic.LocalizedMessage original="Delete the rule: ${text}?" locale="es" localized="¿Eliminar la regla: ${text}?"/>
     <moqui.basic.LocalizedMessage original="Delete the status ${description}?" locale="es" localized="¿Eliminar el estado ${description}?"/>
     <moqui.basic.LocalizedMessage original="Deleted: ${rule}" locale="es" localized="Eliminada: ${rule}"/>
     <moqui.basic.LocalizedMessage original="Every employee keeps a weekly timesheet (managers see each report's week)" locale="es" localized="Cada empleado lleva una hoja de horas semanal (los gerentes ven la semana de cada subordinado)"/>
     <moqui.basic.LocalizedMessage original="Export to a bare repository at runtime/git-export/ (empty: runtime/git/${repositoryId})" locale="es" localized="Exportar a un repositorio desnudo en runtime/git-export/ (vacío: runtime/git/${repositoryId})"/>
+    <moqui.basic.LocalizedMessage original="Fixes PROJ-12, PROJ-13 in a commit on the default branch gives both items the word's status, once, for who pushed it when they may change the item and its flow has the move. Don't fix PROJ-12 does nothing." locale="es" localized="Fixes PROJ-12, PROJ-13 en un commit de la rama predeterminada da a ambos elementos el estado de la palabra, una sola vez, si quien lo envió puede cambiar el elemento y su flujo tiene ese paso. Don't fix PROJ-12 no hace nada."/>
     <moqui.basic.LocalizedMessage original="Flow ${name} made, with the moves of ${from}" locale="es" localized="Flujo ${name} creado, con los movimientos de ${from}"/>
     <moqui.basic.LocalizedMessage original="Flow ${statusFlowId} is not one of the projects' own; an administrator changes it in Tools" locale="es" localized="El flujo ${statusFlowId} no es uno de los de proyectos; un administrador lo cambia en Herramientas"/>
     <moqui.basic.LocalizedMessage original="Flow of each type" locale="es" localized="Flujo de cada tipo"/>
@@ -87,10 +100,12 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="For type (none: every one)" locale="es" localized="Para el tipo (ninguno: todos)"/>
     <moqui.basic.LocalizedMessage original="From ${from} to ${to} it is moved by: ${roles}, or a manager of the project" locale="es" localized="De ${from} a ${to} lo pasa: ${roles}, o un gestor del proyecto"/>
     <moqui.basic.LocalizedMessage original="GitHub issues" locale="es" localized="Incidencias de GitHub"/>
+    <moqui.basic.LocalizedMessage original="In a merge request a word acts on the merge when its status is Complete." locale="es" localized="En una solicitud de fusión, una palabra actúa al fusionar cuando su estado es Completado."/>
     <moqui.basic.LocalizedMessage original="In every status" locale="es" localized="En todos los estados"/>
     <moqui.basic.LocalizedMessage original="In status (none: every one)" locale="es" localized="En el estado (ninguno: todos)"/>
     <moqui.basic.LocalizedMessage original="It holds for the managers of a project too, unless they are chosen here." locale="es" localized="Se aplica también a los responsables de un proyecto, salvo que se elijan aquí."/>
     <moqui.basic.LocalizedMessage original="It is" locale="es" localized="Es"/>
+    <moqui.basic.LocalizedMessage original="It is not known who merged the merge request, so ${workEffortId} is left as it is" locale="es" localized="No se sabe quién fusionó la solicitud de fusión, así que ${workEffortId} queda como está"/>
     <moqui.basic.LocalizedMessage original="It is not one of yours." locale="es" localized="No es suyo."/>
     <moqui.basic.LocalizedMessage original="It starts with the moves of another flow. A project then chooses it in its Settings, for all of its items or for a type." locale="es" localized="Empieza con los movimientos de otro flujo. Después un proyecto lo elige en su Configuración, para todos sus elementos o para un tipo."/>
     <moqui.basic.LocalizedMessage original="Labor costing" locale="es" localized="Costeo de mano de obra"/>
@@ -99,6 +114,9 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Made from an email. ${lacks}" locale="es" localized="Creado a partir de un correo. ${lacks}"/>
     <moqui.basic.LocalizedMessage original="Maintenance · ${money.maintenanceRows.length} · ${money.maintenanceTotalText}" locale="es" localized="Mantenimiento · ${money.maintenanceRows.length} · ${money.maintenanceTotalText}"/>
     <moqui.basic.LocalizedMessage original="Make the flow" locale="es" localized="Crear el flujo"/>
+    <moqui.basic.LocalizedMessage original="Merging completes ${workEffortId}" locale="es" localized="La fusión completa ${workEffortId}"/>
+    <moqui.basic.LocalizedMessage original="Merging completes ${workEffortId} (from commit ${commit})" locale="es" localized="La fusión completa ${workEffortId} (por el commit ${commit})"/>
+    <moqui.basic.LocalizedMessage original="Merging moves ${workEffortId} to ${status} (from commit ${commit})" locale="es" localized="La fusión pasa ${workEffortId} a ${status} (por el commit ${commit})"/>
     <moqui.basic.LocalizedMessage original="Needs billing rate editing access, which an administrator can grant." locale="es" localized="Se necesita acceso de edición de tarifas de facturación, que un administrador puede conceder."/>
     <moqui.basic.LocalizedMessage original="Needs code hosting administration access, which an administrator can grant." locale="es" localized="Se necesita acceso de administración del alojamiento de código, que un administrador puede conceder."/>
     <moqui.basic.LocalizedMessage original="Needs project management access, which an administrator can grant." locale="es" localized="Se necesita acceso de gestión de proyectos, que un administrador puede conceder."/>
@@ -138,6 +156,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Read only: it stays as it is in the status" locale="es" localized="De solo lectura: se queda como está en el estado"/>
     <moqui.basic.LocalizedMessage original="Rem." locale="es" localized="Rest."/>
     <moqui.basic.LocalizedMessage original="Remove the move ${fromText} to ${toText}? ${leftText}" locale="es" localized="¿Quitar el movimiento de ${fromText} a ${toText}? ${leftText}"/>
+    <moqui.basic.LocalizedMessage original="Remove the word" locale="es" localized="Quitar la palabra"/>
     <moqui.basic.LocalizedMessage original="Rename ${flowName}" locale="es" localized="Cambiar el nombre de ${flowName}"/>
     <moqui.basic.LocalizedMessage original="Reporter not set: ${error}" locale="es" localized="Informador no establecido: ${error}"/>
     <moqui.basic.LocalizedMessage original="Required: no item goes to the status without it" locale="es" localized="Obligatorio: ningún elemento pasa al estado sin él"/>
@@ -149,6 +168,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Start no new items in it" locale="es" localized="No empezar elementos nuevos en él"/>
     <moqui.basic.LocalizedMessage original="Status (empty: the first of its flow)" locale="es" localized="Estado (vacío: el primero de su flujo)"/>
     <moqui.basic.LocalizedMessage original="Status Flow of Tasks" locale="es" localized="Flujo de estados de las tareas"/>
+    <moqui.basic.LocalizedMessage original="Status it asks for" locale="es" localized="Estado que pide"/>
     <moqui.basic.LocalizedMessage original="The Default flow keeps its name and is always offered" locale="es" localized="El flujo predeterminado conserva su nombre y siempre se ofrece"/>
     <moqui.basic.LocalizedMessage original="The field has ended, so this rule does nothing" locale="es" localized="El campo ha finalizado, así que esta regla no hace nada"/>
     <moqui.basic.LocalizedMessage original="The field is read only in ${statuses}: an item that comes from there without it is given it in the move alone" locale="es" localized="El campo es de solo lectura en ${statuses}: un elemento que viene de ahí sin él lo recibe solo en el movimiento"/>
@@ -163,17 +183,29 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="There is no such rule" locale="es" localized="No existe esa regla"/>
     <moqui.basic.LocalizedMessage original="There is such a rule: delete it first, to leave out other roles" locale="es" localized="Ya existe esa regla: elimínela primero para exceptuar otros roles"/>
     <moqui.basic.LocalizedMessage original="This is about the one move, not about the status it goes to." locale="es" localized="Se refiere a este movimiento, no al estado al que lleva."/>
+    <moqui.basic.LocalizedMessage original="This is the last word: turn the words off instead" locale="es" localized="Es la última palabra: en su lugar, desactive las palabras"/>
     <moqui.basic.LocalizedMessage original="This item is an issue: its text is the first post, edited on the issue's page" locale="es" localized="Este elemento es una incidencia: su texto es la primera publicación, editada en la página de la incidencia"/>
     <moqui.basic.LocalizedMessage original="This move is kept for a permission in the flow of other work, so it is not added here" locale="es" localized="Este movimiento está reservado a un permiso en el flujo de otro trabajo, así que no se añade aquí"/>
     <moqui.basic.LocalizedMessage original="This project is closed. Re-open it to change its settings." locale="es" localized="Este proyecto está cerrado. Reábralo para cambiar su configuración."/>
+    <moqui.basic.LocalizedMessage original="When you merge, as far as you may change them" locale="es" localized="Al fusionar, en la medida en que usted pueda cambiarlos"/>
     <moqui.basic.LocalizedMessage original="Who may" locale="es" localized="Quién puede"/>
     <moqui.basic.LocalizedMessage original="Who may (none: anyone who may change the item)" locale="es" localized="Quién puede (ninguno: quien pueda cambiar el elemento)"/>
+    <moqui.basic.LocalizedMessage original="Who merged the merge request may not sign in now, so ${workEffortId} is left as it is" locale="es" localized="Quien fusionó la solicitud no puede iniciar sesión ahora, así que ${workEffortId} queda como está"/>
     <moqui.basic.LocalizedMessage original="With the moves of" locale="es" localized="Con los movimientos de"/>
+    <moqui.basic.LocalizedMessage original="Word, new or to change" locale="es" localized="Palabra, nueva o para cambiar"/>
+    <moqui.basic.LocalizedMessage original="Words in commits" locale="es" localized="Palabras en commits"/>
+    <moqui.basic.LocalizedMessage original="Words in commits (Fixes PROJ-12) change the item's status when the commit reaches the default branch" locale="es" localized="Las palabras en commits (Fixes PROJ-12) cambian el estado del elemento cuando el commit llega a la rama predeterminada"/>
+    <moqui.basic.LocalizedMessage original="Words in commits (Fixes PROJ-12) change work items" locale="es" localized="Las palabras en commits (Fixes PROJ-12) cambian elementos de trabajo"/>
+    <moqui.basic.LocalizedMessage original="Words of commits saved" locale="es" localized="Palabras de los commits guardadas"/>
     <moqui.basic.LocalizedMessage original="Work effort ${workEffortId} keeps its kind" locale="es" localized="El trabajo ${workEffortId} conserva su clase"/>
     <moqui.basic.LocalizedMessage original="Work in it is still open: done work is Complete, Closed or Cancelled. Add moves to it and from it in a flow." locale="es" localized="El trabajo en él sigue abierto: el trabajo hecho está Completado, Cerrado o Cancelado. Añada en un flujo movimientos hacia él y desde él."/>
     <moqui.basic.LocalizedMessage original="Work item ${workEffortId} is not available, or you may not change it" locale="es" localized="El elemento de trabajo ${workEffortId} no está disponible, o usted no puede cambiarlo"/>
+    <moqui.basic.LocalizedMessage original="Work type of that time" locale="es" localized="Tipo de trabajo de ese tiempo"/>
     <moqui.basic.LocalizedMessage original="Your comment is held for review: it shows here once a moderator approves it" locale="es" localized="Su comentario queda en espera de revisión: se muestra aquí cuando un moderador lo aprueba"/>
     <moqui.basic.LocalizedMessage original="Your projects may take: ${offeredText}. A project's manager chooses in the project's Settings, for its items or for each type." locale="es" localized="Sus proyectos pueden usar: ${offeredText}. El gestor de un proyecto elige en la Configuración del proyecto, para sus elementos o para cada tipo."/>
+    <moqui.basic.LocalizedMessage original="Your push to ${repositoryId} logged ${hours} h: ${summary}" locale="es" localized="Su envío a ${repositoryId} registró ${hours} h: ${summary}"/>
+    <moqui.basic.LocalizedMessage original="an agent made this change: log the time yourself" locale="es" localized="un agente hizo este cambio: registre usted el tiempo"/>
+    <moqui.basic.LocalizedMessage original="its author, ${author}, did not push it" locale="es" localized="no lo envió su autor, ${author}"/>
     <moqui.basic.LocalizedMessage original="offered no more" locale="es" localized="ya no se ofrece"/>
     <moqui.basic.LocalizedMessage original="the account may not sign in now" locale="es" localized="la cuenta no puede iniciar sesión ahora"/>
 </entity-facade-xml>
