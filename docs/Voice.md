@@ -175,7 +175,8 @@ Where two batches named the same original, the row already stored wins.
 | Product review | reseña | 评价 | a buyer's review; stored Reviews stays Revisiones / 审阅 |
 | Delivery (stored) | Entrega | 投递 | the tools row; shop sentences use 配送 on a longer key |
 | Shipping cost | Gastos de envío | 运费 | the cart charge; stored Shipping stays Envío / 发货 |
-| Renewal state | Estado | 状态 | a subscription column; stored State stays Estado / 州 |
+| State (of a record) | Estado | 状态 | the stored State row; an address's is State or region, State or province or State/Province, 州 |
+| Renewal state | Estado | 状态 | a subscription column |
 | Amount due now | A pagar ahora | 现在应付 | checkout money; stored Due now stays Vence ahora / 现在到期 |
 | Leave (time off) | permiso | 休假 | not Salir / 离开 |
 | Payslip | recibo de nómina | 工资单 | |
