@@ -14,11 +14,12 @@ along with this software (see the LICENSE.md file). If not, see
 -->
 
 <entity-facade-xml type="zh">
+    <moqui.basic.LocalizedMessage original="${count} and others" locale="zh" localized="${count} 及其他"/>
     <moqui.basic.LocalizedMessage original="${fromText} to ${toText}" locale="zh" localized="${fromText} 到 ${toText}"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to} taken out" locale="zh" localized="已移除从 ${from} 到 ${to} 的流转"/>
     <moqui.basic.LocalizedMessage original="${from} to ${to}: ${name}" locale="zh" localized="${from} 到 ${to}：${name}"/>
     <moqui.basic.LocalizedMessage original="${name} deleted" locale="zh" localized="${name} 已删除"/>
-    <moqui.basic.LocalizedMessage original="${name} is a status of a flow or of work: it stays" locale="zh" localized="${name} 是某个流程或工作的状态，不能删除"/>
+    <moqui.basic.LocalizedMessage original="${name} is a status of a flow, of work or of its history: it stays" locale="zh" localized="${name} 是某个流程、工作或其历史记录的状态，不能删除"/>
     <moqui.basic.LocalizedMessage original="${name} is offered again" locale="zh" localized="${name} 重新提供选用"/>
     <moqui.basic.LocalizedMessage original="${name} is offered no more; projects that have it keep it" locale="zh" localized="${name} 不再提供选用；已使用它的项目保留它"/>
     <moqui.basic.LocalizedMessage original="${name} is there already" locale="zh" localized="${name} 已存在"/>
@@ -46,8 +47,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Act+rem/bgt" locale="zh" localized="实际+剩余/预算"/>
     <moqui.basic.LocalizedMessage original="Act+rem/est" locale="zh" localized="实际+剩余/估计"/>
     <moqui.basic.LocalizedMessage original="All organizations share the work statuses and flows: a Projects administrator not limited to one changes them" locale="zh" localized="所有组织共用工作状态和流程：由不限于某一组织的项目管理员更改"/>
+    <moqui.basic.LocalizedMessage original="Another type or project gives ${workEffortId} another status flow, and one of the two keeps a move for a role: once work on it has begun a manager of its project changes it" locale="zh" localized="更改类型或项目会使 ${workEffortId} 采用另一状态流程，而其中一个流程对某一流转限定了角色：工作开始后须由其项目经理更改"/>
     <moqui.basic.LocalizedMessage original="Any project, every organization" locale="zh" localized="任意项目，每个组织"/>
+    <moqui.basic.LocalizedMessage original="Anyone who may change an item can make themselves its assignee. While a move is kept for the reporter or the owner, a manager of the project says who that is." locale="zh" localized="可更改某项的任何人都可将自己设为其负责人。当某一流转限定给报告人或所有者时，由项目经理指定该人。"/>
     <moqui.basic.LocalizedMessage original="Anyone who may change the item" locale="zh" localized="可更改该项的任何人"/>
+    <moqui.basic.LocalizedMessage original="Anyone who may change the item can also move it to ${to} from: ${statuses}" locale="zh" localized="可更改该项的任何人也可从以下状态将其移到 ${to}：${statuses}"/>
     <moqui.basic.LocalizedMessage original="Changed in Admin" locale="zh" localized="已在 Admin 中更改"/>
     <moqui.basic.LocalizedMessage original="Choose the organization whose time the rate is for" locale="zh" localized="请选择该费率所对应工时的组织"/>
     <moqui.basic.LocalizedMessage original="Code hosting is not in this build, so there is nothing to clone here; the SSH keys still serve SFTP (a token signs in to git only)." locale="zh" localized="此构建不含代码托管，因此这里没有可克隆的内容；SSH 密钥仍用于 SFTP（令牌只能登录 git）。"/>
@@ -86,6 +90,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Offer ${flowName} no more? Projects that have it keep it." locale="zh" localized="不再提供 ${flowName}？已使用它的项目保留它。"/>
     <moqui.basic.LocalizedMessage original="Offer again" locale="zh" localized="重新提供"/>
     <moqui.basic.LocalizedMessage original="Offer no more" locale="zh" localized="不再提供"/>
+    <moqui.basic.LocalizedMessage original="Open items in ${status}: ${count}. With no move out of it each can go to any open status of the flow" locale="zh" localized="处于 ${status} 的未完成工作项：${count}。没有离开它的流转时，每一项都可移到该流程的任一未完成状态"/>
     <moqui.basic.LocalizedMessage original="Open items in a status that their flow does not have: ${count}. Each can be moved to any open status of the flow" locale="zh" localized="处于其流程所没有的状态的未完成工作项：${count}。每一项都可移到该流程的任一未完成状态"/>
     <moqui.basic.LocalizedMessage original="Open the project" locale="zh" localized="打开项目"/>
     <moqui.basic.LocalizedMessage original="Organization (for a rate of no project)" locale="zh" localized="组织（用于无项目的费率）"/>
@@ -98,7 +103,9 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Rates are for those who manage money or payroll" locale="zh" localized="费率供管理资金或薪资的人员使用"/>
     <moqui.basic.LocalizedMessage original="Rates are for those who manage money or payroll." locale="zh" localized="费率供管理资金或薪资的人员使用。"/>
     <moqui.basic.LocalizedMessage original="Rem." locale="zh" localized="剩余"/>
+    <moqui.basic.LocalizedMessage original="Remove the move ${fromText} to ${toText}? ${leftText}" locale="zh" localized="移除从 ${fromText} 到 ${toText} 的流转？${leftText}"/>
     <moqui.basic.LocalizedMessage original="Rename ${flowName}" locale="zh" localized="重命名 ${flowName}"/>
+    <moqui.basic.LocalizedMessage original="Reporter not set: ${error}" locale="zh" localized="未设置报告人：${error}"/>
     <moqui.basic.LocalizedMessage original="SSH key added" locale="zh" localized="SSH 密钥已添加"/>
     <moqui.basic.LocalizedMessage original="SSH key removed" locale="zh" localized="SSH 密钥已移除"/>
     <moqui.basic.LocalizedMessage original="Sequence (its place among the others)" locale="zh" localized="序列（在其他状态中的位置）"/>
@@ -109,8 +116,10 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The import runs on; this page shows how far it is" locale="zh" localized="导入仍在进行；此页面显示进行到何处"/>
     <moqui.basic.LocalizedMessage original="The managers of the project may always. The others are told who may." locale="zh" localized="项目经理始终可以。其他人会被告知谁可以。"/>
     <moqui.basic.LocalizedMessage original="The project's" locale="zh" localized="项目的"/>
+    <moqui.basic.LocalizedMessage original="The status flow keeps a move for the ${role} of an item, so a manager of the project says who that is" locale="zh" localized="状态流程将某一流转限定给工作项的${role}，因此由项目经理指定该人"/>
     <moqui.basic.LocalizedMessage original="The statuses an item goes through, and from which to which" locale="zh" localized="工作项经过的状态以及它们之间的流转"/>
     <moqui.basic.LocalizedMessage original="Their working schedule (People)" locale="zh" localized="其工作时间表（人员）"/>
+    <moqui.basic.LocalizedMessage original="This is about the one move, not about the status it goes to." locale="zh" localized="这只针对这一流转，而非其目标状态。"/>
     <moqui.basic.LocalizedMessage original="This item is an issue: its text is the first post, edited on the issue's page" locale="zh" localized="此工作项是一个议题：其文本是第一条帖子，在议题页面上编辑"/>
     <moqui.basic.LocalizedMessage original="This move is kept for a permission in the flow of other work, so it is not added here" locale="zh" localized="此流转在其他工作的流程中限定了权限，因此不在此添加"/>
     <moqui.basic.LocalizedMessage original="This project is closed. Re-open it to change its settings." locale="zh" localized="此项目已关闭。请重新打开它，以更改其设置。"/>
