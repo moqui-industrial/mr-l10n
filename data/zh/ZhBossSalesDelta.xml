@@ -92,7 +92,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Approval of quote ${orderId} · revision ${preview?.orderRevision}" locale="zh" localized="报价 ${orderId} 的审批 · 修订 ${preview?.orderRevision}"/>
     <moqui.basic.LocalizedMessage original="Approval · ${quoteApproval.approved ? ec.l10n.localize(&apos;approved&apos;) : quoteApproval.requested ? ec.l10n.localize(&apos;waiting&apos;) : quoteApproval.refused ? ec.l10n.localize(&apos;refused&apos;) : ec.l10n.localize(&apos;needed&apos;)}" locale="zh" localized="审批 · ${quoteApproval.approved ? ec.l10n.localize(&apos;approved&apos;) : quoteApproval.requested ? ec.l10n.localize(&apos;waiting&apos;) : quoteApproval.refused ? ec.l10n.localize(&apos;refused&apos;) : ec.l10n.localize(&apos;needed&apos;)}"/>
     <moqui.basic.LocalizedMessage original="Approvals a quote needs" locale="zh" localized="报价所需的审批"/>
-    <moqui.basic.LocalizedMessage original="Approve ${ruleText} on quote ${orderId}" locale="zh" localized="批准报价 ${orderId} 的${ruleText}"/>
+    <moqui.basic.LocalizedMessage original="Approve ${ruleText} on quote ${orderId}" locale="zh" localized="批准${ruleText}（报价 ${orderId}）"/>
     <moqui.basic.LocalizedMessage original="Approve the selected orders? Each is approved on its own, after its credit check." locale="zh" localized="批准所选订单？每张订单在信用检查后单独批准。"/>
     <moqui.basic.LocalizedMessage original="As of ${report.asOfText} · ${report.openDealCount} open opportunities · ${report.openLeadCount} open leads" locale="zh" localized="截至 ${report.asOfText} · ${report.openDealCount} 个未结商机 · ${report.openLeadCount} 个未结线索"/>
     <moqui.basic.LocalizedMessage original="As the link carries it, such as newsletter" locale="zh" localized="按链接所带，例如新闻通讯"/>
@@ -451,7 +451,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Propose quote ${orderId} as it is now (revision ${sq.orderRevision})? Its lines are then fixed until you revise it." locale="zh" localized="提出报价 ${orderId} 的当前内容（修订版 ${sq.orderRevision}）？在您修订之前，其行保持固定。"/>
     <moqui.basic.LocalizedMessage original="Publish new Sales defaults" locale="zh" localized="发布新的销售默认值"/>
     <moqui.basic.LocalizedMessage original="Publish template ${orderId}" locale="zh" localized="发布模板 ${orderId}"/>
-    <moqui.basic.LocalizedMessage original="Publish template ${orderId}? It is then fixed${tp.predecessorOrderId ? &apos; and replaces &apos; + tp.predecessorName + &apos; from its start&apos; : &apos;&apos;}; change it later through its successor." locale="zh" localized="发布模板 ${orderId}？发布后即固定${tp.predecessorOrderId ? &apos;，并自其开始日期起取代 &apos; + tp.predecessorName : &apos;&apos;}；以后通过后续模板更改。"/>
+    <moqui.basic.LocalizedMessage original="Publish template ${orderId}? It is then fixed${tp.predecessorOrderId ? &apos; and replaces &apos; + tp.predecessorName + &apos; from its start&apos; : &apos;&apos;}; change it later through its successor." locale="zh" localized="发布模板 ${orderId}？发布后即固定${tp.predecessorOrderId ? &apos;，并取代 &apos; + tp.predecessorName + &apos;（自其开始日期起）&apos; : &apos;&apos;}；以后通过后续模板更改。"/>
     <moqui.basic.LocalizedMessage original="Published from" locale="zh" localized="发布起始"/>
     <moqui.basic.LocalizedMessage original="Published through" locale="zh" localized="发布至"/>
     <moqui.basic.LocalizedMessage original="Qualified ${deal.convertedText}" locale="zh" localized="已认定 ${deal.convertedText}"/>
@@ -483,12 +483,12 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Record the customer&apos;s acceptance of quote ${orderId}" locale="zh" localized="记录客户接受报价 ${orderId}"/>
     <moqui.basic.LocalizedMessage original="Record the customer&apos;s decline of quote ${orderId}" locale="zh" localized="记录客户拒绝报价 ${orderId}"/>
     <moqui.basic.LocalizedMessage original="Record the decline of quote ${orderId}? The quote is cancelled." locale="zh" localized="记录报价 ${orderId} 被拒绝？报价将被取消。"/>
-    <moqui.basic.LocalizedMessage original="Refuse ${ruleText} on quote ${orderId}" locale="zh" localized="拒绝报价 ${orderId} 的${ruleText}"/>
-    <moqui.basic.LocalizedMessage original="Refuse ${ruleText} on quote ${orderId}?" locale="zh" localized="拒绝报价 ${orderId} 的${ruleText}？"/>
+    <moqui.basic.LocalizedMessage original="Refuse ${ruleText} on quote ${orderId}" locale="zh" localized="拒绝${ruleText}（报价 ${orderId}）"/>
+    <moqui.basic.LocalizedMessage original="Refuse ${ruleText} on quote ${orderId}?" locale="zh" localized="拒绝${ruleText}（报价 ${orderId}）？"/>
     <moqui.basic.LocalizedMessage original="Remind the customer days after a quote is sent" locale="zh" localized="报价发出后提醒客户的天数"/>
-    <moqui.basic.LocalizedMessage original="Remove line ${orderItemSeqId} of quote ${orderId}?" locale="zh" localized="从报价 ${orderId} 移除行 ${orderItemSeqId}？"/>
-    <moqui.basic.LocalizedMessage original="Remove line ${orderItemSeqId} of template ${orderId}?" locale="zh" localized="从模板 ${orderId} 移除行 ${orderItemSeqId}？"/>
-    <moqui.basic.LocalizedMessage original="Remove line ${requestItemSeqId} of request ${requestId}?" locale="zh" localized="从请求 ${requestId} 移除行 ${requestItemSeqId}？"/>
+    <moqui.basic.LocalizedMessage original="Remove line ${orderItemSeqId} of quote ${orderId}?" locale="zh" localized="移除行 ${orderItemSeqId}（报价 ${orderId}）？"/>
+    <moqui.basic.LocalizedMessage original="Remove line ${orderItemSeqId} of template ${orderId}?" locale="zh" localized="移除行 ${orderItemSeqId}（模板 ${orderId}）？"/>
+    <moqui.basic.LocalizedMessage original="Remove line ${requestItemSeqId} of request ${requestId}?" locale="zh" localized="移除行 ${requestItemSeqId}（请求 ${requestId}）？"/>
     <moqui.basic.LocalizedMessage original="Remove the allocation to ${dimensionText}" locale="zh" localized="移除对 ${dimensionText} 的分配"/>
     <moqui.basic.LocalizedMessage original="Rename ${description}" locale="zh" localized="重命名 ${description}"/>
     <moqui.basic.LocalizedMessage original="Rename ${teamName}" locale="zh" localized="重命名 ${teamName}"/>
