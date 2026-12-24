@@ -62,6 +62,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Act+rem/bgt" locale="zh" localized="实际+剩余/预算"/>
     <moqui.basic.LocalizedMessage original="Act+rem/est" locale="zh" localized="实际+剩余/估计"/>
     <moqui.basic.LocalizedMessage original="All organizations share the work statuses and flows: a Projects administrator not limited to one changes them" locale="zh" localized="所有组织共用工作状态和流程：由不限于某一组织的项目管理员更改"/>
+    <moqui.basic.LocalizedMessage original="An item that is ${status} has no resolution, so it is not required there" locale="zh" localized="状态为“${status}”的工作项没有解决结果，因此不能在该状态设为必填"/>
     <moqui.basic.LocalizedMessage original="Another rule has this field read only: where both hold, it is read only and not required" locale="zh" localized="另一条规则将此字段设为只读：两者同时适用时，字段只读而非必填"/>
     <moqui.basic.LocalizedMessage original="Another type or project gives ${workEffortId} other rules for its moves and fields: once work on it has begun a manager of its project changes it" locale="zh" localized="更改类型或项目会使 ${workEffortId} 的流转和字段采用其他规则：工作开始后须由其项目经理更改"/>
     <moqui.basic.LocalizedMessage original="Any project, every organization" locale="zh" localized="任意项目，每个组织"/>
@@ -95,6 +96,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Labor costing" locale="zh" localized="人工成本"/>
     <moqui.basic.LocalizedMessage original="Labor costing rates price approved hours by position and work type for cost reports, never a person's pay. Finance administration sets them in Accounting's Costing policies." locale="zh" localized="人工成本费率按岗位和工作类型为已批准的工时计价，用于成本报表，从不是某人的工资。财务管理部门在会计的成本核算策略中设置这些费率。"/>
     <moqui.basic.LocalizedMessage original="Let new items start in it" locale="zh" localized="允许新工作项从此状态开始"/>
+    <moqui.basic.LocalizedMessage original="Made from an email. ${lacks}" locale="zh" localized="由邮件创建。${lacks}"/>
     <moqui.basic.LocalizedMessage original="Maintenance · ${money.maintenanceRows.length} · ${money.maintenanceTotalText}" locale="zh" localized="维护 · ${money.maintenanceRows.length} · ${money.maintenanceTotalText}"/>
     <moqui.basic.LocalizedMessage original="Make the flow" locale="zh" localized="创建流程"/>
     <moqui.basic.LocalizedMessage original="Needs billing rate editing access, which an administrator can grant." locale="zh" localized="需要开票费率编辑权限，管理员可以授予。"/>
@@ -130,6 +132,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Owners only" locale="zh" localized="仅所有者"/>
     <moqui.basic.LocalizedMessage original="Paid by payroll: this week stays approved, and a correction pays any difference." locale="zh" localized="已由薪资支付：本周保持已批准，差额由更正支付。"/>
     <moqui.basic.LocalizedMessage original="Payroll sets the pay rate of an employee, on no project" locale="zh" localized="薪资设置员工的报酬费率，且不关联项目"/>
+    <moqui.basic.LocalizedMessage original="Project Manager" locale="zh" localized="项目经理"/>
     <moqui.basic.LocalizedMessage original="Rates are for those who manage money or payroll" locale="zh" localized="费率供管理资金或薪资的人员使用"/>
     <moqui.basic.LocalizedMessage original="Rates are for those who manage money or payroll." locale="zh" localized="费率供管理资金或薪资的人员使用。"/>
     <moqui.basic.LocalizedMessage original="Read only: it stays as it is in the status" locale="zh" localized="只读：在此状态中保持不变"/>
@@ -148,6 +151,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Status Flow of Tasks" locale="zh" localized="任务的状态流程"/>
     <moqui.basic.LocalizedMessage original="The Default flow keeps its name and is always offered" locale="zh" localized="默认流程保留其名称并始终提供"/>
     <moqui.basic.LocalizedMessage original="The field has ended, so this rule does nothing" locale="zh" localized="该字段已停用，因此此规则不起作用"/>
+    <moqui.basic.LocalizedMessage original="The field is read only in ${statuses}: an item that comes from there without it is given it in the move alone" locale="zh" localized="该字段在${statuses}中只读：从那里来而缺少该字段的工作项只能在流转时填写"/>
     <moqui.basic.LocalizedMessage original="The import runs on; this page shows how far it is" locale="zh" localized="导入仍在进行；此页面显示进行到何处"/>
     <moqui.basic.LocalizedMessage original="The managers of the project may always. The others are told who may." locale="zh" localized="项目经理始终可以。其他人会被告知谁可以。"/>
     <moqui.basic.LocalizedMessage original="The project of ${workEffortId} is closed" locale="zh" localized="${workEffortId} 的项目已关闭"/>
@@ -165,11 +169,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Who may" locale="zh" localized="谁可以"/>
     <moqui.basic.LocalizedMessage original="Who may (none: anyone who may change the item)" locale="zh" localized="谁可以（不选：可更改该项的任何人）"/>
     <moqui.basic.LocalizedMessage original="With the moves of" locale="zh" localized="沿用其流转"/>
+    <moqui.basic.LocalizedMessage original="Work effort ${workEffortId} keeps its kind" locale="zh" localized="工作 ${workEffortId} 保持其种类"/>
     <moqui.basic.LocalizedMessage original="Work in it is still open: done work is Complete, Closed or Cancelled. Add moves to it and from it in a flow." locale="zh" localized="处于此状态的工作仍未完成：已完成的工作为完成、关闭或取消。请在流程中添加进入和离开它的流转。"/>
     <moqui.basic.LocalizedMessage original="Work item ${workEffortId} is not available, or you may not change it" locale="zh" localized="工作项 ${workEffortId} 不可用，或您无权更改"/>
     <moqui.basic.LocalizedMessage original="Your comment is held for review: it shows here once a moderator approves it" locale="zh" localized="您的评论待审核：版主批准后会显示在这里"/>
     <moqui.basic.LocalizedMessage original="Your projects may take: ${offeredText}. A project's manager chooses in the project's Settings, for its items or for each type." locale="zh" localized="您的项目可选用：${offeredText}。项目经理在项目设置中为其工作项或各类型选择。"/>
     <moqui.basic.LocalizedMessage original="offered no more" locale="zh" localized="不再提供"/>
-    <moqui.basic.LocalizedMessage original="read only in status ${status}" locale="zh" localized="状态为“${status}”时只读"/>
     <moqui.basic.LocalizedMessage original="the account may not sign in now" locale="zh" localized="该帐户目前不能登录"/>
 </entity-facade-xml>
