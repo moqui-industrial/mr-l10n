@@ -39,3 +39,10 @@ ${words.formLabel} ${form.description}
 DataMatrix
 HH:mm
 QR
+${alert.action == 'addPayment' ? 'Add payment' : 'Change payment'}
+${alert.action == 'addPayment' ? 'Add a payment' : 'Change the payment'}
+${lineView.filter == 'all' ? 'No items yet.' : lineView.filter == 'open' ? 'Nothing is open.' : 'Nothing is short.'}
+${isDraft ? 'Finalize and send' : (sendCopy ? 'Send a copy of' : 'Send')} ${invoiceTitle}?${can.issueChargeText ? ' ' + can.issueChargeText : ''}
+${oneCreditTarget ? 'Apply to ' + oneCreditTarget.invoiceId : 'Apply to an invoice'}
+${oneCreditTarget ? 'Apply credit ' + invoiceId + ' to invoice ' + oneCreditTarget.invoiceId + '?' : 'Apply credit ' + invoiceId + ' to the invoice chosen?'}
+${projectDanger ? 'Danger' : (projectWarning ? 'Warning' : 'On Track')}

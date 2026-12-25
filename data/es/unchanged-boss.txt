@@ -112,7 +112,6 @@ ${resolved ? 'Reopen' : 'Resolve'}
 ${reviewedByName ? ec.l10n.localize('by') + ' ' + reviewedByName : ''}${reviewComments ? ': ' + reviewComments : ''}
 ${sourceText}${linkedText ? ' · ' + linkedText : ''}
 ${sprint.unitLabel == 'h' ? 'Est. (h)' : 'Points'}
-${statusColor || ec.l10n.localize('(by its name)')}
 ${statusId == 'SmsgSent' ? 'Delivered' : statusId == 'SmsgError' ? 'Given up' : statusId == 'SmsgCancelled' ? 'Cancelled' : 'Retrying'} ${httpStatus}
 ${storageText || 'Not collected yet'}
 ${type.hoursText} h

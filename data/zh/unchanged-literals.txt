@@ -80,13 +80,11 @@ ${claim.isClaim ? 'Warranty claim' : 'Case'} ${requestId}
 ${decidedByName}${approverName ? ' (approved by ' + approverName + ')' : ''}
 ${expireText}${expired ? ' · expired' : ''}
 ${reply.title} · ${reply.scopeText}${reply.isOwner ? '' : ' · from ' + reply.ownerName}
-${[co.orderName, co.storeName, co.salesChannelText, 'placed ' + co.placedText,                                             co.externalId ? 'reference ' + co.externalId : ''].filter(Boolean).join(' · ')}
 ${[contact.addressText, facility.locationCount == null ? '' : facility.locationCount +                                 ' open locations', facility.isWorkCenter ? 'Work center' : ''].filter(Boolean).join(' · ')}
 ${[facility.typeText, facility.ownerName, facility.parentName ? 'inside ' +                                 facility.parentName : ''].filter(Boolean).join(' · ')}
 ${[inspection.contextText, inspection.sourceText, inspection.shipmentId ? 'receipt ' +                                 inspection.shipmentId : ''].filter(Boolean).join(' · ')}
 ${[pb.referenceNumber ? 'Supplier bill ' + pb.referenceNumber : '',                                                 pb.organizationName, 'total ' + pb.totalText].filter(Boolean).join(' · ')}
 ${[plan.organizationName, runCaption || 'No plan has been calculated yet']                                 .filter(Boolean).join(' · ')}
-${[po.orderName, po.organizationName, 'Revision ' + po.orderRevision,                                             po.totalText ? 'total ' + po.totalText : ''].filter(Boolean).join(' · ')}
 ${[rh.storeName, 'requested ' + rh.entryText, 'order ' + rh.orderIds.join(', ')].join(' · ')}
 ${[rq.customerName, rq.storeName, rq.queueText ? 'queue ' + rq.queueText : '',                                             rq.assigneeText ? 'with ' + rq.assigneeText : '', rq.dueText ? 'due ' + rq.dueText : ''].filter(Boolean).join(' · ')}
 ${[run?.stale ? run.staleReason + '; recalculate before converting.' : '',                                 scheduleText].filter(Boolean).join(' · ')}
@@ -105,7 +103,6 @@ ${appRoot == 'CustomerService' ? 'Open the order' : 'Open the purchase order'}
 ${assetReceiptId ? assetReceiptId + (receivedDateText ? ' · '                                                 + receivedDateText : '') : 'Ordered quantity'}
 ${buyRequests ? 'Purchase request, as the buying policy says' : 'Draft purchase order'}
 ${cc.selfAccess ? 'Sees its own orders, invoices and cases on the site.' : cc.emailVerified ? 'No self access: the account is staff or disabled.' : 'No self access until its email is verified.'}
-${change.cancel ? 'Cancellation requested' : 'Change requested · ' + change.kindText}
 ${chargeShipping == 'N' ? 'No' : chargeShipping == 'Y' ? 'Yes' : ''}
 ${compareAmount == null ? 'Unavailable'                                                     : ec.l10n.format(compareAmount, '#,##0.00')}
 ${complete ? "Complete estimate" : "Incomplete — review findings"}
@@ -131,9 +128,7 @@ ${eventTypeText} · ${eventDateText}${afterClose ? ' · after the close' : ''}
 ${exceptionMessage || warningText ||                                                         (pendingReleaseQuantity ? pendingReleaseQuantity + ' held for inspection' : '')}
 ${exceptionText || 'Within the policy'}
 ${fromDateText || 'Draft'}
-${hold.reasonText || 'No reason was given.'}
 ${inspection.productName}${inspection.lotNumber ? ' · lot ' +                                         inspection.lotNumber : ''}
-${isService ? acceptedText + ' accepted' : receivedText}
 ${matchText}${matchStale ? ' (waiting for re-evaluation)' : ''}
 ${move.reasonRequired ? 'Reason' : 'Note on the conversation'}
 ${newFacilityTitle || 'New facility'}
@@ -141,7 +136,6 @@ ${orderDetail.payable ? 'Bill from order' : 'Invoice from order'}
 ${orderDetail.payable ? 'Bill' : 'Invoice'}
 ${orderDetail.payable ? 'Create bill' : 'Create invoice'}
 ${paymentDraftValue.paymentId ? 'Save payment' : 'Create payment'}
-${paymentHold.reasonText || 'A payment exception after placement.'}
 ${pb.matchDetail || (pb.matchText == 'Not matched'                                                 ? 'Not matched yet: a match operator matches it to its order lines and receipts.'                                                 : pb.matchText)}
 ${pr.canEditItems ? 'No lines yet. Add what is needed with Add line, then submit the request.'                                             : 'This request has no lines.'}
 ${previewed.mode == 'adjustment' ? 'Post adjustment' : 'Post cost close'}

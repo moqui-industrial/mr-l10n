@@ -37,4 +37,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="OrderPlacePartNoVendor" locale="zh" localized="订单部分 ${orderPart.orderPartSeqId} 没有供应商"/>
     <moqui.basic.LocalizedMessage original="OrderPlacePartPaymentIncomplete" locale="zh" localized="订单部分 ${orderPart.orderPartSeqId} 的付款合计（${ec.l10n.formatCurrency(paymentsTotal ?? 0, orderHeader?.currencyUomId)}）小于该部分总额（${ec.l10n.formatCurrency(orderPart.partTotal ?? 0, orderHeader?.currencyUomId)}）"/>
     <moqui.basic.LocalizedMessage original="PayrollPayeeInvoiceItemDescription" locale="zh" localized="${payeeAdjustment.description} 用于 ${partyDetail.firstName||''} ${partyDetail.lastName||''}${partyDetail.organizationName||''} SSN ${partySsn?.idValue || '无'} 参考 ${payeeAdjustment.payeeReference || '无'}"/>
+    <moqui.basic.LocalizedMessage original="as it is on" locale="zh" localized="订单内容截至"/>
+    <moqui.basic.LocalizedMessage original="A text of this agreement at that time was longer than its history keeps: it is not whole in this print." locale="zh" localized="此协议当时的一段文本超出其历史记录可保留的长度：在此打印件中不完整。"/>
+    <moqui.basic.LocalizedMessage original="The approved revision is whole in its stored PDF:" locale="zh" localized="已批准的修订完整保存在其存储的 PDF 中："/>
 </entity-facade-xml>

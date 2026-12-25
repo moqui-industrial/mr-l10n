@@ -12,3 +12,7 @@ ${result.productId}: ${warning.message}
 ${sheet.transfer.typeText} ${shipmentId}
 ${sheetTitle} · ${labels.length}
 ${warning.assetId}: ${warning.message}
+${order.direction == 'in' ? 'Receiving' : 'Fulfillment'}
+${order.direction == 'in' ? 'On receipts' : 'On shipments'}
+${order.direction == 'in' ? 'Receipt' : 'Shipment'}
+${order.direction == 'in' ? 'No receipt yet.' : 'No shipment yet.'}

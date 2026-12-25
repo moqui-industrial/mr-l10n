@@ -175,3 +175,24 @@ Shared product, order, and inventory screens:
 
 Sales, Marketing, Commerce, Maintenance, People, Insights, Admin, and PASS (Account, the customer and supplier portals, Smithy, Forum, and Shop) had no user-visible message over 255 characters in this pass. Code fragments the extractor joined across lines are not catalog keys and are not listed here.
 - Applies to Assist in the browser and the terminal from the next message, and to a run at work from its next step, as a c
+
+Texts of the budget revisions, the order screens, the shop's themes, the vault and the marble invoice over 255 characters stay in English. The message key is still used; there is no `es` or `zh` row for it:
+
+- Total ${ec.l10n.formatCurrency(revisionRequest.currentTotal, ...)}, with the revision ... The budget keeps its amounts until
+- ${joined ? 'A revision of budget ' + budgetText + ' took effect with what is left of yours (' + changeReason (a notification's title)
+- ${alert.action == 'createShipment' ? 'Ship it in Warehouse' : alert.action == 'lookup' ? 'Ask the gateway' :
+- A .tar.gz of a js-fancy theme: theme.json, layouts, templates, sections, snippets, settings, locales and assets. It becomes a draft
+- The organization's recovery keys give a member of a shared vault with recovery on their vault back after they lost both their key
+- ${isCredit ? 'Credit' : (isPayableInvoice ? 'Bill' : 'Invoice')} ${invoiceId} · ${statusItem?.description ?? statusId} · (the marble invoice's title)
+
+## Words inside an expression
+
+A row that adds or changes a `${...}` expression of its English original is not used: the framework shows the English. Only the
+row of a message key (one word, no spaces) may have expressions of its own. So words that a screen writes inside an expression,
+such as `${template ? 'Template' : 'Add template'}`, cannot be translated by a row, whatever their length. A text that is only
+such an expression is listed in `data/<lang>/unchanged-*.txt`, or here when it has more than one line:
+
+- ${decision == 'refuse' ? 'Order change ' + requestId + ' is refused' : decided.complete ? 'Order change ' + requestId (the message after a decision on an order change)
+
+To make the words translatable, the screen calls `ec.l10n.localize('...')` on each inside the expression, and the words get rows of
+their own.

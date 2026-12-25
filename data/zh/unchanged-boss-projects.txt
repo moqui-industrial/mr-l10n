@@ -37,3 +37,7 @@ ${workEffortId} ${workEffortName}
 ${workEffortName}${isRecurring ? ' ↻' : ''}
 CI
 EEE MMM d
+${template ? 'Template' : 'Add template'}
+${itemText || 'Project'}
+${activity.filtered || activity.isOlder ? 'Nothing matches' : 'Nothing has changed yet'}
+${timedIds.has(workEffortId) ? 'Stop timer' : 'Start timer'}

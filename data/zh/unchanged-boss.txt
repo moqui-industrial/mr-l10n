@@ -36,7 +36,6 @@ ${listLabel}${filtered ? ' · ' + ec.l10n.localize('as found') : ''}
 ${makes == 'workItems' ? ec.l10n.localize('Work items') : ec.l10n.localize('Requests')}${ruleCount ? '' : ' · ' + ec.l10n.localize('no rule')}
 ${parentWorkEffortId ? parentWorkEffortId + ' ' + parentName : ''}
 ${sourceText}${linkedText ? ' · ' + linkedText : ''}
-${statusColor || ec.l10n.localize('(by its name)')}
 git clone ${httpsUrl}
 git clone ${sampleHttpsUrl || 'https://this-server/git/repository.git'}
 git clone ${sampleSshUrl || 'ssh://' + username + '@this-server/repository.git'}

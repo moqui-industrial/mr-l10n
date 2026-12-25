@@ -14,7 +14,6 @@ ${itemText}${sourceText ? ' · ' + sourceText : ''}
 ${label.quantity || ''} ${label.quantityUomId || ''}${label.identityText ? ' · ' + label.identityText : ''}
 ${lastPrint ? lastPrint.statusText + (lastPrint.failed ? ': ' +                                             (lastPrint.errorMessage || '') : '') : ''}
 ${leadTimeDays ? leadTimeDays + ' (' + leadTimeSource.toLowerCase() + ')' : ''}
-${manufacturingOrder.directionText}${manufacturingOrder.orderName ? ' · ' + manufacturingOrder.orderName : ''}
 ${order?.run?.workEffortName || ''} · ${order?.run?.facilityName || ''}
 ${placeText}${statusText ? ' · ' + statusText : ''}
 ${pr.approval.stateText}${pr.approval.refusalText ? ' · '                                 + pr.approval.refusalText : ''}
@@ -33,7 +32,6 @@ ${reopenReason ? reopenReason + ' (' + reopenedDateText + ')' : ''}
 ${reorderMethodText}${reorderQuantity && reorderMethodEnumId == 'RdmFixedQuantity' ? ' ' + reorderQuantity : ''}
 ${resultText}${movementText ? ' (' + movementText + ')' : ''}
 ${sentText || 'PDF'}
-${state}${approvedByText ? ': ' + approvedByText : ''}
 ${statusText}${postMessage ? ': ' + postMessage : ''}
 ${statusText}${resultText ? ' · ' +                                                                     resultText : ''}
 ${statusText}${resultText ? ' · ' + resultText : ''}
