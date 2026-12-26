@@ -72,7 +72,6 @@ Commons and Projects texts over 255 characters stay in English. The message key 
 - A CSV file with a header line and a row per entry: date (yyyy-MM-dd), person (email or user name), work item or project key, hours
 - Assignees and reporters are matched by user name, email or full name; one not found is left unassigned and named in the preview
 - The estimate is kept as a file of the project's Estimate milestone, and its approval is asked of the client's manager (else the client)
-- The branch-protection summary on a repository's settings (force push, delete, merge requests, approvals, checks, methods, pushes)
 
 Products, Accounting, Warehouse, Manufacturing, Purchasing, and Customer Service texts over 255 characters stay in English. The message key is still used; there is no `es` or `zh` row for it:
 
@@ -175,3 +174,20 @@ Shared product, order, and inventory screens:
 
 Sales, Marketing, Commerce, Maintenance, People, Insights, Admin, and PASS (Account, the customer and supplier portals, Smithy, Forum, and Shop) had no user-visible message over 255 characters in this pass. Code fragments the extractor joined across lines are not catalog keys and are not listed here.
 - Applies to Assist in the browser and the terminal from the next message, and to a run at work from its next step, as a c
+
+Texts of the budget revisions, the shop's themes and the vault over 255 characters stay in English. The message key is still used; there is no `es` or `zh` row for it:
+
+- Total ${ec.l10n.formatCurrency(revisionRequest.currentTotal, ...)}, with the revision ... The budget keeps its amounts until
+- A .tar.gz of a js-fancy theme: theme.json, layouts, templates, sections, snippets, settings, locales and assets. It becomes a draft
+- The organization's recovery keys give a member of a shared vault with recovery on their vault back after they lost both their key
+
+## Words inside an expression
+
+A row that adds or changes a `${...}` expression of its English original is not used: the framework shows the English. Only the
+row of a message key (one word, no spaces) may have expressions of its own. So words that a screen writes inside an expression,
+such as `${template ? 'Template' : 'Add template'}`, cannot be translated by a row, whatever their length. A text that is only
+such an expression is listed in `data/<lang>/unchanged-*.txt`.
+
+To make the words translatable, the screen calls `ec.l10n.localize('...')` on each inside the expression, or
+`ec.resource.expand('Apply to $' + '{invoiceId}', '', {invoiceId: invoiceId})` where they hold a value, and the words get rows of
+their own.

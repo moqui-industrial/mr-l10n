@@ -241,7 +241,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Reminder run ${previewed.dunningRunId}: ${previewed.noticeCount} reminders to send,
                 ${previewed.excludedCount} left out" locale="zh" localized="提醒运行 ${previewed.dunningRunId}：待发送 ${previewed.noticeCount} 个提醒，
                 排除 ${previewed.excludedCount} 个"/>
-    <moqui.basic.LocalizedMessage original="Reminder settled as ${resolved.statusId == 'DntSent' ? 'sent' : 'failed'}" locale="zh" localized="提醒已按${resolved.statusId == 'DntSent' ? 'sent' : 'failed'}处理"/>
+    <moqui.basic.LocalizedMessage original="Reminder settled as ${resolved.statusId === 'DntSent' ? 'sent' : 'failed'}" locale="zh" localized="提醒已按${resolved.statusId === 'DntSent' ? 'sent' : 'failed'}处理"/>
     <moqui.basic.LocalizedMessage original="REPORT_UNAVAILABLE: Choose a report from the list" locale="zh" localized="REPORT_UNAVAILABLE: 请从列表中选择一份报表"/>
     <moqui.basic.LocalizedMessage original="Retained earnings at the end" locale="zh" localized="期末留存收益"/>
     <moqui.basic.LocalizedMessage original="Retained earnings at the start" locale="zh" localized="期初留存收益"/>
@@ -310,4 +310,37 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Without receipt" locale="zh" localized="无收货"/>
     <moqui.basic.LocalizedMessage original="Worker bills" locale="zh" localized="员工账单"/>
     <moqui.basic.LocalizedMessage original="Write-off tolerance" locale="zh" localized="核销容差"/>
+    <moqui.basic.LocalizedMessage original="Cancel file ${paymentMethodFileId}? Cancel only a file that the bank does not have: its payments go in the next file, so if this one was uploaded they are paid twice." locale="zh" localized="取消文件 ${paymentMethodFileId}？只能取消银行尚未收到的文件：其付款会放入下一个文件，如果此文件已上传，就会重复付款。"/>
+    <moqui.basic.LocalizedMessage original="A revision that raises the approved total waits for approval. A further raise joins it. A change within the approved total takes effect at once and ends the waiting one: who asked for it is told and may ask again." locale="zh" localized="提高已批准总额的修订需等待批准。再次提高会并入该修订。在已批准总额之内的更改立即生效，并结束等待中的修订：会通知申请人，其可以重新申请。"/>
+    <moqui.basic.LocalizedMessage original="Approve revision" locale="zh" localized="批准修订"/>
+    <moqui.basic.LocalizedMessage original="Approve this revision of budget ${budgetId}? Its total becomes ${ec.l10n.formatCurrency(revisionRequest.requestedTotal, revisionRequest.currencyUomId)}." locale="zh" localized="批准预算 ${budgetId} 的此次修订？其总额将变为 ${ec.l10n.formatCurrency(revisionRequest.requestedTotal, revisionRequest.currencyUomId)}。"/>
+    <moqui.basic.LocalizedMessage original="Approved; the revision of budget ${budgetId} waits for another approver" locale="zh" localized="已批准；预算 ${budgetId} 的修订正在等待另一位批准人"/>
+    <moqui.basic.LocalizedMessage original="Budget ${budgetId} revised (revision ${Number(decided.revisionSeqId)})" locale="zh" localized="预算 ${budgetId} 已修订（修订 ${Number(decided.revisionSeqId)}）"/>
+    <moqui.basic.LocalizedMessage original="The revision of budget ${budgetId} is refused" locale="zh" localized="预算 ${budgetId} 的修订已被拒绝"/>
+    <moqui.basic.LocalizedMessage original="The revision of budget ${budgetId} is withdrawn" locale="zh" localized="预算 ${budgetId} 的修订已撤回"/>
+    <moqui.basic.LocalizedMessage original="The revision raises the approved total of budget ${budgetId}: it waits for another person's approval, and the budget keeps its amounts until then" locale="zh" localized="该修订提高了预算 ${budgetId} 的已批准总额：需等待另一人批准，在此之前预算金额保持不变"/>
+    <moqui.basic.LocalizedMessage original="The revision that waited for approval has ended; who asked for it is told and may ask again" locale="zh" localized="等待批准的修订已结束；会通知申请人，其可以重新申请"/>
+    <moqui.basic.LocalizedMessage original="What was left of the revision that waited for approval took effect with it, within the approved total; who asked for it is told" locale="zh" localized="等待批准的修订的剩余部分已随之生效，且在已批准总额之内；会通知申请人"/>
+    <moqui.basic.LocalizedMessage original="${released.releasedPaymentIds.length} payments cancelled. Resume the execution to finish the run, and propose another run for their bills" locale="zh" localized="已取消 ${released.releasedPaymentIds.length} 笔付款。请恢复执行以完成此运行，并为相应账单提议另一次运行"/>
+    <moqui.basic.LocalizedMessage original="${run.fileCancelledText}. Someone who may both execute and approve payment runs can write a new one." locale="zh" localized="${run.fileCancelledText}。既可执行又可批准付款运行的人可以生成新文件。"/>
+    <moqui.basic.LocalizedMessage original="${runFile.cancelledText}. There is no file to download" locale="zh" localized="${runFile.cancelledText}。没有可下载的文件"/>
+    <moqui.basic.LocalizedMessage original="Account changed since the payment of ${lastPaidDateText}" locale="zh" localized="自 ${lastPaidDateText} 的付款以来账户已更改"/>
+    <moqui.basic.LocalizedMessage original="Cancel the payments the bank file leaves out? Their ${run.leftOutCount} bills can then go in another run. A payment that waits for approval loses its request." locale="zh" localized="取消银行文件未包含的付款？其 ${run.leftOutCount} 张账单之后可放入另一次运行。等待批准的付款将失去其申请。"/>
+    <moqui.basic.LocalizedMessage original="New bank file ${written.paymentMethodFileId} written with ${written.paymentCount} payments" locale="zh" localized="已生成新的银行文件 ${written.paymentMethodFileId}，包含 ${written.paymentCount} 笔付款"/>
+    <moqui.basic.LocalizedMessage original="Release the payments left out" locale="zh" localized="释放未包含的付款"/>
+    <moqui.basic.LocalizedMessage original="Suppliers whose bank account changed since they were last paid: ${run.changedBankCount}" locale="zh" localized="自上次付款以来银行账户已更改的供应商：${run.changedBankCount}"/>
+    <moqui.basic.LocalizedMessage original="Write a new bank file" locale="zh" localized="生成新的银行文件"/>
+    <moqui.basic.LocalizedMessage original="Write a new bank file with ${run.newFileCount} payments for ${run.newFileTotalText}? The bank pays what it lists." locale="zh" localized="生成包含 ${run.newFileCount} 笔付款、总额 ${run.newFileTotalText} 的新银行文件？银行会按其所列内容付款。"/>
+    <moqui.basic.LocalizedMessage original="Sent, with no answer recorded" locale="zh" localized="已发送，未记录答复"/>
+    <moqui.basic.LocalizedMessage original="The gateway may have done these. It is asked every few minutes; look for the reference there when one stays, and release or refund there what was for a payment not saved here." locale="zh" localized="网关可能已完成这些操作。系统每隔几分钟询问一次；如有条目一直存在，请在网关处查找其参考号，并在那里解除或退还属于此处未保存付款的款项。"/>
+    <moqui.basic.LocalizedMessage original="Captured it" locale="zh" localized="已请款"/>
+    <moqui.basic.LocalizedMessage original="Did not capture it" locale="zh" localized="未请款"/>
+    <moqui.basic.LocalizedMessage original="Did not refund it" locale="zh" localized="未退款"/>
+    <moqui.basic.LocalizedMessage original="Did not release it" locale="zh" localized="未解除"/>
+    <moqui.basic.LocalizedMessage original="Not saved here" locale="zh" localized="未在此保存"/>
+    <moqui.basic.LocalizedMessage original="Refunded it" locale="zh" localized="已退款"/>
+    <moqui.basic.LocalizedMessage original="Released it" locale="zh" localized="已解除"/>
+    <moqui.basic.LocalizedMessage original="The gateway approved this payment after it was recorded as not done; release it at the gateway" locale="zh" localized="此付款被记录为未完成后，网关又批准了它；请在网关处解除"/>
+    <moqui.basic.LocalizedMessage original="The gateway gave back more than is left of this payment; correct its refunds" locale="zh" localized="网关退还的金额超过此付款的剩余金额；请更正其退款"/>
+    <moqui.basic.LocalizedMessage original="The gateway voided this payment and no refund here says so; record a refund with its reference" locale="zh" localized="网关已作废此付款，而此处没有退款反映这一点；请用其参考号记录一笔退款"/>
 </entity-facade-xml>

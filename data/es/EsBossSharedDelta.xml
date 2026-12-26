@@ -20,7 +20,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${changeText} from ${effectiveDateText}: ${termsText}. The last approval applies it." locale="es" localized="${changeText} desde ${effectiveDateText}: ${termsText}. La última aprobación lo aplica."/>
     <moqui.basic.LocalizedMessage original="${code.limitsText} · ${usesText} · changed ${code.lastUpdatedText}" locale="es" localized="${code.limitsText} · ${usesText} · cambiado ${code.lastUpdatedText}"/>
     <moqui.basic.LocalizedMessage original="${compensation.currentSalary ? 'Change the salary' : 'Set the salary'} of ${overview.personName}" locale="es" localized="${compensation.currentSalary ? 'Change the salary' : 'Set the salary'} de ${overview.personName}"/>
-    <moqui.basic.LocalizedMessage original="${ended == 'Y' ? 'Ended' : 'Saved'} the paid access; later purchases take it" locale="es" localized="${ended == 'Y' ? 'Ended' : 'Saved'} el acceso de pago; las compras posteriores lo adoptan"/>
+    <moqui.basic.LocalizedMessage original="${ended === 'Y' ? 'Ended' : 'Saved'} the paid access; later purchases take it" locale="es" localized="${ended === 'Y' ? 'Ended' : 'Saved'} el acceso de pago; las compras posteriores lo adoptan"/>
     <moqui.basic.LocalizedMessage original="${features.clearFields ? 'An empty cell preserves the existing value unless an optional field is explicitly selected for clearing. ' : ''}Validation changes nothing. Validate again after changing any mapping or option." locale="es" localized="${features.clearFields ? 'An empty cell preserves the existing value unless an optional field is explicitly selected for clearing. ' : ''}La validación no cambia nada. Valide de nuevo tras cambiar una asignación o una opción."/>
     <moqui.basic.LocalizedMessage original="${kind.title} of order ${orderId}" locale="es" localized="${kind.title} de la orden ${orderId}"/>
     <moqui.basic.LocalizedMessage original="${manager.name} · since ${manager.fromText}" locale="es" localized="${manager.name} · desde ${manager.fromText}"/>
@@ -28,14 +28,12 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${organizationName ? organizationName + ' · ' : ''}${rowCount} rows · ${validCount} ready · ${appliedCount} applied · ${errorCount} need attention${skippedCount ? ' · ' + skippedCount + ' skipped' : ''}" locale="es" localized="${organizationName ? organizationName + ' · ' : ''}${rowCount} filas · ${validCount} listas · ${appliedCount} aplicadas · ${errorCount} requieren atención${skippedCount ? ' · ' + skippedCount + ' skipped' : ''}"/>
     <moqui.basic.LocalizedMessage original="${payDateText} (this one)" locale="es" localized="${payDateText} (esta)"/>
     <moqui.basic.LocalizedMessage original="${promotion.limitsText} · ${usesText} · changed ${promotion.lastUpdatedText}" locale="es" localized="${promotion.limitsText} · ${usesText} · cambiado ${promotion.lastUpdatedText}"/>
-    <moqui.basic.LocalizedMessage original="${result.resultCode == 'EXISTING' ? 'Already covered by' : 'Made'} work
-                                    order ${result.workEffortId} for suggestion ${result.planningSuggestionId}" locale="es" localized="${result.resultCode == 'EXISTING' ? 'Already covered by' : 'Made'} orden de
+    <moqui.basic.LocalizedMessage original="${result.resultCode === 'EXISTING' ? 'Already covered by' : 'Made'} work
+                                    order ${result.workEffortId} for suggestion ${result.planningSuggestionId}" locale="es" localized="${result.resultCode === 'EXISTING' ? 'Already covered by' : 'Made'} orden de
                                     trabajo ${result.workEffortId} para la sugerencia ${result.planningSuggestionId}"/>
-    <moqui.basic.LocalizedMessage original="${result.resultCode == 'EXISTING' ? 'Already on' : 'Added to draft'}
+    <moqui.basic.LocalizedMessage original="${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to draft'}
                                     purchase order ${result.orderId} line ${result.orderItemSeqId} for suggestion
-                                    ${result.planningSuggestionId}" locale="es" localized="${result.resultCode == 'EXISTING' ? 'Already on' : 'Added to draft'}
-                                    orden de compra ${result.orderId} línea ${result.orderItemSeqId} para la sugerencia
-                                    ${result.planningSuggestionId}"/>
+                                    ${result.planningSuggestionId}" locale="es" localized="${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to draft'} orden de compra ${result.orderId} línea ${result.orderItemSeqId} para la sugerencia ${result.planningSuggestionId}"/>
     <moqui.basic.LocalizedMessage original="${salesExplanation.productName} · ${salesExplanation.quantityText} at ${salesExplanation.unitText}" locale="es" localized="${salesExplanation.productName} · ${salesExplanation.quantityText} a ${salesExplanation.unitText}"/>
     <moqui.basic.LocalizedMessage original="${saved.conflictText}; reload to see it before saving again." locale="es" localized="${saved.conflictText}; vuelva a cargar para verlo antes de guardar otra vez."/>
     <moqui.basic.LocalizedMessage original="${sitePage.failureText}. The site still shows what it showed; publish again, or cancel." locale="es" localized="${sitePage.failureText}. El sitio sigue mostrando lo anterior; publique de nuevo o cancele."/>
@@ -1334,4 +1332,73 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A field of an employee belongs to the employment: the employer's HR reads and changes it, and employees do not see it on their own page." locale="es" localized="Un campo de un empleado pertenece al empleo: lo lee y lo cambia Recursos Humanos del empleador, y los empleados no lo ven en su propia página."/>
     <moqui.basic.LocalizedMessage original="A custom field is a note of your own and no agreed term: it can be changed on an approved order or an issued invoice too, with who and when in the history." locale="es" localized="Un campo personalizado es una nota propia y no una condición acordada: también se puede cambiar en una orden aprobada o una factura emitida, y el historial dice quién y cuándo."/>
     <moqui.basic.LocalizedMessage original="A project's client contacts see none of the custom fields of work items." locale="es" localized="Los contactos del cliente de un proyecto no ven ninguno de los campos personalizados de los elementos de trabajo."/>
+    <moqui.basic.LocalizedMessage original="Class A" locale="es" localized="Clase A"/>
+    <moqui.basic.LocalizedMessage original="Class B" locale="es" localized="Clase B"/>
+    <moqui.basic.LocalizedMessage original="Class C" locale="es" localized="Clase C"/>
+    <moqui.basic.LocalizedMessage original="Cosmetic" locale="es" localized="Cosmético"/>
+    <moqui.basic.LocalizedMessage original="Credit reviewed on" locale="es" localized="Crédito revisado el"/>
+    <moqui.basic.LocalizedMessage original="Dock hours" locale="es" localized="Horario del muelle"/>
+    <moqui.basic.LocalizedMessage original="Everything the case turned out to be about" locale="es" localized="Todo aquello de lo que resultó tratarse el caso"/>
+    <moqui.basic.LocalizedMessage original="Fault area" locale="es" localized="Área de la falla"/>
+    <moqui.basic.LocalizedMessage original="Fire rating" locale="es" localized="Clasificación contra incendios"/>
+    <moqui.basic.LocalizedMessage original="Locker number" locale="es" localized="Número de casillero"/>
+    <moqui.basic.LocalizedMessage original="Not rated" locale="es" localized="Sin clasificar"/>
+    <moqui.basic.LocalizedMessage original="The last time Accounting looked at this customer's credit" locale="es" localized="La última vez que Contabilidad revisó el crédito de este cliente"/>
+    <moqui.basic.LocalizedMessage original="What the bug keeps people from doing" locale="es" localized="Lo que el error impide hacer a las personas"/>
+    <moqui.basic.LocalizedMessage original="When the customer's dock takes deliveries" locale="es" localized="Cuándo recibe entregas el muelle del cliente"/>
+    <moqui.basic.LocalizedMessage original="Claim open" locale="es" localized="Reclamo abierto"/>
+    <moqui.basic.LocalizedMessage original="An invitation to an account that the separation ended is not given back: if they still need one, invite them again from Admin's Invitations." locale="es" localized="Una invitación a una cuenta que la separación terminó no se devuelve: si aún la necesita, vuelva a invitar a la persona desde Invitaciones, en Administrador."/>
+    <moqui.basic.LocalizedMessage original="${billed} of ${shares} milestone shares" locale="es" localized="${billed} de ${shares} partes del hito"/>
+    <moqui.basic.LocalizedMessage original="A new card is added in the browser." locale="es" localized="Una tarjeta nueva se añade en el navegador."/>
+    <moqui.basic.LocalizedMessage original="Enter the card" locale="es" localized="Introducir la tarjeta"/>
+    <moqui.basic.LocalizedMessage original="Finish in the window that opened." locale="es" localized="Termine en la ventana que se abrió."/>
+    <moqui.basic.LocalizedMessage original="Finish in the window that opened. If you closed it, press the button." locale="es" localized="Termine en la ventana que se abrió. Si la cerró, pulse el botón."/>
+    <moqui.basic.LocalizedMessage original="I closed the window" locale="es" localized="Cerré la ventana"/>
+    <moqui.basic.LocalizedMessage original="New cards cannot be added" locale="es" localized="No se pueden añadir tarjetas nuevas"/>
+    <moqui.basic.LocalizedMessage original="Open this order in the browser" locale="es" localized="Abrir esta orden en el navegador"/>
+    <moqui.basic.LocalizedMessage original="Show the window" locale="es" localized="Mostrar la ventana"/>
+    <moqui.basic.LocalizedMessage original="The browser blocked the window. Allow pop-ups for this site, then press Enter the card again." locale="es" localized="El navegador bloqueó la ventana. Permita las ventanas emergentes para este sitio y pulse de nuevo Introducir la tarjeta."/>
+    <moqui.basic.LocalizedMessage original="The card could not be added now. Try again." locale="es" localized="La tarjeta no se pudo añadir ahora. Inténtelo de nuevo."/>
+    <moqui.basic.LocalizedMessage original="What the customer agreed to" locale="es" localized="Lo que aceptó el cliente"/>
+    <moqui.basic.LocalizedMessage original="Whose card" locale="es" localized="De quién es la tarjeta"/>
+    <moqui.basic.LocalizedMessage original="{gateway} has not said yet whether it keeps the card. It is added to the cards on file as soon as it does." locale="es" localized="{gateway} aún no ha dicho si conserva la tarjeta. Se añade a las tarjetas registradas en cuanto lo haga."/>
+    <moqui.basic.LocalizedMessage original="{gateway} opens in a small window. The number goes to {gateway} and is not kept here." locale="es" localized="{gateway} se abre en una ventana pequeña. El número va a {gateway} y no se guarda aquí."/>
+    <moqui.basic.LocalizedMessage original="A promotion made this line and changes it by itself" locale="es" localized="Una promoción creó esta línea y la cambia por sí misma"/>
+    <moqui.basic.LocalizedMessage original="changed payment" locale="es" localized="pago cambiado"/>
+    <moqui.basic.LocalizedMessage original="is not a date" locale="es" localized="no es una fecha"/>
+    <moqui.basic.LocalizedMessage original="is not a number" locale="es" localized="no es un número"/>
+    <moqui.basic.LocalizedMessage original="it is on hold now, the page says why" locale="es" localized="ahora está en retención; la página dice por qué"/>
+    <moqui.basic.LocalizedMessage original="payment" locale="es" localized="pago"/>
+    <moqui.basic.LocalizedMessage original="was sent to its gateway and the answer is not known; nothing more is sent until the gateway is asked" locale="es" localized="se envió a su pasarela y no se conoce la respuesta; no se envía nada más hasta que se pregunte a la pasarela"/>
+    <moqui.basic.LocalizedMessage original="${part}: create a shipment of what is left to ship of it? Warehouse picks and packs it." locale="es" localized="${part}: ¿crear un envío de lo que falta por enviar? El almacén surte y empaca."/>
+    <moqui.basic.LocalizedMessage original="${part}: create an invoice of what is not invoiced yet of it, shipped or not? It is a draft until Accounting finalizes it." locale="es" localized="${part}: ¿crear una factura de lo que aún no se ha facturado, enviado o no? Es un borrador hasta que Contabilidad la finalice."/>
+    <moqui.basic.LocalizedMessage original="Create the bill of order ${orderId}?" locale="es" localized="¿Crear la factura recibida de la orden ${orderId}?"/>
+    <moqui.basic.LocalizedMessage original="Create the invoice of order ${orderId}?" locale="es" localized="¿Crear la factura de la orden ${orderId}?"/>
+    <moqui.basic.LocalizedMessage original="${order.holdText || ec.l10n.localize('This order is on hold.')} It gets no new shipment; its reservations stay." locale="es" localized="${order.holdText || ec.l10n.localize('This order is on hold.')} No recibe ningún envío nuevo; sus reservas permanecen."/>
+    <moqui.basic.LocalizedMessage original="Receipt##Inventory" locale="es" localized="Recepción"/>
+    <moqui.basic.LocalizedMessage original="Not made" locale="es" localized="No realizado"/>
+    <moqui.basic.LocalizedMessage original="No value yet." locale="es" localized="Aún no hay valores."/>
+    <moqui.basic.LocalizedMessage original="No value yet. Add the first with Add value." locale="es" localized="Aún no hay valores. Añada el primero con Añadir valor."/>
+    <moqui.basic.LocalizedMessage original="Refuse revision" locale="es" localized="Rechazar revisión"/>
+    <moqui.basic.LocalizedMessage original="Refuse the revision" locale="es" localized="Rechazar la revisión"/>
+    <moqui.basic.LocalizedMessage original="Revision refused" locale="es" localized="Revisión rechazada"/>
+    <moqui.basic.LocalizedMessage original="Revision waiting for approval" locale="es" localized="Revisión en espera de aprobación"/>
+    <moqui.basic.LocalizedMessage original="Withdraw revision" locale="es" localized="Retirar revisión"/>
+    <moqui.basic.LocalizedMessage original="Withdraw the revision" locale="es" localized="Retirar la revisión"/>
+    <moqui.basic.LocalizedMessage original="Withdraw##Request" locale="es" localized="Retirar"/>
+    <moqui.basic.LocalizedMessage original="Order change ${requestId} is approved" locale="es" localized="El cambio de orden ${requestId} está aprobado"/>
+    <moqui.basic.LocalizedMessage original="Order change ${requestId} is refused" locale="es" localized="El cambio de orden ${requestId} fue rechazado"/>
+    <moqui.basic.LocalizedMessage original="Your approval of order change ${requestId} is kept; another approver decides the rest" locale="es" localized="Se conserva su aprobación del cambio de orden ${requestId}; otro aprobador decide el resto"/>
+    <moqui.basic.LocalizedMessage original="1 approval" locale="es" localized="1 aprobación"/>
+    <moqui.basic.LocalizedMessage original="${count} approvals" locale="es" localized="${count} aprobaciones"/>
+    <moqui.basic.LocalizedMessage original="checks: ${value}" locale="es" localized="comprobaciones: ${value}"/>
+    <moqui.basic.LocalizedMessage original="methods: ${value}" locale="es" localized="métodos: ${value}"/>
+    <moqui.basic.LocalizedMessage original="pushes: ${value}" locale="es" localized="envíos: ${value}"/>
+    <moqui.basic.LocalizedMessage original="force pushes allowed" locale="es" localized="envíos forzados permitidos"/>
+    <moqui.basic.LocalizedMessage original="no force push" locale="es" localized="sin envíos forzados"/>
+    <moqui.basic.LocalizedMessage original="may be deleted" locale="es" localized="se puede eliminar"/>
+    <moqui.basic.LocalizedMessage original="no delete" locale="es" localized="no se puede eliminar"/>
+    <moqui.basic.LocalizedMessage original="merge requests only" locale="es" localized="solo solicitudes de fusión"/>
+    <moqui.basic.LocalizedMessage original="stale approvals dismissed" locale="es" localized="aprobaciones obsoletas descartadas"/>
+    <moqui.basic.LocalizedMessage original="pushers need another approval" locale="es" localized="quien envía necesita otra aprobación"/>
 </entity-facade-xml>

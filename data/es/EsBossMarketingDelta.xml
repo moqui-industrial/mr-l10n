@@ -310,7 +310,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Enrolls a subscriber of ${automation.topicName} who asked for it: their consent is checked now and before every step." locale="es" localized="Inscribe a un suscriptor de ${automation.topicName} que lo pidió: su consentimiento se comprueba ahora y antes de cada paso."/>
     <moqui.basic.LocalizedMessage original="Entry code" locale="es" localized="Código de entrada"/>
     <moqui.basic.LocalizedMessage original="Event ${workEffortId} is not available: it is not an event of your organizations, or its registration setup is for events managers." locale="es" localized="El evento ${workEffortId} no está disponible: no es un evento de sus organizaciones, o su configuración de registro es para los responsables de eventos."/>
-    <moqui.basic.LocalizedMessage original="Event: ${offer?.offerText} · ${offer?.whenText} · when they ${offer?.triggerEnumId == 'MltAttended' ? 'attend' : 'register'}" locale="es" localized="Evento: ${offer?.offerText} · ${offer?.whenText} · cuando ${offer?.triggerEnumId == 'MltAttended' ? 'attend' : 'register'}"/>
+    <moqui.basic.LocalizedMessage original="Event: ${offer?.offerText} · ${offer?.whenText} · when they ${offer?.triggerEnumId === 'MltAttended' ? 'attend' : 'register'}" locale="es" localized="Evento: ${offer?.offerText} · ${offer?.whenText} · cuando ${offer?.triggerEnumId === 'MltAttended' ? 'attend' : 'register'}"/>
     <moqui.basic.LocalizedMessage original="Every campaign, list and segment belongs to an organization." locale="es" localized="Cada campaña, lista y segmento pertenece a una organización."/>
     <moqui.basic.LocalizedMessage original="Every row" locale="es" localized="Cada fila"/>
     <moqui.basic.LocalizedMessage original="Evidence column" locale="es" localized="Columna de evidencia"/>
@@ -450,7 +450,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Marketing reports" locale="es" localized="Informes de Marketing"/>
     <moqui.basic.LocalizedMessage original="Marketing settings" locale="es" localized="Configuración de Marketing"/>
     <moqui.basic.LocalizedMessage original="Marketing setup" locale="es" localized="Preparación de Marketing"/>
-    <moqui.basic.LocalizedMessage original="Match ${filter?.match == 'any' ? 'all' : 'any'} instead" locale="es" localized="Coincidir con ${filter?.match == 'any' ? 'all' : 'any'} en su lugar"/>
+    <moqui.basic.LocalizedMessage original="Match ${filter?.match === 'any' ? 'all' : 'any'} instead" locale="es" localized="Coincidir con ${filter?.match === 'any' ? 'all' : 'any'} en su lugar"/>
     <moqui.basic.LocalizedMessage original="Matches segment" locale="es" localized="Coincide con el segmento"/>
     <moqui.basic.LocalizedMessage original="Members now" locale="es" localized="Miembros ahora"/>
     <moqui.basic.LocalizedMessage original="Merge into ${preview.targetName}" locale="es" localized="Fusionar en ${preview.targetName}"/>
@@ -507,7 +507,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No costs recorded by then." locale="es" localized="Ningún costo registrado para entonces."/>
     <moqui.basic.LocalizedMessage original="No costs recorded yet." locale="es" localized="Aún no hay costos registrados."/>
     <moqui.basic.LocalizedMessage original="No event yet." locale="es" localized="Aún sin evento."/>
-    <moqui.basic.LocalizedMessage original="No explicit members${segment.segmentKindEnumId == 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}" locale="es" localized="Sin miembros explícitos${segment.segmentKindEnumId == 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}"/>
+    <moqui.basic.LocalizedMessage original="No explicit members${segment.segmentKindEnumId === 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}" locale="es" localized="Sin miembros explícitos${segment.segmentKindEnumId === 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}"/>
     <moqui.basic.LocalizedMessage original="No filter: the rules and the included members decide." locale="es" localized="Sin filtro: deciden las reglas y los miembros incluidos."/>
     <moqui.basic.LocalizedMessage original="No imports yet." locale="es" localized="Aún sin importaciones."/>
     <moqui.basic.LocalizedMessage original="No lead rule yet: its answers are not handed to Sales." locale="es" localized="Aún sin regla de prospectos: sus respuestas no se traspasan a Ventas."/>

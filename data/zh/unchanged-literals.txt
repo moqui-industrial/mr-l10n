@@ -2,15 +2,15 @@
 ${acctgTransId || 'Any'}
 ${allocated ? 'Allocated' : eligible ? 'To allocate'                                         : chargeGlAccountId ? 'Not a charge' : 'Not posted'}
 ${bankLineFitId || 'Not reconciled yet'}
-${bankReconciliationId == statement.bankReconciliationId ? 'Cleared'                                             : bankReconciliationId ? 'In statement ' + bankReconciliationId : 'Not cleared'}
+${bankReconciliationId === statement.bankReconciliationId ? 'Cleared'                                             : bankReconciliationId ? 'In statement ' + bankReconciliationId : 'Not cleared'}
 ${budget.canRevise ? 'Revise budget' : 'Add account'}
 ${budget.canRevise ? 'Revise budget' : 'Save amounts'}
 ${budget.canRevise ? 'Revise' : 'Change'}
 ${budget.canRevise ? 'Revise' : 'Change'} ${accountText}
 ${checkRow.title} (${checkRow.countText || 'unavailable'})
 ${cloneConflicts.length ? cloneConflicts.length                                         + ' existing entries stay as they are' : 'Nothing here conflicts'}
-${costCenterRequired == 'Y' ? 'Required' : 'Optional'}
-${debitCreditFlag == 'D' ? 'Debit' : debitCreditFlag == 'C' ? 'Credit' : ''}
+${costCenterRequired === 'Y' ? 'Required' : 'Optional'}
+${debitCreditFlag === 'D' ? 'Debit' : debitCreditFlag === 'C' ? 'Credit' : ''}
 ${description || 'Journal entry ' + acctgTransId}
 ${description || 'Run ' + paymentRunId}
 ${direction === 'payable' ? 'Create bill from approved work'                                                 : 'Create invoice from approved work'}
@@ -21,27 +21,27 @@ ${ec.l10n.localize('Edit')} ${accountName}
 ${ec.l10n.localize('Edit')} ${description || paymentMethodId}
 ${ec.l10n.localize('Edit')} ${description}
 ${ec.l10n.localize('Edit')} ${entryName}
-${facilityRequired == 'Y' ? 'Required' : 'Optional'}
+${facilityRequired === 'Y' ? 'Required' : 'Optional'}
 ${gatewayNames[paymentGatewayConfigId] || paymentGatewayConfigId || 'None'}
-${includeEnded == 'Y' ? 'Hide ended rules' : 'Show ended rules'}
-${includeHistory == 'Y' ? 'Show rows in effect' : 'Show ended rows too'}
-${invoiceType == 'payable' ? 'Supplier' : 'Customer'}
+${includeEnded === 'Y' ? 'Hide ended rules' : 'Show ended rules'}
+${includeHistory === 'Y' ? 'Show rows in effect' : 'Show ended rows too'}
+${invoiceType === 'payable' ? 'Supplier' : 'Customer'}
 ${paymentId}${checkNumber ? ' · check ' + checkNumber : ''}
 ${paymentOutput.fileName || 'Payment document'}
-${receiptRequired == 'Y' ? 'Yes' : 'No'}
+${receiptRequired === 'Y' ? 'Yes' : 'No'}
 ${receivable.isDraft ? 'Finalize and send' : 'Send invoice'}
 ${record.transactionDateText || 'No date'} · ${totalsText}
 ${releasedByName ? releasedByName + ' · ' + releasedDateText + ': '                                 + releaseComment : 'Open'}
 ${run.description || 'Payment run ' + paymentRunId}
-${selfBillingDefault == 'Y' ? 'Yes' : 'No'}
+${selfBillingDefault === 'Y' ? 'Yes' : 'No'}
 ${sources.bill.description || 'Bill ' + invoiceId}
-${state == 'all' ? 'Hide ended' : 'Show ended'}
+${state === 'all' ? 'Hide ended' : 'Show ended'}
 ${statement.statementReference || 'Bank statement'}
-${statement.statusId == 'SimCommitted' ? 'Imported statement' : 'Review the statement'}
+${statement.statusId === 'SimCommitted' ? 'Imported statement' : 'Review the statement'}
 ${statusDescription}${isHeld ? ' · On hold' : ''}
-${statusId == 'InvoiceApproved' ? 'Approved for payment' : 'Awaiting finance'}
-${summary.setupStatus == 'inSetup' ? 'Continue setup' : 'Start setup'}
-${summary.setupStatus == 'inSetup' ? 'Finish setting up accounting'                             : 'Set up accounting'}
+${statusId === 'InvoiceApproved' ? 'Approved for payment' : 'Awaiting finance'}
+${summary.setupStatus === 'inSetup' ? 'Continue setup' : 'Start setup'}
+${summary.setupStatus === 'inSetup' ? 'Finish setting up accounting'                             : 'Set up accounting'}
 ${termLinesById[settlementTermId] || 'Due in full'}
 ${thruDateText || 'In effect'}
 ${thruDateText || 'Open'}
@@ -70,9 +70,9 @@ ${pendingInvites ? 'Send invitations (' + pendingInvites + ')' : 'Send again'}
 ${pendingInvites ? pendingInvites + ' of the attendees have not had the latest: they get an invitation or an update, the others nothing.' : 'Everyone has the latest invitation. Send it to everyone again?'}
 ${previewError || 'Start with the file.'}
 ${ready ? planText : 'Choose the options first.'}
-${rowCount} ${rowCount == 1 ? 'contact' : 'contacts'}
+${rowCount} ${rowCount === 1 ? 'contact' : 'contacts'}
 ${shortVersionName}${baseVersionName ? ' (published ' + (String(baseVersionName).length > 12 ? String(baseVersionName).substring(0, 10) : baseVersionName) + ')' : ''}
-${status == 'any' ? 'Only open ones' : 'Decided ones too'}
+${status === 'any' ? 'Only open ones' : 'Decided ones too'}
 ${topicFilter ? 'Approve here' : 'Approvals waiting'}
 ${filtered ? 'No contacts match' : 'No consent recorded yet · Record consent, or subscribe contacts to a list'}
 ${chargeText}${chargeText ? ' · ' + (customerConsentRef ? 'agreed: ' + customerConsentRef : 'not agreed yet') : ''}
@@ -80,13 +80,11 @@ ${claim.isClaim ? 'Warranty claim' : 'Case'} ${requestId}
 ${decidedByName}${approverName ? ' (approved by ' + approverName + ')' : ''}
 ${expireText}${expired ? ' · expired' : ''}
 ${reply.title} · ${reply.scopeText}${reply.isOwner ? '' : ' · from ' + reply.ownerName}
-${[co.orderName, co.storeName, co.salesChannelText, 'placed ' + co.placedText,                                             co.externalId ? 'reference ' + co.externalId : ''].filter(Boolean).join(' · ')}
 ${[contact.addressText, facility.locationCount == null ? '' : facility.locationCount +                                 ' open locations', facility.isWorkCenter ? 'Work center' : ''].filter(Boolean).join(' · ')}
 ${[facility.typeText, facility.ownerName, facility.parentName ? 'inside ' +                                 facility.parentName : ''].filter(Boolean).join(' · ')}
 ${[inspection.contextText, inspection.sourceText, inspection.shipmentId ? 'receipt ' +                                 inspection.shipmentId : ''].filter(Boolean).join(' · ')}
 ${[pb.referenceNumber ? 'Supplier bill ' + pb.referenceNumber : '',                                                 pb.organizationName, 'total ' + pb.totalText].filter(Boolean).join(' · ')}
 ${[plan.organizationName, runCaption || 'No plan has been calculated yet']                                 .filter(Boolean).join(' · ')}
-${[po.orderName, po.organizationName, 'Revision ' + po.orderRevision,                                             po.totalText ? 'total ' + po.totalText : ''].filter(Boolean).join(' · ')}
 ${[rh.storeName, 'requested ' + rh.entryText, 'order ' + rh.orderIds.join(', ')].join(' · ')}
 ${[rq.customerName, rq.storeName, rq.queueText ? 'queue ' + rq.queueText : '',                                             rq.assigneeText ? 'with ' + rq.assigneeText : '', rq.dueText ? 'due ' + rq.dueText : ''].filter(Boolean).join(' · ')}
 ${[run?.stale ? run.staleReason + '; recalculate before converting.' : '',                                 scheduleText].filter(Boolean).join(' · ')}
@@ -95,18 +93,17 @@ ${[sh.kindText, sh.arrivalText ? 'expected ' + sh.arrivalText : '',             
 ${[si.organizationName, si.dateText ? 'dated ' + si.dateText : '',                                             si.dueText ? 'due ' + si.dueText : '', si.referenceNumber].filter(Boolean).join(' · ')}
 ${[template.contextText, template.organizationName, 'characteristics as of ' +                                     detail.asOfText].filter(Boolean).join(' · ')}
 ${act.edit ? 'No lines yet. Add one with Add line, then place the order.' : 'This order has no lines.'}
-${actionRow.action == 'cancel' ? 'Cancel work order ' + workEffortId + '?' : (actionRow.action == 'unrelease' ? 'Unrelease work order ' + workEffortId + '?' : '')}
+${actionRow.action === 'cancel' ? 'Cancel work order ' + workEffortId + '?' : (actionRow.action === 'unrelease' ? 'Unrelease work order ' + workEffortId + '?' : '')}
 ${actionRow.reasonRequired ? 'Note (a reason or a note is required)' : 'Note'}
 ${actionRow.reexplodeOffered ? 'Re-explode as of now' : actionRow.label}
 ${allowed ? (message || 'Allowed') : 'Not allowed: ' + message}
 ${amount == null ? 'Unavailable'                                                     : ec.l10n.format(amount, '#,##0.00')}
-${amountRequire == 'N' ? 'No' : amountRequire == 'Y' ? 'Yes' : ''}
-${appRoot == 'CustomerService' ? 'Open the order' : 'Open the purchase order'}
+${amountRequire === 'N' ? 'No' : amountRequire === 'Y' ? 'Yes' : ''}
+${appRoot === 'CustomerService' ? 'Open the order' : 'Open the purchase order'}
 ${assetReceiptId ? assetReceiptId + (receivedDateText ? ' · '                                                 + receivedDateText : '') : 'Ordered quantity'}
 ${buyRequests ? 'Purchase request, as the buying policy says' : 'Draft purchase order'}
 ${cc.selfAccess ? 'Sees its own orders, invoices and cases on the site.' : cc.emailVerified ? 'No self access: the account is staff or disabled.' : 'No self access until its email is verified.'}
-${change.cancel ? 'Cancellation requested' : 'Change requested · ' + change.kindText}
-${chargeShipping == 'N' ? 'No' : chargeShipping == 'Y' ? 'Yes' : ''}
+${chargeShipping === 'N' ? 'No' : chargeShipping === 'Y' ? 'Yes' : ''}
 ${compareAmount == null ? 'Unavailable'                                                     : ec.l10n.format(compareAmount, '#,##0.00')}
 ${complete ? "Complete estimate" : "Incomplete — review findings"}
 ${csClock.open ? 'Due ' + csClock.dueText : csClock.actualText ? 'Done ' + csClock.actualText : 'Due was ' + csClock.dueText}
@@ -114,9 +111,9 @@ ${csPrimary.reasonRequired ? 'Reason' : 'Note on the conversation'}
 ${csPrimary?.reopens ? 'Reopen' : 'Resolve'}
 ${currentMatch ? 'Matched sources' : 'Order and receipt sources'}
 ${destinationText}${adjustment ? ' (adjustment)' : ''}
-${documentKind == 'invoices' ? 'Customer' : documentKind == 'bills' ? 'Supplier'                                     : 'Counterparty'}
-${documentKind == 'payments' ? 'Amount' : 'Total'}
-${documentLabel == 'payment' ? 'Payment' : 'Document'}
+${documentKind === 'invoices' ? 'Customer' : documentKind === 'bills' ? 'Supplier'                                     : 'Counterparty'}
+${documentKind === 'payments' ? 'Amount' : 'Total'}
+${documentLabel === 'payment' ? 'Payment' : 'Document'}
 ${ec.l10n.localize('Edit')} ${document.filename || 'document'}
 ${ec.l10n.localize('Edit')} ${facility.facilityName}
 ${ec.l10n.localize('Edit')} ${template.templateName}
@@ -131,9 +128,7 @@ ${eventTypeText} · ${eventDateText}${afterClose ? ' · after the close' : ''}
 ${exceptionMessage || warningText ||                                                         (pendingReleaseQuantity ? pendingReleaseQuantity + ' held for inspection' : '')}
 ${exceptionText || 'Within the policy'}
 ${fromDateText || 'Draft'}
-${hold.reasonText || 'No reason was given.'}
 ${inspection.productName}${inspection.lotNumber ? ' · lot ' +                                         inspection.lotNumber : ''}
-${isService ? acceptedText + ' accepted' : receivedText}
 ${matchText}${matchStale ? ' (waiting for re-evaluation)' : ''}
 ${move.reasonRequired ? 'Reason' : 'Note on the conversation'}
 ${newFacilityTitle || 'New facility'}
@@ -141,19 +136,18 @@ ${orderDetail.payable ? 'Bill from order' : 'Invoice from order'}
 ${orderDetail.payable ? 'Bill' : 'Invoice'}
 ${orderDetail.payable ? 'Create bill' : 'Create invoice'}
 ${paymentDraftValue.paymentId ? 'Save payment' : 'Create payment'}
-${paymentHold.reasonText || 'A payment exception after placement.'}
-${pb.matchDetail || (pb.matchText == 'Not matched'                                                 ? 'Not matched yet: a match operator matches it to its order lines and receipts.'                                                 : pb.matchText)}
+${pb.matchDetail || (pb.matchText === 'Not matched'                                                 ? 'Not matched yet: a match operator matches it to its order lines and receipts.'                                                 : pb.matchText)}
 ${pr.canEditItems ? 'No lines yet. Add what is needed with Add line, then submit the request.'                                             : 'This request has no lines.'}
-${previewed.mode == 'adjustment' ? 'Post adjustment' : 'Post cost close'}
+${previewed.mode === 'adjustment' ? 'Post adjustment' : 'Post cost close'}
 ${previewed?.modeText || 'Cost close'}
 ${productBom ? (productBom.bomName || 'Manufacturing method') : 'Manufacturing method'}
-${purchaseAllowed == 'N' ? 'No' : purchaseAllowed == 'Y' ? 'Yes' : ''}
+${purchaseAllowed === 'N' ? 'No' : purchaseAllowed === 'Y' ? 'Yes' : ''}
 ${receivedQuantity}${rejectedQuantity != '0' ? ' (' + rejectedQuantity + ' rejected)' : ''}
 ${report.comparePeriodName || 'Comparison'}
-${requireInventory == 'N' ? 'No' : requireInventory == 'Y' ? 'Yes' : ''}
+${requireInventory === 'N' ? 'No' : requireInventory === 'Y' ? 'Yes' : ''}
 ${resultAssetId || ''}${toLocationSeqId ? ' at ' + toLocationSeqId : ''}
 ${returnDetail.supplierReturn ? 'To' : 'From'} ${returnDetail.counterpartyName}${                                                 returnDetail.entryDateText ? ' · entered ' + returnDetail.entryDateText : ''}
-${returnable == 'N' ? 'No' : returnable == 'Y' ? 'Yes' : ''}
+${returnable === 'N' ? 'No' : returnable === 'Y' ? 'Yes' : ''}
 ${revisionText}${current ? '' : ' (earlier)'}
 ${rh.exceptionText}${rh.exceptionApproved ? ' · approved at this revision' : ''}.
 ${rh.outcomeText}${rh.policyName ? ' · policy ' + rh.policyName : ''}
@@ -165,8 +159,8 @@ ${routing.workEffortName || 'Routing'}
 ${rq.description || 'No description.'}
 ${rs.supplierReturn ? 'Carrier and tracking' : 'Tracking'}
 ${rs.supplierReturn ? 'Print supplier-return slip' : 'Print RMA receiving slip'}
-${salesAllowed == 'N' ? 'No' : salesAllowed == 'Y' ? 'Yes' : ''}
-${salesDiscWhenNotAvail == 'N' ? 'No' : salesDiscWhenNotAvail == 'Y' ? 'Yes' : ''}
+${salesAllowed === 'N' ? 'No' : salesAllowed === 'Y' ? 'Yes' : ''}
+${salesDiscWhenNotAvail === 'N' ? 'No' : salesDiscWhenNotAvail === 'Y' ? 'Yes' : ''}
 ${sc.assigneeName || 'Unassigned'}
 ${scanResult.found ? "Resolved" : scanResult.ambiguous ? "Ambiguous code" : "No matching product"}
 ${settlement.reasonText || 'Nothing on this return may be settled now.'}
@@ -177,20 +171,20 @@ ${stale ? "Inputs changed or the review expired. Preview again." : complete ? "R
 ${stockRequest.description || 'No notes.'}
 ${supplies.length ? 'Purchase order ' +                                                         supplies[0].orderId : ''}
 ${supplies.length ? 'Work order ' +                                                         supplies[0].workEffortId : ''}
-${taxable == 'N' ? 'No' : taxable == 'Y' ? 'Yes' : ''}
+${taxable === 'N' ? 'No' : taxable === 'Y' ? 'Yes' : ''}
 ${words.doneTitle || 'Packed'}
 ${words.groupTitle || 'Kit'}
 ${words.historyEmpty || 'Nothing is issued to this kit yet.'}
 ${words.historyTitle || 'Issues and kit receipts'} · ${movementRows.length}
-${digest?.periodText} · ${digest?.dashboardCount} ${digest?.dashboardCount == 1 ? 'dashboard' : 'dashboards'} · ${digest?.sharedText}${digest?.isDefault ? ' · on your Home' : ''}
+${digest?.periodText} · ${digest?.dashboardCount} ${digest?.dashboardCount === 1 ? 'dashboard' : 'dashboards'} · ${digest?.sharedText}${digest?.isDefault ? ' · on your Home' : ''}
 ${own ? 'Yours' : 'Shared with you'} · ${sharedText}
 ${sel.countTitle}: ${sel.countText}. ${sel.countMeaning} ${sel.countScope ? 'Scope: ' + sel.countScope + '.' : ''} ${sel.countMessage}
 ${version}${current ? ' (current)' : ''}
-${decided.resourceName}: ${decision == 'approve' ? 'booking approved' : 'booking denied'}
+${decided.resourceName}: ${decision === 'approve' ? 'booking approved' : 'booking denied'}
 ${whenText}${recurring ? ' (repeats)' : ''}
 ${['Work order ' + inspection.workEffortId, inspection.operationName, inspection.gateText]                         .filter(Boolean).join(' · ')}
 ${['Work order ' + status.run.workEffortId + ' ' + status.run.workEffortName, status.run.facilityName,                                 supplierName ? 'by ' + supplierName : '', subcontract ? subcontract.productName : ''].filter(Boolean).join(' · ')}
-${cancellation.mode == 'reversal' ? 'Reverse and cancel' : 'Close out'}
+${cancellation.mode === 'reversal' ? 'Reverse and cancel' : 'Close out'}
 ${detail.openRuntimeId ? 'Stop machine' : 'Start machine'}
 ${detail.verified ? 'Quality certificate' : 'Inspection evidence (not verified)'} ${                         qualityInspectionId}
 ${ec.l10n.localize('Edit')} ${selectedTemplate.workEffortName}
@@ -208,7 +202,7 @@ ${productName}${lotId ? ' · lot ' + lotId : ''}${assetId ? ' · ' + assetId : '
 ${quantity}${target ? ' (target ' + previousTarget + ' to ' + target + ')' : ''}
 ${reconciliation.reconciled ? 'Reconciled: the work order can complete' : (reconciliation.message || '')}
 ${reconciliation.reconciled ? 'The quantities reconcile.' : reconciliation.message}
-${returnUnused == 'true' ? 'Keep unused issues' : 'Return unused issues first'}
+${returnUnused === 'true' ? 'Keep unused issues' : 'Return unused issues first'}
 ${returning ? 'Nothing is left at the supplier to bring back.' : 'Every component has been sent.'}
 ${supplierName || 'No supplier yet'}
 ${can.canResume ? 'Resume' : 'Activate'} ${automation.automationName}
@@ -220,15 +214,15 @@ ${endTime}${nextDay ? ' (next day)' : ''}
 ${finding.message}${finding.blocking ? '' : ' (not blocking)'}
 ${historical ? 'Pay record' : (correction ? 'Correction payslip' : 'Payslip')} ${slip.personName}
 ${itemTypeText}: ${description}${merchantName ? ' · ' + merchantName : ''}${reviewNeeded ? ' (to review)' : ''}
-${kindItem.text}${kindItem.key == kind ? ' (here)' : ''}
+${kindItem.text}${kindItem.key === kind ? ' (here)' : ''}
 ${kindText}${inTotals ? '' : ' (no total)'}
-${offer.statusId == 'OfrWithdrawn' ? 'Withdrawn' : 'Not approved'}: ${offer.decisionReason}
+${offer.statusId === 'OfrWithdrawn' ? 'Withdrawn' : 'Not approved'}: ${offer.decisionReason}
 ${profile.localizationName}${profile.hasProfile ? ', from ' + profile.fromDateText : ': no profile yet'}
 ${resultText}${attemptCount > 1 ? ' (' + attemptCount + ' attempts)' : ''}
 ${title}${parentTitle ? ' (part of ' + parentTitle + ')' : ''}
 ${organizationName} · ${fromDate ? 'effective from ' + ec.l10n.format(new Date(Number(String(fromDate))), 'yyyy-MM-dd HH:mm') : 'the default policy'}
 ${preview.valid ? 'Selection is valid' : 'Selection has conflicts'}
-${[description, eventsText, active == 'Y' ? '' : 'inactive', hasSecret ? 'signed' : ''].filter((part) => part).join(' · ')}
+${[description, eventsText, active === 'Y' ? '' : 'inactive', hasSecret ? 'signed' : ''].filter((part) => part).join(' · ')}
 ${[description, kindLabel, branch, archived ? 'archived' : ''].filter((part) => part).join(' · ')}
 ${[repositoryId, sourceRef + ' → ' + targetRef, authorName, isDraft ? 'draft' : '', reviewersText ? 'reviewers: ' + reviewersText : '', updatedText].filter((part) => part).join(' · ')}
 ${afterCommitId ? 'No older commits' : 'No commits yet'}
@@ -252,19 +246,19 @@ ${dueText ? 'Due ' + dueText : ''}
 ${edit.isNew ? 'Log time' : 'Save'}
 ${extras.lineOptions.length ? 'No share of the order: reaching this milestone bills nothing by itself.' : 'The project has no order line: link one on its Money tab to bill by milestones.'}
 ${hasClient ? 'No order line: a project billed by milestones takes its shares of the sales order line it fulfils.' : 'Choose the client (Start) to link its sales order line.'}
-${header.statusId == 'WeInPlanning' || header.statusId == 'WeApproved' ? 'Begin' : 'Resume'}
+${header.statusId === 'WeInPlanning' || header.statusId === 'WeApproved' ? 'Begin' : 'Resume'}
 ${isAdmin ? 'Project (optional for administrators)' : 'Project'}
 ${isManager ? 'You manage no open project' : 'You are on no open project'}
 ${isPlanned ? 'Changes after the start show here.' : 'No changes since the start.'}
-${listLabel} · ${entryRowsCount} ${entryRowsCount == 1 ? 'entry' : 'entries'}
+${listLabel} · ${entryRowsCount} ${entryRowsCount === 1 ? 'entry' : 'entries'}
 ${mergeRequest ? 'Compare' : 'New merge request'}
-${milestone.estimateUnit == 'points' ? 'Points done' : 'Hours done'}
+${milestone.estimateUnit === 'points' ? 'Points done' : 'Hours done'}
 ${milestone.rowList.length ? 'No work items in this state.' : 'No work items in this milestone yet: add them here, or set the milestone on a work item.'}
 ${money.clientName ? 'Billed to ' + money.clientName : 'No client: nothing is billed'}
 ${moneyShown ? 'Budget used' : ''}
 ${moneyShown ? 'Client budget' : ''}
 ${mr.isDraft ? 'A draft: the team is still working on it.' : 'Open: the team reviews it before it merges.'}
-${mr.isOpen ? 'Merge' : mr.statusId == 'GmrMerged' ? 'Merged' : 'Closed'}
+${mr.isOpen ? 'Merge' : mr.statusId === 'GmrMerged' ? 'Merged' : 'Closed'}
 ${notAvailable || 'This project is not available.'}
 ${notFoundText || 'Choose a project to see its progress.'}
 ${parentList.length > 1 ? 'Parents' : parentList.length ? 'Parent' : 'No parent: the first commit'}
@@ -273,8 +267,8 @@ ${readyCount ? readyHoursText + ' h' : ''}
 ${requestedBy}${requestComments ? ': ' + requestComments : ''}
 ${resolved ? 'Reopen' : 'Resolve'}
 ${reviewedByName ? ec.l10n.localize('by') + ' ' + reviewedByName : ''}${reviewComments ? ': ' + reviewComments : ''}
-${sprint.unitLabel == 'h' ? 'Est. (h)' : 'Points'}
-${statusId == 'SmsgSent' ? 'Delivered' : statusId == 'SmsgError' ? 'Given up' : statusId == 'SmsgCancelled' ? 'Cancelled' : 'Retrying'} ${httpStatus}
+${sprint.unitLabel === 'h' ? 'Est. (h)' : 'Points'}
+${statusId === 'SmsgSent' ? 'Delivered' : statusId === 'SmsgError' ? 'Given up' : statusId === 'SmsgCancelled' ? 'Cancelled' : 'Retrying'} ${httpStatus}
 ${storageText || 'Not collected yet'}
 ${[currentMinimum, currentMaximum].some(Boolean) ? (currentMinimum || '–') + ' to ' + (currentMaximum || '–') : 'No levels'}
 ${[scorecard.organizationName, scorecard.periodText, scorecard.eligibleText, scorecard.policyText,                                     'due dates: ' + scorecard.dueDateBasisText, 'evaluated ' + scorecard.evaluatedText].join(' · ')}
@@ -284,20 +278,20 @@ ${agr.template ? 'Template' : 'Agreement'} ${agreementId}
 ${arrivalText ? 'arrives ' + arrivalText : ''}
 ${awards.awardText || 'No part of this quote is awarded.'}
 ${comparable ? normalizedText : 'Not comparable'}
-${currentView == 'held' ? 'No bill of your organizations is held.' : 'No match has a variance to resolve.'}
-${currentView == 'receivedNotBilled' ? 'Every accepted receipt of your approved orders is billed.'                                     : 'No bill covers more than was accepted.'}
+${currentView === 'held' ? 'No bill of your organizations is held.' : 'No match has a variance to resolve.'}
+${currentView === 'receivedNotBilled' ? 'Every accepted receipt of your approved orders is billed.'                                     : 'No bill covers more than was accepted.'}
 ${fromDateText}${thruDateText ? ' to ' + thruDateText : ''}
 ${over ? 'Over the demand' : leftText}
 ${policy.policyFromDateText ? 'In effect since ' + policy.policyFromDateText : 'Built-in defaults'}
-${primaryAction == 'answer' ? 'Record the answer' : 'Edit quote'}
-${requestItemSeqId == chosenSeqId ? 'Shown' : ''}
-${resultStatus == 'FAILED' ? 'Not sent: ' + (errorCode || '').replace(/_/g, ' ').toLowerCase()                                                             : resultStatus == 'QUEUED' ? 'Queued' : 'Sent'}
-${resultStatus == 'READY' ? 'Ready' : 'Fails: ' + (errorCode || '').replace(/_/g, ' ').toLowerCase()}
+${primaryAction === 'answer' ? 'Record the answer' : 'Edit quote'}
+${requestItemSeqId === chosenSeqId ? 'Shown' : ''}
+${resultStatus === 'FAILED' ? 'Not sent: ' + (errorCode || '').replace(/_/g, ' ').toLowerCase()                                                             : resultStatus === 'QUEUED' ? 'Queued' : 'Sent'}
+${resultStatus === 'READY' ? 'Ready' : 'Fails: ' + (errorCode || '').replace(/_/g, ' ').toLowerCase()}
 ${rfq.canEdit ? 'No items yet. Add what you want quoted with Add item, then invite suppliers.'                                     : 'This RFQ has no items.'}
 ${snoozed ? 'Until ' + snoozeThruText + (snoozeReason ? ': ' + snoozeReason : '') : ''}
 ${supplierName || 'No supplier'}
 ${{FAILED: 'Failed: ' + (errorCode || '').replace(/_/g, ' ').toLowerCase(),                                                             PENDING_APPROVAL: 'Waiting for the award approval', REFUSED: 'Refused'}[resultStatus] || ''}
-${caseLocked == 'locked' ? 'This request is a support case: it is resolved or cancelled in Customer Service.' : 'This request is a support case: resolving or cancelling it here records it on the case.'}
+${caseLocked === 'locked' ? 'This request is a support case: it is resolved or cancelled in Customer Service.' : 'This request is a support case: resolving or cancelling it here records it on the case.'}
 ${inv.sendAgain ? 'Send again' : 'Send'}
 ${mergedToPartyId ? 'This contact was merged into another one.' : 'This contact was deleted.'}
 ${productionTask.productionWork ? 'This is an operation of a work order, not a follow-up task; open it in Work orders.' : 'Task ' + workEffortId + ' is not available in Manufacturing: it is not a follow-up task of a maintenance request of your plants.'}
@@ -312,7 +306,7 @@ ${record.hasFaceImage ? 'Change photo' : 'Add a photo'}
 ${record.hasFaceImage ? 'New photo' : 'Photo'}
 ${record.isOrganization ? 'Organization' : 'Name'}
 ${recurrence ? 'Repeat rule' : 'Repeat'}
-${ag.statusId == 'AgmStDraft' ? 'Cancel draft' : 'End agreement'} ${agreementId}
+${ag.statusId === 'AgmStDraft' ? 'Cancel draft' : 'End agreement'} ${agreementId}
 ${asset.ownerText}${asset.facilityText ? ' · ' + asset.facilityText : ''}${asset.netBook != null                                 ? ' · net book ' + ec.l10n.formatCurrency(asset.netBook, asset.currencyUomId) : ''}
 ${followUp.stateText} · ${followUp.assigneeText}${followUp.teamText ? ' (' + followUp.teamText + ')' : ''}${followUp.dueText ? ' · due ' + followUp.dueText : ''}
 ${salesExplanation.overridden ? 'Entered price' : salesExplanation.priceSourceText}${salesExplanation.customerPrice ? ' · the customer’s own price' : ''}${salesExplanation.priceListName ? ' · price list ' + salesExplanation.priceListName : ''}
@@ -324,7 +318,7 @@ ${[policy.scopeText, policy.storeName ? 'orders of ' + policy.storeName : '',   
 ${[receipt.facilityName, stepText, receipt.dueQuantity + ' due'].filter(Boolean)                                 .join(' · ')}
 ${[template.organizationName, template.contextText, template.statusText, 'as of ' +                         detail.asOfText].filter(Boolean).join(' · ')}
 ${bin != null ? bin : '—'}${binSource == 'line' ? ' (line)' : ''}
-${characteristicName}${mandatory == 'N' ? ' (optional)' : ''}
+${characteristicName}${mandatory === 'N' ? ' (optional)' : ''}
 ${chosen ? 'Chosen' : ''}
 ${fixedAsset ? 'Adjust this asset' : 'Choose the stock and the adjustment'}
 ${found?.message || 'The count schedule is not available to you.'}
@@ -332,12 +326,12 @@ ${inEffect ? 'Yes' : 'No'}${fromText ? ' · from ' + fromText : ''}${thruText ? 
 ${inspection.templateName ? 'Template ' + inspection.templateName + ', as of ' +                         inspection.templateAsOfDateText : 'No template'} · ${inspection.statusText}
 ${inspectorName || 'Unassigned'}
 ${policy?.message || 'This policy is not available to you.'}
-${preview.direction == 'unpack' ? 'Unpack' : 'Repack'}
+${preview.direction === 'unpack' ? 'Unpack' : 'Repack'}
 ${productName}${lotNumber ? ' · lot ' + lotNumber : ''}
 ${scopeText}${facilityId ? '' : ' (organization)'}
 ${shipmentId ? 'Stock movements of shipment ' + shipmentId : 'Stock movements'}
-${showRetired == 'Y' ? 'Hide retired' : 'Show retired'}
-${valueText}${passed == 'N' ? ' (fail)' : ''}
+${showRetired === 'Y' ? 'Hide retired' : 'Show retired'}
+${valueText}${passed === 'N' ? ' (fail)' : ''}
 ${account.emailAddress}${account.canManage ? '' : ' · managed by its owner'}
 ${change.path}${change.changedOnDisk ? ' (changed on disk since: Save will ask)' : ''}
 ${component}${site ? ' · site' : ''}

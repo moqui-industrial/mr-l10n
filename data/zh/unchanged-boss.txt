@@ -33,10 +33,9 @@ ${ec.l10n.localize('Edit')} ${sprint.workEffortName}
 ${ec.l10n.localize('Invoice')} ${invoiceId}
 ${fromName} · ${whenText}${waiting ? ' · ' + ec.l10n.localize('waiting for your reply') : ''}
 ${listLabel}${filtered ? ' · ' + ec.l10n.localize('as found') : ''}
-${makes == 'workItems' ? ec.l10n.localize('Work items') : ec.l10n.localize('Requests')}${ruleCount ? '' : ' · ' + ec.l10n.localize('no rule')}
+${makes === 'workItems' ? ec.l10n.localize('Work items') : ec.l10n.localize('Requests')}${ruleCount ? '' : ' · ' + ec.l10n.localize('no rule')}
 ${parentWorkEffortId ? parentWorkEffortId + ' ' + parentName : ''}
 ${sourceText}${linkedText ? ' · ' + linkedText : ''}
-${statusColor || ec.l10n.localize('(by its name)')}
 git clone ${httpsUrl}
 git clone ${sampleHttpsUrl || 'https://this-server/git/repository.git'}
 git clone ${sampleSshUrl || 'ssh://' + username + '@this-server/repository.git'}
@@ -52,5 +51,5 @@ ${evidenceText || ''}${comments ? ' · ' + comments : ''}
 ${repositoryId} · ${sourceRef} → ${targetRef}${completeOnMerge ? ' · ' + ec.l10n.localize('completes this item on merge') : ''}
 ${repositoryId}${refText ? ' · ' + refText : ''} · ${linkedBy}
 ${repositoryId}${summary ? ' · ' + summary : ''}
-${request.requestResolutionEnumId != 'RrUnresolved' ? (request.resolutionLabel || '—') : '—'}
+${request.requestResolutionEnumId !== 'RrUnresolved' ? (request.resolutionLabel || '—') : '—'}
 ${sharedText}${billedText ? ' · ' + billedText : ''}

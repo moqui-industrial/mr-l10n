@@ -68,8 +68,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Payment term: ${quote.termText || &apos;not given&apos;}" locale="es" localized="Condición de pago: ${quote.termText || &apos;not given&apos;}"/>
     <moqui.basic.LocalizedMessage original="Period (days)" locale="es" localized="Periodo (días)"/>
     <moqui.basic.LocalizedMessage original="Period: ${policy.policy.periodDays} days · minimum sample: ${policy.policy.minimumSample} eligible receipts · on time against: ${policy.policy.dueDateBasisText}" locale="es" localized="Periodo: ${policy.policy.periodDays} días · muestra mínima: ${policy.policy.minimumSample} recepciones elegibles · a tiempo contra: ${policy.policy.dueDateBasisText}"/>
-    <moqui.basic.LocalizedMessage original="Place ${readyCount} ${readyCount == 1 ? &apos;quote&apos; : &apos;quotes&apos;}" locale="es" localized="Colocar ${readyCount} ${readyCount == 1 ? &apos;quote&apos; : &apos;quotes&apos;}"/>
-    <moqui.basic.LocalizedMessage original="Place ${readyCount} supplier ${readyCount == 1 ? &apos;quote&apos; : &apos;quotes&apos;} of RFQ ${requestId} as purchase orders? A group that fails is named and the others are placed." locale="es" localized="¿Colocar ${readyCount} proveedor ${readyCount == 1 ? &apos;quote&apos; : &apos;quotes&apos;} de la RFQ ${requestId} como órdenes de compra? El grupo que falle se nombra y los demás se colocan."/>
+    <moqui.basic.LocalizedMessage original="Place ${readyCount} ${readyCount === 1 ? &apos;quote&apos; : &apos;quotes&apos;}" locale="es" localized="Colocar ${readyCount} ${readyCount === 1 ? &apos;quote&apos; : &apos;quotes&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Place ${readyCount} supplier ${readyCount === 1 ? &apos;quote&apos; : &apos;quotes&apos;} of RFQ ${requestId} as purchase orders? A group that fails is named and the others are placed." locale="es" localized="¿Colocar ${readyCount} proveedor ${readyCount === 1 ? &apos;quote&apos; : &apos;quotes&apos;} de la RFQ ${requestId} como órdenes de compra? El grupo que falle se nombra y los demás se colocan."/>
     <moqui.basic.LocalizedMessage original="Place the award of RFQ ${requestId}" locale="es" localized="Colocar la adjudicación de la RFQ ${requestId}"/>
     <moqui.basic.LocalizedMessage original="Placed: purchase order ${orderId}" locale="es" localized="Colocada: orden de compra ${orderId}"/>
     <moqui.basic.LocalizedMessage original="Plan Facility ID" locale="es" localized="ID de instalación del plan"/>
@@ -94,7 +94,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Promised by" locale="es" localized="Prometido para"/>
     <moqui.basic.LocalizedMessage original="Promised delivery" locale="es" localized="Entrega prometida"/>
     <moqui.basic.LocalizedMessage original="Proposed amount" locale="es" localized="Importe propuesto"/>
-    <moqui.basic.LocalizedMessage original="Publish RFQ ${requestId} as it is now and send it to the ${rfq.sendCount}                                                 supplier${rfq.sendCount == 1 ? &apos;&apos; : &apos;s&apos;} not sent this revision?" locale="es" localized="¿Publicar la RFQ ${requestId} como está ahora y enviarla a ${rfq.sendCount}                                                 proveedor${rfq.sendCount == 1 ? &apos;&apos; : &apos;s&apos;} a quienes no se envió esta revisión?"/>
+    <moqui.basic.LocalizedMessage original="Publish RFQ ${requestId} as it is now and send it to the ${rfq.sendCount}                                                 supplier${rfq.sendCount === 1 ? &apos;&apos; : &apos;s&apos;} not sent this revision?" locale="es" localized="¿Publicar la RFQ ${requestId} como está ahora y enviarla a ${rfq.sendCount}                                                 proveedor${rfq.sendCount === 1 ? &apos;&apos; : &apos;s&apos;} a quienes no se envió esta revisión?"/>
     <moqui.basic.LocalizedMessage original="Publish price" locale="es" localized="Publicar precio"/>
     <moqui.basic.LocalizedMessage original="Publish the price of line ${orderItemSeqId}" locale="es" localized="Publicar el precio de la línea ${orderItemSeqId}"/>
     <moqui.basic.LocalizedMessage original="Purchase Approval Policy ID" locale="es" localized="ID de política de aprobación de compra"/>
@@ -193,7 +193,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Review the text each supplier receives" locale="es" localized="Revisar el texto que recibe cada proveedor"/>
     <moqui.basic.LocalizedMessage original="Review their lines" locale="es" localized="Revisar sus líneas"/>
     <moqui.basic.LocalizedMessage original="Revision ${preview.orderRevision} waits for its approval" locale="es" localized="La revisión ${preview.orderRevision} espera su aprobación"/>
-    <moqui.basic.LocalizedMessage original="Revision ${preview.orderRevision}${revisionState == &apos;started&apos; ? &apos;, changing to revision &apos; + preview.proposedRevision : &apos;&apos;}" locale="es" localized="Revisión ${preview.orderRevision}${revisionState == &apos;started&apos; ? &apos;, changing to revision &apos; + preview.proposedRevision : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Revision ${preview.orderRevision}${revisionState === &apos;started&apos; ? &apos;, changing to revision &apos; + preview.proposedRevision : &apos;&apos;}" locale="es" localized="Revisión ${preview.orderRevision}${revisionState === &apos;started&apos; ? &apos;, changing to revision &apos; + preview.proposedRevision : &apos;&apos;}"/>
     <moqui.basic.LocalizedMessage original="Revision of" locale="es" localized="Revisión de"/>
     <moqui.basic.LocalizedMessage original="Risk" locale="es" localized="Riesgo"/>
     <moqui.basic.LocalizedMessage original="Risk and evidence" locale="es" localized="Riesgo y evidencia"/>
@@ -224,7 +224,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Send agreement ${agreementId} revision ${agr.agreementRevision} for approval?" locale="es" localized="¿Enviar el acuerdo ${agreementId} revisión ${agr.agreementRevision} para aprobación?"/>
     <moqui.basic.LocalizedMessage original="Send reminder" locale="es" localized="Enviar recordatorio"/>
     <moqui.basic.LocalizedMessage original="Send the regret notice" locale="es" localized="Enviar el aviso de no adjudicación"/>
-    <moqui.basic.LocalizedMessage original="Send to ${rfq.sendCount} supplier${rfq.sendCount == 1 ? &apos;&apos; : &apos;s&apos;}" locale="es" localized="Enviar a ${rfq.sendCount} proveedor${rfq.sendCount == 1 ? &apos;&apos; : &apos;s&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Send to ${rfq.sendCount} supplier${rfq.sendCount === 1 ? &apos;&apos; : &apos;s&apos;}" locale="es" localized="Enviar a ${rfq.sendCount} proveedor${rfq.sendCount === 1 ? &apos;&apos; : &apos;s&apos;}"/>
     <moqui.basic.LocalizedMessage original="Sent orders change by revision" locale="es" localized="Las órdenes enviadas cambian por revisión"/>
     <moqui.basic.LocalizedMessage original="Separate from earlier steps" locale="es" localized="Separado de los pasos anteriores"/>
     <moqui.basic.LocalizedMessage original="Set category" locale="es" localized="Establecer categoría"/>
@@ -264,7 +264,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Suggested levels" locale="es" localized="Niveles sugeridos"/>
     <moqui.basic.LocalizedMessage original="Suggesting levels needs a stock planner." locale="es" localized="Sugerir niveles requiere un planificador de inventario."/>
     <moqui.basic.LocalizedMessage original="Superseded Text" locale="es" localized="Texto reemplazado"/>
-    <moqui.basic.LocalizedMessage original="Supplier ${supplierResult == &apos;OK&apos; ? &apos;usable&apos; : supplierMessage || supplierResult || &apos;&apos;}" locale="es" localized="Proveedor ${supplierResult == &apos;OK&apos; ? &apos;usable&apos; : supplierMessage || supplierResult || &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Supplier ${supplierResult === &apos;OK&apos; ? &apos;usable&apos; : supplierMessage || supplierResult || &apos;&apos;}" locale="es" localized="Proveedor ${supplierResult === &apos;OK&apos; ? &apos;usable&apos; : supplierMessage || supplierResult || &apos;&apos;}"/>
     <moqui.basic.LocalizedMessage original="Supplier Risk ID" locale="es" localized="ID de riesgo del proveedor"/>
     <moqui.basic.LocalizedMessage original="Supplier Scorecard ID" locale="es" localized="ID de cuadro de mando del proveedor"/>
     <moqui.basic.LocalizedMessage original="Supplier categories" locale="es" localized="Categorías de proveedor"/>

@@ -81,8 +81,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Payment term: ${quote.termText || &apos;not given&apos;}" locale="zh" localized="付款条件：${quote.termText || &apos;not given&apos;}"/>
     <moqui.basic.LocalizedMessage original="Period (days)" locale="zh" localized="期间（天）"/>
     <moqui.basic.LocalizedMessage original="Period: ${policy.policy.periodDays} days · minimum sample: ${policy.policy.minimumSample} eligible receipts · on time against: ${policy.policy.dueDateBasisText}" locale="zh" localized="期间：${policy.policy.periodDays} 天 · 最小样本：${policy.policy.minimumSample} 笔合格收货 · 准时对照：${policy.policy.dueDateBasisText}"/>
-    <moqui.basic.LocalizedMessage original="Place ${readyCount} ${readyCount == 1 ? &apos;quote&apos; : &apos;quotes&apos;}" locale="zh" localized="下达 ${readyCount} ${readyCount == 1 ? &apos;quote&apos; : &apos;quotes&apos;}"/>
-    <moqui.basic.LocalizedMessage original="Place ${readyCount} supplier ${readyCount == 1 ? &apos;quote&apos; : &apos;quotes&apos;} of RFQ ${requestId} as purchase orders? A group that fails is named and the others are placed." locale="zh" localized="把 ${readyCount} 供应商 ${readyCount == 1 ? &apos;quote&apos; : &apos;quotes&apos;}（RFQ ${requestId}）下达为采购订单？失败的组会标出，其余组仍下达。"/>
+    <moqui.basic.LocalizedMessage original="Place ${readyCount} ${readyCount === 1 ? &apos;quote&apos; : &apos;quotes&apos;}" locale="zh" localized="下达 ${readyCount} ${readyCount === 1 ? &apos;quote&apos; : &apos;quotes&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Place ${readyCount} supplier ${readyCount === 1 ? &apos;quote&apos; : &apos;quotes&apos;} of RFQ ${requestId} as purchase orders? A group that fails is named and the others are placed." locale="zh" localized="把 ${readyCount} 供应商 ${readyCount === 1 ? &apos;quote&apos; : &apos;quotes&apos;}（RFQ ${requestId}）下达为采购订单？失败的组会标出，其余组仍下达。"/>
     <moqui.basic.LocalizedMessage original="Place the award of RFQ ${requestId}" locale="zh" localized="下达 RFQ ${requestId} 的授标"/>
     <moqui.basic.LocalizedMessage original="Placed: purchase order ${orderId}" locale="zh" localized="已下达：采购订单 ${orderId}"/>
     <moqui.basic.LocalizedMessage original="Plan Facility ID" locale="zh" localized="计划设施 ID"/>
@@ -107,7 +107,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Promised by" locale="zh" localized="承诺不晚于"/>
     <moqui.basic.LocalizedMessage original="Promised delivery" locale="zh" localized="承诺交货"/>
     <moqui.basic.LocalizedMessage original="Proposed amount" locale="zh" localized="拟定金额"/>
-    <moqui.basic.LocalizedMessage original="Publish RFQ ${requestId} as it is now and send it to the ${rfq.sendCount}                                                 supplier${rfq.sendCount == 1 ? &apos;&apos; : &apos;s&apos;} not sent this revision?" locale="zh" localized="按当前内容发布 RFQ ${requestId} 并发送给 ${rfq.sendCount}                                                 供应商${rfq.sendCount == 1 ? &apos;&apos; : &apos;s&apos;}（尚未发送此修订）？"/>
+    <moqui.basic.LocalizedMessage original="Publish RFQ ${requestId} as it is now and send it to the ${rfq.sendCount}                                                 supplier${rfq.sendCount === 1 ? &apos;&apos; : &apos;s&apos;} not sent this revision?" locale="zh" localized="按当前内容发布 RFQ ${requestId} 并发送给 ${rfq.sendCount}                                                 供应商${rfq.sendCount === 1 ? &apos;&apos; : &apos;s&apos;}（尚未发送此修订）？"/>
     <moqui.basic.LocalizedMessage original="Publish price" locale="zh" localized="发布价格"/>
     <moqui.basic.LocalizedMessage original="Publish the price of line ${orderItemSeqId}" locale="zh" localized="发布行 ${orderItemSeqId} 的单价"/>
     <moqui.basic.LocalizedMessage original="Purchase Approval Policy ID" locale="zh" localized="采购审批策略 ID"/>
@@ -206,7 +206,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Review the text each supplier receives" locale="zh" localized="复核每位供应商收到的文本"/>
     <moqui.basic.LocalizedMessage original="Review their lines" locale="zh" localized="复核其行"/>
     <moqui.basic.LocalizedMessage original="Revision ${preview.orderRevision} waits for its approval" locale="zh" localized="修订 ${preview.orderRevision} 等待其批准"/>
-    <moqui.basic.LocalizedMessage original="Revision ${preview.orderRevision}${revisionState == &apos;started&apos; ? &apos;, changing to revision &apos; + preview.proposedRevision : &apos;&apos;}" locale="zh" localized="修订 ${preview.orderRevision}${revisionState == &apos;started&apos; ? &apos;, changing to revision &apos; + preview.proposedRevision : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Revision ${preview.orderRevision}${revisionState === &apos;started&apos; ? &apos;, changing to revision &apos; + preview.proposedRevision : &apos;&apos;}" locale="zh" localized="修订 ${preview.orderRevision}${revisionState === &apos;started&apos; ? &apos;, changing to revision &apos; + preview.proposedRevision : &apos;&apos;}"/>
     <moqui.basic.LocalizedMessage original="Revision of" locale="zh" localized="修订于"/>
     <moqui.basic.LocalizedMessage original="Risk" locale="zh" localized="风险"/>
     <moqui.basic.LocalizedMessage original="Risk and evidence" locale="zh" localized="风险与证据"/>
@@ -237,7 +237,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Send agreement ${agreementId} revision ${agr.agreementRevision} for approval?" locale="zh" localized="将协议 ${agreementId} 修订 ${agr.agreementRevision} 送交批准？"/>
     <moqui.basic.LocalizedMessage original="Send reminder" locale="zh" localized="发送提醒"/>
     <moqui.basic.LocalizedMessage original="Send the regret notice" locale="zh" localized="发送未中标通知"/>
-    <moqui.basic.LocalizedMessage original="Send to ${rfq.sendCount} supplier${rfq.sendCount == 1 ? &apos;&apos; : &apos;s&apos;}" locale="zh" localized="发送给 ${rfq.sendCount} 供应商${rfq.sendCount == 1 ? &apos;&apos; : &apos;s&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Send to ${rfq.sendCount} supplier${rfq.sendCount === 1 ? &apos;&apos; : &apos;s&apos;}" locale="zh" localized="发送给 ${rfq.sendCount} 供应商${rfq.sendCount === 1 ? &apos;&apos; : &apos;s&apos;}"/>
     <moqui.basic.LocalizedMessage original="Sent orders change by revision" locale="zh" localized="已发送的订单按修订变更"/>
     <moqui.basic.LocalizedMessage original="Separate from earlier steps" locale="zh" localized="与先前步骤分开"/>
     <moqui.basic.LocalizedMessage original="Set category" locale="zh" localized="设置类别"/>
@@ -277,7 +277,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Suggested levels" locale="zh" localized="建议的水平"/>
     <moqui.basic.LocalizedMessage original="Suggesting levels needs a stock planner." locale="zh" localized="建议水平需要库存计划员。"/>
     <moqui.basic.LocalizedMessage original="Superseded Text" locale="zh" localized="已被取代的文本"/>
-    <moqui.basic.LocalizedMessage original="Supplier ${supplierResult == &apos;OK&apos; ? &apos;usable&apos; : supplierMessage || supplierResult || &apos;&apos;}" locale="zh" localized="供应商 ${supplierResult == &apos;OK&apos; ? &apos;usable&apos; : supplierMessage || supplierResult || &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Supplier ${supplierResult === &apos;OK&apos; ? &apos;usable&apos; : supplierMessage || supplierResult || &apos;&apos;}" locale="zh" localized="供应商 ${supplierResult === &apos;OK&apos; ? &apos;usable&apos; : supplierMessage || supplierResult || &apos;&apos;}"/>
     <moqui.basic.LocalizedMessage original="Supplier Risk ID" locale="zh" localized="供应商风险 ID"/>
     <moqui.basic.LocalizedMessage original="Supplier Scorecard ID" locale="zh" localized="供应商记分卡 ID"/>
     <moqui.basic.LocalizedMessage original="Supplier categories" locale="zh" localized="供应商类别"/>
