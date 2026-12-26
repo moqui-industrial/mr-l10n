@@ -33,9 +33,7 @@ along with this software (see the LICENSE.md file). If not, see
                                     trabajo ${result.workEffortId} para la sugerencia ${result.planningSuggestionId}"/>
     <moqui.basic.LocalizedMessage original="${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to draft'}
                                     purchase order ${result.orderId} line ${result.orderItemSeqId} for suggestion
-                                    ${result.planningSuggestionId}" locale="es" localized="${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to draft'}
-                                    orden de compra ${result.orderId} línea ${result.orderItemSeqId} para la sugerencia
-                                    ${result.planningSuggestionId}"/>
+                                    ${result.planningSuggestionId}" locale="es" localized="${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to draft'} orden de compra ${result.orderId} línea ${result.orderItemSeqId} para la sugerencia ${result.planningSuggestionId}"/>
     <moqui.basic.LocalizedMessage original="${salesExplanation.productName} · ${salesExplanation.quantityText} at ${salesExplanation.unitText}" locale="es" localized="${salesExplanation.productName} · ${salesExplanation.quantityText} a ${salesExplanation.unitText}"/>
     <moqui.basic.LocalizedMessage original="${saved.conflictText}; reload to see it before saving again." locale="es" localized="${saved.conflictText}; vuelva a cargar para verlo antes de guardar otra vez."/>
     <moqui.basic.LocalizedMessage original="${sitePage.failureText}. The site still shows what it showed; publish again, or cancel." locale="es" localized="${sitePage.failureText}. El sitio sigue mostrando lo anterior; publique de nuevo o cancele."/>

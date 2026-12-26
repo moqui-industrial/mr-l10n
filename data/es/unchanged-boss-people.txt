@@ -14,10 +14,10 @@ ${group.groupName} · ${period.text} · ${group.basisText}
 ${historical ? 'Pay record' : (correction ? 'Correction payslip' : 'Payslip')} ${slip.personName}
 ${invoiceId}${purpose ? ' · ' + purpose : ''}
 ${itemTypeText}: ${description}${merchantName ? ' · ' + merchantName : ''}${reviewNeeded ? ' (to review)' : ''}
-${kindItem.text}${kindItem.key == kind ? ' (here)' : ''}
+${kindItem.text}${kindItem.key === kind ? ' (here)' : ''}
 ${kindText}${inTotals ? '' : ' (no total)'}
 ${leave.personName}: ${leave.datesText}
-${offer.statusId == 'OfrWithdrawn' ? 'Withdrawn' : 'Not approved'}: ${offer.decisionReason}
+${offer.statusId === 'OfrWithdrawn' ? 'Withdrawn' : 'Not approved'}: ${offer.decisionReason}
 ${policy.organizationName} · ${policy.leaveTypeText} · ${policy.unitText} · ${policy.accrualText}
 ${preview.personName}: ${preview.leaveTypeText}, ${preview.datesText}
 ${profile.localizationName}${profile.hasProfile ? ', from ' + profile.fromDateText : ': no profile yet'}
