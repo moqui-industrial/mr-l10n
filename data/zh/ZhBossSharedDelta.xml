@@ -20,7 +20,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${changeText} from ${effectiveDateText}: ${termsText}. The last approval applies it." locale="zh" localized="${changeText}，自 ${effectiveDateText} 起：${termsText}。最后一次审批使其生效。"/>
     <moqui.basic.LocalizedMessage original="${code.limitsText} · ${usesText} · changed ${code.lastUpdatedText}" locale="zh" localized="${code.limitsText} · ${usesText} · 更改于 ${code.lastUpdatedText}"/>
     <moqui.basic.LocalizedMessage original="${compensation.currentSalary ? 'Change the salary' : 'Set the salary'} of ${overview.personName}" locale="zh" localized="${compensation.currentSalary ? 'Change the salary' : 'Set the salary'}：${overview.personName}"/>
-    <moqui.basic.LocalizedMessage original="${ended == 'Y' ? 'Ended' : 'Saved'} the paid access; later purchases take it" locale="zh" localized="${ended == 'Y' ? 'Ended' : 'Saved'}付费访问；之后的购买采用它"/>
+    <moqui.basic.LocalizedMessage original="${ended === 'Y' ? 'Ended' : 'Saved'} the paid access; later purchases take it" locale="zh" localized="${ended === 'Y' ? 'Ended' : 'Saved'}付费访问；之后的购买采用它"/>
     <moqui.basic.LocalizedMessage original="${features.clearFields ? 'An empty cell preserves the existing value unless an optional field is explicitly selected for clearing. ' : ''}Validation changes nothing. Validate again after changing any mapping or option." locale="zh" localized="${features.clearFields ? 'An empty cell preserves the existing value unless an optional field is explicitly selected for clearing. ' : ''}校验不改动任何内容。更改映射或选项后请再次校验。"/>
     <moqui.basic.LocalizedMessage original="${kind.title} of order ${orderId}" locale="zh" localized="${kind.title}（订单 ${orderId}）"/>
     <moqui.basic.LocalizedMessage original="${manager.name} · since ${manager.fromText}" locale="zh" localized="${manager.name} · 自 ${manager.fromText}"/>
@@ -28,12 +28,12 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${organizationName ? organizationName + ' · ' : ''}${rowCount} rows · ${validCount} ready · ${appliedCount} applied · ${errorCount} need attention${skippedCount ? ' · ' + skippedCount + ' skipped' : ''}" locale="zh" localized="${organizationName ? organizationName + ' · ' : ''}${rowCount} 行 · ${validCount} 就绪 · ${appliedCount} 已应用 · ${errorCount} 需要处理${skippedCount ? ' · ' + skippedCount + ' skipped' : ''}"/>
     <moqui.basic.LocalizedMessage original="${payDateText} (this one)" locale="zh" localized="${payDateText}（本次）"/>
     <moqui.basic.LocalizedMessage original="${promotion.limitsText} · ${usesText} · changed ${promotion.lastUpdatedText}" locale="zh" localized="${promotion.limitsText} · ${usesText} · 更改于 ${promotion.lastUpdatedText}"/>
-    <moqui.basic.LocalizedMessage original="${result.resultCode == 'EXISTING' ? 'Already covered by' : 'Made'} work
-                                    order ${result.workEffortId} for suggestion ${result.planningSuggestionId}" locale="zh" localized="${result.resultCode == 'EXISTING' ? 'Already covered by' : 'Made'}工
+    <moqui.basic.LocalizedMessage original="${result.resultCode === 'EXISTING' ? 'Already covered by' : 'Made'} work
+                                    order ${result.workEffortId} for suggestion ${result.planningSuggestionId}" locale="zh" localized="${result.resultCode === 'EXISTING' ? 'Already covered by' : 'Made'}工
                                     单 ${result.workEffortId}，对应建议 ${result.planningSuggestionId}"/>
-    <moqui.basic.LocalizedMessage original="${result.resultCode == 'EXISTING' ? 'Already on' : 'Added to draft'}
+    <moqui.basic.LocalizedMessage original="${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to draft'}
                                     purchase order ${result.orderId} line ${result.orderItemSeqId} for suggestion
-                                    ${result.planningSuggestionId}" locale="zh" localized="${result.resultCode == 'EXISTING' ? 'Already on' : 'Added to draft'}
+                                    ${result.planningSuggestionId}" locale="zh" localized="${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to draft'}
                                     采购订单 ${result.orderId} 行 ${result.orderItemSeqId}，对应建议
                                     ${result.planningSuggestionId}"/>
     <moqui.basic.LocalizedMessage original="${salesExplanation.productName} · ${salesExplanation.quantityText} at ${salesExplanation.unitText}" locale="zh" localized="${salesExplanation.productName} · ${salesExplanation.quantityText}，单价 ${salesExplanation.unitText}"/>

@@ -26,7 +26,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${n} slot" locale="es" localized="${n} ranura"/>
     <moqui.basic.LocalizedMessage original="${n} slots" locale="es" localized="${n} ranuras"/>
     <moqui.basic.LocalizedMessage original="${review.statusText} on ${review.requestedDateText} at revision ${review.revision}${review.accountingDateText ? ', for ' + review.accountingDateText : ''}${review.note ? ': ' + review.note : ''}" locale="es" localized="${review.statusText} el ${review.requestedDateText} en la revisión ${review.revision}${review.accountingDateText ? ', for ' + review.accountingDateText : ''}${review.note ? ': ' + review.note : ''}"/>
-    <moqui.basic.LocalizedMessage original="${started.result?.resultCode == 'RESUMED' ? 'Resumed' : 'Started'}: your timer runs on this operation${started.result?.switched ? '; your other timer was stopped' : ''}" locale="es" localized="${started.result?.resultCode == 'RESUMED' ? 'Resumed' : 'Started'}: su temporizador está activo en esta operación${started.result?.switched ? '; your other timer was stopped' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${started.result?.resultCode === 'RESUMED' ? 'Resumed' : 'Started'}: your timer runs on this operation${started.result?.switched ? '; your other timer was stopped' : ''}" locale="es" localized="${started.result?.resultCode === 'RESUMED' ? 'Resumed' : 'Started'}: su temporizador está activo en esta operación${started.result?.switched ? '; your other timer was stopped' : ''}"/>
     <moqui.basic.LocalizedMessage original="1 (not set)" locale="es" localized="1 (sin definir)"/>
     <moqui.basic.LocalizedMessage original="A loss waits for a supervisor's approval" locale="es" localized="Una pérdida espera la aprobación de un supervisor"/>
     <moqui.basic.LocalizedMessage original="A pick kit keeps its Kit components; nothing was imported" locale="es" localized="Un kit de surtido conserva sus componentes Kit; no se importó nada."/>
@@ -92,7 +92,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Output saved" locale="es" localized="Salida guardada"/>
     <moqui.basic.LocalizedMessage original="Paused${paused.result?.stoppedTimeEntryId ? '; your timer stopped' : ''}" locale="es" localized="Pausado${paused.result?.stoppedTimeEntryId ? '; your timer stopped' : ''}"/>
     <moqui.basic.LocalizedMessage original="Production policy saved" locale="es" localized="Política de producción guardada"/>
-    <moqui.basic.LocalizedMessage original="Reason ${reasonCode} ${active == 'N' ? 'deactivated' : 'reactivated'}" locale="es" localized="Motivo ${reasonCode} ${active == 'N' ? 'deactivated' : 'reactivated'}"/>
+    <moqui.basic.LocalizedMessage original="Reason ${reasonCode} ${active === 'N' ? 'deactivated' : 'reactivated'}" locale="es" localized="Motivo ${reasonCode} ${active === 'N' ? 'deactivated' : 'reactivated'}"/>
     <moqui.basic.LocalizedMessage original="Reason ${reasonCode} saved" locale="es" localized="Motivo ${reasonCode} guardado"/>
     <moqui.basic.LocalizedMessage original="Recorded: good ${good}, held ${held}, remaining ${remaining}" locale="es" localized="Registrado: bueno ${good}, retenido ${held}, restante ${remaining}"/>
     <moqui.basic.LocalizedMessage original="Recorded: good ${good}, held ${held}, remaining ${remaining}; the work order is complete" locale="es" localized="Registrado: bueno ${good}, retenido ${held}, restante ${remaining}; la orden de trabajo está completa"/>
