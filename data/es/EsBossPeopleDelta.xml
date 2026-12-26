@@ -29,7 +29,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${count} corrections approved" locale="es" localized="${count} correcciones aprobadas"/>
     <moqui.basic.LocalizedMessage original="${count} corrections approved; not approved: ${names}" locale="es" localized="${count} correcciones aprobadas; no aprobadas: ${names}"/>
     <moqui.basic.LocalizedMessage original="${count} employee in error" locale="es" localized="${count} empleado con error"/>
-    <moqui.basic.LocalizedMessage original="${count} employee${count == 1 ? '' : 's'} could not be accrued; the error log names them" locale="es" localized="No se pudo acumular para ${count} empleado${count == 1 ? '' : 's'}; el registro de errores los nombra"/>
+    <moqui.basic.LocalizedMessage original="${count} employee${count === 1 ? '' : 's'} could not be accrued; the error log names them" locale="es" localized="No se pudo acumular para ${count} empleado${count === 1 ? '' : 's'}; el registro de errores los nombra"/>
     <moqui.basic.LocalizedMessage original="${count} employees in error" locale="es" localized="${count} empleados con error"/>
     <moqui.basic.LocalizedMessage original="${count} entries posted" locale="es" localized="${count} asientos publicados"/>
     <moqui.basic.LocalizedMessage original="${count} entry posted" locale="es" localized="${count} asiento publicado"/>
@@ -45,7 +45,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${imported} imported, ${skipped} already recorded or repeated, ${errors} not imported" locale="es" localized="${imported} importados, ${skipped} ya registrados o repetidos, ${errors} no importados"/>
     <moqui.basic.LocalizedMessage original="${itemName} (not on the employee's payslip)" locale="es" localized="${itemName} (no figura en el recibo de nómina del empleado)"/>
     <moqui.basic.LocalizedMessage original="${jobClass.skillCount} skills${jobClass.positionCount != null ? ' · ' + jobClass.positionCount + ' positions' : ''}" locale="es" localized="${jobClass.skillCount} habilidades${jobClass.positionCount != null ? ' · ' + jobClass.positionCount + ' positions' : ''}"/>
-    <moqui.basic.LocalizedMessage original="${kind == 'results' ? 'Required' : 'Optional'}: compared when reconciling" locale="es" localized="${kind == 'results' ? 'Required' : 'Optional'}: se compara al conciliar"/>
+    <moqui.basic.LocalizedMessage original="${kind === 'results' ? 'Required' : 'Optional'}: compared when reconciling" locale="es" localized="${kind === 'results' ? 'Required' : 'Optional'}: se compara al conciliar"/>
     <moqui.basic.LocalizedMessage original="${name} ${id} is not available" locale="es" localized="${name} ${id} no está disponible"/>
     <moqui.basic.LocalizedMessage original="${name} is hired" locale="es" localized="${name} queda contratado"/>
     <moqui.basic.LocalizedMessage original="${notice.outcomeText} by ${notice.decidedByName} on ${notice.decidedDateText}." locale="es" localized="${notice.outcomeText} por ${notice.decidedByName} el ${notice.decidedDateText}."/>
@@ -56,17 +56,16 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${payslipId} (this one)" locale="es" localized="${payslipId} (este)"/>
     <moqui.basic.LocalizedMessage original="${personName} leaves ${unit.organizationName} on the date given; the membership stays on record." locale="es" localized="${personName} deja ${unit.organizationName} en la fecha indicada; la pertenencia queda en el registro."/>
     <moqui.basic.LocalizedMessage original="${personName}'s attendance" locale="es" localized="Asistencia de ${personName}"/>
-    <moqui.basic.LocalizedMessage original="${policy.assignedCount} employee${policy.assignedCount == 1 ? '' : 's'}" locale="es" localized="${policy.assignedCount} empleado${policy.assignedCount == 1 ? '' : 's'}"/>
-    <moqui.basic.LocalizedMessage original="${prepared.createdCount} period${prepared.createdCount == 1 ? '' : 's'} prepared" locale="es" localized="Preparado: ${prepared.createdCount} periodo${prepared.createdCount == 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="${policy.assignedCount} employee${policy.assignedCount === 1 ? '' : 's'}" locale="es" localized="${policy.assignedCount} empleado${policy.assignedCount === 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="${prepared.createdCount} period${prepared.createdCount === 1 ? '' : 's'} prepared" locale="es" localized="Preparado: ${prepared.createdCount} periodo${prepared.createdCount === 1 ? '' : 's'}"/>
     <moqui.basic.LocalizedMessage original="${preview.personName}: ${preview.sourceText}, ${preview.base} h planned, ${preview.capacity} h available." locale="es" localized="${preview.personName}: ${preview.sourceText}, ${preview.base} h previstas, ${preview.capacity} h disponibles."/>
-    <moqui.basic.LocalizedMessage original="${published.publishedCount} ${published.publishedCount == 1 ? 'shift' : 'shifts'} published" locale="es" localized="Publicado: ${published.publishedCount} ${published.publishedCount == 1 ? 'shift' : 'shifts'}"/>
+    <moqui.basic.LocalizedMessage original="${published.publishedCount} ${published.publishedCount === 1 ? 'shift' : 'shifts'} published" locale="es" localized="Publicado: ${published.publishedCount} ${published.publishedCount === 1 ? 'shift' : 'shifts'}"/>
     <moqui.basic.LocalizedMessage original="${review.personName}'s comment" locale="es" localized="Comentario de ${review.personName}"/>
     <moqui.basic.LocalizedMessage original="${roster.fromDay} to ${roster.thruDay} · ${roster.draftCount} not published" locale="es" localized="${roster.fromDay} a ${roster.thruDay} · ${roster.draftCount} sin publicar"/>
     <moqui.basic.LocalizedMessage original="${selectedCalendar ? selectedCalendar.calendarName : 'Every calendar'}: holidays of ${yearText}" locale="es" localized="${selectedCalendar ? selectedCalendar.calendarName : 'Every calendar'}: días festivos de ${yearText}"/>
     <moqui.basic.LocalizedMessage original="${shiftPreview.personName}: ${shiftPreview.whenText}, ${shiftPreview.hours} h${shiftPreview.localText ? ' (' + shiftPreview.localText + ')' : ''}" locale="es" localized="${shiftPreview.personName}: ${shiftPreview.whenText}, ${shiftPreview.hours} horas${shiftPreview.localText ? ' (' + shiftPreview.localText + ')' : ''}"/>
-    <moqui.basic.LocalizedMessage original="${started.startedCount} reviews started" locale="es" localized="${started.startedCount} evaluaciones iniciadas"/>
     <moqui.basic.LocalizedMessage original="${stored.inputCount &gt; 1 ? stored.inputCount + ' adjustments made' : 'Adjustment made'}; it waits for a payroll approver" locale="es" localized="${stored.inputCount &gt; 1 ? stored.inputCount + ' adjustments made' : 'Adjustment made'}; espera a un aprobador de nómina"/>
-    <moqui.basic.LocalizedMessage original="${structure.draftCount} draft line${structure.draftCount == 1 ? '' : 's'}" locale="es" localized="${structure.draftCount} línea${structure.draftCount == 1 ? '' : 's'} en borrador"/>
+    <moqui.basic.LocalizedMessage original="${structure.draftCount} draft line${structure.draftCount === 1 ? '' : 's'}" locale="es" localized="${structure.draftCount} línea${structure.draftCount === 1 ? '' : 's'} en borrador"/>
     <moqui.basic.LocalizedMessage original="${title} today" locale="es" localized="${title} hoy"/>
     <moqui.basic.LocalizedMessage original="${title} tomorrow" locale="es" localized="${title} mañana"/>
     <moqui.basic.LocalizedMessage original="${totals.dayCount} days: ${totals.missingOutCount} without a clock out, ${totals.missingInCount} without a clock in, ${totals.repeatedCount} with a repeated punch; ${totals.correctedCount} corrected." locale="es" localized="${totals.dayCount} días: ${totals.missingOutCount} sin salida, ${totals.missingInCount} sin entrada, ${totals.repeatedCount} con un fichaje repetido; ${totals.correctedCount} corregidos."/>
@@ -215,8 +214,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="All terms" locale="es" localized="Todos los términos"/>
     <moqui.basic.LocalizedMessage original="Allocate ${policy.policyName}" locale="es" localized="Asignar ${policy.policyName}"/>
     <moqui.basic.LocalizedMessage original="Allocate leave" locale="es" localized="Asignar permiso"/>
-    <moqui.basic.LocalizedMessage original="Allocated to ${count} employee${count == 1 ? '' : 's'}" locale="es" localized="Asignado a ${count} empleado${count == 1 ? '' : 's'}"/>
-    <moqui.basic.LocalizedMessage original="Allocated to ${count} employee${count == 1 ? '' : 's'} (${repeated} already done)" locale="es" localized="Asignado a ${count} empleado${count == 1 ? '' : 's'} (${repeated} ya hechos)"/>
+    <moqui.basic.LocalizedMessage original="Allocated to ${count} employee${count === 1 ? '' : 's'}" locale="es" localized="Asignado a ${count} empleado${count === 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="Allocated to ${count} employee${count === 1 ? '' : 's'} (${repeated} already done)" locale="es" localized="Asignado a ${count} empleado${count === 1 ? '' : 's'} (${repeated} ya hechos)"/>
     <moqui.basic.LocalizedMessage original="Already recorded" locale="es" localized="Ya registrado"/>
     <moqui.basic.LocalizedMessage original="Amount a period" locale="es" localized="Importe por periodo"/>
     <moqui.basic.LocalizedMessage original="An adjustment" locale="es" localized="Un ajuste"/>
@@ -285,7 +284,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Assign pay" locale="es" localized="Asignar pago"/>
     <moqui.basic.LocalizedMessage original="Assign policy" locale="es" localized="Asignar política"/>
     <moqui.basic.LocalizedMessage original="Assign schedule" locale="es" localized="Asignar horario"/>
-    <moqui.basic.LocalizedMessage original="Assigned to ${count} employee${count == 1 ? '' : 's'}" locale="es" localized="Asignado a ${count} empleado${count == 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="Assigned to ${count} employee${count === 1 ? '' : 's'}" locale="es" localized="Asignado a ${count} empleado${count === 1 ? '' : 's'}"/>
     <moqui.basic.LocalizedMessage original="Assignment ended" locale="es" localized="Asignación terminada"/>
     <moqui.basic.LocalizedMessage original="At or before From: the next day" locale="es" localized="A la hora de inicio o antes: el día siguiente"/>
     <moqui.basic.LocalizedMessage original="Attendance" locale="es" localized="Asistencia"/>
@@ -1029,7 +1028,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Past" locale="es" localized="Pasadas"/>
     <moqui.basic.LocalizedMessage original="Pay adjustments" locale="es" localized="Ajustes de pago"/>
     <moqui.basic.LocalizedMessage original="Pay adjustments are open to payroll. They are not open to you." locale="es" localized="Los ajustes de pago están abiertos a nómina. No están abiertos a usted."/>
-    <moqui.basic.LocalizedMessage original="Pay assigned to ${count} employee${count == 1 ? '' : 's'}" locale="es" localized="Pago asignado a ${count} empleado${count == 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="Pay assigned to ${count} employee${count === 1 ? '' : 's'}" locale="es" localized="Pago asignado a ${count} empleado${count === 1 ? '' : 's'}"/>
     <moqui.basic.LocalizedMessage original="Pay assignment ended" locale="es" localized="Asignación de pago terminada"/>
     <moqui.basic.LocalizedMessage original="Pay assignments are open to payroll. They are not open to you." locale="es" localized="Las asignaciones de pago están abiertas a nómina. No están abiertas a usted."/>
     <moqui.basic.LocalizedMessage original="Pay assignments in effect" locale="es" localized="Asignaciones de pago vigentes"/>
@@ -1115,8 +1114,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Prepare periods of ${group.groupName}" locale="es" localized="Preparar periodos de ${group.groupName}"/>
     <moqui.basic.LocalizedMessage original="Prepare the period's pay inputs" locale="es" localized="Preparar los datos de pago del periodo"/>
     <moqui.basic.LocalizedMessage original="Prepared: ${count} inputs" locale="es" localized="Preparado: ${count} entradas"/>
-    <moqui.basic.LocalizedMessage original="Prepared: ${made} input${made == 1 ? '' : 's'}" locale="es" localized="Preparado: ${made} entrada${made == 1 ? '' : 's'}"/>
-    <moqui.basic.LocalizedMessage original="Prepared: ${made} input${made == 1 ? '' : 's'}, ${voided} voided and made again" locale="es" localized="Preparado: ${made} entrada${made == 1 ? '' : 's'}, ${voided} anuladas y hechas de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Prepared: ${made} input${made === 1 ? '' : 's'}" locale="es" localized="Preparado: ${made} entrada${made === 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="Prepared: ${made} input${made === 1 ? '' : 's'}, ${voided} voided and made again" locale="es" localized="Preparado: ${made} entrada${made === 1 ? '' : 's'}, ${voided} anuladas y hechas de nuevo"/>
     <moqui.basic.LocalizedMessage original="Present" locale="es" localized="Presente"/>
     <moqui.basic.LocalizedMessage original="Preview gross to net" locale="es" localized="Vista previa de bruto a neto"/>
     <moqui.basic.LocalizedMessage original="Preview only: assign nobody" locale="es" localized="Solo vista previa: no asignar a nadie"/>
@@ -1125,8 +1124,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Preview, nothing assigned: ${names} would be assigned" locale="es" localized="Vista previa, no se asignó nada: se asignaría a ${names}"/>
     <moqui.basic.LocalizedMessage original="Preview, nothing assigned: nobody would be assigned" locale="es" localized="Vista previa, no se asignó nada: no se asignaría a nadie"/>
     <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${count} inputs" locale="es" localized="Vista previa, no se preparó nada: ${count} entradas"/>
-    <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${made} input${made == 1 ? '' : 's'} would be made" locale="es" localized="Vista previa, no se preparó nada: se harían ${made} entrada${made == 1 ? '' : 's'}"/>
-    <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${made} input${made == 1 ? '' : 's'}, ${voided} voided and made again would be made" locale="es" localized="Vista previa, no se preparó nada: se harían ${made} entrada${made == 1 ? '' : 's'}, ${voided} anuladas y hechas de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${made} input${made === 1 ? '' : 's'} would be made" locale="es" localized="Vista previa, no se preparó nada: se harían ${made} entrada${made === 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${made} input${made === 1 ? '' : 's'}, ${voided} voided and made again would be made" locale="es" localized="Vista previa, no se preparó nada: se harían ${made} entrada${made === 1 ? '' : 's'}, ${voided} anuladas y hechas de nuevo"/>
     <moqui.basic.LocalizedMessage original="Preview: ${previewed.readyCount} to allocate, ${previewed.refusedCount} refused" locale="es" localized="Vista previa: ${previewed.readyCount} por asignar, ${previewed.refusedCount} rechazados"/>
     <moqui.basic.LocalizedMessage original="Previous people" locale="es" localized="Personas anteriores"/>
     <moqui.basic.LocalizedMessage original="Problems only" locale="es" localized="Solo problemas"/>
@@ -1506,8 +1505,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Under ${leave.policyName}." locale="es" localized="Bajo ${leave.policyName}."/>
     <moqui.basic.LocalizedMessage original="Under ${preview.policyName}${preview.needsBalance ? '' : ', which keeps no balance'}." locale="es" localized="Bajo ${preview.policyName}${preview.needsBalance ? '' : ', which keeps no balance'}."/>
     <moqui.basic.LocalizedMessage original="Unit closed${closed?.moved ? '; ' + closed.moved +
-                (closed.moved == 1 ? ' person moved' : ' people moved') : ''}" locale="es" localized="Unidad cerrada${closed?.moved ? '; ' + closed.moved +
-                (closed.moved == 1 ? ' person moved' : ' people moved') : ''}"/>
+                (closed.moved === 1 ? ' person moved' : ' people moved') : ''}" locale="es" localized="Unidad cerrada${closed?.moved ? '; ' + closed.moved +
+                (closed.moved === 1 ? ' person moved' : ' people moved') : ''}"/>
     <moqui.basic.LocalizedMessage original="Unit name" locale="es" localized="Nombre de la unidad"/>
     <moqui.basic.LocalizedMessage original="Unit saved" locale="es" localized="Unidad guardada"/>
     <moqui.basic.LocalizedMessage original="Unpaid leave" locale="es" localized="Permiso no pagado"/>
@@ -1632,4 +1631,13 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The address on the person's record. When it is not theirs, go back and give their work email" locale="es" localized="La dirección en el registro de la persona. Si no es suya, vuelva atrás e indique su correo electrónico de trabajo"/>
     <moqui.basic.LocalizedMessage original="All organizations share these values. A People administrator of all of them changes them, with all organizations chosen." locale="es" localized="Todas las organizaciones comparten estos valores. Un administrador de Personas de todas ellas los cambia, con todas las organizaciones elegidas."/>
     <moqui.basic.LocalizedMessage original="Empty for an open-ended employment. The employment and the person's access end as this day starts: the last day with access is the day before" locale="es" localized="Vacío para un empleo sin fecha de fin. El empleo y el acceso de la persona terminan al comenzar este día: el último día con acceso es el anterior"/>
+    <moqui.basic.LocalizedMessage original="Keep records" locale="es" localized="Conservar los registros"/>
+    <moqui.basic.LocalizedMessage original="Keep these records" locale="es" localized="Conservar estos registros"/>
+    <moqui.basic.LocalizedMessage original="Records kept" locale="es" localized="Registros conservados"/>
+    <moqui.basic.LocalizedMessage original="These records are kept" locale="es" localized="Estos registros se conservan"/>
+    <moqui.basic.LocalizedMessage original="Such as for a claim. Everything kept of this person stays, however old, until you end the hold." locale="es" localized="Por ejemplo, por una reclamación. Todo lo que se guarda de esta persona permanece, por antiguo que sea, hasta que usted termine la conservación."/>
+    <moqui.basic.LocalizedMessage original="Since ${ec.l10n.format(recordHold.hold?.fromDate, 'yyyy-MM-dd')}, by ${recordHold.hold?.heldByName} for ${recordHold.hold?.organizationName}" locale="es" localized="Desde ${ec.l10n.format(recordHold.hold?.fromDate, 'yyyy-MM-dd')}, por ${recordHold.hold?.heldByName} para ${recordHold.hold?.organizationName}"/>
+    <moqui.basic.LocalizedMessage original="End the hold" locale="es" localized="Terminar la conservación"/>
+    <moqui.basic.LocalizedMessage original="The records are kept until the hold ends" locale="es" localized="Los registros se conservan hasta que termine la conservación"/>
+    <moqui.basic.LocalizedMessage original="The hold has ended" locale="es" localized="La conservación ha terminado"/>
 </entity-facade-xml>

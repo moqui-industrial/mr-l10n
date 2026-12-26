@@ -310,7 +310,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Enrolls a subscriber of ${automation.topicName} who asked for it: their consent is checked now and before every step." locale="zh" localized="加入请求了它的 ${automation.topicName} 订阅者：现在以及每一步之前都会检查其同意。"/>
     <moqui.basic.LocalizedMessage original="Entry code" locale="zh" localized="入场码"/>
     <moqui.basic.LocalizedMessage original="Event ${workEffortId} is not available: it is not an event of your organizations, or its registration setup is for events managers." locale="zh" localized="活动 ${workEffortId} 不可用：不是您组织的活动，或其登记设置仅供活动管理员使用。"/>
-    <moqui.basic.LocalizedMessage original="Event: ${offer?.offerText} · ${offer?.whenText} · when they ${offer?.triggerEnumId == 'MltAttended' ? 'attend' : 'register'}" locale="zh" localized="活动：${offer?.offerText} · ${offer?.whenText} · 当他们${offer?.triggerEnumId == 'MltAttended' ? 'attend' : 'register'}"/>
+    <moqui.basic.LocalizedMessage original="Event: ${offer?.offerText} · ${offer?.whenText} · when they ${offer?.triggerEnumId === 'MltAttended' ? 'attend' : 'register'}" locale="zh" localized="活动：${offer?.offerText} · ${offer?.whenText} · 当他们${offer?.triggerEnumId === 'MltAttended' ? 'attend' : 'register'}"/>
     <moqui.basic.LocalizedMessage original="Every campaign, list and segment belongs to an organization." locale="zh" localized="每个营销活动、列表和细分都属于一个组织。"/>
     <moqui.basic.LocalizedMessage original="Every row" locale="zh" localized="每一行"/>
     <moqui.basic.LocalizedMessage original="Evidence column" locale="zh" localized="证据列"/>
@@ -450,7 +450,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Marketing reports" locale="zh" localized="营销报表"/>
     <moqui.basic.LocalizedMessage original="Marketing settings" locale="zh" localized="营销设置"/>
     <moqui.basic.LocalizedMessage original="Marketing setup" locale="zh" localized="营销准备"/>
-    <moqui.basic.LocalizedMessage original="Match ${filter?.match == 'any' ? 'all' : 'any'} instead" locale="zh" localized="改为匹配${filter?.match == 'any' ? 'all' : 'any'}"/>
+    <moqui.basic.LocalizedMessage original="Match ${filter?.match === 'any' ? 'all' : 'any'} instead" locale="zh" localized="改为匹配${filter?.match === 'any' ? 'all' : 'any'}"/>
     <moqui.basic.LocalizedMessage original="Matches segment" locale="zh" localized="匹配细分"/>
     <moqui.basic.LocalizedMessage original="Members now" locale="zh" localized="当前成员"/>
     <moqui.basic.LocalizedMessage original="Merge into ${preview.targetName}" locale="zh" localized="合并到 ${preview.targetName}"/>
@@ -507,7 +507,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No costs recorded by then." locale="zh" localized="到那时尚未记录成本。"/>
     <moqui.basic.LocalizedMessage original="No costs recorded yet." locale="zh" localized="尚无已记录的成本。"/>
     <moqui.basic.LocalizedMessage original="No event yet." locale="zh" localized="尚无活动。"/>
-    <moqui.basic.LocalizedMessage original="No explicit members${segment.segmentKindEnumId == 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}" locale="zh" localized="无明确成员${segment.segmentKindEnumId == 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}"/>
+    <moqui.basic.LocalizedMessage original="No explicit members${segment.segmentKindEnumId === 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}" locale="zh" localized="无明确成员${segment.segmentKindEnumId === 'MskExplicit' ? ': this segment matches no one until you add some.' : '.'}"/>
     <moqui.basic.LocalizedMessage original="No filter: the rules and the included members decide." locale="zh" localized="无筛选：由规则和已包含的成员决定。"/>
     <moqui.basic.LocalizedMessage original="No imports yet." locale="zh" localized="尚无导入。"/>
     <moqui.basic.LocalizedMessage original="No lead rule yet: its answers are not handed to Sales." locale="zh" localized="尚无线索规则：其回答不会移交到销售。"/>

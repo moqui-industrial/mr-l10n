@@ -29,11 +29,11 @@ ${previewError || 'Start with the file.'}
 ${ready ? planText : 'Choose the options first.'}
 ${resource.typeLabel}${resource.site ? ' · ' + resource.site : ''}
 ${result.entityTypeName}${result.code ? ' ' + result.code : ''}${result.category ? ' · ' + result.category : ''}
-${rowCount} ${rowCount == 1 ? 'contact' : 'contacts'}
+${rowCount} ${rowCount === 1 ? 'contact' : 'contacts'}
 ${sentText ? ec.l10n.localize('Last sent') + ' ' + sentText : ''}
 ${shortVersionName}${baseVersionName ? ' (published ' + (String(baseVersionName).length > 12 ? String(baseVersionName).substring(0, 10) : baseVersionName) + ')' : ''}
-${space.restrictView == 'Y' ? 'Only its members read this space' : 'Everyone reads this space'}; ${space.restrictUpdate == 'Y' ? 'members who may edit write in it' : 'everyone who reads it may edit'}.
-${status == 'any' ? 'Only open ones' : 'Decided ones too'}
+${space.restrictView === 'Y' ? 'Only its members read this space' : 'Everyone reads this space'}; ${space.restrictUpdate === 'Y' ? 'members who may edit write in it' : 'everyone who reads it may edit'}.
+${status === 'any' ? 'Only open ones' : 'Decided ones too'}
 Agenda
 Android
 Esc
@@ -45,7 +45,7 @@ UTF-16
 Windows
 ${filtered ? 'No contacts match' : 'No consent recorded yet · Record consent, or subscribe contacts to a list'}
 ${(isEstimate ? ec.l10n.localize('The estimate') + ' · ' : '') + ec.l10n.localize('asked') + ' ' + requestedText}
-${[description, eventsText, active == 'Y' ? '' : 'inactive', hasSecret ? 'signed' : ''].filter((part) => part).join(' · ')}
+${[description, eventsText, active === 'Y' ? '' : 'inactive', hasSecret ? 'signed' : ''].filter((part) => part).join(' · ')}
 ${[description, kindLabel, branch, archived ? 'archived' : ''].filter((part) => part).join(' · ')}
 ${[repositoryId, sourceRef + ' → ' + targetRef, authorName, isDraft ? 'draft' : '', reviewersText ? 'reviewers: ' + reviewersText : '', updatedText].filter((part) => part).join(' · ')}
 ${[whenText, atText ? ec.l10n.localize('at') + ' ' + atText : ''].filter((part) => part).join(' · ')}
@@ -82,23 +82,23 @@ ${edit.personName} · ${edit.dateText} · ${edit.hoursText} h · ${edit.itemText
 ${extras.lineOptions.length ? 'No share of the order: reaching this milestone bills nothing by itself.' : 'The project has no order line: link one on its Money tab to bill by milestones.'}
 ${fromName} · ${whenText}${waiting ? ' · ' + ec.l10n.localize('waiting for your reply') : ''}
 ${hasClient ? 'No order line: a project billed by milestones takes its shares of the sales order line it fulfils.' : 'Choose the client (Start) to link its sales order line.'}
-${header.statusId == 'WeInPlanning' || header.statusId == 'WeApproved' ? 'Begin' : 'Resume'}
+${header.statusId === 'WeInPlanning' || header.statusId === 'WeApproved' ? 'Begin' : 'Resume'}
 ${hoursText} h
 ${isAdmin ? 'Project (optional for administrators)' : 'Project'}
 ${isManager ? 'You manage no open project' : 'You are on no open project'}
 ${isPlanned ? 'Changes after the start show here.' : 'No changes since the start.'}
 ${item.hoursText} h
-${listLabel} · ${entryRowsCount} ${entryRowsCount == 1 ? 'entry' : 'entries'}
+${listLabel} · ${entryRowsCount} ${entryRowsCount === 1 ? 'entry' : 'entries'}
 ${listLabel}${filtered ? ' · ' + ec.l10n.localize('as found') : ''}
-${makes == 'workItems' ? ec.l10n.localize('Work items') : ec.l10n.localize('Requests')}${ruleCount ? '' : ' · ' + ec.l10n.localize('no rule')}
+${makes === 'workItems' ? ec.l10n.localize('Work items') : ec.l10n.localize('Requests')}${ruleCount ? '' : ' · ' + ec.l10n.localize('no rule')}
 ${mergeRequest ? 'Compare' : 'New merge request'}
-${milestone.estimateUnit == 'points' ? 'Points done' : 'Hours done'}
+${milestone.estimateUnit === 'points' ? 'Points done' : 'Hours done'}
 ${milestone.rowList.length ? 'No work items in this state.' : 'No work items in this milestone yet: add them here, or set the milestone on a work item.'}
 ${money.clientName ? 'Billed to ' + money.clientName : 'No client: nothing is billed'}
 ${moneyShown ? 'Budget used' : ''}
 ${moneyShown ? 'Client budget' : ''}
 ${mr.isDraft ? 'A draft: the team is still working on it.' : 'Open: the team reviews it before it merges.'}
-${mr.isOpen ? 'Merge' : mr.statusId == 'GmrMerged' ? 'Merged' : 'Closed'}
+${mr.isOpen ? 'Merge' : mr.statusId === 'GmrMerged' ? 'Merged' : 'Closed'}
 ${notAvailable || 'This project is not available.'}
 ${notFoundText || 'Choose a project to see its progress.'}
 ${parentList.length > 1 ? 'Parents' : parentList.length ? 'Parent' : 'No parent: the first commit'}
@@ -111,8 +111,8 @@ ${requestedBy}${requestComments ? ': ' + requestComments : ''}
 ${resolved ? 'Reopen' : 'Resolve'}
 ${reviewedByName ? ec.l10n.localize('by') + ' ' + reviewedByName : ''}${reviewComments ? ': ' + reviewComments : ''}
 ${sourceText}${linkedText ? ' · ' + linkedText : ''}
-${sprint.unitLabel == 'h' ? 'Est. (h)' : 'Points'}
-${statusId == 'SmsgSent' ? 'Delivered' : statusId == 'SmsgError' ? 'Given up' : statusId == 'SmsgCancelled' ? 'Cancelled' : 'Retrying'} ${httpStatus}
+${sprint.unitLabel === 'h' ? 'Est. (h)' : 'Points'}
+${statusId === 'SmsgSent' ? 'Delivered' : statusId === 'SmsgError' ? 'Given up' : statusId === 'SmsgCancelled' ? 'Cancelled' : 'Retrying'} ${httpStatus}
 ${storageText || 'Not collected yet'}
 ${type.hoursText} h
 git clone ${httpsUrl}
@@ -124,7 +124,7 @@ Ideal
 Redmine CSV
 Rust
 URL (https://ci.example.com/hook)
-${caseLocked == 'locked' ? 'This request is a support case: it is resolved or cancelled in Customer Service.' : 'This request is a support case: resolving or cancelling it here records it on the case.'}
+${caseLocked === 'locked' ? 'This request is a support case: it is resolved or cancelled in Customer Service.' : 'This request is a support case: resolving or cancelling it here records it on the case.'}
 ${ec.l10n.localize('Edit')} ${record.name}
 ${ec.l10n.localize('Edit')} ${task.workEffortName}
 ${ec.l10n.localize('Edit')} ${workEffortId}
@@ -147,6 +147,6 @@ ${recurrence ? 'Repeat rule' : 'Repeat'}
 ${repositoryId} · ${sourceRef} → ${targetRef}${completeOnMerge ? ' · ' + ec.l10n.localize('completes this item on merge') : ''}
 ${repositoryId}${refText ? ' · ' + refText : ''} · ${linkedBy}
 ${repositoryId}${summary ? ' · ' + summary : ''}
-${request.requestResolutionEnumId != 'RrUnresolved' ? (request.resolutionLabel || '—') : '—'}
+${request.requestResolutionEnumId !== 'RrUnresolved' ? (request.resolutionLabel || '—') : '—'}
 ${sharedText}${billedText ? ' · ' + billedText : ''}
 Fax

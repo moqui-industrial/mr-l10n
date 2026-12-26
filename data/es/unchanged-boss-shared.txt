@@ -1,5 +1,5 @@
 # Messages the same in this language. A missing catalog row returns the original.
-${ag.statusId == 'AgmStDraft' ? 'Cancel draft' : 'End agreement'} ${agreementId}
+${ag.statusId === 'AgmStDraft' ? 'Cancel draft' : 'End agreement'} ${agreementId}
 ${asset.ownerText}${asset.facilityText ? ' · ' + asset.facilityText : ''}${asset.netBook != null                                 ? ' · net book ' + ec.l10n.formatCurrency(asset.netBook, asset.currencyUomId) : ''}
 ${balance} ${unitText.toLowerCase()}
 ${choice.organizationName} · ${choice.stateText}

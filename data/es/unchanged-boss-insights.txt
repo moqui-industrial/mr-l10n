@@ -1,7 +1,7 @@
 # Messages the same in this language. A missing catalog row returns the original.
 ${basis}${opensFrom ? ' · ' + opensFrom : ''}
 ${description}${opensFrom ? ' (' + opensFrom + ')' : ''}
-${digest?.periodText} · ${digest?.dashboardCount} ${digest?.dashboardCount == 1 ? 'dashboard' : 'dashboards'} · ${digest?.sharedText}${digest?.isDefault ? ' · on your Home' : ''}
+${digest?.periodText} · ${digest?.dashboardCount} ${digest?.dashboardCount === 1 ? 'dashboard' : 'dashboards'} · ${digest?.sharedText}${digest?.isDefault ? ' · on your Home' : ''}
 ${laneStep.countTitle}: ${laneStep.countText}
 ${own ? 'Yours' : 'Shared with you'} · ${sharedText}
 ${ownerText} · ${sharing}
