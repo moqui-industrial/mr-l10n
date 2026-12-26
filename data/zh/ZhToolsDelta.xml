@@ -204,4 +204,93 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Administrators choose no password here: Reset Password mails the user one of their own." locale="zh" localized="管理员不在此处设置密码：“重置密码”会通过电子邮件向用户发送其自己的密码。"/>
     <moqui.basic.LocalizedMessage original="By the manager" locale="zh" localized="由管理服务器执行"/>
     <moqui.basic.LocalizedMessage original="By the manager, once a member takes it in" locale="zh" localized="由管理服务器执行，待成员接收后"/>
+    <moqui.basic.LocalizedMessage original="Mirror Sets" locale="zh" localized="镜像集"/>
+    <moqui.basic.LocalizedMessage original="Mirror Set" locale="zh" localized="镜像集"/>
+    <moqui.basic.LocalizedMessage original="Mirror Set Options" locale="zh" localized="镜像集选项"/>
+    <moqui.basic.LocalizedMessage original="Lists of git repositories that a component names, to keep as read-only mirrors on this server. The repositories of a set are fetched one at a time, with a wait between them." locale="zh" localized="组件列出的 git 仓库清单，可在此服务器上保留为只读镜像。同一镜像集的仓库逐个抓取，每次之间有等待时间。"/>
+    <moqui.basic.LocalizedMessage original="Mirror sets need the GIT_REPOSITORY_ADMIN permission." locale="zh" localized="镜像集需要 GIT_REPOSITORY_ADMIN 权限。"/>
+    <moqui.basic.LocalizedMessage original="Not added" locale="zh" localized="未添加"/>
+    <moqui.basic.LocalizedMessage original="${fetchedCount} of ${total} fetched" locale="zh" localized="已抓取 ${fetchedCount}/${total}"/>
+    <moqui.basic.LocalizedMessage original="${failedCount} failed" locale="zh" localized="${failedCount} 个失败"/>
+    <moqui.basic.LocalizedMessage original="paused" locale="zh" localized="已暂停"/>
+    <moqui.basic.LocalizedMessage original="waiting for disk space" locale="zh" localized="等待磁盘空间"/>
+    <moqui.basic.LocalizedMessage original="not in the component any more" locale="zh" localized="组件中已不存在"/>
+    <moqui.basic.LocalizedMessage original="Add ${titleText}" locale="zh" localized="添加 ${titleText}"/>
+    <moqui.basic.LocalizedMessage original="${stored.addedCount} repositories added. They are fetched one at a time in the background." locale="zh" localized="已添加 ${stored.addedCount} 个仓库，将在后台逐个抓取。"/>
+    <moqui.basic.LocalizedMessage original="Never: once only" locale="zh" localized="从不：仅一次"/>
+    <moqui.basic.LocalizedMessage original="6 hours" locale="zh" localized="6 小时"/>
+    <moqui.basic.LocalizedMessage original="${minutes} minutes" locale="zh" localized="${minutes} 分钟"/>
+    <moqui.basic.LocalizedMessage original="Refresh Every" locale="zh" localized="刷新间隔"/>
+    <moqui.basic.LocalizedMessage original="Wait Between Fetches (seconds)" locale="zh" localized="抓取间等待（秒）"/>
+    <moqui.basic.LocalizedMessage original="From the end of one fetch to the start of the next, so a long list does not press the servers it is from" locale="zh" localized="从一次抓取结束到下一次开始的时间，避免长清单给来源服务器造成压力"/>
+    <moqui.basic.LocalizedMessage original="Depth (commits)" locale="zh" localized="深度（提交数）"/>
+    <moqui.basic.LocalizedMessage original="The last commits of each branch and tag; the full history when empty" locale="zh" localized="每个分支和标签的最近提交；留空则为完整历史"/>
+    <moqui.basic.LocalizedMessage original="Only the last commits of each branch and tag are kept; the full history when empty" locale="zh" localized="仅保留每个分支和标签的最近提交；留空则为完整历史"/>
+    <moqui.basic.LocalizedMessage original="Patterns separated by commas: main, refs/tags/v*, or HEAD for the default branch; every branch and tag when empty" locale="zh" localized="以逗号分隔的模式：main、refs/tags/v*，或用 HEAD 表示默认分支；留空则为所有分支和标签"/>
+    <moqui.basic.LocalizedMessage original="runtime/git when empty, or an absolute path under a root that git-server repository-roots lists, such as a larger disk" locale="zh" localized="留空则为 runtime/git，或 git-server repository-roots 所列根目录下的绝对路径，例如更大的磁盘"/>
+    <moqui.basic.LocalizedMessage original="Keep Free (GB)" locale="zh" localized="保留可用空间（GB）"/>
+    <moqui.basic.LocalizedMessage original="No fetch starts with less free on the disk of the clones" locale="zh" localized="克隆所在磁盘的可用空间低于此值时不开始抓取"/>
+    <moqui.basic.LocalizedMessage original="Each repository is fetched in the background, one at a time" locale="zh" localized="各仓库将在后台逐个抓取"/>
+    <moqui.basic.LocalizedMessage original="Mirror set removed: ${removed.deletedCount} repositories deleted, ${removed.keptCount} kept" locale="zh" localized="镜像集已移除：删除 ${removed.deletedCount} 个仓库，保留 ${removed.keptCount} 个"/>
+    <moqui.basic.LocalizedMessage original="${removed.directoryKeptList.length} clones outside the runtime directory stay on the disk" locale="zh" localized="runtime 目录之外的 ${removed.directoryKeptList.length} 个克隆保留在磁盘上"/>
+    <moqui.basic.LocalizedMessage original="every hour" locale="zh" localized="每小时"/>
+    <moqui.basic.LocalizedMessage original="every 6 hours" locale="zh" localized="每 6 小时"/>
+    <moqui.basic.LocalizedMessage original="every day" locale="zh" localized="每天"/>
+    <moqui.basic.LocalizedMessage original="every week" locale="zh" localized="每周"/>
+    <moqui.basic.LocalizedMessage original="every 30 days" locale="zh" localized="每 30 天"/>
+    <moqui.basic.LocalizedMessage original="fetched once" locale="zh" localized="仅抓取一次"/>
+    <moqui.basic.LocalizedMessage original="every ${minutes} minutes" locale="zh" localized="每 ${minutes} 分钟"/>
+    <moqui.basic.LocalizedMessage original="${seconds} seconds between fetches" locale="zh" localized="抓取间隔 ${seconds} 秒"/>
+    <moqui.basic.LocalizedMessage original="full history" locale="zh" localized="完整历史"/>
+    <moqui.basic.LocalizedMessage original="the last ${depth} commits" locale="zh" localized="最近 ${depth} 次提交"/>
+    <moqui.basic.LocalizedMessage original="every branch and tag" locale="zh" localized="所有分支和标签"/>
+    <moqui.basic.LocalizedMessage original="clones in ${directory}" locale="zh" localized="克隆位于 ${directory}"/>
+    <moqui.basic.LocalizedMessage original="${gigabytes} GB kept free" locale="zh" localized="保留 ${gigabytes} GB 可用空间"/>
+    <moqui.basic.LocalizedMessage original="All ${number}" locale="zh" localized="全部 ${number}"/>
+    <moqui.basic.LocalizedMessage original="Fetched ${number}" locale="zh" localized="已抓取 ${number}"/>
+    <moqui.basic.LocalizedMessage original="Waiting ${number}" locale="zh" localized="等待中 ${number}"/>
+    <moqui.basic.LocalizedMessage original="Failed ${number}" locale="zh" localized="失败 ${number}"/>
+    <moqui.basic.LocalizedMessage original="Archived ${number}" locale="zh" localized="已归档 ${number}"/>
+    <moqui.basic.LocalizedMessage original="Not in the file ${number}" locale="zh" localized="不在文件中 ${number}"/>
+    <moqui.basic.LocalizedMessage original="not in the file any more" locale="zh" localized="已不在文件中"/>
+    <moqui.basic.LocalizedMessage original="mirrored apart from this set" locale="zh" localized="在此镜像集之外已有镜像"/>
+    <moqui.basic.LocalizedMessage original="The component ${mirrorSet.componentName} has this set no more. Its repositories are still fetched." locale="zh" localized="组件 ${mirrorSet.componentName} 已不含此镜像集。其仓库仍会继续抓取。"/>
+    <moqui.basic.LocalizedMessage original="No fetch starts: ${mirrorSet.heldReason}" locale="zh" localized="不会开始抓取：${mirrorSet.heldReason}"/>
+    <moqui.basic.LocalizedMessage original="Paused: no fetch starts until it is resumed" locale="zh" localized="已暂停：恢复之前不会开始抓取"/>
+    <moqui.basic.LocalizedMessage original="Change Options" locale="zh" localized="更改选项"/>
+    <moqui.basic.LocalizedMessage original="The set is no longer brought up to date with its file. Its repositories stay as mirrors of their own, or go with it." locale="zh" localized="镜像集不再随其文件更新。其仓库作为独立镜像保留，或随之删除。"/>
+    <moqui.basic.LocalizedMessage original="Delete Repositories" locale="zh" localized="删除仓库"/>
+    <moqui.basic.LocalizedMessage original="Deletes each repository this set made and no other set has, for good. A clone outside the runtime directory stays on the disk." locale="zh" localized="永久删除由此镜像集创建且不属于其他镜像集的每个仓库。runtime 目录之外的克隆保留在磁盘上。"/>
+    <moqui.basic.LocalizedMessage original="Remove the mirror set?" locale="zh" localized="要移除此镜像集吗？"/>
+    <moqui.basic.LocalizedMessage original="Fetched From" locale="zh" localized="抓取来源"/>
+    <moqui.basic.LocalizedMessage original="Show Mirror Sets' Repositories" locale="zh" localized="显示镜像集的仓库"/>
+    <moqui.basic.LocalizedMessage original="Hide Mirror Sets' Repositories" locale="zh" localized="隐藏镜像集的仓库"/>
+    <moqui.basic.LocalizedMessage original="${location} is not a file of mirror sets: it is left out" locale="zh" localized="${location} 不是镜像集文件，已忽略"/>
+    <moqui.basic.LocalizedMessage original="${location} has a mirror set with no name, or two of the name ${setName}" locale="zh" localized="${location} 中有未命名的镜像集，或有两个名为 ${setName} 的镜像集"/>
+    <moqui.basic.LocalizedMessage original="No mirror set ${mirrorSetId} is in use" locale="zh" localized="没有使用中的镜像集 ${mirrorSetId}"/>
+    <moqui.basic.LocalizedMessage original="Name the mirror set" locale="zh" localized="请指定镜像集"/>
+    <moqui.basic.LocalizedMessage original="No component has a mirror set ${setName}" locale="zh" localized="没有组件包含镜像集 ${setName}"/>
+    <moqui.basic.LocalizedMessage original="${name} is a whole number, 0 or more" locale="zh" localized="${name} 必须是 0 或更大的整数"/>
+    <moqui.basic.LocalizedMessage original="The directory is an absolute path on the server" locale="zh" localized="目录必须是服务器上的绝对路径"/>
+    <moqui.basic.LocalizedMessage original="The clones stay where the set was added: remove the set and add it again to have them in another directory" locale="zh" localized="克隆保留在添加镜像集时的位置：如需放到其他目录，请移除镜像集后重新添加"/>
+    <moqui.basic.LocalizedMessage original="The mirror set is paused: resume it to fetch its repositories" locale="zh" localized="镜像集已暂停：请先恢复再抓取其仓库"/>
+    <moqui.basic.LocalizedMessage original="The git mirror sets need ${permission}" locale="zh" localized="git 镜像集需要 ${permission}"/>
+    <moqui.basic.LocalizedMessage original="Forks MR Moqui builds with" locale="zh" localized="MR Moqui 构建所用的分叉"/>
+    <moqui.basic.LocalizedMessage original="Rust crates" locale="zh" localized="Rust crate"/>
+    <moqui.basic.LocalizedMessage original="JavaScript libraries" locale="zh" localized="JavaScript 库"/>
+    <moqui.basic.LocalizedMessage original="Rust toolchain" locale="zh" localized="Rust 工具链"/>
+    <moqui.basic.LocalizedMessage original="Media libraries" locale="zh" localized="媒体库"/>
+    <moqui.basic.LocalizedMessage original="Desktop app browser" locale="zh" localized="桌面应用浏览器"/>
+    <moqui.basic.LocalizedMessage original="Build tools" locale="zh" localized="构建工具"/>
+    <moqui.basic.LocalizedMessage original="The framework, its helper programs, and the application and other components of the MR Moqui project." locale="zh" localized="MR Moqui 项目的框架、辅助程序以及应用和其他组件。"/>
+    <moqui.basic.LocalizedMessage original="The libraries built from a fork of the MR Moqui project, with changes not yet in a release of their own." locale="zh" localized="使用 MR Moqui 项目分叉构建的库，其改动尚未进入原项目的正式版本。"/>
+    <moqui.basic.LocalizedMessage original="The source of every npm package that the browser libraries and the whiteboard are built from." locale="zh" localized="构建浏览器库和白板所用的每个 npm 包的源代码。"/>
+    <moqui.basic.LocalizedMessage original="The database, its vector extension, and the builds of it that the server embeds." locale="zh" localized="数据库、其向量扩展，以及服务器内嵌的构建版本。"/>
+    <moqui.basic.LocalizedMessage original="The newest commit of the browser engine's main branch. The full history is about 68 GB. The repositories its DEPS file names, which a build needs too, are not in the set." locale="zh" localized="浏览器引擎主分支的最新提交。完整历史约 68 GB。构建还需要的、其 DEPS 文件所列的仓库不在此集中。"/>
+    <moqui.basic.LocalizedMessage original="The compiler with the standard library, cargo and rustup. The compiler's LLVM is in the LLVM set." locale="zh" localized="编译器及标准库、cargo 和 rustup。编译器所用的 LLVM 在 LLVM 集中。"/>
+    <moqui.basic.LocalizedMessage original="Node.js and npm, which build the browser libraries." locale="zh" localized="用于构建浏览器库的 Node.js 和 npm。"/>
+    <moqui.basic.LocalizedMessage original="FFmpeg and the video codecs that the GPL helper is built with." locale="zh" localized="构建 GPL 辅助程序所用的 FFmpeg 和视频编解码器。"/>
+    <moqui.basic.LocalizedMessage original="The Chromium Embedded Framework, which the desktop app shows its pages with." locale="zh" localized="桌面应用用于显示页面的 Chromium Embedded Framework。"/>
+    <moqui.basic.LocalizedMessage original="The search server that some instances run beside the database." locale="zh" localized="部分实例在数据库之外运行的搜索服务器。"/>
+    <moqui.basic.LocalizedMessage original="The programs that build the C, C++ and assembly code, the compile cache, and the compiler for the browser build." locale="zh" localized="构建 C、C++ 和汇编代码的程序、编译缓存，以及浏览器版本的编译器。"/>
 </entity-facade-xml>
