@@ -263,4 +263,27 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Supplier response to review" locale="zh" localized="待审核的供应商答复"/>
     <moqui.basic.LocalizedMessage original="Placed; it is ${placed.statusId === 'OrderApproved' ? 'approved' : 'waiting for approval'}" locale="zh" localized="已下达；状态：${placed.statusId === 'OrderApproved' ? 'approved' : 'waiting for approval'}"/>
     <moqui.basic.LocalizedMessage original="${ensured.result.resultCode === 'EXISTING' ? 'Opened the expected receipt'                     : 'Expected receipt created:'} ${shipmentId} for order ${partKey[0]}" locale="zh" localized="${ensured.result.resultCode === 'EXISTING' ? 'Opened the expected receipt'                     : 'Expected receipt created:'} ${shipmentId}（订单 ${partKey[0]}）"/>
+    <moqui.basic.LocalizedMessage original="Buying policy of ${policy.organizationName}: a new period ends the one before it and a correction keeps the selected period; a document keeps the policy it was checked against." locale="zh" localized="${policy.organizationName} 的采购策略：新期间会结束前一期间，更正则保留所选期间；单据保留其检查时所依据的策略。"/>
+    <moqui.basic.LocalizedMessage original="The bill is not available" locale="zh" localized="该账单不可用"/>
+    <moqui.basic.LocalizedMessage original="Released to draft purchase order ${orderId}${released.overCap ? ', within the tolerance over the cap' : ''}; place it when ready" locale="zh" localized="已发放到采购订单草稿 ${orderId}${released.overCap ? ', within the tolerance over the cap' : ''}；准备好后请下单"/>
+    <moqui.basic.LocalizedMessage original="Release of the hold asked for; finance decides it" locale="zh" localized="已请求解除暂挂；由财务决定"/>
+    <moqui.basic.LocalizedMessage original="Refused; the purchase order is rejected" locale="zh" localized="已拒绝；该采购订单被驳回"/>
+    <moqui.basic.LocalizedMessage original="Draft bill ${sourced.invoiceId} created" locale="zh" localized="账单草稿 ${sourced.invoiceId} 已创建"/>
+    <moqui.basic.LocalizedMessage original="Supplier prepayment ${requested.paymentId} asked for; finance pays it" locale="zh" localized="已请求供应商预付款 ${requested.paymentId}；由财务支付"/>
+    <moqui.basic.LocalizedMessage original="A new draft from the order" locale="zh" localized="已从该订单创建新草稿"/>
+    <moqui.basic.LocalizedMessage original="Acceptance recorded" locale="zh" localized="验收已记录"/>
+    <moqui.basic.LocalizedMessage original="The order is held while it changes" locale="zh" localized="订单在更改期间处于暂挂状态"/>
+    <moqui.basic.LocalizedMessage original="Acknowledgement of revision ${recorded.acknowledgedRevision} recorded" locale="zh" localized="已记录修订 ${recorded.acknowledgedRevision} 的回执"/>
+    <moqui.basic.LocalizedMessage original="Promise of line ${orderItemSeqId} recorded" locale="zh" localized="已记录行 ${orderItemSeqId} 的承诺"/>
+    <moqui.basic.LocalizedMessage original="Received ${received.result.quantityAccepted} accepted and ${                     received.result.quantityRejected} rejected of ${productId}${inspectionText}" locale="zh" localized="已收货 ${productId}：验收 ${received.result.quantityAccepted}，拒收 ${                     received.result.quantityRejected}${inspectionText}"/>
+    <moqui.basic.LocalizedMessage original="Received ${receivedAll.result.lines.length} lines as expected; receipt ${shipmentId}                 is delivered" locale="zh" localized="已按预期收货 ${receivedAll.result.lines.length} 行；收货 ${shipmentId} 已送达"/>
+    <moqui.basic.LocalizedMessage original="Draft bill ${sourced.invoiceId} created from the accepted quantity of receipt                 ${shipmentId}" locale="zh" localized="已按收货 ${shipmentId} 的验收数量创建账单草稿 ${sourced.invoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Needs purchasing or receiving access, which an administrator can grant." locale="zh" localized="需要采购或收货权限，管理员可以授予。"/>
+    <moqui.basic.LocalizedMessage original="Reorder rule of ${productId} at ${facilityId} saved" locale="zh" localized="${productId} 在 ${facilityId} 的再订货规则已保存"/>
+    <moqui.basic.LocalizedMessage original="Saved the line of request ${requestId}" locale="zh" localized="已保存请求 ${requestId} 的行"/>
+    <moqui.basic.LocalizedMessage original="Submitted request ${requestId} for approval" locale="zh" localized="请求 ${requestId} 已提交审批"/>
+    <moqui.basic.LocalizedMessage original="From work order" locale="zh" localized="来自工单"/>
+    <moqui.basic.LocalizedMessage original="Added item ${added.returnItemSeqId} to return ${returnId}" locale="zh" localized="已将条目 ${added.returnItemSeqId} 添加到退货 ${returnId}"/>
+    <moqui.basic.LocalizedMessage original="Replacement order ${orderId} is approved with its expected receipt" locale="zh" localized="替换订单 ${orderId} 已批准，并已生成预期收货"/>
+    <moqui.basic.LocalizedMessage original="Submitted for approval to ${submitted.notifiedCount} approvers" locale="zh" localized="已提交给 ${submitted.notifiedCount} 位审批人审批"/>
 </entity-facade-xml>
