@@ -12,3 +12,6 @@ ${result.productId}: ${warning.message}
 ${sheet.transfer.typeText} ${shipmentId}
 ${sheetTitle} · ${labels.length}
 ${warning.assetId}: ${warning.message}
+${unshipDelivered ? 'Un-deliver' : 'Un-ship'}
+${unshipDelivered ? 'Take shipment ' + shipmentId + ' back to shipped' :                                     'Take shipment ' + shipmentId + ' back to packed'}
+${row.key}: ${row.result.alreadyApplied ? 'already changed' : ({AstOnHold: 'on hold', AstAvailable: 'released', AstQuarantine: 'quarantined'})[row.result.statusId] || row.result.statusId}${movedText ? '; ' + movedText : ''}

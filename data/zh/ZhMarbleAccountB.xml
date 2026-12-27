@@ -167,7 +167,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Please select a Date Range" locale="zh" localized="请选择日期范围"/>
     <moqui.basic.LocalizedMessage original="Please select a Facility" locale="zh" localized="请选择设施"/>
     <moqui.basic.LocalizedMessage original="Pmnt Appl" locale="zh" localized="付款核销"/>
-    <moqui.basic.LocalizedMessage original="Pmt Applied" locale="zh" localized="已核销付款"/>
     <moqui.basic.LocalizedMessage original="Pmt Ref" locale="zh" localized="付款参考"/>
     <moqui.basic.LocalizedMessage original="Post Depreciation" locale="zh" localized="过账折旧"/>
     <moqui.basic.LocalizedMessage original="Post Invoice" locale="zh" localized="过账发票"/>
@@ -354,4 +353,17 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Apply to an invoice" locale="zh" localized="应用到发票"/>
     <moqui.basic.LocalizedMessage original="Apply credit ${creditId} to invoice ${invoiceId}?" locale="zh" localized="将贷项 ${creditId} 应用到发票 ${invoiceId}？"/>
     <moqui.basic.LocalizedMessage original="Apply credit ${creditId} to the invoice chosen?" locale="zh" localized="将贷项 ${creditId} 应用到所选发票？"/>
+    <moqui.basic.LocalizedMessage original="Overdue could not check every open invoice for an instalment or its invoice day; narrow the find to see the rest." locale="zh" localized="“已逾期”未能检查每张未结发票的分期或发票日；请缩小查找范围以查看其余。"/>
+    <moqui.basic.LocalizedMessage original="Not every asset was read: the stock has more than the report values, so its totals are a part of it." locale="zh" localized="并未读取每项资产：库存多于报表计价的数量，因此其合计只是一部分。"/>
+    <moqui.basic.LocalizedMessage original="Stock value ${ec.l10n.formatCurrency(summary.stockValue, summary.currency)}" locale="zh" localized="库存价值 ${ec.l10n.formatCurrency(summary.stockValue, summary.currency)}"/>
+    <moqui.basic.LocalizedMessage original="Inventory accounts ${ec.l10n.formatCurrency(summary.inventoryBalance, summary.currency)}" locale="zh" localized="库存账户 ${ec.l10n.formatCurrency(summary.inventoryBalance, summary.currency)}"/>
+    <moqui.basic.LocalizedMessage original="Difference ${summary.difference == null ? '' : ec.l10n.formatCurrency(summary.difference, summary.currency)}" locale="zh" localized="差额 ${summary.difference == null ? '' : ec.l10n.formatCurrency(summary.difference, summary.currency)}"/>
+    <moqui.basic.LocalizedMessage original="Stock costed in another currency than ${summary.currency} is counted in its quantity, not its value." locale="zh" localized="以 ${summary.currency} 之外的货币计成本的库存只计数量，不计价值。"/>
+    <moqui.basic.LocalizedMessage original="${summary.unpricedCount} assets hold stock with no cost, valued at none." locale="zh" localized="${summary.unpricedCount} 项资产的库存没有成本，按零计价。"/>
+    <moqui.basic.LocalizedMessage original="No stock was held on that day." locale="zh" localized="当日没有库存。"/>
+    <moqui.basic.LocalizedMessage original="Choose a fiscal period, and run the report." locale="zh" localized="选择一个会计期间，然后运行报表。"/>
+    <moqui.basic.LocalizedMessage original="Not every record was checked for ${incompleteText}: the period has more than the report reads, so the lists below are a part of them." locale="zh" localized="并未检查每条记录的 ${incompleteText}：该期间的记录多于报表读取的数量，因此下面的列表只是一部分。"/>
+    <moqui.basic.LocalizedMessage original="${invoiceType} Ledger Balance" locale="zh" localized="${invoiceType} 账面余额"/>
+    <moqui.basic.LocalizedMessage original="None." locale="zh" localized="无。"/>
+    <moqui.basic.LocalizedMessage original="Empty: every currency, each on lines of its own" locale="zh" localized="留空：所有货币，各自单独成行"/>
 </entity-facade-xml>
