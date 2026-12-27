@@ -181,6 +181,10 @@ Texts of the budget revisions, the shop's themes and the vault over 255 characte
 - A .tar.gz of a js-fancy theme: theme.json, layouts, templates, sections, snippets, settings, locales and assets. It becomes a draft
 - The organization's recovery keys give a member of a shared vault with recovery on their vault back after they lost both their key
 
+The import of routings has this one over 255 characters:
+
+- Columns: routingName, operationName, quantityUomId; optional sequenceNum, setupTime, runTime, machineSetupTime, machineRunTime,
+
 ## Words inside an expression
 
 A row that adds or changes a `${...}` expression of its English original is not used: the framework shows the English. Only the

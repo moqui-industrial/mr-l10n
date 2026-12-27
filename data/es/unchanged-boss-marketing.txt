@@ -1,4 +1,5 @@
 # Messages the same in this language. A missing catalog row returns the original.
+${askUntilText ? ec.resource.expand('${askText}, until ${until}', '', {askText, until: askUntilText}) : askText}
 ${can.canResume ? 'Resume' : 'Activate'} ${automation.automationName}
 ${content.stateText}${content.publishedVersionName ? ' · published version ' + content.publishedVersionName.substring(0, 10) : ''}${content.reviewText ? ' · review ' + content.reviewText.toLowerCase() : ''}
 ${item.label}: ${item.valueText}

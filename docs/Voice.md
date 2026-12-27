@@ -198,3 +198,34 @@ Where two batches named the same original, the row already stored wins.
 | Event registration | registro | 报名 | not the account-registration row 注册 |
 
 Shop delivery sentences use Forma de entrega / 配送方式, Costo de entrega / 配送费, and Envíos de la orden / 订单发货. Do not add a second Delivery or Shipments row. A shop purchase in a new sentence is compra / 购买, not the procurement row 采购. A card ending is terminada en / 尾号. A subscription term is plazo / 期限. A rating star is estrella / 星. PASS theme phrases live in `theme/starter/locales/<locale>.json`, not in LocalizedMessage. `reviews.ofFive` is `de 5` / `（满分 5）`. Reaction keys and forum option keys stay English. Git commands stay byte for byte.
+
+## Dev AIDE's designs, lanes and flows
+
+The designs of a component (its `hemp/` set), the lists shown as lanes and the flow maps use these. Dev AIDE's book has its own Chinese terms in its `TRANSLATION.md`; they agree, except that a board is 画板 in the book and 白板 on screens.
+
+| English | es | zh | sense |
+| --- | --- | --- | --- |
+| Process story | historia del proceso | 流程故事 | |
+| Detailed story | historia detallada | 详细故事 | |
+| Activity (of a story) | actividad | 活动 | |
+| Screen outline | esquema de pantalla | 屏幕纲要 | short: Esquemas / 纲要 |
+| Graphic design | diseño gráfico | 图形设计 | |
+| Mockup | maqueta | 效果图 | |
+| Style rule | regla de estilo | 风格规则 | |
+| Deployment and migration plan | plan de despliegue y migración | 部署与迁移计划 | |
+| Migration item | elemento de migración | 迁移项 | |
+| Cut-over step | paso del cambio de sistema | 切换步骤 | |
+| Changed since | Cambiado desde entonces | 此后有更改 | what a link's activity says |
+| Still fits | Aún encaja | 仍然适用 | confirms such a link |
+| Reword | reformular | 改写 | |
+| Lane | carril | 泳道 | |
+| Step (of a flow) | paso | 步骤 | |
+| Arrow | flecha | 箭头 | |
+| Flow map | mapa de flujo | 流程图 | Insights; the short Map in its sentences is mapa / 流程图 too |
+| Status flow | flujo de estados | 状态流 | |
+| First status | primer estado | 起始状态 | |
+| Transition (of a status flow) | transición | 转换 | Projects and Customer Service call it a move: movimiento / 流转 |
+| Ask to confirm (a subscription) | pedir confirmación | 请其确认 | a mailing list's message |
+| Hand over, hand on | traspasar | 移交 | what a leaver owns |
+| Held for review | Retenido para revisión | 待审核 | |
+| Review (of a count) | revisar | 复核 | a review of posts or approvals is 审核 |
