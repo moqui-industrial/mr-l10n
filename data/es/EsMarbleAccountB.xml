@@ -378,4 +378,318 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="This payment is made for invoice ${payment.forInvoiceId}, so it is not delivered here as it is. Take it off the invoice, deliver it, then apply it to the invoice. A bill that needs an approval must have it first." locale="es" localized="Este pago es para la factura ${payment.forInvoiceId}, así que aquí no se entrega tal como está. Quítelo de la factura, entréguelo y luego aplíquelo a la factura. Una factura recibida que requiere aprobación debe tenerla antes."/>
     <moqui.basic.LocalizedMessage original="Take off invoice ${payment.forInvoiceId}" locale="es" localized="Quitar de la factura ${payment.forInvoiceId}"/>
     <moqui.basic.LocalizedMessage original="Whose time a rate of no project applies to" locale="es" localized="De quién es el tiempo al que se aplica una tarifa sin proyecto"/>
+    <moqui.basic.LocalizedMessage original="Budget ${budgetId}" locale="es" localized="Presupuesto ${budgetId}"/>
+    <moqui.basic.LocalizedMessage original="An approved budget changes by a revision with a reason: Revise on the Budget tab." locale="es" localized="Un presupuesto aprobado se cambia mediante una revisión con un motivo: Revisar en la pestaña Presupuesto."/>
+    <moqui.basic.LocalizedMessage original="draft amounts" locale="es" localized="importes en borrador"/>
+    <moqui.basic.LocalizedMessage original="Budget ${budgetId} variance" locale="es" localized="Variación del presupuesto ${budgetId}"/>
+    <moqui.basic.LocalizedMessage original="remaining" locale="es" localized="restante"/>
+    <moqui.basic.LocalizedMessage original="Empty for the budget's whole period" locale="es" localized="Vacío para todo el periodo del presupuesto"/>
+    <moqui.basic.LocalizedMessage original="Empty for the last" locale="es" localized="Vacío para la última"/>
+    <moqui.basic.LocalizedMessage original="No accounts in this budget." locale="es" localized="No hay cuentas en este presupuesto."/>
+    <moqui.basic.LocalizedMessage original="Revision ${revised?.revisionSeqId ?? ''}: ${revised?.changedCount ?? 0} amounts changed" locale="es" localized="Revisión ${revised?.revisionSeqId ?? ''}: ${revised?.changedCount ?? 0} importes cambiados"/>
+    <moqui.basic.LocalizedMessage original="Budget ${budgetId} not found" locale="es" localized="No se encontró el presupuesto ${budgetId}"/>
+    <moqui.basic.LocalizedMessage original="Budget ${budgetId}${budget?.description ? ': ' + budget.description : ''}" locale="es" localized="Presupuesto ${budgetId}${budget?.description ? ': ' + budget.description : ''}"/>
+    <moqui.basic.LocalizedMessage original="Approve ${budgetTitle} for ${ec.l10n.formatCurrency(budgetTotal, budget.currencyUomId)}?" locale="es" localized="¿Aprobar ${budgetTitle} por ${ec.l10n.formatCurrency(budgetTotal, budget.currencyUomId)}?"/>
+    <moqui.basic.LocalizedMessage original="An account's total and its periods' amounts; an empty amount is left as it is, and the periods add up to the total." locale="es" localized="El total de una cuenta y los importes de sus periodos; un importe vacío se deja como está, y la suma de los periodos da el total."/>
+    <moqui.basic.LocalizedMessage original="Periods of" locale="es" localized="Periodos de"/>
+    <moqui.basic.LocalizedMessage original="Revisions ${revisionList.length}" locale="es" localized="Revisiones ${revisionList.length}"/>
+    <moqui.basic.LocalizedMessage original="New Budget" locale="es" localized="Nuevo presupuesto"/>
+    <moqui.basic.LocalizedMessage original="Budget Type Enum ID" locale="es" localized="Tipo de presupuesto"/>
+    <moqui.basic.LocalizedMessage original="Financial account ${finAccountId} not found" locale="es" localized="No se encontró la cuenta financiera ${finAccountId}"/>
+    <moqui.basic.LocalizedMessage original="Financial account ${financialAccount?.finAccountName || finAccountId}" locale="es" localized="Cuenta financiera ${financialAccount?.finAccountName || finAccountId}"/>
+    <moqui.basic.LocalizedMessage original="financial account ${finAccountId}" locale="es" localized="cuenta financiera ${finAccountId}"/>
+    <moqui.basic.LocalizedMessage original="Full history PDF" locale="es" localized="PDF del historial completo"/>
+    <moqui.basic.LocalizedMessage original="Status history ${statusHistoryList.length}" locale="es" localized="Historial de estado ${statusHistoryList.length}"/>
+    <moqui.basic.LocalizedMessage original="Financial account ${finAccountId}" locale="es" localized="Cuenta financiera ${finAccountId}"/>
+    <moqui.basic.LocalizedMessage original="Add Adjustment" locale="es" localized="Añadir ajuste"/>
+    <moqui.basic.LocalizedMessage original="Performed By User ID" locale="es" localized="Realizado por"/>
+    <moqui.basic.LocalizedMessage original="New Financial Account" locale="es" localized="Nueva cuenta financiera"/>
+    <moqui.basic.LocalizedMessage original="Freeze" locale="es" localized="Congelar"/>
+    <moqui.basic.LocalizedMessage original="Fin Account Code" locale="es" localized="Código de cuenta"/>
+    <moqui.basic.LocalizedMessage original="Fin Account Name" locale="es" localized="Nombre de la cuenta"/>
+    <moqui.basic.LocalizedMessage original="Actual Balance" locale="es" localized="Saldo real"/>
+    <moqui.basic.LocalizedMessage original="Journal ${reviewGlJournalId} reviewed: post its entries that passed" locale="es" localized="Diario ${reviewGlJournalId} revisado: contabilice los asientos que pasaron la revisión"/>
+    <moqui.basic.LocalizedMessage original="New Journal" locale="es" localized="Nuevo diario"/>
+    <moqui.basic.LocalizedMessage original="Gl Journal Name" locale="es" localized="Nombre del diario"/>
+    <moqui.basic.LocalizedMessage original="Gl Journal Type Enum ID" locale="es" localized="Tipo de diario"/>
+    <moqui.basic.LocalizedMessage original="Find Transaction Link" locale="es" localized="Buscar transacciones"/>
+    <moqui.basic.LocalizedMessage original="GL account ${glAccountId} not found" locale="es" localized="No se encontró la cuenta contable ${glAccountId}"/>
+    <moqui.basic.LocalizedMessage original="GL account ${glAccount?.accountCode || glAccountId}${glAccount?.accountName ? ': ' + glAccount.accountName : ''}" locale="es" localized="Cuenta contable ${glAccount?.accountCode || glAccountId}${glAccount?.accountName ? ': ' + glAccount.accountName : ''}"/>
+    <moqui.basic.LocalizedMessage original="no posting" locale="es" localized="no admite contabilización"/>
+    <moqui.basic.LocalizedMessage original="posting" locale="es" localized="admite contabilización"/>
+    <moqui.basic.LocalizedMessage original="organizations" locale="es" localized="organizaciones"/>
+    <moqui.basic.LocalizedMessage original="This account is not assigned to an organization you work in: it is changed where it is assigned." locale="es" localized="Esta cuenta no está asignada a ninguna organización en la que usted trabaje: se cambia donde está asignada."/>
+    <moqui.basic.LocalizedMessage original="Assign to organization" locale="es" localized="Asignar a una organización"/>
+    <moqui.basic.LocalizedMessage original="Lines need a facility" locale="es" localized="Las líneas exigen una instalación"/>
+    <moqui.basic.LocalizedMessage original="Lines need a cost centre" locale="es" localized="Las líneas exigen un centro de costo"/>
+    <moqui.basic.LocalizedMessage original="Organizations ${assignmentList.length}" locale="es" localized="Organizaciones ${assignmentList.length}"/>
+    <moqui.basic.LocalizedMessage original="Empty for no end" locale="es" localized="Vacío si no tiene fin"/>
+    <moqui.basic.LocalizedMessage original="Account code or name" locale="es" localized="Código o nombre de la cuenta"/>
+    <moqui.basic.LocalizedMessage original="New GL Account" locale="es" localized="Nueva cuenta contable"/>
+    <moqui.basic.LocalizedMessage original="Current Due" locale="es" localized="Por vencer"/>
+    <moqui.basic.LocalizedMessage original="Period1" locale="es" localized="Periodo 1"/>
+    <moqui.basic.LocalizedMessage original="Period2" locale="es" localized="Periodo 2"/>
+    <moqui.basic.LocalizedMessage original="Period3" locale="es" localized="Periodo 3"/>
+    <moqui.basic.LocalizedMessage original="Period4" locale="es" localized="Periodo 4"/>
+    <moqui.basic.LocalizedMessage original="Period Remaining" locale="es" localized="Periodos restantes"/>
+    <moqui.basic.LocalizedMessage original="Total Due" locale="es" localized="Total adeudado"/>
+    <moqui.basic.LocalizedMessage original="Applied ${ec.l10n.formatCurrency(creditApplied.amountApplied, null)} of credit ${invoiceId} to invoice ${toInvoiceId}" locale="es" localized="Se aplicaron ${ec.l10n.formatCurrency(creditApplied.amountApplied, null)} del crédito ${invoiceId} a la factura ${toInvoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Email message ${emailMessageId ?? ''} not found for this invoice" locale="es" localized="No se encontró el mensaje de correo electrónico ${emailMessageId ?? ''} de esta factura"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${invoiceId} not found" locale="es" localized="No se encontró la factura ${invoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${invoiceId}${otherPartyDetail ? ' · ' + otherPartyName : ''}" locale="es" localized="Factura ${invoiceId}${otherPartyDetail ? ' · ' + otherPartyName : ''}"/>
+    <moqui.basic.LocalizedMessage original="Holds (${openInvoiceHolds.length})" locale="es" localized="Retenciones (${openInvoiceHolds.length})"/>
+    <moqui.basic.LocalizedMessage original="Back to draft" locale="es" localized="Volver a borrador"/>
+    <moqui.basic.LocalizedMessage original="Cancel with payments" locale="es" localized="Cancelar con sus pagos"/>
+    <moqui.basic.LocalizedMessage original="Cancel ${invoiceTitle} and cancel or void its payments, reversing their postings?" locale="es" localized="¿Cancelar ${invoiceTitle} y cancelar o anular sus pagos, revirtiendo sus contabilizaciones?"/>
+    <moqui.basic.LocalizedMessage original="Reinstate" locale="es" localized="Restablecer"/>
+    <moqui.basic.LocalizedMessage original="Hold bill" locale="es" localized="Retener la factura recibida"/>
+    <moqui.basic.LocalizedMessage original="What was resolved, for the releaser" locale="es" localized="Qué se resolvió, para quien libera la retención"/>
+    <moqui.basic.LocalizedMessage original="Comma separated; the customer's billing addresses when empty" locale="es" localized="Separadas por comas; si se deja vacío, las direcciones de facturación del cliente"/>
+    <moqui.basic.LocalizedMessage original="Past due email" locale="es" localized="Correo de factura vencida"/>
+    <moqui.basic.LocalizedMessage original="Days Since Last Past Due Email" locale="es" localized="Días desde el último correo de factura vencida"/>
+    <moqui.basic.LocalizedMessage original="Message history" locale="es" localized="Historial de mensajes"/>
+    <moqui.basic.LocalizedMessage original="Split over the lines (each on its account)" locale="es" localized="Repartir entre las líneas (cada una en su cuenta)"/>
+    <moqui.basic.LocalizedMessage original="At most what the earlier credits leave of the total" locale="es" localized="Como máximo, lo que los créditos anteriores dejan del total"/>
+    <moqui.basic.LocalizedMessage original="Record payment" locale="es" localized="Registrar pago"/>
+    <moqui.basic.LocalizedMessage original="Reverse invoice" locale="es" localized="Revertir factura"/>
+    <moqui.basic.LocalizedMessage original="Found invoice(s) with same Reference Number: ${dupInvoiceList.map((dup) =&gt; dup.invoiceId).join(', ')}" locale="es" localized="Se encontraron facturas con el mismo número de referencia: ${dupInvoiceList.map((dup) =&gt; dup.invoiceId).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Payments ${paymentApplicationList?.length ?? 0} · applied ${ec.l10n.formatCurrency(appliedPaymentsTotal, invoice.currencyUomId)} · unpaid ${ec.l10n.formatCurrency(unpaidTotal, invoice.currencyUomId)}" locale="es" localized="Pagos ${paymentApplicationList?.length ?? 0} · aplicado ${ec.l10n.formatCurrency(appliedPaymentsTotal, invoice.currencyUomId)} · no pagado ${ec.l10n.formatCurrency(unpaidTotal, invoice.currencyUomId)}"/>
+    <moqui.basic.LocalizedMessage original="Promised order payments ${orderPromisedPaymentList.length}" locale="es" localized="Pagos prometidos de la orden ${orderPromisedPaymentList.length}"/>
+    <moqui.basic.LocalizedMessage original="Applicable payments ${unappliedPaymentInfoList.length}" locale="es" localized="Pagos aplicables ${unappliedPaymentInfoList.length}"/>
+    <moqui.basic.LocalizedMessage original="Applicable unpaid invoices ${unpaidInvoiceInfoList.length}" locale="es" localized="Facturas no pagadas aplicables ${unpaidInvoiceInfoList.length}"/>
+    <moqui.basic.LocalizedMessage original="Files ${contentList.length}" locale="es" localized="Archivos ${contentList.length}"/>
+    <moqui.basic.LocalizedMessage original="Deliveries ${deliveryList.length}" locale="es" localized="Entregas ${deliveryList.length}"/>
+    <moqui.basic.LocalizedMessage original="Emails ${emailMessageList.length}" locale="es" localized="Correos electrónicos ${emailMessageList.length}"/>
+    <moqui.basic.LocalizedMessage original="GL transactions ${acctgTransList.length}" locale="es" localized="Transacciones contables ${acctgTransList.length}"/>
+    <moqui.basic.LocalizedMessage original="Apply Invoice to Order" locale="es" localized="Aplicar factura a la orden"/>
+    <moqui.basic.LocalizedMessage original="Apply Item to Order" locale="es" localized="Aplicar artículo a la orden"/>
+    <moqui.basic.LocalizedMessage original="Apply Invoice to Shipment" locale="es" localized="Aplicar factura al envío"/>
+    <moqui.basic.LocalizedMessage original="Apply Item to Shipment" locale="es" localized="Aplicar artículo al envío"/>
+    <moqui.basic.LocalizedMessage original="The PDF of invoice ${invoiceId} is not in this print batch" locale="es" localized="El PDF de la factura ${invoiceId} no está en este lote de impresión"/>
+    <moqui.basic.LocalizedMessage original="Id, ref or party" locale="es" localized="ID, referencia o participante"/>
+    <moqui.basic.LocalizedMessage original="Invoice, their ref or party" locale="es" localized="Factura, su referencia o participante"/>
+    <moqui.basic.LocalizedMessage original="Bill a receipt" locale="es" localized="Facturar una recepción"/>
+    <moqui.basic.LocalizedMessage original="A delivered receipt of a supplier with stock not yet billed" locale="es" localized="Una recepción entregada de un proveedor con existencias aún no facturadas"/>
+    <moqui.basic.LocalizedMessage original="New Payable" locale="es" localized="Nueva factura por pagar"/>
+    <moqui.basic.LocalizedMessage original="New Receivable" locale="es" localized="Nueva factura por cobrar"/>
+    <moqui.basic.LocalizedMessage original="Project Client Invoice" locale="es" localized="Factura al cliente del proyecto"/>
+    <moqui.basic.LocalizedMessage original="Project Worker Invoice" locale="es" localized="Factura del trabajador del proyecto"/>
+    <moqui.basic.LocalizedMessage original="Printed (${printedRows.length})" locale="es" localized="Impresas (${printedRows.length})"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${printedRow.invoiceId} PDF" locale="es" localized="PDF de la factura ${printedRow.invoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Send for Approval" locale="es" localized="Enviar para aprobación"/>
+    <moqui.basic.LocalizedMessage original="In each invoice's email, above the invoice" locale="es" localized="En el correo de cada factura, encima de la factura"/>
+    <moqui.basic.LocalizedMessage original="Send the selected customer invoices to their billing addresses?" locale="es" localized="¿Enviar las facturas de cliente seleccionadas a sus direcciones de facturación?"/>
+    <moqui.basic.LocalizedMessage original="Hold the Selected Bills" locale="es" localized="Retener las facturas recibidas seleccionadas"/>
+    <moqui.basic.LocalizedMessage original="Hold Bills" locale="es" localized="Retener facturas recibidas"/>
+    <moqui.basic.LocalizedMessage original="Cancel the Selected Invoices" locale="es" localized="Cancelar las facturas seleccionadas"/>
+    <moqui.basic.LocalizedMessage original="Cancel Invoices" locale="es" localized="Cancelar facturas"/>
+    <moqui.basic.LocalizedMessage original="Only with something to pay" locale="es" localized="Solo con algo por pagar"/>
+    <moqui.basic.LocalizedMessage original="Unpaid and past its due date" locale="es" localized="No pagadas y con vencimiento pasado"/>
+    <moqui.basic.LocalizedMessage original="Unpaid and due within a week" locale="es" localized="No pagadas y vencen en una semana"/>
+    <moqui.basic.LocalizedMessage original="Bills with an open hold" locale="es" localized="Facturas recibidas con una retención abierta"/>
+    <moqui.basic.LocalizedMessage original="Applied Payments Total" locale="es" localized="Total de pagos aplicados"/>
+    <moqui.basic.LocalizedMessage original="Receipt ${shipmentId ?? ''} is not a delivered receipt with stock to bill" locale="es" localized="La recepción ${shipmentId ?? ''} no es una recepción entregada con existencias por facturar"/>
+    <moqui.basic.LocalizedMessage original="Draft bill ${invoiceId} from the accepted quantity of receipt ${shipmentId}" locale="es" localized="Borrador de factura recibida ${invoiceId} por la cantidad aceptada de la recepción ${shipmentId}"/>
+    <moqui.basic.LocalizedMessage original="Receipts received, not billed" locale="es" localized="Recepciones recibidas y no facturadas"/>
+    <moqui.basic.LocalizedMessage original="Receipt, order or supplier" locale="es" localized="Recepción, orden o proveedor"/>
+    <moqui.basic.LocalizedMessage original="Receipt id, order id or supplier" locale="es" localized="ID de recepción, ID de orden o proveedor"/>
+    <moqui.basic.LocalizedMessage original="These statements were sent before; nothing was sent again" locale="es" localized="Estos estados de cuenta ya se habían enviado; no se volvió a enviar nada"/>
+    <moqui.basic.LocalizedMessage original="No statement to send for this selection" locale="es" localized="No hay estados de cuenta que enviar para esta selección"/>
+    <moqui.basic.LocalizedMessage original="no organization" locale="es" localized="sin organización"/>
+    <moqui.basic.LocalizedMessage original="every customer with an open balance" locale="es" localized="todos los clientes con saldo abierto"/>
+    <moqui.basic.LocalizedMessage original="statements" locale="es" localized="estados de cuenta"/>
+    <moqui.basic.LocalizedMessage original="Empty for every customer with an open balance" locale="es" localized="Vacío para todos los clientes con saldo abierto"/>
+    <moqui.basic.LocalizedMessage original="The aging is as of this day; the balances are today's" locale="es" localized="La antigüedad es a este día; los saldos son los de hoy"/>
+    <moqui.basic.LocalizedMessage original="Zero balances" locale="es" localized="Saldos en cero"/>
+    <moqui.basic.LocalizedMessage original="Empty for each customer's billing addresses" locale="es" localized="Vacío para las direcciones de facturación de cada cliente"/>
+    <moqui.basic.LocalizedMessage original="Send ${statementRows.length} statements" locale="es" localized="Enviar ${statementRows.length} estados de cuenta"/>
+    <moqui.basic.LocalizedMessage original="Email these statements now?" locale="es" localized="¿Enviar ahora estos estados de cuenta por correo electrónico?"/>
+    <moqui.basic.LocalizedMessage original="no billing address" locale="es" localized="sin dirección de facturación"/>
+    <moqui.basic.LocalizedMessage original="The accounting settings of ${partyId} are not available: not an organization you work in" locale="es" localized="La configuración contable de ${partyId} no está disponible: no es una organización en la que usted trabaje"/>
+    <moqui.basic.LocalizedMessage original="The accounting settings of ${organizationPartyId} are not available here: these are ${partyId}'s" locale="es" localized="La configuración contable de ${organizationPartyId} no está disponible aquí: esta es la de ${partyId}"/>
+    <moqui.basic.LocalizedMessage original="Accounting settings of ${partyId}" locale="es" localized="Configuración contable de ${partyId}"/>
+    <moqui.basic.LocalizedMessage original="${uomId} - ${description} - Local Currency Amounts are calculated for each GL Transaction IF a current exchange rate is set in a UomConversion record between Base Currency and Local Currency" locale="es" localized="${uomId} - ${description} - Los importes en moneda local se calculan para cada transacción contable SOLO SI hay un tipo de cambio vigente en un registro UomConversion entre la moneda base y la local"/>
+    <moqui.basic.LocalizedMessage original="Each entry is checked before it posts (open period, posting accounts, balance); one that fails waits in the error journal" locale="es" localized="Cada asiento se comprueba antes de contabilizarse (periodo abierto, cuentas que admiten contabilización, saldo); el que falla espera en el diario de errores"/>
+    <moqui.basic.LocalizedMessage original="A line needs the facility and cost centre its account's assignment requires" locale="es" localized="Una línea necesita la instalación y el centro de costo que exige la asignación de su cuenta"/>
+    <moqui.basic.LocalizedMessage original="A customer invoice is approved before it is finalized (a bill always is)" locale="es" localized="Una factura de cliente se aprueba antes de finalizarla (una factura recibida, siempre)"/>
+    <moqui.basic.LocalizedMessage original="The largest write-off or linked credit, in the base currency, made without an approver; empty or 0 for none" locale="es" localized="El mayor castigo o crédito vinculado, en la moneda base, que se hace sin un aprobador; vacío o 0 si ninguno"/>
+    <moqui.basic.LocalizedMessage original="This mapping exists already: change it in its row" locale="es" localized="Este mapeo ya existe: cámbielo en su fila"/>
+    <moqui.basic.LocalizedMessage original="Add Asset Type Mapping" locale="es" localized="Añadir mapeo de tipo de activo"/>
+    <moqui.basic.LocalizedMessage original="Add GL Account" locale="es" localized="Añadir cuenta contable"/>
+    <moqui.basic.LocalizedMessage original="Empty for now, or the date the account had" locale="es" localized="Vacío para ahora, o la fecha que tenía la cuenta"/>
+    <moqui.basic.LocalizedMessage original="Needs facility" locale="es" localized="Exige instalación"/>
+    <moqui.basic.LocalizedMessage original="Empty: as the account had it, else No" locale="es" localized="Vacío: como lo tenía la cuenta; si no, No"/>
+    <moqui.basic.LocalizedMessage original="Needs cost centre" locale="es" localized="Exige centro de costo"/>
+    <moqui.basic.LocalizedMessage original="Gl Account Class Enum ID" locale="es" localized="Clase de cuenta contable"/>
+    <moqui.basic.LocalizedMessage original="End the assignment today" locale="es" localized="Terminar la asignación hoy"/>
+    <moqui.basic.LocalizedMessage original="Add Invoice Type Mapping" locale="es" localized="Añadir mapeo de tipo de factura"/>
+    <moqui.basic.LocalizedMessage original="Add From Missing Invoice Types" locale="es" localized="Añadir de los tipos de factura faltantes"/>
+    <moqui.basic.LocalizedMessage original="Add Item Type Account" locale="es" localized="Añadir cuenta de tipo de artículo"/>
+    <moqui.basic.LocalizedMessage original="Add From Missing Item Types" locale="es" localized="Añadir de los tipos de artículo faltantes"/>
+    <moqui.basic.LocalizedMessage original="Add Payment Type Account" locale="es" localized="Añadir cuenta de tipo de pago"/>
+    <moqui.basic.LocalizedMessage original="Add From Missing Payment Types" locale="es" localized="Añadir de los tipos de pago faltantes"/>
+    <moqui.basic.LocalizedMessage original="Missing Mappings" locale="es" localized="Mapeos faltantes"/>
+    <moqui.basic.LocalizedMessage original="Choose an account type or an item type to map" locale="es" localized="Elija un tipo de cuenta o un tipo de artículo para mapear"/>
+    <moqui.basic.LocalizedMessage original="Posting: ${missingList.length} missing mappings · ${errorList.length} entries in the error journal" locale="es" localized="Contabilización: ${missingList.length} mapeos faltantes · ${errorList.length} asientos en el diario de errores"/>
+    <moqui.basic.LocalizedMessage original="Missing mappings ${missingList.length}" locale="es" localized="Mapeos faltantes ${missingList.length}"/>
+    <moqui.basic.LocalizedMessage original="Map ${description}" locale="es" localized="Mapear ${description}"/>
+    <moqui.basic.LocalizedMessage original="GL account" locale="es" localized="Cuenta contable"/>
+    <moqui.basic.LocalizedMessage original="Error journal ${errorList.length}" locale="es" localized="Diario de errores ${errorList.length}"/>
+    <moqui.basic.LocalizedMessage original="Bank Files" locale="es" localized="Archivos bancarios"/>
+    <moqui.basic.LocalizedMessage original="Bank files ${paymentMethod?.description || paymentMethodId}" locale="es" localized="Archivos bancarios ${paymentMethod?.description || paymentMethodId}"/>
+    <moqui.basic.LocalizedMessage original="Bank files · ${paymentMethod?.description || paymentMethodId}${ownerDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', ownerDetail) : ''}" locale="es" localized="Archivos bancarios · ${paymentMethod?.description || paymentMethodId}${ownerDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', ownerDetail) : ''}"/>
+    <moqui.basic.LocalizedMessage original="Other bank accounts" locale="es" localized="Otras cuentas bancarias"/>
+    <moqui.basic.LocalizedMessage original="Bank Lines" locale="es" localized="Líneas de banco"/>
+    <moqui.basic.LocalizedMessage original="Bank lines ${paymentMethod?.description || paymentMethodId}" locale="es" localized="Líneas de banco ${paymentMethod?.description || paymentMethodId}"/>
+    <moqui.basic.LocalizedMessage original="Bank lines · ${paymentMethod?.description || paymentMethodId}${ownerDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', ownerDetail) : ''}" locale="es" localized="Líneas de banco · ${paymentMethod?.description || paymentMethodId}${ownerDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', ownerDetail) : ''}"/>
+    <moqui.basic.LocalizedMessage original="Checks Pdf" locale="es" localized="PDF de cheques"/>
+    <moqui.basic.LocalizedMessage original="Details Pdf" locale="es" localized="PDF de detalles"/>
+    <moqui.basic.LocalizedMessage original="Why the checks are delivered; Check sent when empty" locale="es" localized="Por qué se entregan los cheques; si se deja vacío, Cheque enviado"/>
+    <moqui.basic.LocalizedMessage original="Payment ${paymentId}${otherPartyDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', otherPartyDetail) : ''}" locale="es" localized="Pago ${paymentId}${otherPartyDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', otherPartyDetail) : ''}"/>
+    <moqui.basic.LocalizedMessage original="The bank's or the counterparty's reference" locale="es" localized="La referencia del banco o de la contraparte"/>
+    <moqui.basic.LocalizedMessage original="Deliver ${paymentTitle}" locale="es" localized="Entregar ${paymentTitle}"/>
+    <moqui.basic.LocalizedMessage original="Cleared on" locale="es" localized="Compensado el"/>
+    <moqui.basic.LocalizedMessage original="The bank's reference for the cleared payment" locale="es" localized="La referencia del banco para el pago compensado"/>
+    <moqui.basic.LocalizedMessage original="Confirm ${paymentTitle}" locale="es" localized="Confirmar ${paymentTitle}"/>
+    <moqui.basic.LocalizedMessage original="Cancel ${paymentTitle}" locale="es" localized="Cancelar ${paymentTitle}"/>
+    <moqui.basic.LocalizedMessage original="Void ${paymentTitle}" locale="es" localized="Anular ${paymentTitle}"/>
+    <moqui.basic.LocalizedMessage original="Void ${paymentTitle}, unapplying it and reversing its postings?" locale="es" localized="¿Anular ${paymentTitle}, quitando su aplicación y revirtiendo sus contabilizaciones?"/>
+    <moqui.basic.LocalizedMessage original="Cancel with invoices" locale="es" localized="Cancelar con sus facturas"/>
+    <moqui.basic.LocalizedMessage original="Cancel the payment and its invoices" locale="es" localized="Cancelar el pago y sus facturas"/>
+    <moqui.basic.LocalizedMessage original="${['PmntAuthorized', 'PmntDelivered'].includes(statusId) ? 'Void' : 'Cancel'} ${paymentTitle} and cancel invoice ${Array.from(invoiceIdSet ?? []).join(', ')} with their payments, reversing their postings?" locale="es" localized="¿${['PmntAuthorized', 'PmntDelivered'].includes(statusId) ? 'Void' : 'Cancel'} ${paymentTitle} y cancelar la factura ${Array.from(invoiceIdSet ?? []).join(', ')} con sus pagos, revirtiendo sus contabilizaciones?"/>
+    <moqui.basic.LocalizedMessage original="Gateway Capture" locale="es" localized="Captura en la puerta de enlace"/>
+    <moqui.basic.LocalizedMessage original="Gateway Refund" locale="es" localized="Reembolso en la puerta de enlace"/>
+    <moqui.basic.LocalizedMessage original="Set Refund For Payment" locale="es" localized="Definir el reembolso del pago"/>
+    <moqui.basic.LocalizedMessage original="Process Gateway Refund" locale="es" localized="Procesar reembolso en la puerta de enlace"/>
+    <moqui.basic.LocalizedMessage original="Original amount" locale="es" localized="Importe original"/>
+    <moqui.basic.LocalizedMessage original="Refund payments ${refundPaymentList.length}" locale="es" localized="Pagos de reembolso ${refundPaymentList.length}"/>
+    <moqui.basic.LocalizedMessage original="Applications ${paymentApplicationList?.length ?? 0} · applied ${ec.l10n.formatCurrency(appliedTotal, payment.amountUomId)} · unapplied ${ec.l10n.formatCurrency(unappliedTotal, payment.amountUomId)}" locale="es" localized="Aplicaciones ${paymentApplicationList?.length ?? 0} · aplicado ${ec.l10n.formatCurrency(appliedTotal, payment.amountUomId)} · no aplicado ${ec.l10n.formatCurrency(unappliedTotal, payment.amountUomId)}"/>
+    <moqui.basic.LocalizedMessage original="Gateway responses ${gatewayResponseList.length}" locale="es" localized="Respuestas de la puerta de enlace ${gatewayResponseList.length}"/>
+    <moqui.basic.LocalizedMessage original="${transferred.alreadyApplied ? 'Already transferred' : 'Transferred'} ${ec.l10n.formatCurrency(transferred.totalAmount, transferred.currencyUomId)}: payment ${paymentId}" locale="es" localized="${transferred.alreadyApplied ? 'Already transferred' : 'Transferred'} ${ec.l10n.formatCurrency(transferred.totalAmount, transferred.currencyUomId)}: pago ${paymentId}"/>
+    <moqui.basic.LocalizedMessage original="Payment, its reference or party" locale="es" localized="Pago, su referencia o participante"/>
+    <moqui.basic.LocalizedMessage original="New Incoming Payment" locale="es" localized="Nuevo pago entrante"/>
+    <moqui.basic.LocalizedMessage original="New Outgoing Payment" locale="es" localized="Nuevo pago saliente"/>
+    <moqui.basic.LocalizedMessage original="Transfer between accounts" locale="es" localized="Transferir entre cuentas"/>
+    <moqui.basic.LocalizedMessage original="From account" locale="es" localized="Cuenta de origen"/>
+    <moqui.basic.LocalizedMessage original="To account" locale="es" localized="Cuenta de destino"/>
+    <moqui.basic.LocalizedMessage original="The bank's reference of the transfer, at most 60 characters" locale="es" localized="La referencia del banco para la transferencia, de 60 caracteres como máximo"/>
+    <moqui.basic.LocalizedMessage original="The transfer review is no longer open (confirmed, expired or not yours): enter the transfer again." locale="es" localized="La revisión de la transferencia ya no está abierta (confirmada, caducada o no es suya): introduzca la transferencia de nuevo."/>
+    <moqui.basic.LocalizedMessage original="${transferReview.maskedMethods?.from?.label ?? ''} → ${transferReview.maskedMethods?.to?.label ?? ''}: ${ec.l10n.formatCurrency(transferReview.principalAmount, transferReview.currencyUomId)} on ${transferReview.accountingDateText ?? ''}" locale="es" localized="${transferReview.maskedMethods?.from?.label ?? ''} → ${transferReview.maskedMethods?.to?.label ?? ''}: ${ec.l10n.formatCurrency(transferReview.principalAmount, transferReview.currencyUomId)} el ${transferReview.accountingDateText ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="Reference ${transferReview.referenceNumber ?? ''}: ${transferReview.reason ?? ''}" locale="es" localized="Referencia ${transferReview.referenceNumber ?? ''}: ${transferReview.reason ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="Checks &amp; files" locale="es" localized="Cheques y archivos"/>
+    <moqui.basic.LocalizedMessage original="Cancel the Selected Payments" locale="es" localized="Cancelar los pagos seleccionados"/>
+    <moqui.basic.LocalizedMessage original="Cancel Payments" locale="es" localized="Cancelar pagos"/>
+    <moqui.basic.LocalizedMessage original="Only not all applied" locale="es" localized="Solo los no aplicados por completo"/>
+    <moqui.basic.LocalizedMessage original="Only refunds" locale="es" localized="Solo reembolsos"/>
+    <moqui.basic.LocalizedMessage original="Our Payment Method" locale="es" localized="Nuestro método de pago"/>
+    <moqui.basic.LocalizedMessage original="Our payment method" locale="es" localized="Nuestro método de pago"/>
+    <moqui.basic.LocalizedMessage original="Unapplied Total" locale="es" localized="Total no aplicado"/>
+    <moqui.basic.LocalizedMessage original="Field Descriptions" locale="es" localized="Descripciones de los campos"/>
+    <moqui.basic.LocalizedMessage original="Asset Issuance ID" locale="es" localized="Salida de activo"/>
+    <moqui.basic.LocalizedMessage original="Acctg Trans Type Enum ID" locale="es" localized="Tipo de transacción contable"/>
+    <moqui.basic.LocalizedMessage original="Debit Credit Flag" locale="es" localized="Débito o crédito"/>
+    <moqui.basic.LocalizedMessage original="Partner Ledger" locale="es" localized="Libro mayor del socio"/>
+    <moqui.basic.LocalizedMessage original="parties" locale="es" localized="participantes"/>
+    <moqui.basic.LocalizedMessage original="Customers (receivable)" locale="es" localized="Clientes (por cobrar)"/>
+    <moqui.basic.LocalizedMessage original="Suppliers (payable)" locale="es" localized="Proveedores (por pagar)"/>
+    <moqui.basic.LocalizedMessage original="Empty for every party" locale="es" localized="Vacío para todos los participantes"/>
+    <moqui.basic.LocalizedMessage original="A fiscal period, or the days below" locale="es" localized="Un periodo fiscal, o los días de abajo"/>
+    <moqui.basic.LocalizedMessage original="Over 5,000 lines: the balances are left out. ${report.out.incompleteReason ?? ''}" locale="es" localized="Más de 5,000 líneas: se omiten los saldos. ${report.out.incompleteReason ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="No movements for this selection." locale="es" localized="No hay movimientos para esta selección."/>
+    <moqui.basic.LocalizedMessage original="Cash Flow" locale="es" localized="Flujo de efectivo"/>
+    <moqui.basic.LocalizedMessage original="Account Ledger" locale="es" localized="Libro mayor de la cuenta"/>
+    <moqui.basic.LocalizedMessage original="Account Balance History" locale="es" localized="Historial de saldos de la cuenta"/>
+    <moqui.basic.LocalizedMessage original="Trial Balance" locale="es" localized="Balance de comprobación"/>
+    <moqui.basic.LocalizedMessage original="Posted Amount Summary" locale="es" localized="Resumen de importes contabilizados"/>
+    <moqui.basic.LocalizedMessage original="Posted Balance Summary" locale="es" localized="Resumen de saldos contabilizados"/>
+    <moqui.basic.LocalizedMessage original="ElasticSearch not available" locale="es" localized="ElasticSearch no está disponible"/>
+    <moqui.basic.LocalizedMessage original="Summary Options" locale="es" localized="Opciones del resumen"/>
+    <moqui.basic.LocalizedMessage original="Vendors: ${selectedVendorPartyList.map(it =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}" locale="es" localized="Proveedores: ${selectedVendorPartyList.map(it =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Stores: ${selectedProductStoreList.map(it =&gt; it.productStoreId + ': ' + it.storeName).join(', ')}" locale="es" localized="Tiendas: ${selectedProductStoreList.map(it =&gt; it.productStoreId + ': ' + it.storeName).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Customer Classes: ${selectedClassificationList.map(it =&gt; it.description).join(', ')}" locale="es" localized="Clases de cliente: ${selectedClassificationList.map(it =&gt; it.description).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Customers: ${selectedCustomerPartyList.map(it =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}" locale="es" localized="Clientes: ${selectedCustomerPartyList.map(it =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Products: ${selectedProductList.map(it =&gt; ec.resource.expand('ProductNameTemplate', '', it)).join(', ')}" locale="es" localized="Productos: ${selectedProductList.map(it =&gt; ec.resource.expand('ProductNameTemplate', '', it)).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Return Display ID" locale="es" localized="Devolución"/>
+    <moqui.basic.LocalizedMessage original="Return Tracking Status Enum ID" locale="es" localized="Estado del seguimiento de la devolución"/>
+    <moqui.basic.LocalizedMessage original="compared with" locale="es" localized="comparado con"/>
+    <moqui.basic.LocalizedMessage original="accounts" locale="es" localized="cuentas"/>
+    <moqui.basic.LocalizedMessage original="Compare before" locale="es" localized="Comparar antes de"/>
+    <moqui.basic.LocalizedMessage original="No posted entries for this selection." locale="es" localized="No hay asientos contabilizados para esta selección."/>
+    <moqui.basic.LocalizedMessage original="Compared ending" locale="es" localized="Saldo final comparado"/>
+    <moqui.basic.LocalizedMessage original="Could not find Period with ID ${timePeriodId}" locale="es" localized="No se encontró el periodo con el ID ${timePeriodId}"/>
+    <moqui.basic.LocalizedMessage original="Period ${timePeriodId}${timePeriod?.periodName ? ': ' + timePeriod.periodName : ''}" locale="es" localized="Periodo ${timePeriodId}${timePeriod?.periodName ? ': ' + timePeriod.periodName : ''}"/>
+    <moqui.basic.LocalizedMessage original="Period ${timePeriod.periodName ?? timePeriodId} · ${timePeriodType?.description ?? timePeriod.timePeriodTypeId} · ${periodClosed ? ec.l10n.localize('Closed') : ec.l10n.localize('Open')} · ${orgName} · ${fromDayText} to ${thruDayText}" locale="es" localized="Periodo ${timePeriod.periodName ?? timePeriodId} · ${timePeriodType?.description ?? timePeriod.timePeriodTypeId} · ${periodClosed ? ec.l10n.localize('Closed') : ec.l10n.localize('Open')} · ${orgName} · ${fromDayText} a ${thruDayText}"/>
+    <moqui.basic.LocalizedMessage original="Closes the year's open periods in order, each month before its quarter and the year last, each after its own checklist. It stops at the first period that cannot close." locale="es" localized="Cierra en orden los periodos abiertos del ejercicio, cada mes antes de su trimestre y el ejercicio al final, cada uno tras su propia lista de comprobación. Se detiene en el primer periodo que no se pueda cerrar."/>
+    <moqui.basic.LocalizedMessage original="Net income account" locale="es" localized="Cuenta contable de utilidad neta"/>
+    <moqui.basic.LocalizedMessage original="Empty for the organization's own" locale="es" localized="Vacío para la propia de la organización"/>
+    <moqui.basic.LocalizedMessage original="Reopen ${timePeriod.periodName ?? ''}" locale="es" localized="Reabrir ${timePeriod.periodName ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="Create next period" locale="es" localized="Crear el periodo siguiente"/>
+    <moqui.basic.LocalizedMessage original="Create previous period" locale="es" localized="Crear el periodo anterior"/>
+    <moqui.basic.LocalizedMessage original="Create first period within" locale="es" localized="Crear el primer periodo incluido"/>
+    <moqui.basic.LocalizedMessage original="Delete period ${periodTitle}?" locale="es" localized="¿Eliminar el periodo ${periodTitle}?"/>
+    <moqui.basic.LocalizedMessage original="Within" locale="es" localized="Dentro de"/>
+    <moqui.basic.LocalizedMessage original="Periods within ${childTimePeriodList.length}" locale="es" localized="Periodos incluidos en ${childTimePeriodList.length}"/>
+    <moqui.basic.LocalizedMessage original="Close history ${closeRunList.length}" locale="es" localized="Historial de cierres ${closeRunList.length}"/>
+    <moqui.basic.LocalizedMessage original="Reopen reason" locale="es" localized="Motivo de la reapertura"/>
+    <moqui.basic.LocalizedMessage original="Checks that block the close" locale="es" localized="Comprobaciones que bloquean el cierre"/>
+    <moqui.basic.LocalizedMessage original="Nothing blocks the close" locale="es" localized="Nada bloquea el cierre"/>
+    <moqui.basic.LocalizedMessage original="Close ${timePeriod.periodName ?? timePeriodId}" locale="es" localized="Cerrar ${timePeriod.periodName ?? timePeriodId}"/>
+    <moqui.basic.LocalizedMessage original="Made ${ensured.createdCount} fiscal period${ensured.createdCount == 1 ? '' : 's'}" locale="es" localized="Se creó ${ensured.createdCount} periodo${ensured.createdCount == 1 ? '' : 's'} fiscal(es)"/>
+    <moqui.basic.LocalizedMessage original="No period made: ${ensured.noneReason}" locale="es" localized="No se creó ningún periodo: ${ensured.noneReason}"/>
+    <moqui.basic.LocalizedMessage original="Makes the organization's fiscal years, quarters and months that are missing, through the year after the date. Periods are made forward from the earliest the organization has, and for the period just before it: not for an earlier date." locale="es" localized="Crea los ejercicios, trimestres y meses fiscales que faltan a la organización, hasta el año siguiente a la fecha. Se crean hacia adelante desde el más antiguo que tiene, y también el justo anterior a él: no para una fecha anterior."/>
+    <moqui.basic.LocalizedMessage original="Create First Period" locale="es" localized="Crear primer periodo"/>
+    <moqui.basic.LocalizedMessage original="Time Period Type ID" locale="es" localized="Tipo de periodo"/>
+    <moqui.basic.LocalizedMessage original="This screen is for Fiscal periods only" locale="es" localized="Esta pantalla es solo para periodos fiscales"/>
+    <moqui.basic.LocalizedMessage original="Reopen on the period" locale="es" localized="Reabrir en el periodo"/>
+    <moqui.basic.LocalizedMessage original="Close on the period" locale="es" localized="Cerrar en el periodo"/>
+    <moqui.basic.LocalizedMessage original="Net Income Closing Transactions" locale="es" localized="Transacciones de cierre de la utilidad neta"/>
+    <moqui.basic.LocalizedMessage original="Transaction not found with ID ${acctgTransId}" locale="es" localized="No se encontró la transacción con el ID ${acctgTransId}"/>
+    <moqui.basic.LocalizedMessage original="Transaction ${acctgTransId}${acctgTrans?.description ? ': ' + acctgTrans.description : ''}" locale="es" localized="Transacción ${acctgTransId}${acctgTrans?.description ? ': ' + acctgTrans.description : ''}"/>
+    <moqui.basic.LocalizedMessage original="Out of balance by ${ec.l10n.formatCurrency(debitTotal.subtract(creditTotal).abs(), acctgTrans.amountUomId)}" locale="es" localized="Descuadrada por ${ec.l10n.formatCurrency(debitTotal.subtract(creditTotal).abs(), acctgTrans.amountUomId)}"/>
+    <moqui.basic.LocalizedMessage original="Not posted: ${acctgTrans.postingFailureCode}: ${acctgTrans.postingFailureMessage ?? ''}" locale="es" localized="No contabilizada: ${acctgTrans.postingFailureCode}: ${acctgTrans.postingFailureMessage ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="ready to post" locale="es" localized="listo para contabilizar"/>
+    <moqui.basic.LocalizedMessage original="not ready to post" locale="es" localized="no listo para contabilizar"/>
+    <moqui.basic.LocalizedMessage original="Correct what is found, then review again." locale="es" localized="Corrija lo encontrado y revise de nuevo."/>
+    <moqui.basic.LocalizedMessage original="Posting checks the balance, the accounts and their dimensions, the period and the locks, and shows what it finds before anything is posted." locale="es" localized="La contabilización comprueba el saldo, las cuentas y sus dimensiones, el periodo y los bloqueos, y muestra lo que encuentra antes de contabilizar nada."/>
+    <moqui.basic.LocalizedMessage original="Post the reversal" locale="es" localized="Contabilizar el reverso"/>
+    <moqui.basic.LocalizedMessage original="Delete draft ${transTitle} and its lines?" locale="es" localized="¿Eliminar el borrador ${transTitle} y sus líneas?"/>
+    <moqui.basic.LocalizedMessage original="Force post" locale="es" localized="Forzar contabilización"/>
+    <moqui.basic.LocalizedMessage original="Force post ${transTitle}, ignoring closed periods?" locale="es" localized="¿Forzar la contabilización de ${transTitle}, sin tener en cuenta los periodos cerrados?"/>
+    <moqui.basic.LocalizedMessage original="Un-post" locale="es" localized="Descontabilizar"/>
+    <moqui.basic.LocalizedMessage original="Un-post ${transTitle}?" locale="es" localized="¿Descontabilizar ${transTitle}?"/>
+    <moqui.basic.LocalizedMessage original="Edit references" locale="es" localized="Editar referencias"/>
+    <moqui.basic.LocalizedMessage original="Debit or credit" locale="es" localized="Débito o crédito"/>
+    <moqui.basic.LocalizedMessage original="Other party" locale="es" localized="Otro participante"/>
+    <moqui.basic.LocalizedMessage original="Voucher" locale="es" localized="Comprobante"/>
+    <moqui.basic.LocalizedMessage original="Reverse of" locale="es" localized="Reverso de"/>
+    <moqui.basic.LocalizedMessage original="Orig. amount" locale="es" localized="Importe orig."/>
+    <moqui.basic.LocalizedMessage original="Invoice item" locale="es" localized="Artículo de factura"/>
+    <moqui.basic.LocalizedMessage original="Remove line ${acctgTransEntrySeqId}?" locale="es" localized="¿Quitar la línea ${acctgTransEntrySeqId}?"/>
+    <moqui.basic.LocalizedMessage original="The review expired or the entry changed since: review it again" locale="es" localized="La revisión caducó o el asiento cambió desde entonces: revíselo de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Post 1 entry" locale="es" localized="Contabilizar 1 asiento"/>
+    <moqui.basic.LocalizedMessage original="TX, invoice, payment or party" locale="es" localized="Transacción, factura, pago o participante"/>
+    <moqui.basic.LocalizedMessage original="New Transaction" locale="es" localized="Nueva transacción"/>
+    <moqui.basic.LocalizedMessage original="The organization's base currency when left empty" locale="es" localized="La moneda base de la organización si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="Posting review · ${postReviews.length} ${ec.l10n.localize('entries')} · ${readyCount} ${ec.l10n.localize('ready to post')}" locale="es" localized="Revisión de contabilización · ${postReviews.length} ${ec.l10n.localize('entries')} · ${readyCount} ${ec.l10n.localize('ready to post')}"/>
+    <moqui.basic.LocalizedMessage original="None is ready to post: correct what is found, then review again." locale="es" localized="Ninguno está listo para contabilizar: corrija lo encontrado y revise de nuevo."/>
+    <moqui.basic.LocalizedMessage original="Review to post" locale="es" localized="Revisar para contabilizar"/>
+    <moqui.basic.LocalizedMessage original="Reversed By Acctg Trans ID" locale="es" localized="Reversada por"/>
+    <moqui.basic.LocalizedMessage original="Reverse Of Acctg Trans ID" locale="es" localized="Reverso de"/>
+    <moqui.basic.LocalizedMessage original="Payment gateway ${paymentGatewayConfigId} not found" locale="es" localized="No se encontró la puerta de enlace de pago ${paymentGatewayConfigId}"/>
+    <moqui.basic.LocalizedMessage original="Payment gateway ${paymentGatewayConfig?.description || paymentGatewayConfigId}" locale="es" localized="Puerta de enlace de pago ${paymentGatewayConfig?.description || paymentGatewayConfigId}"/>
+    <moqui.basic.LocalizedMessage original="New Payment Gateway" locale="es" localized="Nueva puerta de enlace de pago"/>
+    <moqui.basic.LocalizedMessage original="Payment Gateway Type Enum ID" locale="es" localized="Tipo de puerta de enlace de pago"/>
+    <moqui.basic.LocalizedMessage original="Expense Claim" locale="es" localized="Reclamo de gastos"/>
+    <moqui.basic.LocalizedMessage original="Claim ${invoiceId}: ${decided.statusText}" locale="es" localized="Reclamo ${invoiceId}: ${decided.statusText}"/>
+    <moqui.basic.LocalizedMessage original="Expense claim ${invoiceId}: ${claim.personName}" locale="es" localized="Reclamo de gastos ${invoiceId}: ${claim.personName}"/>
+    <moqui.basic.LocalizedMessage original="Expense claim ${invoiceId} is not available" locale="es" localized="El reclamo de gastos ${invoiceId} no está disponible"/>
+    <moqui.basic.LocalizedMessage original="Expense Claims" locale="es" localized="Reclamos de gastos"/>
+    <moqui.basic.LocalizedMessage original="Choose a task available in the selected project" locale="es" localized="Elija una tarea disponible en el proyecto seleccionado"/>
+    <moqui.basic.LocalizedMessage original="Rate ${rateAmountId} not found" locale="es" localized="No se encontró la tarifa ${rateAmountId}"/>
+    <moqui.basic.LocalizedMessage original="Add Rate Amount" locale="es" localized="Añadir importe de tarifa"/>
+    <moqui.basic.LocalizedMessage original="A task's id, for its own rates" locale="es" localized="El ID de una tarea, para sus propias tarifas"/>
+    <moqui.basic.LocalizedMessage original="Find the rate" locale="es" localized="Buscar la tarifa"/>
+    <moqui.basic.LocalizedMessage original="Client rate: ${whichAnswer.client.text}${whichAnswer.client.why ? ' · ' + whichAnswer.client.why : ''}" locale="es" localized="Tarifa del cliente: ${whichAnswer.client.text}${whichAnswer.client.why ? ' · ' + whichAnswer.client.why : ''}"/>
+    <moqui.basic.LocalizedMessage original="Worker rate: ${whichAnswer.worker.text}${whichAnswer.worker.why ? ' · ' + whichAnswer.worker.why : ''}" locale="es" localized="Tarifa del trabajador: ${whichAnswer.worker.text}${whichAnswer.worker.why ? ' · ' + whichAnswer.worker.why : ''}"/>
+    <moqui.basic.LocalizedMessage original="Rate Currency Uom ID" locale="es" localized="Moneda de la tarifa"/>
 </entity-facade-xml>

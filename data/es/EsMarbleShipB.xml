@@ -205,4 +205,168 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Already submitted" locale="es" localized="Ya se envió"/>
     <moqui.basic.LocalizedMessage original="Submission uncertain. Check the queue before retrying." locale="es" localized="No se sabe si el archivo llegó a la cola de impresión. Compruebe la cola antes de reintentar."/>
     <moqui.basic.LocalizedMessage original="Could not submit this file" locale="es" localized="No se pudo enviar este archivo"/>
+    <moqui.basic.LocalizedMessage original="Location Type Enum ID" locale="es" localized="Tipo de ubicación"/>
+    <moqui.basic.LocalizedMessage original="Add Carrier Shipment Method" locale="es" localized="Añadir método de envío del transportista"/>
+    <moqui.basic.LocalizedMessage original="Carrier Service Code" locale="es" localized="Código de servicio del transportista"/>
+    <moqui.basic.LocalizedMessage original="Sca Code" locale="es" localized="Código SCAC"/>
+    <moqui.basic.LocalizedMessage original="Gateway Service Code" locale="es" localized="Código de servicio de la puerta de enlace"/>
+    <moqui.basic.LocalizedMessage original="Shipping gateway ${shippingGatewayConfig?.description || shippingGatewayConfigId}" locale="es" localized="Puerta de enlace de envío ${shippingGatewayConfig?.description || shippingGatewayConfigId}"/>
+    <moqui.basic.LocalizedMessage original="New Shipping Gateway" locale="es" localized="Nueva puerta de enlace de envío"/>
+    <moqui.basic.LocalizedMessage original="Shipping Gateway Type Enum ID" locale="es" localized="Tipo de puerta de enlace de envío"/>
+    <moqui.basic.LocalizedMessage original="${created.result.alreadyApplied ? 'Already created' : 'Created'} transfer ${shipmentId} with ${created.result.lines.length} lines" locale="es" localized="${created.result.alreadyApplied ? 'Already created' : 'Created'} transferencia ${shipmentId} con ${created.result.lines.length} líneas"/>
+    <moqui.basic.LocalizedMessage original="Id, order or party" locale="es" localized="ID, orden o participante"/>
+    <moqui.basic.LocalizedMessage original="Shipment, order, tracking or party" locale="es" localized="Envío, orden, seguimiento o participante"/>
+    <moqui.basic.LocalizedMessage original="New Outgoing Shipment" locale="es" localized="Nuevo envío de salida"/>
+    <moqui.basic.LocalizedMessage original="New Incoming Shipment" locale="es" localized="Nuevo envío de entrada"/>
+    <moqui.basic.LocalizedMessage original="New Transfer" locale="es" localized="Nueva transferencia"/>
+    <moqui.basic.LocalizedMessage original="Arrive by" locale="es" localized="Llegada antes de"/>
+    <moqui.basic.LocalizedMessage original="Ship each selected shipment? Customers are emailed that it shipped where a shipped email is set up, and a shipment without labels or tracking codes ships without them." locale="es" localized="¿Enviar cada envío seleccionado? Se avisa por correo a los clientes donde haya configurado un correo de envío realizado, y un envío sin etiquetas ni códigos de seguimiento sale sin ellos."/>
+    <moqui.basic.LocalizedMessage original="Receive All" locale="es" localized="Recibir todo"/>
+    <moqui.basic.LocalizedMessage original="Cancel the selected shipments? Packed items go back to stock, receipts are set to zero, and an outgoing shipment's invoices are cancelled." locale="es" localized="¿Cancelar los envíos seleccionados? Los artículos empacados vuelven a existencias, las recepciones quedan en cero y las facturas de un envío de salida se cancelan."/>
+    <moqui.basic.LocalizedMessage original="Ship-before or estimated ship date passed" locale="es" localized="Fecha límite o estimada de envío pasada"/>
+    <moqui.basic.LocalizedMessage original="Arriving" locale="es" localized="Por llegar"/>
+    <moqui.basic.LocalizedMessage original="Estimated arrival within a week, or passed" locale="es" localized="Llegada estimada en una semana, o ya pasada"/>
+    <moqui.basic.LocalizedMessage original="Dir" locale="es" localized="Dir."/>
+    <moqui.basic.LocalizedMessage original="Estimated Ship Date" locale="es" localized="Fecha estimada de envío"/>
+    <moqui.basic.LocalizedMessage original="Handling Instructions" locale="es" localized="Instrucciones de manejo"/>
+    <moqui.basic.LocalizedMessage original="Tracking Status Enum ID" locale="es" localized="Estado del seguimiento"/>
+    <moqui.basic.LocalizedMessage original="ETA" locale="es" localized="Llegada est."/>
+    <moqui.basic.LocalizedMessage original="Tracking Eta" locale="es" localized="Llegada estimada"/>
+    <moqui.basic.LocalizedMessage original="Tracking Orig Eta" locale="es" localized="Llegada estimada original"/>
+    <moqui.basic.LocalizedMessage original="Tracking Status Date" locale="es" localized="Fecha del estado de seguimiento"/>
+    <moqui.basic.LocalizedMessage original="Delivery of package ${shipmentPackageSeqId} of shipment ${shipmentId}" locale="es" localized="Entrega del paquete ${shipmentPackageSeqId} del envío ${shipmentId}"/>
+    <moqui.basic.LocalizedMessage original="Purchase orders to receive" locale="es" localized="Órdenes de compra por recibir"/>
+    <moqui.basic.LocalizedMessage original="Order or supplier" locale="es" localized="Orden o proveedor"/>
+    <moqui.basic.LocalizedMessage original="Order id or supplier" locale="es" localized="ID de orden o proveedor"/>
+    <moqui.basic.LocalizedMessage original="Receive Purchase" locale="es" localized="Recibir compra"/>
+    <moqui.basic.LocalizedMessage original="${ensured.result.resultCode == 'EXISTING' ? 'Opened receipt' : 'Started receipt'} ${shipmentId}                 for order ${orderId}" locale="es" localized="${ensured.result.resultCode == 'EXISTING' ? 'Opened receipt' : 'Started receipt'} ${shipmentId} de la orden ${orderId}"/>
+    <moqui.basic.LocalizedMessage original="Receive order ${orderId}" locale="es" localized="Recibir la orden ${orderId}"/>
+    <moqui.basic.LocalizedMessage original="Receive PO ${orderId} part ${orderPartSeqId} · ${orderStatus?.description || orderHeader.statusId} · ${supplierName}" locale="es" localized="Recibir PO ${orderId}, parte ${orderPartSeqId} · ${orderStatus?.description || orderHeader.statusId} · ${supplierName}"/>
+    <moqui.basic.LocalizedMessage original="Open receipt ${openReceipt?.shipmentId}" locale="es" localized="Recepción abierta ${openReceipt?.shipmentId}"/>
+    <moqui.basic.LocalizedMessage original="A purchase receipt is received with Receive all as expected" locale="es" localized="Una recepción de compra se recibe con Recibir todo según lo previsto"/>
+    <moqui.basic.LocalizedMessage original="Email message ${emailMessageId ?? ''} not found for this shipment" locale="es" localized="No se encontró el mensaje de correo electrónico ${emailMessageId ?? ''} de este envío"/>
+    <moqui.basic.LocalizedMessage original="Lines ${outgoingLineList.length}" locale="es" localized="Líneas ${outgoingLineList.length}"/>
+    <moqui.basic.LocalizedMessage original="An item added here is on no order and does not count toward an order item's shipped quantity." locale="es" localized="Un artículo añadido aquí no está en ninguna orden y no cuenta para la cantidad enviada de una línea de orden."/>
+    <moqui.basic.LocalizedMessage original="In pkg" locale="es" localized="En paquete"/>
+    <moqui.basic.LocalizedMessage original="Pack qty" locale="es" localized="Cant. a empacar"/>
+    <moqui.basic.LocalizedMessage original="Picking: the pick lines above are the shipment's lines." locale="es" localized="En surtido: las líneas de surtido de arriba son las líneas del envío."/>
+    <moqui.basic.LocalizedMessage original="Add Dest. Address" locale="es" localized="Añadir dirección de destino"/>
+    <moqui.basic.LocalizedMessage original="Add Origin Address" locale="es" localized="Añadir dirección de origen"/>
+    <moqui.basic.LocalizedMessage original="Their order" locale="es" localized="Orden de la otra parte"/>
+    <moqui.basic.LocalizedMessage original="Pick container" locale="es" localized="Contenedor de surtido"/>
+    <moqui.basic.LocalizedMessage original="Est ship" locale="es" localized="Envío est."/>
+    <moqui.basic.LocalizedMessage original="Est arrival" locale="es" localized="Llegada est."/>
+    <moqui.basic.LocalizedMessage original="Ship before" locale="es" localized="Enviar antes de"/>
+    <moqui.basic.LocalizedMessage original="Content ${contentList?.length || 0}" locale="es" localized="Contenido ${contentList?.length || 0}"/>
+    <moqui.basic.LocalizedMessage original="Email Messages ${emailMessageCount || 0}" locale="es" localized="Mensajes de correo electrónico ${emailMessageCount || 0}"/>
+    <moqui.basic.LocalizedMessage original="Putaway: ${received.result.putawayExplanation}" locale="es" localized="Ubicación de existencias: ${received.result.putawayExplanation}"/>
+    <moqui.basic.LocalizedMessage original="No Product found with ID ${origProductId}" locale="es" localized="No se encontró el producto con el ID ${origProductId}"/>
+    <moqui.basic.LocalizedMessage original="Shipment ${shipmentId} item ${productId} not found" locale="es" localized="No se encontró el artículo ${productId} del envío ${shipmentId}"/>
+    <moqui.basic.LocalizedMessage original="Empty: the lot's, else the policy's shelf life" locale="es" localized="Vacío: la del lote; si no, la vida útil de la política"/>
+    <moqui.basic.LocalizedMessage original="One for each accepted unit, a line or a comma apart" locale="es" localized="Uno por cada unidad aceptada, en líneas aparte o separados por comas"/>
+    <moqui.basic.LocalizedMessage original="Pack/Issue Assembly Components" locale="es" localized="Empacar/entregar componentes de ensamble"/>
+    <moqui.basic.LocalizedMessage original="Receive Product" locale="es" localized="Recibir producto"/>
+    <moqui.basic.LocalizedMessage original="The label request of package ${sendAgainPackages.join(', ')} got no answer, and its gateway cannot be asked whether it sold one. Check with the carrier first: sending again may buy a second label." locale="es" localized="La solicitud de etiqueta del paquete ${sendAgainPackages.join(', ')} no obtuvo respuesta y no se puede preguntar a su puerta de enlace si vendió una. Consulte primero con el transportista: enviar de nuevo puede comprar una segunda etiqueta."/>
+    <moqui.basic.LocalizedMessage original="Send the request again" locale="es" localized="Enviar la solicitud de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Net Print Labels" locale="es" localized="Imprimir etiquetas en red"/>
+    <moqui.basic.LocalizedMessage original="Update Package" locale="es" localized="Actualizar paquete"/>
+    <moqui.basic.LocalizedMessage original="Delivery note" locale="es" localized="Nota de entrega"/>
+    <moqui.basic.LocalizedMessage original="Shipment ${shipmentId} is not an outgoing or transfer shipment" locale="es" localized="El envío ${shipmentId} no es un envío de salida ni de transferencia"/>
+    <moqui.basic.LocalizedMessage original="Pack/Issue Item" locale="es" localized="Empacar/entregar artículo"/>
+    <moqui.basic.LocalizedMessage original="Item quantity" locale="es" localized="Cantidad del artículo"/>
+    <moqui.basic.LocalizedMessage original="Return Label" locale="es" localized="Etiqueta de devolución"/>
+    <moqui.basic.LocalizedMessage original="Void this package's label with the carrier?" locale="es" localized="¿Anular la etiqueta de este paquete con el transportista?"/>
+    <moqui.basic.LocalizedMessage original="The shipment goes back to Picked and the package's contents come off it, the stock staying where it was packed; a draft invoice is released, a finalized one keeps the package closed." locale="es" localized="El envío vuelve a Surtido y el contenido del paquete sale de él; las existencias se quedan donde se empacaron. Un borrador de factura se libera; una factura finalizada mantiene cerrado el paquete."/>
+    <moqui.basic.LocalizedMessage original="Only product" locale="es" localized="Solo el producto"/>
+    <moqui.basic.LocalizedMessage original="Empty takes all of it" locale="es" localized="Vacío lo saca todo"/>
+    <moqui.basic.LocalizedMessage original="Net Print" locale="es" localized="Imprimir en red"/>
+    <moqui.basic.LocalizedMessage original="${rates?.packageCount ?? 0} package(s), ${rates?.weighedCount ?? 0} weighed, ${rates?.totalWeight ?? 0} in all" locale="es" localized="${rates?.packageCount ?? 0} paquetes, ${rates?.weighedCount ?? 0} pesados, ${rates?.totalWeight ?? 0} en total"/>
+    <moqui.basic.LocalizedMessage original="No rates: record the tracking code by hand (Tracking)." locale="es" localized="No hay tarifas: registre el código de seguimiento a mano (Seguimiento)."/>
+    <moqui.basic.LocalizedMessage original="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} ${moved.result.quantity} of asset ${assetId} to ${toLocationSeqId}" locale="es" localized="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} ${moved.result.quantity} del activo ${assetId} a ${toLocationSeqId}"/>
+    <moqui.basic.LocalizedMessage original="Pick faces below minimum${belowMinimumFacilityId ? ' (' + replenishRows.length + ')' : ''}" locale="es" localized="Frentes de surtido por debajo del mínimo${belowMinimumFacilityId ? ' (' + replenishRows.length + ')' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Face" locale="es" localized="Frente"/>
+    <moqui.basic.LocalizedMessage original="There" locale="es" localized="Hay allí"/>
+    <moqui.basic.LocalizedMessage original="Quantity On Hand Total" locale="es" localized="Total en existencia"/>
+    <moqui.basic.LocalizedMessage original="Reservation Count" locale="es" localized="Número de reservas"/>
+    <moqui.basic.LocalizedMessage original="Picklist ${workEffortId}" locale="es" localized="Lista de surtido ${workEffortId}"/>
+    <moqui.basic.LocalizedMessage original="Sales Channel Enum ID" locale="es" localized="Canal de ventas"/>
+    <moqui.basic.LocalizedMessage original="Part Status ID" locale="es" localized="Estado de la parte"/>
+    <moqui.basic.LocalizedMessage original="Item Bom Quantity Total" locale="es" localized="Cantidad total de componentes"/>
+    <moqui.basic.LocalizedMessage original="Preview Picklists" locale="es" localized="Vista previa de listas de surtido"/>
+    <moqui.basic.LocalizedMessage original="${groupRows.length} picklist(s) of ${groupRows.reduce((sum, row) =&gt; sum + row.partCount, 0)} order parts; ${excludedRows.length} left out" locale="es" localized="${groupRows.length} listas de surtido de ${groupRows.reduce((sum, row) =&gt; sum + row.partCount, 0)} partes de orden; ${excludedRows.length} omitidas"/>
+    <moqui.basic.LocalizedMessage original="Show SQL" locale="es" localized="Mostrar SQL"/>
+    <moqui.basic.LocalizedMessage original="Picklist, shipment or person" locale="es" localized="Lista de surtido, envío o persona"/>
+    <moqui.basic.LocalizedMessage original="New Picklist" locale="es" localized="Nueva lista de surtido"/>
+    <moqui.basic.LocalizedMessage original="Complete each selected picklist? A completed picklist can no longer change." locale="es" localized="¿Completar cada lista de surtido seleccionada? Una lista de surtido completada ya no se puede cambiar."/>
+    <moqui.basic.LocalizedMessage original="Cancel the selected picklists" locale="es" localized="Cancelar las listas de surtido seleccionadas"/>
+    <moqui.basic.LocalizedMessage original="Cancel picklists" locale="es" localized="Cancelar listas de surtido"/>
+    <moqui.basic.LocalizedMessage original="Choose the current equipment assignment" locale="es" localized="Elija la asignación de equipo vigente"/>
+    <moqui.basic.LocalizedMessage original="Picklist ${workEffortId}${workEffort?.workEffortName ? ': ' + workEffort.workEffortName : ''}" locale="es" localized="Lista de surtido ${workEffortId}${workEffort?.workEffortName ? ': ' + workEffort.workEffortName : ''}"/>
+    <moqui.basic.LocalizedMessage original="Est. Complete" locale="es" localized="Finalización est."/>
+    <moqui.basic.LocalizedMessage original="Add Person" locale="es" localized="Añadir persona"/>
+    <moqui.basic.LocalizedMessage original="Add Equipment" locale="es" localized="Añadir equipo"/>
+    <moqui.basic.LocalizedMessage original="Shipment Method Sequence Num" locale="es" localized="Secuencia del método de envío"/>
+    <moqui.basic.LocalizedMessage original="Sec" locale="es" localized="Sec."/>
+    <moqui.basic.LocalizedMessage original="Pos" locale="es" localized="Pos."/>
+    <moqui.basic.LocalizedMessage original="Package ${shipmentPackageSeqId}${edited.result.weight ? ': ' + edited.result.weight + ' ' +                     (packageWeightUom?.abbreviation || packageWeightUom?.description || edited.result.weightUomId || '') : ''}" locale="es" localized="Paquete ${shipmentPackageSeqId}${edited.result.weight ? ': ' + edited.result.weight + ' ' +                     (packageWeightUom?.abbreviation || packageWeightUom?.description || edited.result.weightUomId || '') : ''}"/>
+    <moqui.basic.LocalizedMessage original="Shipment ${shipmentId} packed in ${packed.result.packageCount} package(s)${                     packed.result.reduced?.length ? '; left unpacked: ' + packed.result.reduced.map(row =&gt; row.productId + ' ' + row.quantity).join(', ') : ''}" locale="es" localized="Envío ${shipmentId} empacado en ${packed.result.packageCount} paquetes${                     packed.result.reduced?.length ? '; left unpacked: ' + packed.result.reduced.map(row =&gt; row.productId + ' ' + row.quantity).join(', ') : ''}"/>
+    <moqui.basic.LocalizedMessage original="Package ${shipmentPackageSeqId} reopened; shipment ${shipmentId} is back to Picked${                     reopened.result.releasedInvoiceIds?.length ? ', invoice ' + reopened.result.releasedInvoiceIds.join(', ') + ' released' : ''}" locale="es" localized="Paquete ${shipmentPackageSeqId} reabierto; el envío ${shipmentId} vuelve a Surtido${                     reopened.result.releasedInvoiceIds?.length ? ', invoice ' + reopened.result.releasedInvoiceIds.join(', ') + ' released' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Not all quantity of all items is packed: complete only with Ship only what is packed, and the lines are lowered to it." locale="es" localized="No está empacada toda la cantidad de todos los artículos: complete solo con Enviar solo lo empacado, y las líneas se reducen a esa cantidad."/>
+    <moqui.basic.LocalizedMessage original="Rates &amp; Labels" locale="es" localized="Tarifas y etiquetas"/>
+    <moqui.basic.LocalizedMessage original="Refund Labels" locale="es" localized="Reembolsar etiquetas"/>
+    <moqui.basic.LocalizedMessage original="A refund voids the labels and changes nothing else: the shipment then needs a new label or a tracking code to ship." locale="es" localized="Un reembolso anula las etiquetas y no cambia nada más: el envío necesita entonces una etiqueta nueva o un código de seguimiento para salir."/>
+    <moqui.basic.LocalizedMessage original="Void these labels with the carrier?" locale="es" localized="¿Anular estas etiquetas con el transportista?"/>
+    <moqui.basic.LocalizedMessage original="Buys a return label for each package of the shipment that has none, from the shipment's carrier." locale="es" localized="Compra una etiqueta de devolución al transportista del envío para cada paquete que no la tenga."/>
+    <moqui.basic.LocalizedMessage original="Buy return labels" locale="es" localized="Comprar etiquetas de devolución"/>
+    <moqui.basic.LocalizedMessage original="Scan the product to pick" locale="es" localized="Escanee el producto por surtir"/>
+    <moqui.basic.LocalizedMessage original="Short ${shorted.result.quantityShort} of ${shorted.result.productId} recorded${                     shorted.result.physicalInventoryId ? '; recount ' + shorted.result.physicalInventoryId : ''}" locale="es" localized="Faltante de ${shorted.result.quantityShort} de ${shorted.result.productId} registrado${                     shorted.result.physicalInventoryId ? '; recount ' + shorted.result.physicalInventoryId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Put back ${putBackOut.result.quantity} of ${putBackOut.result.productId};                 ${putBackOut.result.quantityPicked} still picked" locale="es" localized="Se devolvieron ${putBackOut.result.quantity} de ${putBackOut.result.productId}; ${putBackOut.result.quantityPicked} siguen surtidos"/>
+    <moqui.basic.LocalizedMessage original="Shipment ${shipmentId} is picked${backorderText ? '; backordered ' + backorderText : ''}" locale="es" localized="El envío ${shipmentId} está surtido${backorderText ? '; backordered ' + backorderText : ''}"/>
+    <moqui.basic.LocalizedMessage original="Finish pick" locale="es" localized="Terminar surtido"/>
+    <moqui.basic.LocalizedMessage original="${productText} (${left} left)" locale="es" localized="${productText} (quedan ${left})"/>
+    <moqui.basic.LocalizedMessage original="${productText} (${picked} picked)" locale="es" localized="${productText} (surtido ${picked})"/>
+    <moqui.basic.LocalizedMessage original="Empty: all picked and not packed" locale="es" localized="Vacío: todo lo surtido y no empacado"/>
+    <moqui.basic.LocalizedMessage original="Empty: where each pick took it from" locale="es" localized="Vacío: de donde lo tomó cada surtido"/>
+    <moqui.basic.LocalizedMessage original="Put the stock back" locale="es" localized="Devolver las existencias"/>
+    <moqui.basic.LocalizedMessage original="Check scan" locale="es" localized="Escaneo de verificación"/>
+    <moqui.basic.LocalizedMessage original="Optional: a scan must be this line's product" locale="es" localized="Opcional: el escaneo debe ser del producto de esta línea"/>
+    <moqui.basic.LocalizedMessage original="Empty: what is left on the line" locale="es" localized="Vacío: lo que queda en la línea"/>
+    <moqui.basic.LocalizedMessage original="Scan any line" locale="es" localized="Escanear cualquier línea"/>
+    <moqui.basic.LocalizedMessage original="Picks the line of the product scanned" locale="es" localized="Surte la línea del producto escaneado"/>
+    <moqui.basic.LocalizedMessage original="Pick${pickContainerId ? ' into ' + pickContainerId : ''}" locale="es" localized="Surtir${pickContainerId ? ' into ' + pickContainerId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Held for inspection: ${result.qualityInspectionIds.join(', ')}" locale="es" localized="Retenido para inspección: ${result.qualityInspectionIds.join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Received ${receivedAll.result.lines?.length ?? 0} lines as expected; receipt ${shipmentId}                 is delivered" locale="es" localized="Se recibieron ${receivedAll.result.lines?.length ?? 0} líneas según lo previsto; la recepción ${shipmentId} está entregada"/>
+    <moqui.basic.LocalizedMessage original="${closedText}; receipt ${shipmentId} is ${closed.result.delivered ? 'delivered'                     : 'cancelled'}" locale="es" localized="${closedText}; la recepción ${shipmentId} está ${closed.result.delivered ? 'delivered'                     : 'cancelled'}"/>
+    <moqui.basic.LocalizedMessage original="Draft bill ${sourced.invoiceId} from the accepted quantity of receipt ${shipmentId}" locale="es" localized="Borrador de factura recibida ${sourced.invoiceId} por la cantidad aceptada de la recepción ${shipmentId}"/>
+    <moqui.basic.LocalizedMessage original="Receive all takes no lot or serial-tracked line, and these are still due: ${trackedDueText}. Receive                             them on their lines first; then Receive all takes the rest." locale="es" localized="Recibir todo no toma líneas con seguimiento por lote o serie, y estas siguen pendientes: ${trackedDueText}. Recíbalas primero en sus líneas; después Recibir todo toma el resto."/>
+    <moqui.basic.LocalizedMessage original="Every unit still due arrived as expected: it is accepted to the receipt step of the policy, and the                             receipt is delivered." locale="es" localized="Cada unidad aún pendiente llegó según lo previsto: se acepta en el paso de recepción de la política y la recepción queda entregada."/>
+    <moqui.basic.LocalizedMessage original="Backorder it on the next receipt" locale="es" localized="Dejarlo pendiente para la próxima recepción"/>
+    <moqui.basic.LocalizedMessage original="Finish short" locale="es" localized="Terminar con faltante"/>
+    <moqui.basic.LocalizedMessage original="Every line is received: the receipt is delivered." locale="es" localized="Todas las líneas están recibidas: la recepción queda entregada."/>
+    <moqui.basic.LocalizedMessage original="Draft bill" locale="es" localized="Crear borrador de factura"/>
+    <moqui.basic.LocalizedMessage original="A draft bill of the supplier for the quantity accepted on this receipt." locale="es" localized="Un borrador de factura del proveedor por la cantidad aceptada en esta recepción."/>
+    <moqui.basic.LocalizedMessage original="Id, pseudo id or another identifier; a pack counts its contents" locale="es" localized="ID, ID seudo u otro identificador; un paquete cuenta su contenido"/>
+    <moqui.basic.LocalizedMessage original="The unit counted; empty is the order line's" locale="es" localized="La unidad contada; vacío es la de la línea de la orden"/>
+    <moqui.basic.LocalizedMessage original="Reject reason" locale="es" localized="Motivo del rechazo"/>
+    <moqui.basic.LocalizedMessage original="Counted up for each accepted unit" locale="es" localized="Aumenta en uno por cada unidad aceptada"/>
+    <moqui.basic.LocalizedMessage original="One a line or comma separated; or a first serial" locale="es" localized="Uno por línea o separados por comas; o un primer número de serie"/>
+    <moqui.basic.LocalizedMessage original="Tracking ${tracked.result.trackingCode} recorded on shipment ${shipmentId}" locale="es" localized="Seguimiento ${tracked.result.trackingCode} registrado en el envío ${shipmentId}"/>
+    <moqui.basic.LocalizedMessage original="Delivery recorded for ${recorded.result.packages?.length == 1 ? 'package ' + recorded.result.packages[0] : 'the packages'} of shipment ${shipmentId}${                     recorded.result.shipmentDelivered ? '; the shipment is delivered' : ''}" locale="es" localized="Entrega registrada de ${recorded.result.packages?.length == 1 ? 'package ' + recorded.result.packages[0] : 'the packages'} del envío ${shipmentId}${                     recorded.result.shipmentDelivered ? '; the shipment is delivered' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Shipment ${shipmentId} is back to ${unshipped.result.statusId == 'ShipPacked' ? 'Packed'                     : 'Shipped'}" locale="es" localized="El envío ${shipmentId} vuelve a ${unshipped.result.statusId == 'ShipPacked' ? 'Packed'                     : 'Shipped'}"/>
+    <moqui.basic.LocalizedMessage original="Not ready to ship:" locale="es" localized="No está listo para enviarse:"/>
+    <moqui.basic.LocalizedMessage original="Ship the shipment? If a Shipment Shipped email is configured it is sent to the customer." locale="es" localized="¿Enviar el envío? Si hay configurado un correo de envío realizado, se envía al cliente."/>
+    <moqui.basic.LocalizedMessage original="Empty: the shipment's, else the organization's" locale="es" localized="Vacío: la del envío; si no, la de la organización"/>
+    <moqui.basic.LocalizedMessage original="Every package when empty" locale="es" localized="Todos los paquetes si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="What shows it was delivered, when no one is named" locale="es" localized="Qué demuestra que se entregó, cuando no se nombra a nadie"/>
+    <moqui.basic.LocalizedMessage original="Ship transfer" locale="es" localized="Enviar transferencia"/>
+    <moqui.basic.LocalizedMessage original="Ship the transfer? What was sent is then in transit to ${destinationFacility?.facilityName || destinationFacility?.facilityId || 'the destination'} until it is received there." locale="es" localized="¿Enviar la transferencia? Lo enviado queda entonces en tránsito a ${destinationFacility?.facilityName || destinationFacility?.facilityId || 'the destination'} hasta que se reciba allí."/>
+    <moqui.basic.LocalizedMessage original="Not all was sent: ${transferLeftText}. Ship short lowers each line to what was sent." locale="es" localized="No se envió todo: ${transferLeftText}. Enviar de menos reduce cada línea a lo que se envió."/>
+    <moqui.basic.LocalizedMessage original="Ship what was sent" locale="es" localized="Enviar lo que se envió"/>
+    <moqui.basic.LocalizedMessage original="Transfer lines" locale="es" localized="Líneas de la transferencia"/>
+    <moqui.basic.LocalizedMessage original="From asset" locale="es" localized="Del activo"/>
+    <moqui.basic.LocalizedMessage original="Empty: the stock the line's picks took" locale="es" localized="Vacío: las existencias que tomaron los surtidos de la línea"/>
+    <moqui.basic.LocalizedMessage original="Empty: what is left to send" locale="es" localized="Vacío: lo que queda por enviar"/>
+    <moqui.basic.LocalizedMessage original="Move straight to ${destinationFacility?.facilityName || destinationFacilityId}" locale="es" localized="Mover directamente a ${destinationFacility?.facilityName || destinationFacilityId}"/>
+    <moqui.basic.LocalizedMessage original="The stock stays the organization's, at the other facility, with nothing in transit." locale="es" localized="Las existencias siguen siendo de la organización, en la otra instalación, sin nada en tránsito."/>
+    <moqui.basic.LocalizedMessage original="Empty: the receipt step's" locale="es" localized="Vacío: la del paso de recepción"/>
 </entity-facade-xml>

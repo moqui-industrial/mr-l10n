@@ -320,4 +320,180 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="From Work" locale="zh" localized="来自工作"/>
     <moqui.basic.LocalizedMessage original="Dimensions ${uomDimensionCount}" locale="zh" localized="尺寸 ${uomDimensionCount}"/>
     <moqui.basic.LocalizedMessage original="Scan Product" locale="zh" localized="扫描产品"/>
+    <moqui.basic.LocalizedMessage original="${received.result.alreadyApplied ? 'Already received' : 'Received'} ${received.result.quantity}                 of ${received.result.productId}${received.result.locationSeqId ? ' to ' + received.result.locationSeqId : ''}" locale="zh" localized="${received.result.alreadyApplied ? 'Already received' : 'Received'} ${received.result.quantity} 的 ${received.result.productId}${received.result.locationSeqId ? ' to ' + received.result.locationSeqId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Empty: the putaway suggestion of the policy" locale="zh" localized="留空：采用策略的上架建议"/>
+    <moqui.basic.LocalizedMessage original="Select an existing Lot, for new enter Lot Number below" locale="zh" localized="选择现有批次；如需新批次，请在下方输入批号"/>
+    <moqui.basic.LocalizedMessage original="Empty: the policy's shelf life" locale="zh" localized="留空：采用策略的保质期"/>
+    <moqui.basic.LocalizedMessage original="Serials" locale="zh" localized="序列号"/>
+    <moqui.basic.LocalizedMessage original="One a line or comma separated, one a unit" locale="zh" localized="每行一个或以逗号分隔，每件一个"/>
+    <moqui.basic.LocalizedMessage original="Empty: the facility's organization" locale="zh" localized="留空：设施所属的组织"/>
+    <moqui.basic.LocalizedMessage original="No asset found for ID ${scanId}" locale="zh" localized="未找到 ID 为 ${scanId} 的资产"/>
+    <moqui.basic.LocalizedMessage original="Asset ${ec.resource.expand('AssetNameTemplate', '', asset)}" locale="zh" localized="资产 ${ec.resource.expand('AssetNameTemplate', '', asset)}"/>
+    <moqui.basic.LocalizedMessage original="New Event" locale="zh" localized="新建事件"/>
+    <moqui.basic.LocalizedMessage original="${scrapped.result.alreadyApplied ? 'Already scrapped' : 'Scrapped'} ${scrapped.result.quantity} of asset ${assetId}" locale="zh" localized="${scrapped.result.alreadyApplied ? 'Already scrapped' : 'Scrapped'} ${scrapped.result.quantity}，资产 ${assetId}"/>
+    <moqui.basic.LocalizedMessage original="Quarantined stock is released by its inspection's disposition." locale="zh" localized="隔离库存须通过其检验的处置来解除。"/>
+    <moqui.basic.LocalizedMessage original="Out of stock for good, posted by the reason. Reserved stock is not scrapped." locale="zh" localized="永久移出库存，并按原因过账。已预留的库存不会报废。"/>
+    <moqui.basic.LocalizedMessage original="All on hand when empty" locale="zh" localized="留空表示全部现有量"/>
+    <moqui.basic.LocalizedMessage original="Morgue location" locale="zh" localized="报废区位置"/>
+    <moqui.basic.LocalizedMessage original="Correct Cost &amp; Owner" locale="zh" localized="更正成本和所有者"/>
+    <moqui.basic.LocalizedMessage original="This re-posts every ledger transaction of this asset: its receipt, issuances and physical inventory changes. Use it only to correct data, never to change ownership for a business transaction like a sale." locale="zh" localized="这会将此资产的每笔总账交易重新过账：其收货、发出和实地盘点变更。仅用于更正数据，切勿用于因销售等业务交易而变更所有权。"/>
+    <moqui.basic.LocalizedMessage original="Re-post this asset's ledger history?" locale="zh" localized="重新过账此资产的总账历史？"/>
+    <moqui.basic.LocalizedMessage original="End of Life" locale="zh" localized="寿命终止"/>
+    <moqui.basic.LocalizedMessage original="Salvage" locale="zh" localized="残值"/>
+    <moqui.basic.LocalizedMessage original="Status History (${statusHistoryList?.length ?? 0})" locale="zh" localized="状态历史（${statusHistoryList?.length ?? 0}）"/>
+    <moqui.basic.LocalizedMessage original="Reservations (${assetReservationList?.length ?? 0})" locale="zh" localized="预留（${assetReservationList?.length ?? 0}）"/>
+    <moqui.basic.LocalizedMessage original="Recent Detail History (${assetDetailList?.length ?? 0})" locale="zh" localized="近期明细历史（${assetDetailList?.length ?? 0}）"/>
+    <moqui.basic.LocalizedMessage original="Maintenance ${assetMaintenanceId} of asset ${assetId}" locale="zh" localized="资产 ${assetId} 的维护 ${assetMaintenanceId}"/>
+    <moqui.basic.LocalizedMessage original="Add Planned Maintenance" locale="zh" localized="添加计划维护"/>
+    <moqui.basic.LocalizedMessage original="Add Other Maintenance" locale="zh" localized="添加其他维护"/>
+    <moqui.basic.LocalizedMessage original="New Meter Reading" locale="zh" localized="新建仪表读数"/>
+    <moqui.basic.LocalizedMessage original="Meter Type" locale="zh" localized="仪表类型"/>
+    <moqui.basic.LocalizedMessage original="Read At" locale="zh" localized="读数时间"/>
+    <moqui.basic.LocalizedMessage original="Meter reset" locale="zh" localized="仪表归零"/>
+    <moqui.basic.LocalizedMessage original="Required for a reset" locale="zh" localized="归零时必填"/>
+    <moqui.basic.LocalizedMessage original="Change Holder" locale="zh" localized="更换持有人"/>
+    <moqui.basic.LocalizedMessage original="New Registration" locale="zh" localized="新建登记"/>
+    <moqui.basic.LocalizedMessage original="Gov Agency Party ID" locale="zh" localized="政府机构"/>
+    <moqui.basic.LocalizedMessage original="Available To Promise Diff" locale="zh" localized="可承诺量差额"/>
+    <moqui.basic.LocalizedMessage original="Asset, serial, lot, product or owner" locale="zh" localized="资产、序列号、批次、产品或所有者"/>
+    <moqui.basic.LocalizedMessage original="New Equipment" locale="zh" localized="新建设备"/>
+    <moqui.basic.LocalizedMessage original="Equipment one of your organizations owns, in use. For accounting and traceability record an equipment purchase with a purchase order, an incoming shipment and a payable invoice; this form is for equipment you have already." locale="zh" localized="您的某个组织拥有且正在使用的设备。为便于会计处理和追溯，购买设备请通过采购订单、入库发货单和应付发票登记；此表单用于您已有的设备。"/>
+    <moqui.basic.LocalizedMessage original="Bulk Cost Update" locale="zh" localized="批量更新成本"/>
+    <moqui.basic.LocalizedMessage original="Put the selected assets on hold" locale="zh" localized="暂挂所选资产"/>
+    <moqui.basic.LocalizedMessage original="Quarantine the selected assets" locale="zh" localized="隔离所选资产"/>
+    <moqui.basic.LocalizedMessage original="Move the selected assets" locale="zh" localized="移动所选资产"/>
+    <moqui.basic.LocalizedMessage original="Or container" locale="zh" localized="或容器"/>
+    <moqui.basic.LocalizedMessage original="Scrap the selected assets" locale="zh" localized="报废所选资产"/>
+    <moqui.basic.LocalizedMessage original="Each asset is taken out of stock whole and posted by the reason. Reserved or quarantined stock is not scrapped." locale="zh" localized="每项资产整体移出库存，并按原因过账。已预留或已隔离的库存不会报废。"/>
+    <moqui.basic.LocalizedMessage original="Only stock on hand" locale="zh" localized="仅有现有量的库存"/>
+    <moqui.basic.LocalizedMessage original="Available To Promise Total" locale="zh" localized="可承诺量合计"/>
+    <moqui.basic.LocalizedMessage original="Empty: the standard cost, else the latest acquire cost" locale="zh" localized="留空：采用标准成本，否则采用最近的取得成本"/>
+    <moqui.basic.LocalizedMessage original="Physical Diff" locale="zh" localized="盘点差异"/>
+    <moqui.basic.LocalizedMessage original="each" locale="zh" localized="每件"/>
+    <moqui.basic.LocalizedMessage original="Adjust Stock" locale="zh" localized="调整库存"/>
+    <moqui.basic.LocalizedMessage original="Adjust ${productId} at ${facility?.facilityName || facilityId} · location ${locationSeqId || 'none'} · lot ${lotId || 'none'}${statusId ? ' · ' + statusId : ''}" locale="zh" localized="调整 ${facility?.facilityName || facilityId} 的 ${productId} · 位置 ${locationSeqId || 'none'} · 批次 ${lotId || 'none'}${statusId ? ' · ' + statusId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Back to the summary" locale="zh" localized="返回汇总"/>
+    <moqui.basic.LocalizedMessage original="${lotId}: ${pseudoId||mfgParty?.pseudoId||''} ${lotNumber||'No Lot #'} Mfg ${ec.l10n.format(manufacturedDate, 'yyyy-MM-dd')||'N/A'} Exp ${ec.l10n.format(expirationDate, 'yyyy-MM-dd')} QOH ${ec.l10n.format(qohByLotId[lotId], null)}" locale="zh" localized="${lotId}：${pseudoId||mfgParty?.pseudoId||''} ${lotNumber||'No Lot #'} 生产 ${ec.l10n.format(manufacturedDate, 'yyyy-MM-dd')||'N/A'} 过期 ${ec.l10n.format(expirationDate, 'yyyy-MM-dd')} QOH ${ec.l10n.format(qohByLotId[lotId], null)}"/>
+    <moqui.basic.LocalizedMessage original="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} ${moved.result.quantity} of asset                 ${assetId} to ${moved.result.toContainerId || moved.result.toLocationSeqId}" locale="zh" localized="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} ${moved.result.quantity}：资产 ${assetId} 至 ${moved.result.toContainerId || moved.result.toLocationSeqId}"/>
+    <moqui.basic.LocalizedMessage original="Moved equipment ${assetId} to ${toFacilityId}${toLocationSeqId ? ' ' + toLocationSeqId : ''}" locale="zh" localized="已将设备 ${assetId} 移至 ${toFacilityId}${toLocationSeqId ? ' ' + toLocationSeqId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Move Equipment" locale="zh" localized="移动设备"/>
+    <moqui.basic.LocalizedMessage original="Asset pool ${assetPool?.description || assetPoolId}" locale="zh" localized="资产池 ${assetPool?.description || assetPoolId}"/>
+    <moqui.basic.LocalizedMessage original="Remove from the pool" locale="zh" localized="从池中移除"/>
+    <moqui.basic.LocalizedMessage original="Add Store" locale="zh" localized="添加商店"/>
+    <moqui.basic.LocalizedMessage original="Create Pool" locale="zh" localized="创建池"/>
+    <moqui.basic.LocalizedMessage original="Container ${containerId} moved to ${locationSeqId} with ${moved.result.assets?.length || 0} assets" locale="zh" localized="容器 ${containerId} 已移至 ${locationSeqId}，含 ${moved.result.assets?.length || 0} 项资产"/>
+    <moqui.basic.LocalizedMessage original="Container ${container?.description || containerId}" locale="zh" localized="容器 ${container?.description || containerId}"/>
+    <moqui.basic.LocalizedMessage original="Pick &amp; Move to Container" locale="zh" localized="拣货并移至容器"/>
+    <moqui.basic.LocalizedMessage original="Move reason" locale="zh" localized="移动原因"/>
+    <moqui.basic.LocalizedMessage original="Add Asset" locale="zh" localized="添加资产"/>
+    <moqui.basic.LocalizedMessage original="Empty: the whole asset" locale="zh" localized="留空：整项资产"/>
+    <moqui.basic.LocalizedMessage original="Create Container" locale="zh" localized="创建容器"/>
+    <moqui.basic.LocalizedMessage original="Container Type Enum ID" locale="zh" localized="容器类型"/>
+    <moqui.basic.LocalizedMessage original="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} container ${containerId} to                 ${moved.result.toLocationSeqId} with ${moved.result.assets?.length || 0} assets" locale="zh" localized="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} 容器 ${containerId} 至 ${moved.result.toLocationSeqId}，含 ${moved.result.assets?.length || 0} 项资产"/>
+    <moqui.basic.LocalizedMessage original="${corrected.result.alreadyApplied ? 'Already corrected' : 'Corrected'} lot ${lotId}: ${correctedText}" locale="zh" localized="${corrected.result.alreadyApplied ? 'Already corrected' : 'Corrected'} 批次 ${lotId}：${correctedText}"/>
+    <moqui.basic.LocalizedMessage original="New Lot" locale="zh" localized="新建批次"/>
+    <moqui.basic.LocalizedMessage original="Mfg Party ID" locale="zh" localized="制造商"/>
+    <moqui.basic.LocalizedMessage original="Expiring within ${nearDays} days" locale="zh" localized="${nearDays} 天内过期"/>
+    <moqui.basic.LocalizedMessage original="Correct lot ${lotNumber || lotId}" locale="zh" localized="更正批次 ${lotNumber || lotId}"/>
+    <moqui.basic.LocalizedMessage original="Now: number ${lotNumber || 'none'}, manufactured ${manufacturedDate ? ec.l10n.format(manufacturedDate, 'yyyy-MM-dd') : 'none'}, expires ${expiryLabel.text || 'never'}. Only the fields you fill change; extending the expiry releases no quarantine." locale="zh" localized="当前：批号 ${lotNumber || 'none'}，生产日期 ${manufacturedDate ? ec.l10n.format(manufacturedDate, 'yyyy-MM-dd') : 'none'}，过期日期 ${expiryLabel.text || 'never'}。仅更改您填写的字段；延长有效期不会解除隔离。"/>
+    <moqui.basic.LocalizedMessage original="Remove the expiry" locale="zh" localized="移除有效期"/>
+    <moqui.basic.LocalizedMessage original="Scrap stock" locale="zh" localized="报废库存"/>
+    <moqui.basic.LocalizedMessage original="Scrap the stock of lot ${lotNumber || lotId}" locale="zh" localized="报废批次 ${lotNumber || lotId} 的库存"/>
+    <moqui.basic.LocalizedMessage original="Each asset of the lot with stock on hand is scrapped whole: out of stock, posted by the reason. Reserved or quarantined stock is not scrapped." locale="zh" localized="批次中每项有现有库存的资产整体报废：移出库存，并按原因过账。已预留或已隔离的库存不会报废。"/>
+    <moqui.basic.LocalizedMessage original="Physical inventory ${physicalInventoryId}" locale="zh" localized="实地盘点 ${physicalInventoryId}"/>
+    <moqui.basic.LocalizedMessage original="Cancel the selected counts" locale="zh" localized="取消所选盘点"/>
+    <moqui.basic.LocalizedMessage original="Cancel counts" locale="zh" localized="取消盘点"/>
+    <moqui.basic.LocalizedMessage original="Products (QOH change)" locale="zh" localized="产品（QOH 变动）"/>
+    <moqui.basic.LocalizedMessage original="Category Tree" locale="zh" localized="类别树"/>
+    <moqui.basic.LocalizedMessage original="Category ${productCategoryId} moved" locale="zh" localized="类别 ${productCategoryId} 已移动"/>
+    <moqui.basic.LocalizedMessage original="Categories · ${categoryCount} categories in ${placementCount} places" locale="zh" localized="类别 · ${categoryCount} 个类别，位于 ${placementCount} 处"/>
+    <moqui.basic.LocalizedMessage original="Move ${categoryName || productCategoryId}; its other parents stay" locale="zh" localized="移动 ${categoryName || productCategoryId}；其他上级类别保持不变"/>
+    <moqui.basic.LocalizedMessage original="Empty: a top-level category" locale="zh" localized="留空：顶级类别"/>
+    <moqui.basic.LocalizedMessage original="Category ${productCategoryId}" locale="zh" localized="类别 ${productCategoryId}"/>
+    <moqui.basic.LocalizedMessage original="This document's file is not in its record's content folder" locale="zh" localized="此文档的文件不在其记录的内容文件夹中"/>
+    <moqui.basic.LocalizedMessage original="Diff Prev" locale="zh" localized="对比上一版"/>
+    <moqui.basic.LocalizedMessage original="Diff Cur" locale="zh" localized="对比当前"/>
+    <moqui.basic.LocalizedMessage original="Upload Content" locale="zh" localized="上传内容"/>
+    <moqui.basic.LocalizedMessage original="New by Location" locale="zh" localized="按位置新建"/>
+    <moqui.basic.LocalizedMessage original="New HTML Content" locale="zh" localized="新建 HTML 内容"/>
+    <moqui.basic.LocalizedMessage original="Category Content Type Enum ID" locale="zh" localized="类别内容类型"/>
+    <moqui.basic.LocalizedMessage original="Category not found with ID ${productCategoryId}" locale="zh" localized="未找到 ID 为 ${productCategoryId} 的类别"/>
+    <moqui.basic.LocalizedMessage original="Category ${category?.categoryName || productCategoryId}" locale="zh" localized="类别 ${category?.categoryName || productCategoryId}"/>
+    <moqui.basic.LocalizedMessage original="Tree" locale="zh" localized="树"/>
+    <moqui.basic.LocalizedMessage original="Delete the category ${category.categoryName || productCategoryId}? It cannot be undone." locale="zh" localized="删除类别 ${category.categoryName || productCategoryId}？此操作无法撤销。"/>
+    <moqui.basic.LocalizedMessage original="Add Child Category" locale="zh" localized="添加下级类别"/>
+    <moqui.basic.LocalizedMessage original="New Category Identification" locale="zh" localized="新建类别标识"/>
+    <moqui.basic.LocalizedMessage original="Add Parent" locale="zh" localized="添加上级"/>
+    <moqui.basic.LocalizedMessage original="Move from ${categoryName || parentProductCategoryId}; other parents stay" locale="zh" localized="从 ${categoryName || parentProductCategoryId} 移出；其他上级类别保持不变"/>
+    <moqui.basic.LocalizedMessage original="Apply Feature Group" locale="zh" localized="应用特性组"/>
+    <moqui.basic.LocalizedMessage original="Add Product" locale="zh" localized="添加产品"/>
+    <moqui.basic.LocalizedMessage original="New Category" locale="zh" localized="新建类别"/>
+    <moqui.basic.LocalizedMessage original="Feature not found with ID ${productFeatureId}" locale="zh" localized="未找到 ID 为 ${productFeatureId} 的特性"/>
+    <moqui.basic.LocalizedMessage original="Feature ${feature?.description || productFeatureId}" locale="zh" localized="特性 ${feature?.description || productFeatureId}"/>
+    <moqui.basic.LocalizedMessage original="Add To Feature Group" locale="zh" localized="添加到特性组"/>
+    <moqui.basic.LocalizedMessage original="Add To Product" locale="zh" localized="添加到产品"/>
+    <moqui.basic.LocalizedMessage original="Feature group ${featureGroup?.description || productFeatureGroupId}" locale="zh" localized="特性组 ${featureGroup?.description || productFeatureGroupId}"/>
+    <moqui.basic.LocalizedMessage original="Apply to Category" locale="zh" localized="应用到类别"/>
+    <moqui.basic.LocalizedMessage original="New Feature Group" locale="zh" localized="新建特性组"/>
+    <moqui.basic.LocalizedMessage original="Product Content Type Enum ID" locale="zh" localized="产品内容类型"/>
+    <moqui.basic.LocalizedMessage original="Add Assoc" locale="zh" localized="添加关联"/>
+    <moqui.basic.LocalizedMessage original="Generate variants" locale="zh" localized="生成变体"/>
+    <moqui.basic.LocalizedMessage original="Product not found with ID ${productId}" locale="zh" localized="未找到 ID 为 ${productId} 的产品"/>
+    <moqui.basic.LocalizedMessage original="Product ${product.pseudoId || productId} · ${statusItem?.description || effectiveStatusId} · ${product.productName || ''}${productTypeEnum ? ' · ' + productTypeEnum.description : ''}${ownerName ? ' · ' + ownerName : ''}" locale="zh" localized="产品 ${product.pseudoId || productId} · ${statusItem?.description || effectiveStatusId} · ${product.productName || ''}${productTypeEnum ? ' · ' + productTypeEnum.description : ''}${ownerName ? ' · ' + ownerName : ''}"/>
+    <moqui.basic.LocalizedMessage original="Make ${product.productName || productId} obsolete? It cannot be activated again." locale="zh" localized="将 ${product.productName || productId} 标为淘汰？之后无法再次启用。"/>
+    <moqui.basic.LocalizedMessage original="Delete the draft ${product.productName || productId}? It cannot be undone." locale="zh" localized="删除草稿 ${product.productName || productId}？此操作无法撤销。"/>
+    <moqui.basic.LocalizedMessage original="Changed only on an unused draft" locale="zh" localized="仅可在未使用的草稿上更改"/>
+    <moqui.basic.LocalizedMessage original="Support Ends" locale="zh" localized="支持结束日期"/>
+    <moqui.basic.LocalizedMessage original="Identification ${productIdentificationList.length}" locale="zh" localized="标识 ${productIdentificationList.length}"/>
+    <moqui.basic.LocalizedMessage original="Add Identification" locale="zh" localized="添加标识"/>
+    <moqui.basic.LocalizedMessage original="Made by the organization's identifier policy for the type, where it generates" locale="zh" localized="若组织针对该类型的标识策略可自动生成，则由其生成"/>
+    <moqui.basic.LocalizedMessage original="Generate and assign" locale="zh" localized="生成并分配"/>
+    <moqui.basic.LocalizedMessage original="Other Identification ${productOtherIdentificationList.length}" locale="zh" localized="其他标识 ${productOtherIdentificationList.length}"/>
+    <moqui.basic.LocalizedMessage original="Add Other Identification" locale="zh" localized="添加其他标识"/>
+    <moqui.basic.LocalizedMessage original="Features ${featureCount}" locale="zh" localized="特性 ${featureCount}"/>
+    <moqui.basic.LocalizedMessage original="Apply New Feature" locale="zh" localized="应用新特性"/>
+    <moqui.basic.LocalizedMessage original="Apply Feature" locale="zh" localized="应用特性"/>
+    <moqui.basic.LocalizedMessage original="Add Dimension" locale="zh" localized="添加尺寸"/>
+    <moqui.basic.LocalizedMessage original="Facility Locations ${locationCount}" locale="zh" localized="设施位置 ${locationCount}"/>
+    <moqui.basic.LocalizedMessage original="Add Location" locale="zh" localized="添加位置"/>
+    <moqui.basic.LocalizedMessage original="Remove location" locale="zh" localized="移除位置"/>
+    <moqui.basic.LocalizedMessage original="Meters ${meterCount}" locale="zh" localized="仪表 ${meterCount}"/>
+    <moqui.basic.LocalizedMessage original="Add Meter" locale="zh" localized="添加仪表"/>
+    <moqui.basic.LocalizedMessage original="Scheduled Maintenance ${maintenanceCount}" locale="zh" localized="计划维护 ${maintenanceCount}"/>
+    <moqui.basic.LocalizedMessage original="Add Maintenance" locale="zh" localized="添加维护"/>
+    <moqui.basic.LocalizedMessage original="Product id or name; Enter finds" locale="zh" localized="产品 ID 或名称；按回车键查找"/>
+    <moqui.basic.LocalizedMessage original="New Product" locale="zh" localized="新建产品"/>
+    <moqui.basic.LocalizedMessage original="Change prices" locale="zh" localized="更改价格"/>
+    <moqui.basic.LocalizedMessage original="Change the prices of the selected products" locale="zh" localized="更改所选产品的价格"/>
+    <moqui.basic.LocalizedMessage original="By percent" locale="zh" localized="按百分比"/>
+    <moqui.basic.LocalizedMessage original="By amount" locale="zh" localized="按金额"/>
+    <moqui.basic.LocalizedMessage original="To a fixed price" locale="zh" localized="改为固定价格"/>
+    <moqui.basic.LocalizedMessage original="10 is 10% or 10.00; a negative value lowers" locale="zh" localized="10 表示 10% 或 10.00；负值表示降价"/>
+    <moqui.basic.LocalizedMessage original="Every type when empty" locale="zh" localized="留空表示所有类型"/>
+    <moqui.basic.LocalizedMessage original="Review changes" locale="zh" localized="复核更改"/>
+    <moqui.basic.LocalizedMessage original="Add the selected products to a category" locale="zh" localized="将所选产品添加到类别"/>
+    <moqui.basic.LocalizedMessage original="Give the selected products a feature" locale="zh" localized="为所选产品添加特性"/>
+    <moqui.basic.LocalizedMessage original="Product Class Enum ID" locale="zh" localized="产品类别"/>
+    <moqui.basic.LocalizedMessage original="The id, pseudo id, or a product or other identifier's value, as typed" locale="zh" localized="ID、伪 ID，或产品标识及其他标识的值，按输入内容匹配"/>
+    <moqui.basic.LocalizedMessage original="Price Change" locale="zh" localized="价格变更"/>
+    <moqui.basic.LocalizedMessage original="${applied.successCount} price changes applied" locale="zh" localized="已应用 ${applied.successCount} 项价格变更"/>
+    <moqui.basic.LocalizedMessage original="${applied.failedCount} price changes not applied" locale="zh" localized="${applied.failedCount} 项价格变更未应用"/>
+    <moqui.basic.LocalizedMessage original="This price change is not available." locale="zh" localized="此价格变更不可用。"/>
+    <moqui.basic.LocalizedMessage original="Find Product" locale="zh" localized="查找产品"/>
+    <moqui.basic.LocalizedMessage original="Price change ${operationKey} · ${change.readyCount ?? 0} ready · ${change.failedCount ?? 0} left out${applyDone ? ' · ' + (change.successCount ?? 0) + ' applied' : ''}" locale="zh" localized="价格变更 ${operationKey} · ${change.readyCount ?? 0} 项就绪 · ${change.failedCount ?? 0} 项未纳入${applyDone ? ' · ' + (change.successCount ?? 0) + ' applied' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Variants of ${product.pseudoId || productId} · ${product.productName || ''} · ${built.totalCount} combinations${built.existingCount ? ' · ' + built.existingCount + ' of this page already variants' : ''}" locale="zh" localized="${product.pseudoId || productId} 的变体 · ${product.productName || ''} · ${built.totalCount} 种组合${built.existingCount ? ' · ' + built.existingCount + ' of this page already variants' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Previous page" locale="zh" localized="上一页"/>
+    <moqui.basic.LocalizedMessage original="Every group of the product's categories when none is chosen" locale="zh" localized="未选择时，采用产品各类别的所有组"/>
+    <moqui.basic.LocalizedMessage original="Make variants" locale="zh" localized="创建变体"/>
+    <moqui.basic.LocalizedMessage original="Combination" locale="zh" localized="组合"/>
+    <moqui.basic.LocalizedMessage original="Variant" locale="zh" localized="变体"/>
+    <moqui.basic.LocalizedMessage original="Extra" locale="zh" localized="附加金额"/>
+    <moqui.basic.LocalizedMessage original="Add All to Category" locale="zh" localized="全部添加到类别"/>
+    <moqui.basic.LocalizedMessage original="Remove All from Category" locale="zh" localized="全部从类别移除"/>
+    <moqui.basic.LocalizedMessage original="Add Feature to All" locale="zh" localized="为全部添加特性"/>
+    <moqui.basic.LocalizedMessage original="Remove Feature from All" locale="zh" localized="从全部移除特性"/>
+    <moqui.basic.LocalizedMessage original="Add to Category" locale="zh" localized="添加到类别"/>
+    <moqui.basic.LocalizedMessage original="Remove from Category" locale="zh" localized="从类别移除"/>
+    <moqui.basic.LocalizedMessage original="Add Feature" locale="zh" localized="添加特性"/>
+    <moqui.basic.LocalizedMessage original="Remove Feature" locale="zh" localized="移除特性"/>
 </entity-facade-xml>

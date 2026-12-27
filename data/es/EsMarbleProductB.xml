@@ -320,4 +320,180 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="From Work" locale="es" localized="Del trabajo"/>
     <moqui.basic.LocalizedMessage original="Dimensions ${uomDimensionCount}" locale="es" localized="Dimensiones ${uomDimensionCount}"/>
     <moqui.basic.LocalizedMessage original="Scan Product" locale="es" localized="Escanear producto"/>
+    <moqui.basic.LocalizedMessage original="${received.result.alreadyApplied ? 'Already received' : 'Received'} ${received.result.quantity}                 of ${received.result.productId}${received.result.locationSeqId ? ' to ' + received.result.locationSeqId : ''}" locale="es" localized="${received.result.alreadyApplied ? 'Already received' : 'Received'} ${received.result.quantity} de ${received.result.productId}${received.result.locationSeqId ? ' to ' + received.result.locationSeqId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Empty: the putaway suggestion of the policy" locale="es" localized="Vacío: la sugerencia de ubicación de la política"/>
+    <moqui.basic.LocalizedMessage original="Select an existing Lot, for new enter Lot Number below" locale="es" localized="Seleccione un lote existente; para uno nuevo, introduzca el número de lote abajo"/>
+    <moqui.basic.LocalizedMessage original="Empty: the policy's shelf life" locale="es" localized="Vacío: la vida útil de la política"/>
+    <moqui.basic.LocalizedMessage original="Serials" locale="es" localized="Números de serie"/>
+    <moqui.basic.LocalizedMessage original="One a line or comma separated, one a unit" locale="es" localized="Uno por línea o separados por comas, uno por unidad"/>
+    <moqui.basic.LocalizedMessage original="Empty: the facility's organization" locale="es" localized="Vacío: la organización de la instalación"/>
+    <moqui.basic.LocalizedMessage original="No asset found for ID ${scanId}" locale="es" localized="No se encontró ningún activo con el ID ${scanId}"/>
+    <moqui.basic.LocalizedMessage original="Asset ${ec.resource.expand('AssetNameTemplate', '', asset)}" locale="es" localized="Activo ${ec.resource.expand('AssetNameTemplate', '', asset)}"/>
+    <moqui.basic.LocalizedMessage original="New Event" locale="es" localized="Nuevo evento"/>
+    <moqui.basic.LocalizedMessage original="${scrapped.result.alreadyApplied ? 'Already scrapped' : 'Scrapped'} ${scrapped.result.quantity} of asset ${assetId}" locale="es" localized="${scrapped.result.alreadyApplied ? 'Already scrapped' : 'Scrapped'} ${scrapped.result.quantity} del activo ${assetId}"/>
+    <moqui.basic.LocalizedMessage original="Quarantined stock is released by its inspection's disposition." locale="es" localized="Las existencias en cuarentena se liberan con la disposición de su inspección."/>
+    <moqui.basic.LocalizedMessage original="Out of stock for good, posted by the reason. Reserved stock is not scrapped." locale="es" localized="Salen de existencias definitivamente y se contabilizan según el motivo. Las existencias reservadas no se dan de merma."/>
+    <moqui.basic.LocalizedMessage original="All on hand when empty" locale="es" localized="Todo lo que hay en existencia si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="Morgue location" locale="es" localized="Ubicación de baja"/>
+    <moqui.basic.LocalizedMessage original="Correct Cost &amp; Owner" locale="es" localized="Corregir costo y propietario"/>
+    <moqui.basic.LocalizedMessage original="This re-posts every ledger transaction of this asset: its receipt, issuances and physical inventory changes. Use it only to correct data, never to change ownership for a business transaction like a sale." locale="es" localized="Vuelve a contabilizar todas las transacciones contables de este activo: su recepción, sus salidas y sus cambios de inventario físico. Úselo solo para corregir datos, nunca para cambiar la propiedad por una transacción comercial como una venta."/>
+    <moqui.basic.LocalizedMessage original="Re-post this asset's ledger history?" locale="es" localized="¿Volver a contabilizar el historial contable de este activo?"/>
+    <moqui.basic.LocalizedMessage original="End of Life" locale="es" localized="Fin de la vida útil"/>
+    <moqui.basic.LocalizedMessage original="Salvage" locale="es" localized="Valor de salvamento"/>
+    <moqui.basic.LocalizedMessage original="Status History (${statusHistoryList?.length ?? 0})" locale="es" localized="Historial de estado (${statusHistoryList?.length ?? 0})"/>
+    <moqui.basic.LocalizedMessage original="Reservations (${assetReservationList?.length ?? 0})" locale="es" localized="Reservas (${assetReservationList?.length ?? 0})"/>
+    <moqui.basic.LocalizedMessage original="Recent Detail History (${assetDetailList?.length ?? 0})" locale="es" localized="Historial de detalle reciente (${assetDetailList?.length ?? 0})"/>
+    <moqui.basic.LocalizedMessage original="Maintenance ${assetMaintenanceId} of asset ${assetId}" locale="es" localized="Mantenimiento ${assetMaintenanceId} del activo ${assetId}"/>
+    <moqui.basic.LocalizedMessage original="Add Planned Maintenance" locale="es" localized="Añadir mantenimiento planificado"/>
+    <moqui.basic.LocalizedMessage original="Add Other Maintenance" locale="es" localized="Añadir otro mantenimiento"/>
+    <moqui.basic.LocalizedMessage original="New Meter Reading" locale="es" localized="Nueva lectura de medidor"/>
+    <moqui.basic.LocalizedMessage original="Meter Type" locale="es" localized="Tipo de medidor"/>
+    <moqui.basic.LocalizedMessage original="Read At" locale="es" localized="Leído el"/>
+    <moqui.basic.LocalizedMessage original="Meter reset" locale="es" localized="Reinicio del medidor"/>
+    <moqui.basic.LocalizedMessage original="Required for a reset" locale="es" localized="Obligatorio para un reinicio"/>
+    <moqui.basic.LocalizedMessage original="Change Holder" locale="es" localized="Cambiar responsable"/>
+    <moqui.basic.LocalizedMessage original="New Registration" locale="es" localized="Nuevo registro"/>
+    <moqui.basic.LocalizedMessage original="Gov Agency Party ID" locale="es" localized="Organismo gubernamental"/>
+    <moqui.basic.LocalizedMessage original="Available To Promise Diff" locale="es" localized="Dif. de disponible para prometer"/>
+    <moqui.basic.LocalizedMessage original="Asset, serial, lot, product or owner" locale="es" localized="Activo, serie, lote, producto o propietario"/>
+    <moqui.basic.LocalizedMessage original="New Equipment" locale="es" localized="Nuevo equipo"/>
+    <moqui.basic.LocalizedMessage original="Equipment one of your organizations owns, in use. For accounting and traceability record an equipment purchase with a purchase order, an incoming shipment and a payable invoice; this form is for equipment you have already." locale="es" localized="Equipo en uso que es propiedad de una de sus organizaciones. Para la contabilidad y la trazabilidad, registre la compra de un equipo con una orden de compra, un envío de entrada y una factura por pagar; este formulario es para el equipo que ya tiene."/>
+    <moqui.basic.LocalizedMessage original="Bulk Cost Update" locale="es" localized="Actualización masiva de costos"/>
+    <moqui.basic.LocalizedMessage original="Put the selected assets on hold" locale="es" localized="Retener los activos seleccionados"/>
+    <moqui.basic.LocalizedMessage original="Quarantine the selected assets" locale="es" localized="Poner en cuarentena los activos seleccionados"/>
+    <moqui.basic.LocalizedMessage original="Move the selected assets" locale="es" localized="Mover los activos seleccionados"/>
+    <moqui.basic.LocalizedMessage original="Or container" locale="es" localized="O contenedor"/>
+    <moqui.basic.LocalizedMessage original="Scrap the selected assets" locale="es" localized="Dar de merma los activos seleccionados"/>
+    <moqui.basic.LocalizedMessage original="Each asset is taken out of stock whole and posted by the reason. Reserved or quarantined stock is not scrapped." locale="es" localized="Cada activo sale completo de existencias y se contabiliza según el motivo. Las existencias reservadas o en cuarentena no se dan de merma."/>
+    <moqui.basic.LocalizedMessage original="Only stock on hand" locale="es" localized="Solo lo que hay en existencia"/>
+    <moqui.basic.LocalizedMessage original="Available To Promise Total" locale="es" localized="Total disponible para prometer"/>
+    <moqui.basic.LocalizedMessage original="Empty: the standard cost, else the latest acquire cost" locale="es" localized="Vacío: el costo estándar; si no hay, el último costo de adquisición"/>
+    <moqui.basic.LocalizedMessage original="Physical Diff" locale="es" localized="Diferencia física"/>
+    <moqui.basic.LocalizedMessage original="each" locale="es" localized="unidad"/>
+    <moqui.basic.LocalizedMessage original="Adjust Stock" locale="es" localized="Ajustar existencias"/>
+    <moqui.basic.LocalizedMessage original="Adjust ${productId} at ${facility?.facilityName || facilityId} · location ${locationSeqId || 'none'} · lot ${lotId || 'none'}${statusId ? ' · ' + statusId : ''}" locale="es" localized="Ajustar ${productId} en ${facility?.facilityName || facilityId} · ubicación ${locationSeqId || 'none'} · lote ${lotId || 'none'}${statusId ? ' · ' + statusId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Back to the summary" locale="es" localized="Volver al resumen"/>
+    <moqui.basic.LocalizedMessage original="${lotId}: ${pseudoId||mfgParty?.pseudoId||''} ${lotNumber||'No Lot #'} Mfg ${ec.l10n.format(manufacturedDate, 'yyyy-MM-dd')||'N/A'} Exp ${ec.l10n.format(expirationDate, 'yyyy-MM-dd')} QOH ${ec.l10n.format(qohByLotId[lotId], null)}" locale="es" localized="${lotId}: ${pseudoId||mfgParty?.pseudoId||''} ${lotNumber||'No Lot #'} Fab. ${ec.l10n.format(manufacturedDate, 'yyyy-MM-dd')||'N/A'} Cad. ${ec.l10n.format(expirationDate, 'yyyy-MM-dd')} QOH ${ec.l10n.format(qohByLotId[lotId], null)}"/>
+    <moqui.basic.LocalizedMessage original="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} ${moved.result.quantity} of asset                 ${assetId} to ${moved.result.toContainerId || moved.result.toLocationSeqId}" locale="es" localized="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} ${moved.result.quantity} del activo ${assetId} a ${moved.result.toContainerId || moved.result.toLocationSeqId}"/>
+    <moqui.basic.LocalizedMessage original="Moved equipment ${assetId} to ${toFacilityId}${toLocationSeqId ? ' ' + toLocationSeqId : ''}" locale="es" localized="Se movió el equipo ${assetId} a ${toFacilityId}${toLocationSeqId ? ' ' + toLocationSeqId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Move Equipment" locale="es" localized="Mover equipo"/>
+    <moqui.basic.LocalizedMessage original="Asset pool ${assetPool?.description || assetPoolId}" locale="es" localized="Grupo de activos ${assetPool?.description || assetPoolId}"/>
+    <moqui.basic.LocalizedMessage original="Remove from the pool" locale="es" localized="Quitar del grupo"/>
+    <moqui.basic.LocalizedMessage original="Add Store" locale="es" localized="Añadir tienda"/>
+    <moqui.basic.LocalizedMessage original="Create Pool" locale="es" localized="Crear grupo"/>
+    <moqui.basic.LocalizedMessage original="Container ${containerId} moved to ${locationSeqId} with ${moved.result.assets?.length || 0} assets" locale="es" localized="Contenedor ${containerId} movido a ${locationSeqId} con ${moved.result.assets?.length || 0} activos"/>
+    <moqui.basic.LocalizedMessage original="Container ${container?.description || containerId}" locale="es" localized="Contenedor ${container?.description || containerId}"/>
+    <moqui.basic.LocalizedMessage original="Pick &amp; Move to Container" locale="es" localized="Surtir y mover al contenedor"/>
+    <moqui.basic.LocalizedMessage original="Move reason" locale="es" localized="Motivo del movimiento"/>
+    <moqui.basic.LocalizedMessage original="Add Asset" locale="es" localized="Añadir activo"/>
+    <moqui.basic.LocalizedMessage original="Empty: the whole asset" locale="es" localized="Vacío: el activo completo"/>
+    <moqui.basic.LocalizedMessage original="Create Container" locale="es" localized="Crear contenedor"/>
+    <moqui.basic.LocalizedMessage original="Container Type Enum ID" locale="es" localized="Tipo de contenedor"/>
+    <moqui.basic.LocalizedMessage original="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} container ${containerId} to                 ${moved.result.toLocationSeqId} with ${moved.result.assets?.length || 0} assets" locale="es" localized="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} contenedor ${containerId} a ${moved.result.toLocationSeqId} con ${moved.result.assets?.length || 0} activos"/>
+    <moqui.basic.LocalizedMessage original="${corrected.result.alreadyApplied ? 'Already corrected' : 'Corrected'} lot ${lotId}: ${correctedText}" locale="es" localized="${corrected.result.alreadyApplied ? 'Already corrected' : 'Corrected'} lote ${lotId}: ${correctedText}"/>
+    <moqui.basic.LocalizedMessage original="New Lot" locale="es" localized="Nuevo lote"/>
+    <moqui.basic.LocalizedMessage original="Mfg Party ID" locale="es" localized="Fabricante"/>
+    <moqui.basic.LocalizedMessage original="Expiring within ${nearDays} days" locale="es" localized="Caducan en ${nearDays} días"/>
+    <moqui.basic.LocalizedMessage original="Correct lot ${lotNumber || lotId}" locale="es" localized="Corregir el lote ${lotNumber || lotId}"/>
+    <moqui.basic.LocalizedMessage original="Now: number ${lotNumber || 'none'}, manufactured ${manufacturedDate ? ec.l10n.format(manufacturedDate, 'yyyy-MM-dd') : 'none'}, expires ${expiryLabel.text || 'never'}. Only the fields you fill change; extending the expiry releases no quarantine." locale="es" localized="Ahora: número ${lotNumber || 'none'}, fabricado ${manufacturedDate ? ec.l10n.format(manufacturedDate, 'yyyy-MM-dd') : 'none'}, caduca ${expiryLabel.text || 'never'}. Solo cambian los campos que llene; ampliar la caducidad no libera ninguna cuarentena."/>
+    <moqui.basic.LocalizedMessage original="Remove the expiry" locale="es" localized="Quitar la caducidad"/>
+    <moqui.basic.LocalizedMessage original="Scrap stock" locale="es" localized="Dar existencias de merma"/>
+    <moqui.basic.LocalizedMessage original="Scrap the stock of lot ${lotNumber || lotId}" locale="es" localized="Dar de merma las existencias del lote ${lotNumber || lotId}"/>
+    <moqui.basic.LocalizedMessage original="Each asset of the lot with stock on hand is scrapped whole: out of stock, posted by the reason. Reserved or quarantined stock is not scrapped." locale="es" localized="Cada activo del lote con existencias se da de merma completo: sale de existencias y se contabiliza según el motivo. Las existencias reservadas o en cuarentena no se dan de merma."/>
+    <moqui.basic.LocalizedMessage original="Physical inventory ${physicalInventoryId}" locale="es" localized="Inventario físico ${physicalInventoryId}"/>
+    <moqui.basic.LocalizedMessage original="Cancel the selected counts" locale="es" localized="Cancelar los conteos seleccionados"/>
+    <moqui.basic.LocalizedMessage original="Cancel counts" locale="es" localized="Cancelar conteos"/>
+    <moqui.basic.LocalizedMessage original="Products (QOH change)" locale="es" localized="Productos (cambio de QOH)"/>
+    <moqui.basic.LocalizedMessage original="Category Tree" locale="es" localized="Árbol de categorías"/>
+    <moqui.basic.LocalizedMessage original="Category ${productCategoryId} moved" locale="es" localized="Categoría ${productCategoryId} movida"/>
+    <moqui.basic.LocalizedMessage original="Categories · ${categoryCount} categories in ${placementCount} places" locale="es" localized="Categorías · ${categoryCount} categorías en ${placementCount} lugares"/>
+    <moqui.basic.LocalizedMessage original="Move ${categoryName || productCategoryId}; its other parents stay" locale="es" localized="Mover ${categoryName || productCategoryId}; sus demás categorías padre se conservan"/>
+    <moqui.basic.LocalizedMessage original="Empty: a top-level category" locale="es" localized="Vacío: una categoría de nivel superior"/>
+    <moqui.basic.LocalizedMessage original="Category ${productCategoryId}" locale="es" localized="Categoría ${productCategoryId}"/>
+    <moqui.basic.LocalizedMessage original="This document's file is not in its record's content folder" locale="es" localized="El archivo de este documento no está en la carpeta de contenido de su registro"/>
+    <moqui.basic.LocalizedMessage original="Diff Prev" locale="es" localized="Comparar con anterior"/>
+    <moqui.basic.LocalizedMessage original="Diff Cur" locale="es" localized="Comparar con actual"/>
+    <moqui.basic.LocalizedMessage original="Upload Content" locale="es" localized="Subir contenido"/>
+    <moqui.basic.LocalizedMessage original="New by Location" locale="es" localized="Nuevo por ubicación"/>
+    <moqui.basic.LocalizedMessage original="New HTML Content" locale="es" localized="Nuevo contenido HTML"/>
+    <moqui.basic.LocalizedMessage original="Category Content Type Enum ID" locale="es" localized="Tipo de contenido de categoría"/>
+    <moqui.basic.LocalizedMessage original="Category not found with ID ${productCategoryId}" locale="es" localized="No se encontró la categoría con el ID ${productCategoryId}"/>
+    <moqui.basic.LocalizedMessage original="Category ${category?.categoryName || productCategoryId}" locale="es" localized="Categoría ${category?.categoryName || productCategoryId}"/>
+    <moqui.basic.LocalizedMessage original="Tree" locale="es" localized="Árbol"/>
+    <moqui.basic.LocalizedMessage original="Delete the category ${category.categoryName || productCategoryId}? It cannot be undone." locale="es" localized="¿Eliminar la categoría ${category.categoryName || productCategoryId}? No se puede deshacer."/>
+    <moqui.basic.LocalizedMessage original="Add Child Category" locale="es" localized="Añadir categoría hija"/>
+    <moqui.basic.LocalizedMessage original="New Category Identification" locale="es" localized="Nueva identificación de categoría"/>
+    <moqui.basic.LocalizedMessage original="Add Parent" locale="es" localized="Añadir categoría padre"/>
+    <moqui.basic.LocalizedMessage original="Move from ${categoryName || parentProductCategoryId}; other parents stay" locale="es" localized="Mover desde ${categoryName || parentProductCategoryId}; las demás categorías padre se conservan"/>
+    <moqui.basic.LocalizedMessage original="Apply Feature Group" locale="es" localized="Aplicar grupo de características"/>
+    <moqui.basic.LocalizedMessage original="Add Product" locale="es" localized="Añadir producto"/>
+    <moqui.basic.LocalizedMessage original="New Category" locale="es" localized="Nueva categoría"/>
+    <moqui.basic.LocalizedMessage original="Feature not found with ID ${productFeatureId}" locale="es" localized="No se encontró la característica con el ID ${productFeatureId}"/>
+    <moqui.basic.LocalizedMessage original="Feature ${feature?.description || productFeatureId}" locale="es" localized="Característica ${feature?.description || productFeatureId}"/>
+    <moqui.basic.LocalizedMessage original="Add To Feature Group" locale="es" localized="Añadir a grupo de características"/>
+    <moqui.basic.LocalizedMessage original="Add To Product" locale="es" localized="Añadir a producto"/>
+    <moqui.basic.LocalizedMessage original="Feature group ${featureGroup?.description || productFeatureGroupId}" locale="es" localized="Grupo de características ${featureGroup?.description || productFeatureGroupId}"/>
+    <moqui.basic.LocalizedMessage original="Apply to Category" locale="es" localized="Aplicar a categoría"/>
+    <moqui.basic.LocalizedMessage original="New Feature Group" locale="es" localized="Nuevo grupo de características"/>
+    <moqui.basic.LocalizedMessage original="Product Content Type Enum ID" locale="es" localized="Tipo de contenido del producto"/>
+    <moqui.basic.LocalizedMessage original="Add Assoc" locale="es" localized="Añadir asociación"/>
+    <moqui.basic.LocalizedMessage original="Generate variants" locale="es" localized="Generar variantes"/>
+    <moqui.basic.LocalizedMessage original="Product not found with ID ${productId}" locale="es" localized="No se encontró el producto con el ID ${productId}"/>
+    <moqui.basic.LocalizedMessage original="Product ${product.pseudoId || productId} · ${statusItem?.description || effectiveStatusId} · ${product.productName || ''}${productTypeEnum ? ' · ' + productTypeEnum.description : ''}${ownerName ? ' · ' + ownerName : ''}" locale="es" localized="Producto ${product.pseudoId || productId} · ${statusItem?.description || effectiveStatusId} · ${product.productName || ''}${productTypeEnum ? ' · ' + productTypeEnum.description : ''}${ownerName ? ' · ' + ownerName : ''}"/>
+    <moqui.basic.LocalizedMessage original="Make ${product.productName || productId} obsolete? It cannot be activated again." locale="es" localized="¿Marcar ${product.productName || productId} como obsoleto? No se podrá activar de nuevo."/>
+    <moqui.basic.LocalizedMessage original="Delete the draft ${product.productName || productId}? It cannot be undone." locale="es" localized="¿Eliminar el borrador ${product.productName || productId}? No se puede deshacer."/>
+    <moqui.basic.LocalizedMessage original="Changed only on an unused draft" locale="es" localized="Solo se cambia en un borrador sin usar"/>
+    <moqui.basic.LocalizedMessage original="Support Ends" locale="es" localized="Fin del soporte"/>
+    <moqui.basic.LocalizedMessage original="Identification ${productIdentificationList.length}" locale="es" localized="Identificación ${productIdentificationList.length}"/>
+    <moqui.basic.LocalizedMessage original="Add Identification" locale="es" localized="Añadir identificación"/>
+    <moqui.basic.LocalizedMessage original="Made by the organization's identifier policy for the type, where it generates" locale="es" localized="La crea la política de identificadores de la organización para el tipo, cuando esta los genera"/>
+    <moqui.basic.LocalizedMessage original="Generate and assign" locale="es" localized="Generar y asignar"/>
+    <moqui.basic.LocalizedMessage original="Other Identification ${productOtherIdentificationList.length}" locale="es" localized="Otra identificación ${productOtherIdentificationList.length}"/>
+    <moqui.basic.LocalizedMessage original="Add Other Identification" locale="es" localized="Añadir otra identificación"/>
+    <moqui.basic.LocalizedMessage original="Features ${featureCount}" locale="es" localized="Características ${featureCount}"/>
+    <moqui.basic.LocalizedMessage original="Apply New Feature" locale="es" localized="Aplicar nueva característica"/>
+    <moqui.basic.LocalizedMessage original="Apply Feature" locale="es" localized="Aplicar característica"/>
+    <moqui.basic.LocalizedMessage original="Add Dimension" locale="es" localized="Añadir dimensión"/>
+    <moqui.basic.LocalizedMessage original="Facility Locations ${locationCount}" locale="es" localized="Ubicaciones en instalaciones ${locationCount}"/>
+    <moqui.basic.LocalizedMessage original="Add Location" locale="es" localized="Añadir ubicación"/>
+    <moqui.basic.LocalizedMessage original="Remove location" locale="es" localized="Quitar ubicación"/>
+    <moqui.basic.LocalizedMessage original="Meters ${meterCount}" locale="es" localized="Medidores ${meterCount}"/>
+    <moqui.basic.LocalizedMessage original="Add Meter" locale="es" localized="Añadir medidor"/>
+    <moqui.basic.LocalizedMessage original="Scheduled Maintenance ${maintenanceCount}" locale="es" localized="Mantenimiento programado ${maintenanceCount}"/>
+    <moqui.basic.LocalizedMessage original="Add Maintenance" locale="es" localized="Añadir mantenimiento"/>
+    <moqui.basic.LocalizedMessage original="Product id or name; Enter finds" locale="es" localized="ID o nombre del producto; Enter busca"/>
+    <moqui.basic.LocalizedMessage original="New Product" locale="es" localized="Nuevo producto"/>
+    <moqui.basic.LocalizedMessage original="Change prices" locale="es" localized="Cambiar precios"/>
+    <moqui.basic.LocalizedMessage original="Change the prices of the selected products" locale="es" localized="Cambiar los precios de los productos seleccionados"/>
+    <moqui.basic.LocalizedMessage original="By percent" locale="es" localized="Por porcentaje"/>
+    <moqui.basic.LocalizedMessage original="By amount" locale="es" localized="Por importe"/>
+    <moqui.basic.LocalizedMessage original="To a fixed price" locale="es" localized="A un precio fijo"/>
+    <moqui.basic.LocalizedMessage original="10 is 10% or 10.00; a negative value lowers" locale="es" localized="10 es 10% o 10.00; un valor negativo baja el precio"/>
+    <moqui.basic.LocalizedMessage original="Every type when empty" locale="es" localized="Todos los tipos si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="Review changes" locale="es" localized="Revisar cambios"/>
+    <moqui.basic.LocalizedMessage original="Add the selected products to a category" locale="es" localized="Añadir los productos seleccionados a una categoría"/>
+    <moqui.basic.LocalizedMessage original="Give the selected products a feature" locale="es" localized="Dar una característica a los productos seleccionados"/>
+    <moqui.basic.LocalizedMessage original="Product Class Enum ID" locale="es" localized="Clase de producto"/>
+    <moqui.basic.LocalizedMessage original="The id, pseudo id, or a product or other identifier's value, as typed" locale="es" localized="El ID, el ID seudo o el valor de un identificador de producto o de otro tipo, tal como se escribe"/>
+    <moqui.basic.LocalizedMessage original="Price Change" locale="es" localized="Cambio de precios"/>
+    <moqui.basic.LocalizedMessage original="${applied.successCount} price changes applied" locale="es" localized="${applied.successCount} cambios de precio aplicados"/>
+    <moqui.basic.LocalizedMessage original="${applied.failedCount} price changes not applied" locale="es" localized="${applied.failedCount} cambios de precio no aplicados"/>
+    <moqui.basic.LocalizedMessage original="This price change is not available." locale="es" localized="Este cambio de precios no está disponible."/>
+    <moqui.basic.LocalizedMessage original="Find Product" locale="es" localized="Buscar producto"/>
+    <moqui.basic.LocalizedMessage original="Price change ${operationKey} · ${change.readyCount ?? 0} ready · ${change.failedCount ?? 0} left out${applyDone ? ' · ' + (change.successCount ?? 0) + ' applied' : ''}" locale="es" localized="Cambio de precios ${operationKey} · ${change.readyCount ?? 0} listos · ${change.failedCount ?? 0} omitidos${applyDone ? ' · ' + (change.successCount ?? 0) + ' applied' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Variants of ${product.pseudoId || productId} · ${product.productName || ''} · ${built.totalCount} combinations${built.existingCount ? ' · ' + built.existingCount + ' of this page already variants' : ''}" locale="es" localized="Variantes de ${product.pseudoId || productId} · ${product.productName || ''} · ${built.totalCount} combinaciones${built.existingCount ? ' · ' + built.existingCount + ' of this page already variants' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Previous page" locale="es" localized="Página anterior"/>
+    <moqui.basic.LocalizedMessage original="Every group of the product's categories when none is chosen" locale="es" localized="Todos los grupos de las categorías del producto si no se elige ninguno"/>
+    <moqui.basic.LocalizedMessage original="Make variants" locale="es" localized="Crear variantes"/>
+    <moqui.basic.LocalizedMessage original="Combination" locale="es" localized="Combinación"/>
+    <moqui.basic.LocalizedMessage original="Variant" locale="es" localized="Variante"/>
+    <moqui.basic.LocalizedMessage original="Extra" locale="es" localized="Adicional"/>
+    <moqui.basic.LocalizedMessage original="Add All to Category" locale="es" localized="Añadir todos a categoría"/>
+    <moqui.basic.LocalizedMessage original="Remove All from Category" locale="es" localized="Quitar todos de categoría"/>
+    <moqui.basic.LocalizedMessage original="Add Feature to All" locale="es" localized="Añadir característica a todos"/>
+    <moqui.basic.LocalizedMessage original="Remove Feature from All" locale="es" localized="Quitar característica de todos"/>
+    <moqui.basic.LocalizedMessage original="Add to Category" locale="es" localized="Añadir a categoría"/>
+    <moqui.basic.LocalizedMessage original="Remove from Category" locale="es" localized="Quitar de categoría"/>
+    <moqui.basic.LocalizedMessage original="Add Feature" locale="es" localized="Añadir característica"/>
+    <moqui.basic.LocalizedMessage original="Remove Feature" locale="es" localized="Quitar característica"/>
 </entity-facade-xml>

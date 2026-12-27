@@ -29,7 +29,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${count} corrections approved" locale="zh" localized="已批准 ${count} 笔更正"/>
     <moqui.basic.LocalizedMessage original="${count} corrections approved; not approved: ${names}" locale="zh" localized="已批准 ${count} 笔更正；未批准：${names}"/>
     <moqui.basic.LocalizedMessage original="${count} employee in error" locale="zh" localized="${count} 名员工出错"/>
-    <moqui.basic.LocalizedMessage original="${count} employee${count === 1 ? '' : 's'} could not be accrued; the error log names them" locale="zh" localized="有 ${count} 名员工未能应计；错误日志列出了他们${count === 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="${count} employee${count === 1 ? '' : 's'} could not be accrued; the error log names them" locale="zh" localized="有 ${count} 名员工未能应计；错误日志列出了他们"/>
     <moqui.basic.LocalizedMessage original="${count} employees in error" locale="zh" localized="${count} 名员工出错"/>
     <moqui.basic.LocalizedMessage original="${count} entries posted" locale="zh" localized="已过账 ${count} 笔"/>
     <moqui.basic.LocalizedMessage original="${count} entry posted" locale="zh" localized="已过账 ${count} 笔"/>
@@ -56,8 +56,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${payslipId} (this one)" locale="zh" localized="${payslipId}（本单）"/>
     <moqui.basic.LocalizedMessage original="${personName} leaves ${unit.organizationName} on the date given; the membership stays on record." locale="zh" localized="${personName} 在指定日期离开 ${unit.organizationName}；成员关系仍保留在记录中。"/>
     <moqui.basic.LocalizedMessage original="${personName}'s attendance" locale="zh" localized="${personName} 的出勤"/>
-    <moqui.basic.LocalizedMessage original="${policy.assignedCount} employee${policy.assignedCount === 1 ? '' : 's'}" locale="zh" localized="${policy.assignedCount} 名员工${policy.assignedCount === 1 ? '' : 's'}"/>
-    <moqui.basic.LocalizedMessage original="${prepared.createdCount} period${prepared.createdCount === 1 ? '' : 's'} prepared" locale="zh" localized="已准备 ${prepared.createdCount} 个期间${prepared.createdCount === 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="${policy.assignedCount} employee${policy.assignedCount === 1 ? '' : 's'}" locale="zh" localized="${policy.assignedCount} 名员工"/>
+    <moqui.basic.LocalizedMessage original="${prepared.createdCount} period${prepared.createdCount === 1 ? '' : 's'} prepared" locale="zh" localized="已准备 ${prepared.createdCount} 个期间"/>
     <moqui.basic.LocalizedMessage original="${preview.personName}: ${preview.sourceText}, ${preview.base} h planned, ${preview.capacity} h available." locale="zh" localized="${preview.personName}：${preview.sourceText}，计划 ${preview.base} 小时，可用 ${preview.capacity} 小时。"/>
     <moqui.basic.LocalizedMessage original="${published.publishedCount} ${published.publishedCount === 1 ? 'shift' : 'shifts'} published" locale="zh" localized="已发布 ${published.publishedCount} ${published.publishedCount === 1 ? 'shift' : 'shifts'}"/>
     <moqui.basic.LocalizedMessage original="${review.personName}'s comment" locale="zh" localized="${review.personName} 的评论"/>
@@ -65,7 +65,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${selectedCalendar ? selectedCalendar.calendarName : 'Every calendar'}: holidays of ${yearText}" locale="zh" localized="${selectedCalendar ? selectedCalendar.calendarName : 'Every calendar'}：${yearText} 的节假日"/>
     <moqui.basic.LocalizedMessage original="${shiftPreview.personName}: ${shiftPreview.whenText}, ${shiftPreview.hours} h${shiftPreview.localText ? ' (' + shiftPreview.localText + ')' : ''}" locale="zh" localized="${shiftPreview.personName}：${shiftPreview.whenText}，${shiftPreview.hours} 小时${shiftPreview.localText ? ' (' + shiftPreview.localText + ')' : ''}"/>
     <moqui.basic.LocalizedMessage original="${stored.inputCount &gt; 1 ? stored.inputCount + ' adjustments made' : 'Adjustment made'}; it waits for a payroll approver" locale="zh" localized="${stored.inputCount &gt; 1 ? stored.inputCount + ' adjustments made' : 'Adjustment made'}；等待工资审批人"/>
-    <moqui.basic.LocalizedMessage original="${structure.draftCount} draft line${structure.draftCount === 1 ? '' : 's'}" locale="zh" localized="${structure.draftCount} 条草稿行${structure.draftCount === 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="${structure.draftCount} draft line${structure.draftCount === 1 ? '' : 's'}" locale="zh" localized="${structure.draftCount} 条草稿行"/>
     <moqui.basic.LocalizedMessage original="${title} today" locale="zh" localized="${title} 今天"/>
     <moqui.basic.LocalizedMessage original="${title} tomorrow" locale="zh" localized="${title} 明天"/>
     <moqui.basic.LocalizedMessage original="${totals.dayCount} days: ${totals.missingOutCount} without a clock out, ${totals.missingInCount} without a clock in, ${totals.repeatedCount} with a repeated punch; ${totals.correctedCount} corrected." locale="zh" localized="${totals.dayCount} 天：${totals.missingOutCount} 天无下班打卡，${totals.missingInCount} 天无上班打卡，${totals.repeatedCount} 天有重复打卡；${totals.correctedCount} 天已更正。"/>
@@ -214,8 +214,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="All terms" locale="zh" localized="全部条款"/>
     <moqui.basic.LocalizedMessage original="Allocate ${policy.policyName}" locale="zh" localized="分配 ${policy.policyName}"/>
     <moqui.basic.LocalizedMessage original="Allocate leave" locale="zh" localized="分配休假"/>
-    <moqui.basic.LocalizedMessage original="Allocated to ${count} employee${count === 1 ? '' : 's'}" locale="zh" localized="已分配给 ${count} 名员工${count === 1 ? '' : 's'}"/>
-    <moqui.basic.LocalizedMessage original="Allocated to ${count} employee${count === 1 ? '' : 's'} (${repeated} already done)" locale="zh" localized="已分配给 ${count} 名员工${count === 1 ? '' : 's'}（${repeated} 已完成）"/>
+    <moqui.basic.LocalizedMessage original="Allocated to ${count} employee${count === 1 ? '' : 's'}" locale="zh" localized="已分配给 ${count} 名员工"/>
+    <moqui.basic.LocalizedMessage original="Allocated to ${count} employee${count === 1 ? '' : 's'} (${repeated} already done)" locale="zh" localized="已分配给 ${count} 名员工（${repeated} 已完成）"/>
     <moqui.basic.LocalizedMessage original="Already recorded" locale="zh" localized="已记录"/>
     <moqui.basic.LocalizedMessage original="Amount a period" locale="zh" localized="每期金额"/>
     <moqui.basic.LocalizedMessage original="An adjustment" locale="zh" localized="一项调整"/>
@@ -284,7 +284,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Assign pay" locale="zh" localized="分派工资"/>
     <moqui.basic.LocalizedMessage original="Assign policy" locale="zh" localized="分派政策"/>
     <moqui.basic.LocalizedMessage original="Assign schedule" locale="zh" localized="分派时间表"/>
-    <moqui.basic.LocalizedMessage original="Assigned to ${count} employee${count === 1 ? '' : 's'}" locale="zh" localized="已分派给 ${count} 名员工${count === 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="Assigned to ${count} employee${count === 1 ? '' : 's'}" locale="zh" localized="已分派给 ${count} 名员工"/>
     <moqui.basic.LocalizedMessage original="Assignment ended" locale="zh" localized="分派已结束"/>
     <moqui.basic.LocalizedMessage original="At or before From: the next day" locale="zh" localized="等于或早于开始时间：次日"/>
     <moqui.basic.LocalizedMessage original="Attendance" locale="zh" localized="出勤"/>
@@ -1029,7 +1029,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Past" locale="zh" localized="过去"/>
     <moqui.basic.LocalizedMessage original="Pay adjustments" locale="zh" localized="薪酬调整"/>
     <moqui.basic.LocalizedMessage original="Pay adjustments are open to payroll. They are not open to you." locale="zh" localized="薪酬调整对工资人员开放。不对您开放。"/>
-    <moqui.basic.LocalizedMessage original="Pay assigned to ${count} employee${count === 1 ? '' : 's'}" locale="zh" localized="工资已分派给 ${count} 名员工${count === 1 ? '' : 's'}"/>
+    <moqui.basic.LocalizedMessage original="Pay assigned to ${count} employee${count === 1 ? '' : 's'}" locale="zh" localized="工资已分派给 ${count} 名员工"/>
     <moqui.basic.LocalizedMessage original="Pay assignment ended" locale="zh" localized="工资分派已结束"/>
     <moqui.basic.LocalizedMessage original="Pay assignments are open to payroll. They are not open to you." locale="zh" localized="工资分派对工资人员开放。不对您开放。"/>
     <moqui.basic.LocalizedMessage original="Pay assignments in effect" locale="zh" localized="现行的工资分派"/>
@@ -1115,8 +1115,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Prepare periods of ${group.groupName}" locale="zh" localized="准备 ${group.groupName} 的期间"/>
     <moqui.basic.LocalizedMessage original="Prepare the period's pay inputs" locale="zh" localized="准备该期间的计薪输入"/>
     <moqui.basic.LocalizedMessage original="Prepared: ${count} inputs" locale="zh" localized="已准备 ${count} 笔输入"/>
-    <moqui.basic.LocalizedMessage original="Prepared: ${made} input${made === 1 ? '' : 's'}" locale="zh" localized="已准备 ${made} 笔输入${made === 1 ? '' : 's'}"/>
-    <moqui.basic.LocalizedMessage original="Prepared: ${made} input${made === 1 ? '' : 's'}, ${voided} voided and made again" locale="zh" localized="已准备：${made} 笔输入${made === 1 ? '' : 's'}，${voided} 笔作废后重建"/>
+    <moqui.basic.LocalizedMessage original="Prepared: ${made} input${made === 1 ? '' : 's'}" locale="zh" localized="已准备 ${made} 笔输入"/>
+    <moqui.basic.LocalizedMessage original="Prepared: ${made} input${made === 1 ? '' : 's'}, ${voided} voided and made again" locale="zh" localized="已准备：${made} 笔输入，${voided} 笔作废后重建"/>
     <moqui.basic.LocalizedMessage original="Present" locale="zh" localized="在岗"/>
     <moqui.basic.LocalizedMessage original="Preview gross to net" locale="zh" localized="从应发到实发的预览"/>
     <moqui.basic.LocalizedMessage original="Preview only: assign nobody" locale="zh" localized="仅预览：不分派任何人"/>
@@ -1125,8 +1125,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Preview, nothing assigned: ${names} would be assigned" locale="zh" localized="预览，未分派任何内容：将分派给 ${names}"/>
     <moqui.basic.LocalizedMessage original="Preview, nothing assigned: nobody would be assigned" locale="zh" localized="预览，未分派任何内容：不会分派给任何人"/>
     <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${count} inputs" locale="zh" localized="预览，未准备任何内容：${count} 笔输入"/>
-    <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${made} input${made === 1 ? '' : 's'} would be made" locale="zh" localized="预览，未准备任何内容：将建立 ${made} 笔输入${made === 1 ? '' : 's'}"/>
-    <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${made} input${made === 1 ? '' : 's'}, ${voided} voided and made again would be made" locale="zh" localized="预览，未准备任何内容：${made} 笔输入${made === 1 ? '' : 's'}，${voided} 笔作废后将重建"/>
+    <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${made} input${made === 1 ? '' : 's'} would be made" locale="zh" localized="预览，未准备任何内容：将建立 ${made} 笔输入"/>
+    <moqui.basic.LocalizedMessage original="Preview, nothing prepared: ${made} input${made === 1 ? '' : 's'}, ${voided} voided and made again would be made" locale="zh" localized="预览，未准备任何内容：${made} 笔输入，${voided} 笔作废后将重建"/>
     <moqui.basic.LocalizedMessage original="Preview: ${previewed.readyCount} to allocate, ${previewed.refusedCount} refused" locale="zh" localized="预览：${previewed.readyCount} 待分配，${previewed.refusedCount} 已拒绝"/>
     <moqui.basic.LocalizedMessage original="Previous people" locale="zh" localized="上一批人员"/>
     <moqui.basic.LocalizedMessage original="Problems only" locale="zh" localized="仅问题"/>
@@ -1674,7 +1674,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="On the date the account is disabled and its sessions, keys, app passwords, SSH keys and phones end. It stays open for a person who works for another of our organizations. Leave it off for someone who keeps signing in, such as a customer's contact" locale="zh" localized="到该日期时，账号停用，其会话、密钥、应用密码、SSH 密钥和电话随之终止。为我们其他组织工作的人，其账号保持开放。对于仍需登录的人（例如客户的联系人），请勿勾选"/>
     <moqui.basic.LocalizedMessage original="Close their account" locale="zh" localized="关闭其账号"/>
     <moqui.basic.LocalizedMessage original="The profile in effect could not be decrypted, so its values are not shown. Enter all of them again." locale="zh" localized="无法解密现行资料，因此不显示其值。请重新输入全部内容。"/>
-    <moqui.basic.LocalizedMessage original="Ask to publish ${structure.draftCount} draft line${structure.draftCount === 1 ? '' : 's'} of ${structure.structureName}?" locale="zh" localized="请求发布 ${structure.draftCount} 条草稿行${structure.draftCount === 1 ? '' : 's'}（${structure.structureName}）？"/>
+    <moqui.basic.LocalizedMessage original="Ask to publish ${structure.draftCount} draft line${structure.draftCount === 1 ? '' : 's'} of ${structure.structureName}?" locale="zh" localized="请求发布 ${structure.draftCount} 条草稿行（${structure.structureName}）？"/>
     <moqui.basic.LocalizedMessage original="${(roster.shifts || []).length} ${(roster.shifts || []).length === 1 ? 'shift' : 'shifts'}, ${roster.draftCount} not published${roster.truncated ? '; only the first 200 people' : ''}" locale="zh" localized="${(roster.shifts || []).length} ${(roster.shifts || []).length === 1 ? 'shift' : 'shifts'}，${roster.draftCount} 未发布${roster.truncated ? '; only the first 200 people' : ''}"/>
     <moqui.basic.LocalizedMessage original="Access tokens and device keys" locale="zh" localized="访问令牌和设备密钥"/>
     <moqui.basic.LocalizedMessage original="Chat app sign-ins" locale="zh" localized="聊天应用登录"/>
