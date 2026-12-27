@@ -361,4 +361,208 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Entities and services" locale="zh" localized="实体和服务"/>
     <moqui.basic.LocalizedMessage original="A screen's help" locale="zh" localized="屏幕的帮助"/>
     <moqui.basic.LocalizedMessage original="Data load with foreign keys dropped and made again" locale="zh" localized="加载数据时删除并重建外键"/>
+    <moqui.basic.LocalizedMessage original="Data files that declare no type load with any choice; a type other than seed, seed-initial and install needs the COMPONENT_DEPLOY permission" locale="zh" localized="未声明类型的数据文件会随任何选项加载；除 seed、seed-initial 和 install 以外的类型需要 COMPONENT_DEPLOY 权限"/>
+    <moqui.basic.LocalizedMessage original="Comma separated; data files that declare no type load with any; a type other than seed, seed-initial and install needs the COMPONENT_DEPLOY permission" locale="zh" localized="用逗号分隔；未声明类型的数据文件会随任何类型加载；除 seed、seed-initial 和 install 以外的类型需要 COMPONENT_DEPLOY 权限"/>
+    <moqui.basic.LocalizedMessage original="Not tested yet" locale="zh" localized="尚未测试"/>
+    <moqui.basic.LocalizedMessage original="It works" locale="zh" localized="可以使用"/>
+    <moqui.basic.LocalizedMessage original="It did not work yet" locale="zh" localized="尚未成功"/>
+    <moqui.basic.LocalizedMessage original="Test the setup" locale="zh" localized="测试设置"/>
+    <moqui.basic.LocalizedMessage original="Let the next link of ${appInstanceId} come from another address? A holder of its stolen link key could take its place.${confirmHours ? ' Unused, this ends after ' + confirmHours + ' hours.' : ''}" locale="zh" localized="允许 ${appInstanceId} 的下一次链路来自另一地址？持有其被盗链路密钥的人可能会冒用其位置。${confirmHours ? ' Unused, this ends after ' + confirmHours + ' hours.' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Its link key: ${link?.linkKeyHash || '(not paired)'}" locale="zh" localized="其链路密钥：${link?.linkKeyHash || '(not paired)'}"/>
+    <moqui.basic.LocalizedMessage original="ML helper GPU" locale="zh" localized="ML 辅助程序 GPU"/>
+    <moqui.basic.LocalizedMessage original="Leave empty for CPU. Enter nvidia:all, nvidia:0,1 or render:128:105 (DRM render node number and host render group ID). Append :keep-id for a rootless Podman user with direct access to the render node." locale="zh" localized="使用 CPU 时留空。输入 nvidia:all、nvidia:0,1 或 render:128:105（DRM 渲染节点编号和主机的 render 组 ID）。对于可直接访问渲染节点的无 root Podman 用户，请附加 :keep-id。"/>
+    <moqui.basic.LocalizedMessage original="ML helper models" locale="zh" localized="ML 辅助程序模型"/>
+    <moqui.basic.LocalizedMessage original="Host storage requires a writable directory at /mnt/moqui-models/INSTANCE on the container host." locale="zh" localized="主机存储要求容器主机上的 /mnt/moqui-models/INSTANCE 为可写目录。"/>
+    <moqui.basic.LocalizedMessage original="Named volume (default)" locale="zh" localized="命名卷（默认）"/>
+    <moqui.basic.LocalizedMessage original="Host directory" locale="zh" localized="主机目录"/>
+    <moqui.basic.LocalizedMessage original="Agent Run ID" locale="zh" localized="代理运行 ID"/>
+    <moqui.basic.LocalizedMessage original="Model now" locale="zh" localized="当前模型"/>
+    <moqui.basic.LocalizedMessage original="The model bound to it, which cannot take a call now" locale="zh" localized="绑定到它但目前无法接受调用的模型"/>
+    <moqui.basic.LocalizedMessage original="The model binding it uses (System › LLM › Models), such as assist, which an empty one uses. As a worker an empty one uses the feature of its own name, and one bound to no model its manager's model" locale="zh" localized="它使用的模型绑定（系统 › LLM › 模型），例如 assist；为空时即用 assist。作为子代理时，为空则使用与自身同名的功能；该功能未绑定模型时使用其上级代理的模型"/>
+    <moqui.basic.LocalizedMessage original="The tier of its model when its feature is bound to none; with one set the user picks no tier" locale="zh" localized="其功能未绑定模型时所用的模型层级；设置后用户不能选择层级"/>
+    <moqui.basic.LocalizedMessage original="Agent Approval ID" locale="zh" localized="代理审批 ID"/>
+    <moqui.basic.LocalizedMessage original="Helper ID" locale="zh" localized="辅助程序 ID"/>
+    <moqui.basic.LocalizedMessage original="Paired Node ID" locale="zh" localized="配对节点 ID"/>
+    <moqui.basic.LocalizedMessage original="Helper Queue" locale="zh" localized="辅助程序队列"/>
+    <moqui.basic.LocalizedMessage original="Output/s" locale="zh" localized="输出/秒"/>
+    <moqui.basic.LocalizedMessage original="Output Rate" locale="zh" localized="输出速率"/>
+    <moqui.basic.LocalizedMessage original="Local Models Only" locale="zh" localized="仅限本地模型"/>
+    <moqui.basic.LocalizedMessage original="Y: an agent that keeps to local models put its words here, so every run here keeps to them" locale="zh" localized="Y：仅限本地模型的代理在此写入了内容，因此这里的每次运行都仅限本地模型"/>
+    <moqui.basic.LocalizedMessage original="Llm Api Client ID" locale="zh" localized="LLM API 客户端 ID"/>
+    <moqui.basic.LocalizedMessage original="Helpers" locale="zh" localized="辅助程序"/>
+    <moqui.basic.LocalizedMessage original="ML helpers" locale="zh" localized="ML 辅助程序"/>
+    <moqui.basic.LocalizedMessage original="Local helper" locale="zh" localized="本地辅助程序"/>
+    <moqui.basic.LocalizedMessage original="Provision on a host" locale="zh" localized="在主机上预配"/>
+    <moqui.basic.LocalizedMessage original="Add helper" locale="zh" localized="添加辅助程序"/>
+    <moqui.basic.LocalizedMessage original="Pairing replaces the helper's keys. Only this server will manage it. Mark the helper local separately if it may receive Local Only requests." locale="zh" localized="配对会更换辅助程序的密钥。只有此服务器会管理它。如果它可以接收“仅本地”请求，请另行将其标记为本地。"/>
+    <moqui.basic.LocalizedMessage original="Lower-case letters, digits and hyphens" locale="zh" localized="小写字母、数字和连字符"/>
+    <moqui.basic.LocalizedMessage original="Helper URL" locale="zh" localized="辅助程序 URL"/>
+    <moqui.basic.LocalizedMessage original="Recovery environment" locale="zh" localized="恢复环境"/>
+    <moqui.basic.LocalizedMessage original="For hand-installed helpers only. Store recovery keys in this environment's operational vault." locale="zh" localized="仅用于手工安装的辅助程序。请将恢复密钥存放在此环境的运维保险库中。"/>
+    <moqui.basic.LocalizedMessage original="Only for retrying a provisioned instance" locale="zh" localized="仅用于重试已预配的实例"/>
+    <moqui.basic.LocalizedMessage original="Initial admin key" locale="zh" localized="初始管理密钥"/>
+    <moqui.basic.LocalizedMessage original="Pair helper" locale="zh" localized="配对辅助程序"/>
+    <moqui.basic.LocalizedMessage original="No remote helpers registered. Add a running helper or provision one on a managed host." locale="zh" localized="没有已注册的远程辅助程序。请添加正在运行的辅助程序，或在托管主机上预配一个。"/>
+    <moqui.basic.LocalizedMessage original="Available memory" locale="zh" localized="可用内存"/>
+    <moqui.basic.LocalizedMessage original="Mark local" locale="zh" localized="标记为本地"/>
+    <moqui.basic.LocalizedMessage original="Allow Local Only data on ${helperId}?" locale="zh" localized="允许在 ${helperId} 上使用“仅本地”数据？"/>
+    <moqui.basic.LocalizedMessage original="Mark remote" locale="zh" localized="标记为远程"/>
+    <moqui.basic.LocalizedMessage original="Models on ${helperId}" locale="zh" localized="${helperId} 上的模型"/>
+    <moqui.basic.LocalizedMessage original="All models" locale="zh" localized="全部模型"/>
+    <moqui.basic.LocalizedMessage original="Bindings" locale="zh" localized="绑定"/>
+    <moqui.basic.LocalizedMessage original="Set up ${name} on ${helperId}" locale="zh" localized="设置 ${name}（${helperId}）"/>
+    <moqui.basic.LocalizedMessage original="Use in place reads an existing directory on the helper. Copy takes a directory or approved mirror URL. Download uses the public catalog. Save settings before downloading. Compare uses each helper’s saved device settings at the context length below." locale="zh" localized="“就地使用”读取辅助程序上的现有目录。“复制”采用目录或已批准的镜像 URL。“下载”使用公开目录。下载前请保存设置。“比较”按下方的上下文长度，使用每个辅助程序已保存的设备设置。"/>
+    <moqui.basic.LocalizedMessage original="Check placement" locale="zh" localized="检查放置情况"/>
+    <moqui.basic.LocalizedMessage original="Compare variants and helpers" locale="zh" localized="比较变体和辅助程序"/>
+    <moqui.basic.LocalizedMessage original="Verify files" locale="zh" localized="校验文件"/>
+    <moqui.basic.LocalizedMessage original="Restore catalog settings" locale="zh" localized="恢复目录设置"/>
+    <moqui.basic.LocalizedMessage original="Context tokens" locale="zh" localized="上下文 tokens"/>
+    <moqui.basic.LocalizedMessage original="Model settings (JSON)" locale="zh" localized="模型设置（JSON）"/>
+    <moqui.basic.LocalizedMessage original="Use in place" locale="zh" localized="就地使用"/>
+    <moqui.basic.LocalizedMessage original="Include vision file" locale="zh" localized="包含视觉文件"/>
+    <moqui.basic.LocalizedMessage original="Try ${name} on ${helperId}" locale="zh" localized="试用 ${name}（${helperId}）"/>
+    <moqui.basic.LocalizedMessage original="Try" locale="zh" localized="试用"/>
+    <moqui.basic.LocalizedMessage original="${inPlace ? 'Detach the directory for ' : 'Delete managed files for '}${name} on ${helperId}?" locale="zh" localized="${inPlace ? 'Detach the directory for ' : 'Delete managed files for '}${name}（${helperId}）？"/>
+    <moqui.basic.LocalizedMessage original="Pool membership" locale="zh" localized="池成员资格"/>
+    <moqui.basic.LocalizedMessage original="Lower priorities run first. Higher weights receive more conversations. A disabled member receives no new calls." locale="zh" localized="优先级数值越低越先使用。权重越高，分配到的对话越多。已停用的成员不会收到新调用。"/>
+    <moqui.basic.LocalizedMessage original="Mcp O Auth Grant ID" locale="zh" localized="MCP OAuth 授权 ID"/>
+    <moqui.basic.LocalizedMessage original="Mcp O Auth Client ID" locale="zh" localized="MCP OAuth 客户端 ID"/>
+    <moqui.basic.LocalizedMessage original="Dpop Thumbprint" locale="zh" localized="DPoP 指纹"/>
+    <moqui.basic.LocalizedMessage original="Manage remote helpers" locale="zh" localized="管理远程辅助程序"/>
+    <moqui.basic.LocalizedMessage original="Videos" locale="zh" localized="视频"/>
+    <moqui.basic.LocalizedMessage original="The local helper runs in a container, which answers the chat models. Load, Set up and Try on this page use the server's own helper." locale="zh" localized="本地辅助程序在容器中运行，由该容器响应聊天模型。此页面上的“加载”、“设置”和“试用”使用服务器自带的辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="The local helper's container is ${localHelper.state}. The server's own helper answers." locale="zh" localized="本地辅助程序的容器状态：${localHelper.state}。由服务器自带的辅助程序响应。"/>
+    <moqui.basic.LocalizedMessage original="Switch back" locale="zh" localized="切换回来"/>
+    <moqui.basic.LocalizedMessage original="Stop the container and answer from the server's own helper?" locale="zh" localized="停止容器，并改由服务器自带的辅助程序响应？"/>
+    <moqui.basic.LocalizedMessage original="Run in the container" locale="zh" localized="在容器中运行"/>
+    <moqui.basic.LocalizedMessage original="Run in a container" locale="zh" localized="在容器中运行"/>
+    <moqui.basic.LocalizedMessage original="Run the local helper in a container" locale="zh" localized="在容器中运行本地辅助程序"/>
+    <moqui.basic.LocalizedMessage original="Makes an instance on this machine's Docker (the host LocalDocker) that reads this server's models and answers its chat models. The server's own helper keeps the other models, and answers when the container does not." locale="zh" localized="在此计算机的 Docker（主机 LocalDocker）上创建一个实例，读取此服务器的模型并响应其聊天模型。其他模型仍由服务器自带的辅助程序负责；容器不响应时也由它响应。"/>
+    <moqui.basic.LocalizedMessage original="Its operational vault keeps the container's keys" locale="zh" localized="其运维保险库保管容器的密钥"/>
+    <moqui.basic.LocalizedMessage original="nvidia:all, nvidia:0 or render:128:105 (a render node and its group). Empty for the CPU" locale="zh" localized="nvidia:all、nvidia:0 或 render:128:105（渲染节点及其组）。留空则使用 CPU"/>
+    <moqui.basic.LocalizedMessage original="On this machine only" locale="zh" localized="仅在此计算机上"/>
+    <moqui.basic.LocalizedMessage original="Last image made" locale="zh" localized="上次生成的图像"/>
+    <moqui.basic.LocalizedMessage original="File access" locale="zh" localized="文件访问"/>
+    <moqui.basic.LocalizedMessage original="Use in place (read-only)" locale="zh" localized="就地使用（只读）"/>
+    <moqui.basic.LocalizedMessage original="Writable download directory" locale="zh" localized="可写下载目录"/>
+    <moqui.basic.LocalizedMessage original="Vision file" locale="zh" localized="视觉文件"/>
+    <moqui.basic.LocalizedMessage original="Download the vision file of ${name}" locale="zh" localized="下载 ${name} 的视觉文件"/>
+    <moqui.basic.LocalizedMessage original="With it the model sees images: screenshots, photos and scanned pages in a message or a tool's result." locale="zh" localized="有了它，模型可以查看图像：消息或工具结果中的截图、照片和扫描页面。"/>
+    <moqui.basic.LocalizedMessage original="${visionSize}, beside the model's files. Images need additional memory. Check placement in Set up before loading the model." locale="zh" localized="${visionSize}，与模型的文件存放在一起。图像需要额外内存。加载模型前请在“设置”中检查放置情况。"/>
+    <moqui.basic.LocalizedMessage original="Download ${visionSize}" locale="zh" localized="下载 ${visionSize}"/>
+    <moqui.basic.LocalizedMessage original="Check the files" locale="zh" localized="检查文件"/>
+    <moqui.basic.LocalizedMessage original="Reads each file whole, half a minute for 40 GB" locale="zh" localized="完整读取每个文件，每 40 GB 约半分钟"/>
+    <moqui.basic.LocalizedMessage original="Compare variants" locale="zh" localized="比较变体"/>
+    <moqui.basic.LocalizedMessage original="Last Try" locale="zh" localized="上次试用"/>
+    <moqui.basic.LocalizedMessage original="No image can be made now" locale="zh" localized="目前无法生成图像"/>
+    <moqui.basic.LocalizedMessage original="Making images needs the ImageGenerate permission" locale="zh" localized="生成图像需要 ImageGenerate 权限"/>
+    <moqui.basic.LocalizedMessage original="What to change in the image" locale="zh" localized="要更改图像中的什么"/>
+    <moqui.basic.LocalizedMessage original="What the image shows" locale="zh" localized="图像展示什么"/>
+    <moqui.basic.LocalizedMessage original="Images to change (optional)" locale="zh" localized="要更改的图像（可选）"/>
+    <moqui.basic.LocalizedMessage original="The first is changed as the text says; the others show what to put in it" locale="zh" localized="第一张按文字更改；其余的展示要放入其中的内容"/>
+    <moqui.basic.LocalizedMessage original="Seed" locale="zh" localized="种子"/>
+    <moqui.basic.LocalizedMessage original="Empty: a new one" locale="zh" localized="留空：使用新种子"/>
+    <moqui.basic.LocalizedMessage original="Change image" locale="zh" localized="更改图像"/>
+    <moqui.basic.LocalizedMessage original="Make image" locale="zh" localized="生成图像"/>
+    <moqui.basic.LocalizedMessage original="Neither the prompt nor the image is checked for what it shows. The file says that an AI model made it." locale="zh" localized="提示词和图像的内容均不经审查。文件会注明由 AI 模型生成。"/>
+    <moqui.basic.LocalizedMessage original="Waiting for the model. Its first image waits for it to load." locale="zh" localized="正在等待模型。第一张图像需等模型加载完成。"/>
+    <moqui.basic.LocalizedMessage original="the end of the prompt was left out" locale="zh" localized="提示词末尾部分已略去"/>
+    <moqui.basic.LocalizedMessage original="Change this image" locale="zh" localized="更改此图像"/>
+    <moqui.basic.LocalizedMessage original="As the image" locale="zh" localized="与图像相同"/>
+    <moqui.basic.LocalizedMessage original="Not added: the model takes image files, 23 MB together, and at most this many" locale="zh" localized="未添加：模型接受图像文件，合计不超过 23 MB，且最多为此数量"/>
+    <moqui.basic.LocalizedMessage original="The server ended the answer before the image came" locale="zh" localized="服务器在图像送达前结束了响应"/>
+    <moqui.basic.LocalizedMessage original="Cache TTL" locale="zh" localized="缓存 TTL"/>
+    <moqui.basic.LocalizedMessage original="Prompt Cache TTL" locale="zh" localized="提示词缓存 TTL"/>
+    <moqui.basic.LocalizedMessage original="Pick the model to bind to the feature" locale="zh" localized="选择要绑定到该功能的模型"/>
+    <moqui.basic.LocalizedMessage original="assist, title, summarize, classify, ai-field, embed, transcribe, transcribe-live, speak, image, image-edit, video, text-action, auto-approve, or a component's own" locale="zh" localized="assist、title、summarize、classify、ai-field、embed、transcribe、transcribe-live、speak、image、image-edit、video、text-action、auto-approve，或组件自有的功能"/>
+    <moqui.basic.LocalizedMessage original="The worker agents whose model it is" locale="zh" localized="使用此模型的子代理"/>
+    <moqui.basic.LocalizedMessage original="No video can be made now" locale="zh" localized="目前无法生成视频"/>
+    <moqui.basic.LocalizedMessage original="Making videos needs the VideoGenerate permission" locale="zh" localized="生成视频需要 VideoGenerate 权限"/>
+    <moqui.basic.LocalizedMessage original="What the video shows" locale="zh" localized="视频展示什么"/>
+    <moqui.basic.LocalizedMessage original="The subject, what it does, the setting, the light and how the camera moves" locale="zh" localized="主体、其动作、场景、光线以及镜头如何移动"/>
+    <moqui.basic.LocalizedMessage original="Make video" locale="zh" localized="生成视频"/>
+    <moqui.basic.LocalizedMessage original="A video has no sound and takes from half a minute to some minutes; you can leave this page meanwhile. It is saved to the Videos folder of your Files. Neither the prompt nor the video is checked for what it shows. The file says that an AI model made it." locale="zh" localized="视频没有声音，需要半分钟到几分钟；期间可以离开此页面。它会保存到您“文件”中的 Videos 文件夹。提示词和视频的内容均不经审查。文件会注明由 AI 模型生成。"/>
+    <moqui.basic.LocalizedMessage original="No videos yet" locale="zh" localized="还没有视频"/>
+    <moqui.basic.LocalizedMessage original="Loading the model" locale="zh" localized="正在加载模型"/>
+    <moqui.basic.LocalizedMessage original="The file is no longer where it was saved in your Files" locale="zh" localized="该文件已不在“文件”中原来保存的位置"/>
+    <moqui.basic.LocalizedMessage original="Remove from this list" locale="zh" localized="从此列表中移除"/>
+    <moqui.basic.LocalizedMessage original="Remove from this list; the file stays in your Files" locale="zh" localized="从此列表中移除；文件仍保留在您的“文件”中"/>
+    <moqui.basic.LocalizedMessage original="Sign in again to see your videos" locale="zh" localized="请重新登录以查看您的视频"/>
+    <moqui.basic.LocalizedMessage original="Your videos could not be read; trying again" locale="zh" localized="无法读取您的视频；正在重试"/>
+    <moqui.basic.LocalizedMessage original="By model" locale="zh" localized="按模型"/>
+    <moqui.basic.LocalizedMessage original="What its model calls spent, its side calls and its workers' runs included." locale="zh" localized="其模型调用的花费，包括附带调用及其子代理的运行。"/>
+    <moqui.basic.LocalizedMessage original="In place of" locale="zh" localized="替代"/>
+    <moqui.basic.LocalizedMessage original="The model that could not take the call" locale="zh" localized="未能接受调用的模型"/>
+    <moqui.basic.LocalizedMessage original="Document sources (JSON)" locale="zh" localized="文档来源（JSON）"/>
+    <moqui.basic.LocalizedMessage original="Optional list of document selections. Each run opens the files as the run-as user." locale="zh" localized="可选的文档选择列表。每次运行都以运行身份用户打开文件。"/>
+    <moqui.basic.LocalizedMessage original="Breaker State Code" locale="zh" localized="熔断器状态代码"/>
+    <moqui.basic.LocalizedMessage original="Agent Watch ID" locale="zh" localized="代理监视 ID"/>
+    <moqui.basic.LocalizedMessage original="Target Type" locale="zh" localized="目标类型"/>
+    <moqui.basic.LocalizedMessage original="Wake" locale="zh" localized="唤醒"/>
+    <moqui.basic.LocalizedMessage original="Change Seq" locale="zh" localized="更改序号"/>
+    <moqui.basic.LocalizedMessage original="Told Seq" locale="zh" localized="已告知序号"/>
+    <moqui.basic.LocalizedMessage original="Change Date" locale="zh" localized="更改日期"/>
+    <moqui.basic.LocalizedMessage original="Stop Button" locale="zh" localized="停止按钮"/>
+    <moqui.basic.LocalizedMessage original="Live shares" locale="zh" localized="实时位置共享"/>
+    <moqui.basic.LocalizedMessage original="With a guest link" locale="zh" localized="含访客链接"/>
+    <moqui.basic.LocalizedMessage original="With a chat link" locale="zh" localized="含聊天链接"/>
+    <moqui.basic.LocalizedMessage original="Ending within the hour" locale="zh" localized="一小时内结束"/>
+    <moqui.basic.LocalizedMessage original="Live location shares" locale="zh" localized="实时位置共享"/>
+    <moqui.basic.LocalizedMessage original="How many people share where they are now. These are counts only: a share's owner, audience, link and position are read by its owner and the people it is shared with, never here. A share with a guest link and a chat link is in both counts." locale="zh" localized="有多少人正在共享当前位置。这里只有计数：共享的所有者、受众、链接和位置仅由其所有者和共享对象读取，绝不在此显示。同时含访客链接和聊天链接的共享计入两项。"/>
+    <moqui.basic.LocalizedMessage original="The first matching policy that is not disabled applies." locale="zh" localized="应用第一个匹配且未停用的策略。"/>
+    <moqui.basic.LocalizedMessage original="No matching checks. Extended checks run on request." locale="zh" localized="没有匹配的检查。扩展检查按需运行。"/>
+    <moqui.basic.LocalizedMessage original="Lightweight checks only" locale="zh" localized="仅轻量检查"/>
+    <moqui.basic.LocalizedMessage original="XMPP servers" locale="zh" localized="XMPP 服务器"/>
+    <moqui.basic.LocalizedMessage original="Server blocked" locale="zh" localized="已屏蔽服务器"/>
+    <moqui.basic.LocalizedMessage original="Block lifted" locale="zh" localized="已解除屏蔽"/>
+    <moqui.basic.LocalizedMessage original="The other chat servers this one does not speak with. Nothing from a blocked server reaches a person or a room here, nothing goes to it, and its people leave the rooms. The servers under its domain are blocked with it." locale="zh" localized="此服务器不与之通信的其他聊天服务器。来自被屏蔽服务器的任何内容都不会到达这里的人员或聊天室，也不会向其发送内容，其用户会离开聊天室。其域名下的服务器一并屏蔽。"/>
+    <moqui.basic.LocalizedMessage original="Block a server" locale="zh" localized="屏蔽服务器"/>
+    <moqui.basic.LocalizedMessage original="What follows the @ in its people's addresses, such as chat.example.com" locale="zh" localized="其用户地址中 @ 之后的部分，例如 chat.example.com"/>
+    <moqui.basic.LocalizedMessage original="The list of servers is not available to you." locale="zh" localized="服务器列表不对您开放。"/>
+    <moqui.basic.LocalizedMessage original="This server does not speak with other XMPP servers now. What is blocked here holds once it does." locale="zh" localized="此服务器目前不与其他 XMPP 服务器通信。此处的屏蔽在开始通信后生效。"/>
+    <moqui.basic.LocalizedMessage original="No server is blocked." locale="zh" localized="没有被屏蔽的服务器。"/>
+    <moqui.basic.LocalizedMessage original="Speak with ${remoteDomain} again?" locale="zh" localized="重新与 ${remoteDomain} 通信？"/>
+    <moqui.basic.LocalizedMessage original="Block ${remoteDomain} and the servers under it?" locale="zh" localized="屏蔽 ${remoteDomain} 及其域名下的服务器？"/>
+    <moqui.basic.LocalizedMessage original="The bare repository of a local or remote kind: a name under runtime/git, or a path under a root the conf lists; runtime/git/ID when empty" locale="zh" localized="local 或 remote 类型的裸存储库：runtime/git 下的名称，或配置所列根目录下的路径；留空则为 runtime/git/ID"/>
+    <moqui.basic.LocalizedMessage original="Whether pushes run the pipelines of ci.xml; when empty they do, but not for a drive's or wiki space's repository" locale="zh" localized="推送是否运行 ci.xml 的管道；留空则运行，但网盘或 wiki 空间的代码库除外"/>
+    <moqui.basic.LocalizedMessage original="Sign-in level required" locale="zh" localized="要求的登录级别"/>
+    <moqui.basic.LocalizedMessage original="The provider's acr values, separated by spaces: a sign-in with none of them is refused. Empty is not checked" locale="zh" localized="提供方的 acr 值，用空格分隔：不含其中任何一个的登录会被拒绝。留空则不检查"/>
+    <moqui.basic.LocalizedMessage original="Sign-in method required" locale="zh" localized="要求的登录方式"/>
+    <moqui.basic.LocalizedMessage original="The provider's amr values, separated by spaces, such as mfa: a sign-in with none of them is refused. Empty is not checked" locale="zh" localized="提供方的 amr 值，用空格分隔，例如 mfa：不含其中任何一个的登录会被拒绝。留空则不检查"/>
+    <moqui.basic.LocalizedMessage original="Minutes since the sign-in" locale="zh" localized="登录后经过的分钟数"/>
+    <moqui.basic.LocalizedMessage original="A user who signed in at the provider longer ago is asked to sign in there again. Empty is not checked" locale="zh" localized="在提供方登录时间早于此值的用户，须在该处重新登录。留空则不检查"/>
+    <moqui.basic.LocalizedMessage original="Default group for a first sign-in with no mapped role: ${defaultGroupText}." locale="zh" localized="首次登录且没有映射角色时所用的默认组：${defaultGroupText}。"/>
+    <moqui.basic.LocalizedMessage original="Given once, when a sign-in makes or first links the account and no mapped role gives a group; empty for none. Now: ${defaultGroupText}" locale="zh" localized="仅授予一次：当登录创建账号或首次关联账号，且没有映射角色给出组时；留空表示无。当前：${defaultGroupText}"/>
+    <moqui.basic.LocalizedMessage original="Everyone owes a second factor then, a site's customers included, and none of them can replace a lost one themselves: an administrator has to verify each person." locale="zh" localized="届时每个人都必须有第二因素，包括站点的客户，而他们都无法自行更换丢失的第二因素：须由管理员逐一核实身份。"/>
+    <moqui.basic.LocalizedMessage original="Unknown step" locale="zh" localized="未知步骤"/>
+    <moqui.basic.LocalizedMessage original="Open Public File Links" locale="zh" localized="有效的公开文件链接"/>
+    <moqui.basic.LocalizedMessage original="End All" locale="zh" localized="全部终止"/>
+    <moqui.basic.LocalizedMessage original="End all ${fileLinks.fileLinkCount} open public file links of this account?" locale="zh" localized="终止此账号的全部 ${fileLinks.fileLinkCount} 个有效公开文件链接？"/>
+    <moqui.basic.LocalizedMessage original="File or Folder" locale="zh" localized="文件或文件夹"/>
+    <moqui.basic.LocalizedMessage original="Recover Second Factor" locale="zh" localized="恢复第二因素"/>
+    <moqui.basic.LocalizedMessage original="Recover" locale="zh" localized="恢复"/>
+    <moqui.basic.LocalizedMessage original="Recovery code for ${recoveryCodeShown}" locale="zh" localized="${recoveryCodeShown} 的恢复码"/>
+    <moqui.basic.LocalizedMessage original="Give it to the person now, in the conversation in which you verified them. They sign in with their password, choose that they lost their second factor, and enter it. It sets up one new app and is shown only now." locale="zh" localized="请在核实对方身份的同一次交谈中立即告知。对方用密码登录，选择“第二因素已丢失”，然后输入。它可设置一个新应用，且仅此时显示。"/>
+    <moqui.basic.LocalizedMessage original="Recovery Of" locale="zh" localized="恢复时间"/>
+    <moqui.basic.LocalizedMessage original="You vouch that the person was verified as described. Approve?" locale="zh" localized="您担保已按所述方式核实此人的身份。批准？"/>
+    <moqui.basic.LocalizedMessage original="Show the Code" locale="zh" localized="显示恢复码"/>
+    <moqui.basic.LocalizedMessage original="Make the code now? It is shown once." locale="zh" localized="现在生成恢复码？它只显示一次。"/>
+    <moqui.basic.LocalizedMessage original="Send this to ${securityAddress} yourself, and file it nowhere in public." locale="zh" localized="请自行将此内容发送至 ${securityAddress}，不要在任何公开场所登记。"/>
+    <moqui.basic.LocalizedMessage original="Wanted" locale="zh" localized="期望"/>
+    <moqui.basic.LocalizedMessage original="The project knows a like one, issue ${finding.knownIssue}: this becomes an addition to it." locale="zh" localized="项目已知有类似的一项，即议题 ${finding.knownIssue}：此项将作为其补充。"/>
+    <moqui.basic.LocalizedMessage original="${warning} Nothing was loaded: tick the box for demo data to load it." locale="zh" localized="${warning} 未加载任何内容：请勾选演示数据复选框以加载。"/>
+    <moqui.basic.LocalizedMessage original="Load demo data into this production instance, with its published passwords" locale="zh" localized="将演示数据加载到此生产实例，其中含公开的密码"/>
+    <moqui.basic.LocalizedMessage original="Downloading this snapshot needs ADMIN_BACKUP_DOWNLOAD" locale="zh" localized="下载此快照需要 ADMIN_BACKUP_DOWNLOAD"/>
+    <moqui.basic.LocalizedMessage original="Deleting this snapshot needs ADMIN_BACKUP_DOWNLOAD" locale="zh" localized="删除此快照需要 ADMIN_BACKUP_DOWNLOAD"/>
+    <moqui.basic.LocalizedMessage original="A name that ends in -partial is for a snapshot with no restricted records: rename the file" locale="zh" localized="以 -partial 结尾的名称用于不含受限记录的快照：请重命名该文件"/>
+    <moqui.basic.LocalizedMessage original="A snapshot can replace accounts, passwords, permissions and scheduled jobs. Import only a file you trust." locale="zh" localized="快照可能会替换账号、密码、权限和定时作业。请只导入您信任的文件。"/>
+    <moqui.basic.LocalizedMessage original="Confirm it is you: you signed in more than five minutes ago" locale="zh" localized="请确认是您本人：您登录已超过五分钟"/>
+    <moqui.basic.LocalizedMessage original="Confirm it is you: your account signs in through its provider, so do this in a browser." locale="zh" localized="请确认是您本人：您的账号通过提供方登录，因此请在浏览器中执行此操作。"/>
+    <moqui.basic.LocalizedMessage original="Enter a number of calls from 1 to ${most}" locale="zh" localized="请输入 1 到 ${most} 之间的调用次数"/>
+    <moqui.basic.LocalizedMessage original="Of each kind, 2,000 at most" locale="zh" localized="每种最多 2,000 次"/>
+    <moqui.basic.LocalizedMessage original="Total Time ${totalTimeText}s" locale="zh" localized="总时间 ${totalTimeText}s"/>
+    <moqui.basic.LocalizedMessage original="${name} at ${address} limits no client's sign-in attempts or requests: name the proxy in front in trusted-proxies, or turn web protection on (web-protection enabled=&quot;true&quot;)" locale="zh" localized="${name}（位于 ${address}）不限制任何客户端的登录尝试或请求：请在 trusted-proxies 中指定前面的代理，或开启 Web 保护（web-protection enabled=&quot;true&quot;）"/>
+    <moqui.basic.LocalizedMessage original="${left} values of encrypted fields are still in a format of Moqui Java or in plain text, with no integrity check: run org.moqui.impl.EntityServices.rewrap#EncryptedFields, then set entity-facade@crypt-read-java to false" locale="zh" localized="仍有 ${left} 个加密字段的值采用 Moqui Java 格式或明文，没有完整性校验：请运行 org.moqui.impl.EntityServices.rewrap#EncryptedFields，然后将 entity-facade@crypt-read-java 设为 false"/>
+    <moqui.basic.LocalizedMessage original="Optional: connect an edge node, a server with a public address, for mail, chat and calls from outside to reach this computer" locale="zh" localized="可选：连接一个边缘节点（有公网地址的服务器），使外部的邮件、聊天和通话能够到达此计算机"/>
+    <moqui.basic.LocalizedMessage original="Layers" locale="zh" localized="图层"/>
 </entity-facade-xml>
