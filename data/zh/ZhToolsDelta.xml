@@ -367,6 +367,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Paused after failures" locale="zh" localized="失败后已暂停"/>
     <moqui.basic.LocalizedMessage original="Connection ended" locale="zh" localized="连接已终止"/>
     <moqui.basic.LocalizedMessage original="May not watch" locale="zh" localized="不允许监视"/>
+    <moqui.basic.LocalizedMessage original="Waking is turned off" locale="zh" localized="唤醒已关闭"/>
+    <moqui.basic.LocalizedMessage original="Could not be read" locale="zh" localized="无法读取"/>
     <moqui.basic.LocalizedMessage original="Login key" locale="zh" localized="登录密钥"/>
     <moqui.basic.LocalizedMessage original="Signed in on the consent page" locale="zh" localized="通过授权同意页登录"/>
     <moqui.basic.LocalizedMessage original="The account the agent signs in as" locale="zh" localized="智能体登录所用的账号"/>
@@ -375,9 +377,9 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="https and a public address" locale="zh" localized="https 且为公网地址"/>
     <moqui.basic.LocalizedMessage original="Kept encrypted and never shown" locale="zh" localized="加密保存，从不显示"/>
     <moqui.basic.LocalizedMessage original="Leave empty to keep the one that is set. Another URL clears it, so give it again with that" locale="zh" localized="留空则保留已设置的令牌。更改 URL 会清除它，请同时重新输入"/>
-    <moqui.basic.LocalizedMessage original="Saving also ends a pause." locale="zh" localized="保存也会结束暂停。"/>
+    <moqui.basic.LocalizedMessage original="Saving also ends a pause, and the agent is then woken for what came meanwhile. A watch that ran out is kept 30 days for that; after a longer pause, run a routine by hand once to start its watch again." locale="zh" localized="保存也会结束暂停，随后会就期间发生的变化唤醒智能体。已到期的监视为此保留 30 天；若暂停更久，请手动运行一次例程，使其重新启动监视。"/>
     <moqui.basic.LocalizedMessage original="Delete this wake endpoint? The agent is woken no more, and what it watches is watched on." locale="zh" localized="删除此唤醒端点？智能体将不再被唤醒，其监视的内容仍继续监视。"/>
     <moqui.basic.LocalizedMessage original="For a Claude Code routine" locale="zh" localized="用于 Claude Code 例程"/>
-    <moqui.basic.LocalizedMessage original="An agent of another program that is not at work is woken here when something it watches changes. It is sent which watch it is and where to go on, and never what changed. The agent starts the watch itself, over the connection named here." locale="zh" localized="其他程序的智能体未在工作时，其监视的内容发生变化就会在此被唤醒。只发送是哪个监视以及从何处继续，从不发送变化的内容。监视由智能体自己通过此处指定的连接启动。"/>
+    <moqui.basic.LocalizedMessage original="An agent of another program is woken here when something it watches changes, whether or not it is at work. It is sent which watch it is and where to go on, and never what changed. The agent starts the watch itself, over the connection named here." locale="zh" localized="其他程序的智能体所监视的内容发生变化时，无论其是否在工作，都会在此被唤醒。只发送是哪个监视以及从何处继续，从不发送变化的内容。监视由智能体自己通过此处指定的连接启动。"/>
     <moqui.basic.LocalizedMessage original="The routine signs in to the MCP server with a login key of its own user, set in its cloud environment, and starts the watch in its first run. Its saved prompt says what to do, for example:" locale="zh" localized="例程使用其专属用户的登录密钥登录 MCP 服务器（在其云环境中设置），并在首次运行时启动监视。其保存的提示词说明要做什么，例如："/>
 </entity-facade-xml>
