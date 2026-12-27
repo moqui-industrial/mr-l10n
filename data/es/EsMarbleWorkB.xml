@@ -431,7 +431,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Not placed yet" locale="es" localized="Aún no realizadas"/>
     <moqui.basic.LocalizedMessage original="Quantity Not Available" locale="es" localized="Cantidad no disponible"/>
     <moqui.basic.LocalizedMessage original="Email message ${emailMessageId ?? ''} not found for this order" locale="es" localized="No se encontró el mensaje de correo electrónico ${emailMessageId ?? ''} de esta orden"/>
-    <moqui.basic.LocalizedMessage original="Confirmation of order ${orderId} ${resent.status == 'failed' ? 'not sent' : (resent.alreadyApplied ? 'already sent' : 'sent')} to ${resent.recipient}" locale="es" localized="Confirmación de la orden ${orderId} ${resent.status == 'failed' ? 'not sent' : (resent.alreadyApplied ? 'already sent' : 'sent')} a ${resent.recipient}"/>
+    <moqui.basic.LocalizedMessage original="Confirmation of order ${orderId} ${resent.status == 'failed' ? 'not sent' : (resent.alreadyApplied ? 'already sent' : 'sent')} to ${resent.recipient}" locale="es" localized="Confirmación de la orden ${orderId}: correo ${resent.status == 'failed' ? 'not sent' : (resent.alreadyApplied ? 'already sent' : 'sent')} a ${resent.recipient}"/>
     <moqui.basic.LocalizedMessage original="Order ${orderId}${orderHeader?.orderName ? ': ' + orderHeader.orderName : ''}${otherPartyDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', otherPartyDetail) : ''}" locale="es" localized="Orden ${orderId}${orderHeader?.orderName ? ': ' + orderHeader.orderName : ''}${otherPartyDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', otherPartyDetail) : ''}"/>
     <moqui.basic.LocalizedMessage original="Valid ${quoteInfo?.validFromText ?? ''} to ${quoteInfo?.validThruText ?? ''}${quoteInfo?.expired ? ' (expired)' : ''}${quoteCan.standingIssueId ? ' · sent as issue ' + quoteCan.standingIssueId : ''}" locale="es" localized="Válida del ${quoteInfo?.validFromText ?? ''} al ${quoteInfo?.validThruText ?? ''}${quoteInfo?.expired ? ' (expired)' : ''}${quoteCan.standingIssueId ? ' · sent as issue ' + quoteCan.standingIssueId : ''}"/>
     <moqui.basic.LocalizedMessage original="Place Warnings" locale="es" localized="Advertencias al realizar"/>
@@ -1000,13 +1000,13 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original=" · hidden" locale="es" localized=" · oculto"/>
     <moqui.basic.LocalizedMessage original="No Current Search" locale="es" localized="Ninguna búsqueda actual"/>
     <moqui.basic.LocalizedMessage original=" (closed)" locale="es" localized=" (cerrada)"/>
-    <moqui.basic.LocalizedMessage original="components not named" locale="es" localized="componentes sin nombre"/>
+    <moqui.basic.LocalizedMessage original="components not named" locale="es" localized="componentes no indicados"/>
     <moqui.basic.LocalizedMessage original="changes at release" locale="es" localized="cambia al liberar"/>
     <moqui.basic.LocalizedMessage original="replace " locale="es" localized="reemplazar "/>
     <moqui.basic.LocalizedMessage original="add" locale="es" localized="añadir"/>
     <moqui.basic.LocalizedMessage original="released from" locale="es" localized="liberado de la"/>
     <moqui.basic.LocalizedMessage original="rules" locale="es" localized="reglas"/>
-    <moqui.basic.LocalizedMessage original="already sent" locale="es" localized="ya enviada"/>
+    <moqui.basic.LocalizedMessage original="already sent" locale="es" localized="ya enviado"/>
     <moqui.basic.LocalizedMessage original="sent" locale="es" localized="enviado"/>
     <moqui.basic.LocalizedMessage original=" (expired)" locale="es" localized=" (vencida)"/>
     <moqui.basic.LocalizedMessage original=" · sent as issue " locale="es" localized=" · enviada como emisión "/>

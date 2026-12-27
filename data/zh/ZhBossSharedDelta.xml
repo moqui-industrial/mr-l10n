@@ -28,9 +28,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${organizationName ? organizationName + ' · ' : ''}${rowCount} rows · ${validCount} ready · ${appliedCount} applied · ${errorCount} need attention${skippedCount ? ' · ' + skippedCount + ' skipped' : ''}" locale="zh" localized="${organizationName ? organizationName + ' · ' : ''}${rowCount} 行 · ${validCount} 就绪 · ${appliedCount} 已应用 · ${errorCount} 需要处理${skippedCount ? ' · ' + skippedCount + ' skipped' : ''}"/>
     <moqui.basic.LocalizedMessage original="${payDateText} (this one)" locale="zh" localized="${payDateText}（本次）"/>
     <moqui.basic.LocalizedMessage original="${promotion.limitsText} · ${usesText} · changed ${promotion.lastUpdatedText}" locale="zh" localized="${promotion.limitsText} · ${usesText} · 更改于 ${promotion.lastUpdatedText}"/>
-    <moqui.basic.LocalizedMessage original="${result.resultCode === 'EXISTING' ? 'Already covered by' : 'Made'} work
-                                    order ${result.workEffortId} for suggestion ${result.planningSuggestionId}" locale="zh" localized="${result.resultCode === 'EXISTING' ? 'Already covered by' : 'Made'}工
-                                    单 ${result.workEffortId}，对应建议 ${result.planningSuggestionId}"/>
     <moqui.basic.LocalizedMessage original="${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to draft'}
                                     purchase order ${result.orderId} line ${result.orderItemSeqId} for suggestion
                                     ${result.planningSuggestionId}" locale="zh" localized="${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to draft'}
@@ -997,7 +994,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Retry failures" locale="zh" localized="重试失败"/>
     <moqui.basic.LocalizedMessage original="Retry the selected recipients' failures" locale="zh" localized="重试所选收件人的失败"/>
     <moqui.basic.LocalizedMessage original="Return task" locale="zh" localized="退货任务"/>
-    <moqui.basic.LocalizedMessage original="Returned${returned.completed ? '; its return task is complete' : ''}" locale="zh" localized="已退货${returned.completed ? '; its return task is complete' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Returned${returned.completed ? '; its return task is complete' : ''}" locale="zh" localized="已归还${returned.completed ? '; its return task is complete' : ''}"/>
     <moqui.basic.LocalizedMessage original="Returns to this supplier" locale="zh" localized="退给此供应商的退货"/>
     <moqui.basic.LocalizedMessage original="Review ${sitePage.title}, version ${pageReview.versionShort}" locale="zh" localized="审阅 ${sitePage.title}，版本 ${pageReview.versionShort}"/>
     <moqui.basic.LocalizedMessage original="Review asked; the approvers are notified. Publishing does not wait for it." locale="zh" localized="已请求审阅；已通知批准人。发布不必等待。"/>
@@ -1940,7 +1937,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Approved and applied" locale="zh" localized="已批准并应用"/>
     <moqui.basic.LocalizedMessage original="Salary set" locale="zh" localized="薪金已设置"/>
     <moqui.basic.LocalizedMessage original="Pay change asked: " locale="zh" localized="已请求薪资变更： "/>
-    <moqui.basic.LocalizedMessage original="The return was withdrawn" locale="zh" localized="归还已撤回"/>
+    <moqui.basic.LocalizedMessage original="The return was withdrawn" locale="zh" localized="返岗已撤回"/>
     <moqui.basic.LocalizedMessage original="Resume line removed" locale="zh" localized="简历行已移除"/>
     <moqui.basic.LocalizedMessage original="Resume saved" locale="zh" localized="简历已保存"/>
     <moqui.basic.LocalizedMessage original="The letter was issued already" locale="zh" localized="该信函已签发过"/>
@@ -2057,4 +2054,5 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The responses are not available to you." locale="zh" localized="您无法查看这些回复。"/>
     <moqui.basic.LocalizedMessage original="Satisfaction results are not available to you." locale="zh" localized="您无法查看满意度结果。"/>
     <moqui.basic.LocalizedMessage original=" (no change)" locale="zh" localized=" （无更改）"/>
+    <moqui.basic.LocalizedMessage original="${result.resultCode === 'EXISTING' ? 'Already covered by' : 'Made'} work                                     order ${result.workEffortId} for suggestion ${result.planningSuggestionId}" locale="zh" localized="${result.resultCode === 'EXISTING' ? 'Already covered by' : 'Made'}工单 ${result.workEffortId}，对应建议 ${result.planningSuggestionId}"/>
 </entity-facade-xml>
