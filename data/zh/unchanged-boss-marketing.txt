@@ -1,4 +1,6 @@
 # Messages the same in this language. A missing catalog row returns the original.
+${askText}${askUntilText ? ', until ' + askUntilText : ''}
+${filed.pendingCount ? 'Filed a subscription request' : filed.existingCount ? 'Already on the list or waiting for confirmation' : 'Not filed: ' + filed.results.map(r => r.reasonCode).join(', ')}
 ${item.label}: ${item.valueText}
 ${offer.occurrenceText} (${offer.timeZone})
 ${send.scheduledText}${send.scheduleTimeZone ? ' (' + send.scheduleTimeZone + ')' : ''}

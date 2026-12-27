@@ -1,6 +1,8 @@
 # Messages the same in this language. A missing catalog row returns the original.
+${askText}${askUntilText ? ', until ' + askUntilText : ''}
 ${can.canResume ? 'Resume' : 'Activate'} ${automation.automationName}
 ${content.stateText}${content.publishedVersionName ? ' · published version ' + content.publishedVersionName.substring(0, 10) : ''}${content.reviewText ? ' · review ' + content.reviewText.toLowerCase() : ''}
+${filed.pendingCount ? 'Filed a subscription request' : filed.existingCount ? 'Already on the list or waiting for confirmation' : 'Not filed: ' + filed.results.map(r => r.reasonCode).join(', ')}
 ${item.label}: ${item.valueText}
 ${offer.occurrenceText} (${offer.timeZone})
 ${preview?.sampleText}: ${preview?.handedOff ? 'a lead in ' + preview?.queueText + '\'s queue' : 'not handed off'}
