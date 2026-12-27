@@ -30,9 +30,10 @@ ${entityName} - ${context.package}
 ${entityName}${title ? ' (' + title + ')' : ''}
 ${feedName} [${dataFeedId}]
 ${smKey}: ${sourceMap[smKey]} (${typeof sourceMap[smKey]})
-${statusFlowId}: ${description}
 ${statusTypeId}: ${description}
 + ${StringUtilities.camelCaseToPretty(nodeList_entry)}
 MySQL or MariaDB
 p95 (ms)
 REST API
+${ec.l10n.localize(systemMessageRemote.privateKey ? 'One is stored. Leave empty to keep it; a change of the send or receive URL, the username, the send authentication or the signature header clears it unless it is entered again.' : 'None is stored.')}
+${flow.statusFlowId} · ${typeText}

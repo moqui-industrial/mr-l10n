@@ -237,4 +237,83 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Zero Quantity" locale="es" localized="Cantidad cero"/>
     <moqui.basic.LocalizedMessage original="by ${ec.resource.expand('UsernameTemplate','',Object.assign({}, paua, {userId:note.userId}))}" locale="es" localized="Por ${ec.resource.expand('UsernameTemplate','',Object.assign({}, paua, {userId:note.userId}))}"/>
     <moqui.basic.LocalizedMessage original="or Interval UOM" locale="es" localized="O intervalo de UOM"/>
+    <moqui.basic.LocalizedMessage original="This physical inventory is not a count, so nothing can be entered here." locale="es" localized="Este inventario físico no es un conteo, así que aquí no se puede ingresar nada."/>
+    <moqui.basic.LocalizedMessage original="Counts are entered while the count is in progress." locale="es" localized="Los conteos se ingresan mientras el conteo está en progreso."/>
+    <moqui.basic.LocalizedMessage original="Only people who may count can start a count" locale="es" localized="Solo quien puede contar puede iniciar un conteo"/>
+    <moqui.basic.LocalizedMessage original="Only people who may count can enter counts" locale="es" localized="Solo quien puede contar puede ingresar conteos"/>
+    <moqui.basic.LocalizedMessage original="Lines still open, which stay uncounted: ${openCount} of ${lineCount}. Submit this count for review?" locale="es" localized="Líneas aún abiertas, que quedan sin contar: ${openCount} de ${lineCount}. ¿Enviar este conteo a revisión?"/>
+    <moqui.basic.LocalizedMessage original="Every line is entered. Submit this count for review?" locale="es" localized="Todas las líneas están ingresadas. ¿Enviar este conteo a revisión?"/>
+    <moqui.basic.LocalizedMessage original="Stock found that is no line of the count" locale="es" localized="Existencias encontradas que no son una línea del conteo"/>
+    <moqui.basic.LocalizedMessage original="${entry.count.facilityName} · ${entry.openCount} of ${entry.lineCount} lines still open" locale="es" localized="${entry.count.facilityName} · ${entry.openCount} de ${entry.lineCount} líneas aún abiertas"/>
+    <moqui.basic.LocalizedMessage original="Location, product, asset or container" locale="es" localized="Ubicación, producto, activo o contenedor"/>
+    <moqui.basic.LocalizedMessage original="Counting location ${locationSeqId}" locale="es" localized="Contando la ubicación ${locationSeqId}"/>
+    <moqui.basic.LocalizedMessage original="All locations" locale="es" localized="Todas las ubicaciones"/>
+    <moqui.basic.LocalizedMessage original="Entered: ${entry.saved.productName}, ${entry.saved.placeText}: ${entry.saved.resultText}" locale="es" localized="Ingresado: ${entry.saved.productName}, ${entry.saved.placeText}: ${entry.saved.resultText}"/>
+    <moqui.basic.LocalizedMessage original="The records have nothing here to count. Add what you find as found stock, or submit the count." locale="es" localized="Los registros no tienen nada aquí que contar. Añada lo que encuentre como existencias encontradas, o envíe el conteo."/>
+    <moqui.basic.LocalizedMessage original="No line is open at this location." locale="es" localized="No hay ninguna línea abierta en esta ubicación."/>
+    <moqui.basic.LocalizedMessage original="Every line is entered. Submit the count for review." locale="es" localized="Todas las líneas están ingresadas. Envíe el conteo a revisión."/>
+    <moqui.basic.LocalizedMessage original="Sent back to be counted again" locale="es" localized="Devuelto para contarse de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Entered before: ${line.resultText}" locale="es" localized="Ingresado antes: ${line.resultText}"/>
+    <moqui.basic.LocalizedMessage original="In the records: ${line.recordsText}" locale="es" localized="En los registros: ${line.recordsText}"/>
+    <moqui.basic.LocalizedMessage original="This line was reviewed: its reviewer sends it back to be counted again." locale="es" localized="Esta línea ya se revisó: quien la revisa la devuelve para contarse de nuevo."/>
+    <moqui.basic.LocalizedMessage original="Counted${line.unitText ? ', ' + line.unitText : ''}" locale="es" localized="Contado${line.unitText ? ', ' + line.unitText : ''}"/>
+    <moqui.basic.LocalizedMessage original="Back to the open lines" locale="es" localized="Volver a las líneas abiertas"/>
+    <moqui.basic.LocalizedMessage original="Not counted: ${line.productName}" locale="es" localized="Sin contar: ${line.productName}"/>
+    <moqui.basic.LocalizedMessage original="If nothing is there, enter zero: that is a count too." locale="es" localized="Si no hay nada, ingrese cero: eso también es un conteo."/>
+    <moqui.basic.LocalizedMessage original="Counts due" locale="es" localized="Conteos pendientes"/>
+    <moqui.basic.LocalizedMessage original="Only the first locations of a large facility are looked at: choose a facility, or narrow its schedules." locale="es" localized="Solo se revisan las primeras ubicaciones de una instalación grande: elija una instalación, o acote sus programaciones."/>
+    <moqui.basic.LocalizedMessage original="No count is due." locale="es" localized="No hay ningún conteo pendiente."/>
+    <moqui.basic.LocalizedMessage original="No count is in progress." locale="es" localized="No hay ningún conteo en progreso."/>
+    <moqui.basic.LocalizedMessage original="Only people who may adjust stock can post a count" locale="es" localized="Solo quien puede ajustar existencias puede contabilizar un conteo"/>
+    <moqui.basic.LocalizedMessage original="Approved lines, which correct the stock once each: ${counted.approved}." locale="es" localized="Líneas aprobadas, que corrigen las existencias una vez cada una: ${counted.approved}."/>
+    <moqui.basic.LocalizedMessage original="Lines whose stock moved, which are not posted: ${counted.conflicts}. Resolve each in the list, or Recount sends them back to be counted." locale="es" localized="Líneas cuyas existencias se movieron, que no se contabilizan: ${counted.conflicts}. Resuelva cada una en la lista, o Reconteo las devuelve para contarse."/>
+    <moqui.basic.LocalizedMessage original="Empty posts now; an earlier date must be in an open period" locale="es" localized="Si está vacío, se contabiliza ahora; una fecha anterior debe estar en un periodo abierto"/>
+    <moqui.basic.LocalizedMessage original="Post the approved lines (${counted.approved}) of count ${physicalInventoryId}?" locale="es" localized="¿Contabilizar las líneas aprobadas (${counted.approved}) del conteo ${physicalInventoryId}?"/>
+    <moqui.basic.LocalizedMessage original="Only people who may review counts can review a count" locale="es" localized="Solo quien puede revisar conteos puede revisar un conteo"/>
+    <moqui.basic.LocalizedMessage original="Send the lines in conflict or not posted (${counted.toResolve}) back to be counted again?" locale="es" localized="¿Devolver las líneas en conflicto o no contabilizadas (${counted.toResolve}) para contarse de nuevo?"/>
+    <moqui.basic.LocalizedMessage original="Only people who may review counts can send lines back" locale="es" localized="Solo quien puede revisar conteos puede devolver líneas"/>
+    <moqui.basic.LocalizedMessage original="Submitted ${counted.count.submittedDateText}" locale="es" localized="Enviado el ${counted.count.submittedDateText}"/>
+    <moqui.basic.LocalizedMessage original="Not reviewed yet: Review compares each line with the stock as it is now." locale="es" localized="Aún sin revisar: Revisar compara cada línea con las existencias actuales."/>
+    <moqui.basic.LocalizedMessage original="${counted.approved} to post · ${counted.conflicts} in conflict · ${counted.posted} posted" locale="es" localized="${counted.approved} por contabilizar · ${counted.conflicts} en conflicto · ${counted.posted} contabilizadas"/>
+    <moqui.basic.LocalizedMessage original="In the records" locale="es" localized="En los registros"/>
+    <moqui.basic.LocalizedMessage original="Resolve ${productName}${assetId ? ', ' + assetId : ''}" locale="es" localized="Resolver ${productName}${assetId ? ', ' + assetId : ''}"/>
+    <moqui.basic.LocalizedMessage original="Only people who may review counts can resolve a line" locale="es" localized="Solo quien puede revisar conteos puede resolver una línea"/>
+    <moqui.basic.LocalizedMessage original="Moved since the snapshot: ${movedText}" locale="es" localized="Movido desde la instantánea: ${movedText}"/>
+    <moqui.basic.LocalizedMessage original="Counted ${quantityOnHand}. The records then said ${countTimeQuantity}." locale="es" localized="Contado ${quantityOnHand}. Los registros decían entonces ${countTimeQuantity}."/>
+    <moqui.basic.LocalizedMessage original="Location ${locationSeqId}" locale="es" localized="Ubicación ${locationSeqId}"/>
+    <moqui.basic.LocalizedMessage original="Asset ${assetId}" locale="es" localized="Activo ${assetId}"/>
+    <moqui.basic.LocalizedMessage original="And ${more} more" locale="es" localized="Y ${more} más"/>
+    <moqui.basic.LocalizedMessage original="Scan the location or the asset to find its line" locale="es" localized="Escanee la ubicación o el activo para encontrar su línea"/>
+    <moqui.basic.LocalizedMessage original="Nothing in this count has that code" locale="es" localized="Nada en este conteo tiene ese código"/>
+    <moqui.basic.LocalizedMessage original="${code} may be a scan, and nothing was found for it. To enter it as a quantity, write ${asQuantity}" locale="es" localized="${code} puede ser un escaneo, y no se encontró nada para él. Para ingresarlo como cantidad, escriba ${asQuantity}"/>
+    <moqui.basic.LocalizedMessage original="Write the quantity without separators between the thousands, and its decimals as in ${example}" locale="es" localized="Escriba la cantidad sin separadores de miles, y sus decimales como en ${example}"/>
+    <moqui.basic.LocalizedMessage original="${code} is not a number, and nothing in this count has that code" locale="es" localized="${code} no es un número, y nada en este conteo tiene ese código"/>
+    <moqui.basic.LocalizedMessage original="${code} was read as a scan: nothing was entered. To enter it as a quantity, write ${asQuantity}" locale="es" localized="${code} se leyó como un escaneo: no se ingresó nada. Para ingresarlo como cantidad, escriba ${asQuantity}"/>
+    <moqui.basic.LocalizedMessage original="${code} was read as a scan: nothing was entered" locale="es" localized="${code} se leyó como un escaneo: no se ingresó nada"/>
+    <moqui.basic.LocalizedMessage original="Give the reason why it is not counted" locale="es" localized="Indique el motivo por el que no se cuenta"/>
+    <moqui.basic.LocalizedMessage original="Count ${physicalInventoryId} is submitted for review" locale="es" localized="El conteo ${physicalInventoryId} se envió a revisión"/>
+    <moqui.basic.LocalizedMessage original="${countedCount} of ${lineCount}" locale="es" localized="${countedCount} de ${lineCount}"/>
+    <moqui.basic.LocalizedMessage original="This count is no longer due" locale="es" localized="Este conteo ya no está pendiente"/>
+    <moqui.basic.LocalizedMessage original="Reviewed. Lines approved: ${approved}, in conflict: ${conflict}, not counted: ${skipped}" locale="es" localized="Revisado. Líneas aprobadas: ${approved}, en conflicto: ${conflict}, sin contar: ${skipped}"/>
+    <moqui.basic.LocalizedMessage original="Give the reason for carrying the variance" locale="es" localized="Indique el motivo para arrastrar la variación"/>
+    <moqui.basic.LocalizedMessage original="Lines that go back to be counted again: ${recounted}. The count is in progress until it is submitted again" locale="es" localized="Líneas que vuelven a contarse: ${recounted}. El conteo está en progreso hasta que se envíe de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Found stock of ${productId}" locale="es" localized="Existencias encontradas de ${productId}"/>
+    <moqui.basic.LocalizedMessage original="Found stock of ${productId} at ${locationSeqId}" locale="es" localized="Existencias encontradas de ${productId} en ${locationSeqId}"/>
+    <moqui.basic.LocalizedMessage original="overdue" locale="es" localized="vencido"/>
+    <moqui.basic.LocalizedMessage original="Stock lines posted already: ${posted}" locale="es" localized="Líneas de existencias ya contabilizadas: ${posted}"/>
+    <moqui.basic.LocalizedMessage original="Stock lines posted: ${posted}" locale="es" localized="Líneas de existencias contabilizadas: ${posted}"/>
+    <moqui.basic.LocalizedMessage original="not posted" locale="es" localized="no contabilizado"/>
+    <moqui.basic.LocalizedMessage original="Nothing was changed: this line was resolved meanwhile" locale="es" localized="No se cambió nada: esta línea se resolvió entretanto"/>
+    <moqui.basic.LocalizedMessage original="Nothing was changed: this count is no longer in review" locale="es" localized="No se cambió nada: este conteo ya no está en revisión"/>
+    <moqui.basic.LocalizedMessage original="Variance carried forward: Post corrects the stock by it" locale="es" localized="Diferencia trasladada: Contabilizar corrige las existencias con ella"/>
+    <moqui.basic.LocalizedMessage original="The line goes back to be counted again: the count is in progress until it is submitted again" locale="es" localized="La línea vuelve a contarse: el conteo está en progreso hasta que se envíe de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Nothing was posted: this count was reviewed again. Check the variances, then post" locale="es" localized="No se contabilizó nada: este conteo se revisó de nuevo. Compruebe las diferencias y luego contabilice"/>
+    <moqui.basic.LocalizedMessage original="There was nothing to post" locale="es" localized="No había nada que contabilizar"/>
+    <moqui.basic.LocalizedMessage original="Somebody else had entered this line meanwhile: your entry replaces theirs" locale="es" localized="Otra persona había ingresado esta línea entretanto: lo que usted ingresó reemplaza lo suyo"/>
+    <moqui.basic.LocalizedMessage original="This stock is a line of the count: enter it here" locale="es" localized="Estas existencias son una línea del conteo: ingréselas aquí"/>
+    <moqui.basic.LocalizedMessage original="Created container with serial number ${serialNumber}" locale="es" localized="Se creó el contenedor con número de serie ${serialNumber}"/>
+    <moqui.basic.LocalizedMessage original="Reviewed ${when}" locale="es" localized="Revisado el ${when}"/>
+    <moqui.basic.LocalizedMessage original="Post##Accounting" locale="es" localized="Contabilizar"/>
+    <moqui.basic.LocalizedMessage original="Count##Inventory" locale="es" localized="Conteo"/>
+    <moqui.basic.LocalizedMessage original="Counted lines (${countLinesCount})" locale="es" localized="Líneas contadas (${countLinesCount})"/>
 </entity-facade-xml>

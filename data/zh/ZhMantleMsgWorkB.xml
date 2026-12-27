@@ -183,7 +183,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Quantity to break down ${quantityToBreakDown} is more than Asset ${assetId} on hand ${asset.quantityOnHandTotal}" locale="zh" localized="待拆分数量 ${quantityToBreakDown} 大于资产 ${assetId} 的现存量 ${asset.quantityOnHandTotal}"/>
     <moqui.basic.LocalizedMessage original="Quantity to cancel ${quantityToCancel} is greater than quantity ${assetIssuance.quantity} for asset issuance ${assetIssuanceId}" locale="zh" localized="待取消数量 ${quantityToCancel} 大于数量 ${assetIssuance.quantity}，资产出库 ${assetIssuanceId}"/>
     <moqui.basic.LocalizedMessage original="Quantity to move (${quantity}) is greater than reservation [${assetReservationId}] quantity not yet issued (${assetReservation.quantityNotIssued}), not moving reservation" locale="zh" localized="待移动数量（${quantity}）大于预留 [${assetReservationId}] 尚未出库的数量（${assetReservation.quantityNotIssued}），不移动该预留"/>
-    <moqui.basic.LocalizedMessage original="Quantity to reserve ${quantityRemaining} is less than zero" locale="zh" localized="待预留数量 ${quantityRemaining} 小于零"/>
     <moqui.basic.LocalizedMessage original="Rates/amounts must be negative adjustments." locale="zh" localized="费率/金额必须是负数调整。"/>
     <moqui.basic.LocalizedMessage original="Re-opened period ${ec.resource.expand('TimePeriodNameTemplate','',timePeriod)}, deleted ${invoiceCount} payroll invoices" locale="zh" localized="已重新打开期间 ${ec.resource.expand('TimePeriodNameTemplate','',timePeriod)}，并删除 ${invoiceCount} 张薪资发票"/>
     <moqui.basic.LocalizedMessage original="Refunded" locale="zh" localized="已退款"/>
@@ -232,7 +231,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Submit a week of a person" locale="zh" localized="请提交某人的周次"/>
     <moqui.basic.LocalizedMessage original="Submit your week of ${week} (${hours} h)" locale="zh" localized="请提交您 ${week} 的周次（${hours} 小时）"/>
     <moqui.basic.LocalizedMessage original="Submitter is required." locale="zh" localized="必须填写提交人。"/>
-    <moqui.basic.LocalizedMessage original="Subscription already associated with tenant ${subscription.resourceInstanceId}, cannot initialize" locale="zh" localized="订阅已关联租户 ${subscription.resourceInstanceId}，不能初始化"/>
     <moqui.basic.LocalizedMessage original="Task ${parentWorkEffortId} is not in project ${rootWorkEffortId}, so ${workEffortId} cannot go under it" locale="zh" localized="任务 ${parentWorkEffortId} 不在项目 ${rootWorkEffortId} 中，因此 ${workEffortId} 不能置于其下"/>
     <moqui.basic.LocalizedMessage original="Task ${workEffortId} not found" locale="zh" localized="找不到任务 ${workEffortId}"/>
     <moqui.basic.LocalizedMessage original="Task end date out side of project's end date." locale="zh" localized="任务结束日期超出项目的结束日期。"/>
@@ -354,7 +352,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Tried to return more than is returnable; quantity billed ${invoiceQuantity}, already returned ${returnedQuantity}, tried to return ${returnQuantity}" locale="zh" localized="尝试退回的数量超过可退数量；已开票数量 ${invoiceQuantity}，已退 ${returnedQuantity}，本次尝试 ${returnQuantity}"/>
     <moqui.basic.LocalizedMessage original="Unable to issue ${ec.l10n.format(quantityRemaining, '0.00')} out of quantity specified (${ec.l10n.format(quantity, '0.00')}) for Shipment Item Source ${shipmentItemSourceId}, not packing" locale="zh" localized="无法出库 ${ec.l10n.format(quantityRemaining, '0.00')}，指定数量（${ec.l10n.format(quantity, '0.00')}），发货单项来源 ${shipmentItemSourceId}，不装箱"/>
     <moqui.basic.LocalizedMessage original="Unable to issue ${quantityRemaining} out of quantity requested ${quantity}, insufficient inventory on hand for shipment ${shipmentId}" locale="zh" localized="无法出库 ${quantityRemaining}，请求数量 ${quantity}，发货单 ${shipmentId} 的现有库存不足"/>
-    <moqui.basic.LocalizedMessage original="Unable to remove reservations for ${quantityToDeduct} out of ${toDecimal(quantityRemaining).negate()} attempted, not enough quantity reserved and not issued" locale="zh" localized="无法按 ${quantityToDeduct} 移除预留（尝试了 ${toDecimal(quantityRemaining).negate()}），已预留且尚未出库的数量不足"/>
     <moqui.basic.LocalizedMessage original="Updated Acquire Cost to ${acquireCost?.toString()} on ${assetList.length} Asset records for Product ${productId}, Facility ${facilityId||'*'}, Received From ${receivedDate_from||'*'} Thru ${receivedDate_thru||'*'}" locale="zh" localized="已将购置成本更新为 ${acquireCost?.toString()}，涉及 ${assetList.length} 条资产记录，产品 ${productId}，设施 ${facilityId||'*'}，收货从 ${receivedDate_from||'*'} 到 ${receivedDate_thru||'*'}"/>
     <moqui.basic.LocalizedMessage original="Use it for this order only. It is removed when the order is paid in full or cancelled, after a day if no payment uses it, after 30 days if the order is not placed, and at the latest 60 days after the order is completed." locale="zh" localized="仅用于此订单。订单付清或取消后移除；若无付款使用，则一天后移除；若订单未下单，则 30 天后移除；最迟在订单完成 60 天后移除。"/>
     <moqui.basic.LocalizedMessage original="Value ${settingValue} is not valid" locale="zh" localized="值 ${settingValue} 无效"/>
@@ -523,4 +520,42 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Not finished: ${backgroundRun.failureMessage || ec.l10n.localize('the server stopped before it ended')}" locale="zh" localized="未完成：${backgroundRun.failureMessage || ec.l10n.localize('the server stopped before it ended')}"/>
     <moqui.basic.LocalizedMessage original="the server stopped before it ended" locale="zh" localized="服务器在其结束前已停止"/>
     <moqui.basic.LocalizedMessage original="It runs on; Check again shows where it is." locale="zh" localized="仍在进行；“再次检查”显示进度。"/>
+    <moqui.basic.LocalizedMessage original="${kind}. Registrations still open: ${count} · ${title}" locale="zh" localized="${kind}。未关闭的报名：${count} 个 · ${title}"/>
+    <moqui.basic.LocalizedMessage original="The event does not take place. You may cancel online for a full refund of what you paid, less anything refunded before." locale="zh" localized="活动不举行。您可以在线取消，并获得已付金额的全额退款，减去之前已退的部分。"/>
+    <moqui.basic.LocalizedMessage original="The event does not take place. You may cancel your registration online." locale="zh" localized="活动不举行。您可以在线取消报名。"/>
+    <moqui.basic.LocalizedMessage original="You are subscribed" locale="zh" localized="您已订阅"/>
+    <moqui.basic.LocalizedMessage original="You are unsubscribed" locale="zh" localized="您已退订"/>
+    <moqui.basic.LocalizedMessage original="Asked to confirm" locale="zh" localized="已请其确认"/>
+    <moqui.basic.LocalizedMessage original="A list of phone numbers has no confirmation message; its policy can let staff accept with evidence" locale="zh" localized="电话号码列表没有确认消息；其策略可以允许工作人员凭证据接受"/>
+    <moqui.basic.LocalizedMessage original="The list has no published confirmation message: choose one in its subscription policy" locale="zh" localized="该列表没有已发布的确认消息：请在其订阅策略中选择一个"/>
+    <moqui.basic.LocalizedMessage original="The organization has no ready sending profile for transactional email" locale="zh" localized="该组织没有可用于事务性电子邮件的发送档案"/>
+    <moqui.basic.LocalizedMessage original="The organization has no published site with a page to confirm on" locale="zh" localized="该组织没有带确认页面的已发布站点"/>
+    <moqui.basic.LocalizedMessage original="Their address is suppressed" locale="zh" localized="其地址已被抑制"/>
+    <moqui.basic.LocalizedMessage original="They left before, so only they can come back" locale="zh" localized="其之前已离开，因此只有本人可以重新加入"/>
+    <moqui.basic.LocalizedMessage original="Asked already, and the link still works" locale="zh" localized="已经询问过，且链接仍然有效"/>
+    <moqui.basic.LocalizedMessage original="Their address has had all the confirmation messages it may get today" locale="zh" localized="其地址今天的确认消息已达上限"/>
+    <moqui.basic.LocalizedMessage original="Not sent: a list of phone numbers sends no notice" locale="zh" localized="未发送：电话号码列表不发送通知"/>
+    <moqui.basic.LocalizedMessage original="Not sent: the template is not a published message template of the organization" locale="zh" localized="未发送：该模板不是组织已发布的消息模板"/>
+    <moqui.basic.LocalizedMessage original="Not sent: the organization has no ready sending profile for transactional email" locale="zh" localized="未发送：该组织没有可用于事务性电子邮件的发送档案"/>
+    <moqui.basic.LocalizedMessage original="Please confirm your subscription" locale="zh" localized="请确认您的订阅"/>
+    <moqui.basic.LocalizedMessage original="Confirm my subscription" locale="zh" localized="确认我的订阅"/>
+    <moqui.basic.LocalizedMessage original="The link opens a page where you confirm; opening it alone changes nothing." locale="zh" localized="链接会打开一个供您确认的页面；仅打开链接不会更改任何内容。"/>
+    <moqui.basic.LocalizedMessage original="The account of this calendar's owner is closed, so a link would open nothing. Hand the calendar on first." locale="zh" localized="此日历所有者的账号已关闭，因此链接将无法打开任何内容。请先移交该日历。"/>
+    <moqui.basic.LocalizedMessage original="The event does not take place" locale="zh" localized="活动不举行"/>
+    <moqui.basic.LocalizedMessage original="{title} on {when} does not take place. Your registration for it is cancelled." locale="zh" localized="{when} 的 {title} 不举行。您的报名已取消。"/>
+    <moqui.basic.LocalizedMessage original="The event is cancelled" locale="zh" localized="活动已取消"/>
+    <moqui.basic.LocalizedMessage original="This date is cancelled" locale="zh" localized="此日期已取消"/>
+    <moqui.basic.LocalizedMessage original="The series ends before this date" locale="zh" localized="系列在此日期之前结束"/>
+    <moqui.basic.LocalizedMessage original="Cancelled after this date began" locale="zh" localized="在此日期开始之后取消"/>
+    <moqui.basic.LocalizedMessage original="Registrations cancelled with it stay cancelled, and their refunds stay made" locale="zh" localized="随之取消的报名仍为已取消，其退款依然有效"/>
+    <moqui.basic.LocalizedMessage original="Work item ${id}: ${reason}" locale="zh" localized="工作项 ${id}：${reason}"/>
+    <moqui.basic.LocalizedMessage original="Registrations cancelled: ${cancelled}" locale="zh" localized="已取消的报名：${cancelled} 个"/>
+    <moqui.basic.LocalizedMessage original="Refunds handed to Accounting: ${refunds}" locale="zh" localized="已交给会计的退款：${refunds} 笔"/>
+    <moqui.basic.LocalizedMessage original="Refunds not confirmed: ${count}. Their registrations are cancelled, and the page says which refunds can be sent again" locale="zh" localized="未确认的退款：${count} 笔。其报名已取消，页面会显示哪些退款可以重新发送"/>
+    <moqui.basic.LocalizedMessage original="Checked in to a date that had begun: ${count}. Their registrations are left as they are" locale="zh" localized="已在开始的日期签到：${count} 个。其报名保持原样"/>
+    <moqui.basic.LocalizedMessage original="The event was restored meanwhile. Registrations left as they are: ${left}" locale="zh" localized="活动在此期间已恢复。保持原样的报名：${left} 个"/>
+    <moqui.basic.LocalizedMessage original="Not cancelled: ${name} (${registration}): ${message}" locale="zh" localized="未取消：${name}（${registration}）：${message}"/>
+    <moqui.basic.LocalizedMessage original="and ${count} more not cancelled" locale="zh" localized="还有 ${count} 个未取消"/>
+    <moqui.basic.LocalizedMessage original="Asked to confirm by email: ${count}. The messages go out over the next minutes" locale="zh" localized="通过电子邮件请求确认：${count} 人。消息会在接下来的几分钟内发出"/>
+    <moqui.basic.LocalizedMessage original="Waiting, and not asked: ${count}. ${why}" locale="zh" localized="正在等待但未被询问：${count} 人。${why}"/>
 </entity-facade-xml>

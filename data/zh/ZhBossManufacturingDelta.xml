@@ -133,4 +133,24 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Work order ${workEffortId} ${resultCode}" locale="zh" localized="工单 ${workEffortId}：${resultCode}"/>
     <moqui.basic.LocalizedMessage original="Every status" locale="zh" localized="所有状态"/>
     <moqui.basic.LocalizedMessage original="Every operation is complete; the work order completed on its final receipt" locale="zh" localized="所有工序均已完成；工单已在最终收货时完成"/>
+    <moqui.basic.LocalizedMessage original="For work a supplier does, or waiting. A work order's operation then stays off the schedule." locale="zh" localized="用于由供应商完成的工作或等待。工单的该工序随后不进入排程。"/>
+    <moqui.basic.LocalizedMessage original="Needs no work center" locale="zh" localized="不需要工作中心"/>
+    <moqui.basic.LocalizedMessage original="No work center, so not on the schedule: ${withoutCenter}. Where one of your work centers does the work, a scheduler chooses it with Reschedule. Or release the routing again with the work center, then request an amendment under Changes." locale="zh" localized="没有工作中心，因此不在排程中：${withoutCenter}。如果由您的某个工作中心完成，排程员可用“改期”选择它。或者为工艺路线指定工作中心后重新发放，再在“变更”下请求修订。"/>
+    <moqui.basic.LocalizedMessage original="No work center in the routing's release: ${withoutCenter}. Where one of your work centers does the work, release the routing with it before you release this work order. Otherwise a scheduler chooses it afterwards, with Reschedule." locale="zh" localized="工艺路线的发放版中没有工作中心：${withoutCenter}。如果由您的某个工作中心完成，请先为工艺路线指定它并发放，再发放此工单。否则由排程员之后用“改期”选择。"/>
+    <moqui.basic.LocalizedMessage original="No work center: ${withoutCenter}. The release is refused until each has one, or a tick at &quot;Needs no work center&quot; in its form." locale="zh" localized="没有工作中心：${withoutCenter}。在每道工序都有工作中心，或在其表单中勾选“不需要工作中心”之前，发放会被拒绝。"/>
+    <moqui.basic.LocalizedMessage original="A dotted arrow is the sequence only: no operation names a predecessor, so the schedule holds none back for another." locale="zh" localized="虚线箭头只表示顺序：没有工序指定前序工序，因此排程不会让任何工序等待另一工序。"/>
+    <moqui.basic.LocalizedMessage original="Saved with each operation you move or link below." locale="zh" localized="随您在下面移动或链接的每道工序一起保存。"/>
+    <moqui.basic.LocalizedMessage original="Use this reason" locale="zh" localized="使用此原因"/>
+    <moqui.basic.LocalizedMessage original="Give a change reason to move and link the operations here." locale="zh" localized="请填写变更原因，以便在此移动和链接工序。"/>
+    <moqui.basic.LocalizedMessage original="Drag an operation to another work center or place, or from its handle to one that waits for it; the operation's menu does the same. Click an arrow to remove it." locale="zh" localized="将工序拖到其他工作中心或位置，或从其手柄拖到等待它的工序；工序的菜单也能完成同样的操作。单击箭头可将其移除。"/>
+    <moqui.basic.LocalizedMessage original="A released operation can be moved once its standards are staged." locale="zh" localized="已发放的工序在其标准暂存之后才能移动。"/>
+    <moqui.basic.LocalizedMessage original="Only the work centers in use are drawn; choose another in the operation's form." locale="zh" localized="只画出正在使用的工作中心；可在工序的表单中选择其他工作中心。"/>
+    <moqui.basic.LocalizedMessage original="${setup} ${unit} setup" locale="zh" localized="准备 ${setup} ${unit}"/>
+    <moqui.basic.LocalizedMessage original="${run} ${unit} a batch" locale="zh" localized="每批 ${run} ${unit}"/>
+    <moqui.basic.LocalizedMessage original="As released" locale="zh" localized="按发放版"/>
+    <moqui.basic.LocalizedMessage original="No work center" locale="zh" localized="无工作中心"/>
+    <moqui.basic.LocalizedMessage original="Operation completed: good ${good}, held ${held}, remaining ${remaining}. ${message}" locale="zh" localized="工序已完成：良品 ${good}，暂挂 ${held}，剩余 ${remaining}。${message}"/>
+    <moqui.basic.LocalizedMessage original="Operation completed: good ${good}, held ${held}, remaining ${remaining}" locale="zh" localized="工序已完成：良品 ${good}，暂挂 ${held}，剩余 ${remaining}"/>
+    <moqui.basic.LocalizedMessage original="This product has several released BOMs. Choose one." locale="zh" localized="此产品有多个已发放的 BOM。请选择一个。"/>
+    <moqui.basic.LocalizedMessage original="${movePreview.operationName} of ${movePreview.runName}: not scheduled yet" locale="zh" localized="${movePreview.operationName} / ${movePreview.runName}：尚未排程"/>
 </entity-facade-xml>

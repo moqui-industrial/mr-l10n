@@ -32,7 +32,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${name} has its own Constitution; it replaces the instance Constitution for its members." locale="es" localized="${name} tiene su propia Constitución; reemplaza la Constitución de la instancia para sus miembros."/>
     <moqui.basic.LocalizedMessage original="${name} uses the instance Constitution (${which}); a change saves its own copy." locale="es" localized="${name} usa la Constitución de la instancia (${which}); un cambio guarda su propia copia."/>
     <moqui.basic.LocalizedMessage original="${name} • read only" locale="es" localized="${name} • solo lectura"/>
-    <moqui.basic.LocalizedMessage original="${operation.userName} no longer works here. Choose who takes this over: someone of your organizations who can sign in. ${ownerText} checks that they may own it." locale="es" localized="${operation.userName} ya no trabaja aquí. Elija quién lo toma: alguien de sus organizaciones que pueda iniciar sesión. ${ownerText} comprueba que pueda ser propietario."/>
+    <moqui.basic.LocalizedMessage original="${leaverText} Choose who takes this over: someone of your organizations who can sign in. ${ownerText} checks that they may own it." locale="es" localized="${leaverText} Elija quién se hace cargo: alguien de sus organizaciones que pueda iniciar sesión. ${ownerText} comprueba que pueda ser su propietario."/>
     <moqui.basic.LocalizedMessage original="${organization.organizationName} belongs to" locale="es" localized="${organization.organizationName} pertenece a"/>
     <moqui.basic.LocalizedMessage original="${organization.organizationName} contacts" locale="es" localized="Contactos de ${organization.organizationName}"/>
     <moqui.basic.LocalizedMessage original="${outsideCount} more current member(s) work for organizations you do not administer." locale="es" localized="${outsideCount} miembro(s) actual(es) más trabajan para organizaciones que usted no administra."/>
@@ -110,7 +110,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Disable ${account.userFullName}" locale="es" localized="Desactivar a ${account.userFullName}"/>
     <moqui.basic.LocalizedMessage original="Disable them" locale="es" localized="Desactivarlos"/>
     <moqui.basic.LocalizedMessage original="Disable users" locale="es" localized="Desactivar usuarios"/>
-    <moqui.basic.LocalizedMessage original="Disabled accounts, organization removals and restorations in the organizations you administer, with what still waits: a failed step to retry, or a resource waiting for a new owner. Start one from a user's Lifecycle box." locale="es" localized="Cuentas desactivadas, salidas de organización y restauraciones en sus organizaciones, con lo que aún espera: un paso fallido para reintentar, o un recurso que espera un nuevo propietario. Inicie una desde el recuadro Ciclo de vida de un usuario."/>
+    <moqui.basic.LocalizedMessage original="Disabled accounts, organization removals, restorations and hand-overs in the organizations you administer, with what still waits: a failed step to retry, or a resource waiting for a new owner. Start one from a user's Lifecycle box." locale="es" localized="Cuentas desactivadas, retiros de organizaciones, restauraciones y traspasos en sus organizaciones administradas, y lo que aún espera: un paso fallido por reintentar, o un recurso sin nuevo propietario. Se inician en el cuadro Ciclo de vida de un usuario."/>
     <moqui.basic.LocalizedMessage original="Display account ${created.username} created; an access administrator registers a device for it in Security › Devices" locale="es" localized="Cuenta de pantalla ${created.username} creada; un administrador de acceso registra un dispositivo para ella en Seguridad › Dispositivos"/>
     <moqui.basic.LocalizedMessage original="Document in ${locale}" locale="es" localized="Documento en ${locale}"/>
     <moqui.basic.LocalizedMessage original="Done; some steps wait for you below" locale="es" localized="Hecho; algunos pasos le esperan abajo"/>
@@ -450,4 +450,23 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Shared by every organization." locale="es" localized="Compartida por todas las organizaciones."/>
     <moqui.basic.LocalizedMessage original="This printer is another organization's: its administrator changes whom it is for." locale="es" localized="Esta impresora es de otra organización: su administrador cambia para quién es."/>
     <moqui.basic.LocalizedMessage original="Key for one service" locale="es" localized="Clave para un servicio"/>
+    <moqui.basic.LocalizedMessage original="name not shown, you have no access to these" locale="es" localized="nombre no mostrado, usted no tiene acceso a estos"/>
+    <moqui.basic.LocalizedMessage original="${name} works here until ${date}. What you hand over now is no longer theirs." locale="es" localized="${name} trabaja aquí hasta el ${date}. Lo que usted traspase ahora deja de ser suyo."/>
+    <moqui.basic.LocalizedMessage original="${name} no longer works here." locale="es" localized="${name} ya no trabaja aquí."/>
+    <moqui.basic.LocalizedMessage original="Hand-over" locale="es" localized="Traspaso"/>
+    <moqui.basic.LocalizedMessage original="What a leaver owns is looked up by the system" locale="es" localized="El sistema consulta lo que posee quien se va"/>
+    <moqui.basic.LocalizedMessage original="The account of ${name} is disabled." locale="es" localized="La cuenta de ${name} está desactivada."/>
+    <moqui.basic.LocalizedMessage original="Run '${stepText}' for ${operation.userName}?" locale="es" localized="¿Ejecutar '${stepText}' para ${operation.userName}?"/>
+    <moqui.basic.LocalizedMessage original="Run '${stepText}' again for ${operation.userName}?" locale="es" localized="¿Ejecutar de nuevo '${stepText}' para ${operation.userName}?"/>
+    <moqui.basic.LocalizedMessage original="The new owner reads all events of this calendar, also the private ones, and changes the ones ${operation.userName} could change." locale="es" localized="El nuevo propietario lee todos los eventos de este calendario, también los privados, y modifica los que ${operation.userName} podía modificar."/>
+    <moqui.basic.LocalizedMessage original="The person has another account that is open. What is theirs whichever account they use, such as calendars, tasks and deals, stays with them: ${owned?.keptCount}" locale="es" localized="La persona tiene otra cuenta abierta. Lo que es suyo con cualquiera de sus cuentas, como calendarios, tareas y negocios, sigue siendo suyo: ${owned?.keptCount}"/>
+    <moqui.basic.LocalizedMessage original="Own calendar shared with others" locale="es" localized="Calendario propio compartido con otras personas"/>
+    <moqui.basic.LocalizedMessage original="Resource calendar" locale="es" localized="Calendario de recurso"/>
+    <moqui.basic.LocalizedMessage original="Only manager" locale="es" localized="Único administrador"/>
+    <moqui.basic.LocalizedMessage original="Handed over by an operator of its organization" locale="es" localized="Lo traspasa un operador de su organización"/>
+    <moqui.basic.LocalizedMessage original="Goes to the person's manager when the reviewer leaves; development may change the reviewer" locale="es" localized="Pasa al gerente de la persona cuando quien evalúa se va; desarrollo puede cambiar a quien evalúa"/>
+    <moqui.basic.LocalizedMessage original="Withdrawn when they leave" locale="es" localized="Se retira cuando la persona se va"/>
+    <moqui.basic.LocalizedMessage original="Waiting for their decision; routed to the new approver once the rule or reporting line naming them changes" locale="es" localized="Espera su decisión; pasa al nuevo aprobador cuando cambia la regla o la línea de subordinación que nombra a esta persona"/>
+    <moqui.basic.LocalizedMessage original="Goes back to the employer's case intake handlers when they leave" locale="es" localized="Vuelve a quienes reciben los casos del empleador cuando la persona se va"/>
+    <moqui.basic.LocalizedMessage original="A shared account has no account manager to hand over" locale="es" localized="Una cuenta compartida no tiene un gerente de cuenta que traspasar"/>
 </entity-facade-xml>

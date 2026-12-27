@@ -174,7 +174,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Finish the removal of ${appInstanceId}? Its link to this manager ends for good and its database user is locked." locale="zh" localized="完成 ${appInstanceId} 的移除？其与此管理服务器的链接将永久终止，其数据库用户将被锁定。"/>
     <moqui.basic.LocalizedMessage original="Keep the database user of ${appInstanceId} from signing in? Its database stays." locale="zh" localized="阻止 ${appInstanceId} 的数据库用户登录？其数据库会保留。"/>
     <moqui.basic.LocalizedMessage original="Lock database user" locale="zh" localized="锁定数据库用户"/>
-    <moqui.basic.LocalizedMessage original="Remove the container of ${appInstanceId}? Its link to this manager ends for good and its database user is locked. Volumes that are kept are for recovery by hand: a new provision does not take them." locale="zh" localized="移除 ${appInstanceId} 的容器？其与此管理服务器的链接将永久终止，其数据库用户将被锁定。保留的卷供手动恢复使用：新的预配不会采用它们。"/>
     <moqui.basic.LocalizedMessage original="Waits for an approval" locale="zh" localized="等待批准"/>
     <moqui.basic.LocalizedMessage original="Paired Node" locale="zh" localized="已配对节点"/>
     <moqui.basic.LocalizedMessage original="The helper's process is ${heldText}." locale="zh" localized="辅助进程：${heldText}。"/>
@@ -285,7 +284,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Build tools" locale="zh" localized="构建工具"/>
     <moqui.basic.LocalizedMessage original="The framework, its helper programs, and the application and other components of the MR Moqui project." locale="zh" localized="MR Moqui 项目的框架、辅助程序以及应用和其他组件。"/>
     <moqui.basic.LocalizedMessage original="The libraries built from a fork of the MR Moqui project, with changes not yet in a release of their own." locale="zh" localized="使用 MR Moqui 项目分叉构建的库，其改动尚未进入原项目的正式版本。"/>
-    <moqui.basic.LocalizedMessage original="The source of every npm package that the browser libraries and the whiteboard are built from." locale="zh" localized="构建浏览器库和白板所用的每个 npm 包的源代码。"/>
+    <moqui.basic.LocalizedMessage original="The source of every crate the server, the mobile and desktop apps and the GPL helper lock: nearly 700 repositories, about 13 GB." locale="zh" localized="服务器、移动和桌面应用以及 GPL 辅助程序所锁定的每个 crate 的源代码：近 700 个仓库，约 13 GB。"/>
+    <moqui.basic.LocalizedMessage original="The source of every npm package that the browser libraries and the whiteboard are built from, about 16 GB." locale="zh" localized="构建浏览器库和白板所用的每个 npm 包的源代码，约 16 GB。"/>
     <moqui.basic.LocalizedMessage original="The database, its vector extension, and the builds of it that the server embeds." locale="zh" localized="数据库、其向量扩展，以及服务器内嵌的构建版本。"/>
     <moqui.basic.LocalizedMessage original="The newest commit of the browser engine's main branch. The full history is about 68 GB. The repositories its DEPS file names, which a build needs too, are not in the set." locale="zh" localized="浏览器引擎主分支的最新提交。完整历史约 68 GB。构建还需要的、其 DEPS 文件所列的仓库不在此集中。"/>
     <moqui.basic.LocalizedMessage original="The compiler with the standard library, cargo and rustup. The compiler's LLVM is in the LLVM set." locale="zh" localized="编译器及标准库、cargo 和 rustup。编译器所用的 LLVM 在 LLVM 集中。"/>
@@ -294,4 +294,67 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The Chromium Embedded Framework, which the desktop app shows its pages with." locale="zh" localized="桌面应用用于显示页面的 Chromium Embedded Framework。"/>
     <moqui.basic.LocalizedMessage original="The search server that some instances run beside the database." locale="zh" localized="部分实例在数据库之外运行的搜索服务器。"/>
     <moqui.basic.LocalizedMessage original="The programs that build the C, C++ and assembly code, the compile cache, and the compiler for the browser build." locale="zh" localized="构建 C、C++ 和汇编代码的程序、编译缓存，以及浏览器版本的编译器。"/>
+    <moqui.basic.LocalizedMessage original="LLVM as the Rust compiler is built with it, about 3.8 GB." locale="zh" localized="构建 Rust 编译器所用的 LLVM，约 3.8 GB。"/>
+    <moqui.basic.LocalizedMessage original="Remove the stored key" locale="zh" localized="移除已存储的密钥"/>
+    <moqui.basic.LocalizedMessage original="Choose what to do with the transition" locale="zh" localized="请选择如何处理该转换"/>
+    <moqui.basic.LocalizedMessage original="Choose what to do with the status" locale="zh" localized="请选择如何处理该状态"/>
+    <moqui.basic.LocalizedMessage original="There is no such flow." locale="zh" localized="没有这个流程。"/>
+    <moqui.basic.LocalizedMessage original="This flow has statuses of every type: choose a type to see its part." locale="zh" localized="此流程包含各种类型的状态：请选择一个类型以查看其部分。"/>
+    <moqui.basic.LocalizedMessage original="Rename ${flow.description}" locale="zh" localized="重命名 ${flow.description}"/>
+    <moqui.basic.LocalizedMessage original="Delete the status flow ${flow.description} with its statuses and transitions?" locale="zh" localized="删除状态流 ${flow.description} 及其状态和转换？"/>
+    <moqui.basic.LocalizedMessage original="Used by: ${shown.usedText}" locale="zh" localized="使用者：${shown.usedText}"/>
+    <moqui.basic.LocalizedMessage original="A copy of ${flow.description}" locale="zh" localized="${flow.description} 的副本"/>
+    <moqui.basic.LocalizedMessage original="Only people who may change Tools' records can make a copy" locale="zh" localized="只有可更改“工具”记录的人才能制作副本"/>
+    <moqui.basic.LocalizedMessage original="The copy has these statuses and transitions, and is yours to change. What an application keeps beside a flow of its own is not copied." locale="zh" localized="副本包含这些状态和转换，您可以更改它。应用在其自有流程旁保存的内容不会复制。"/>
+    <moqui.basic.LocalizedMessage original="ID (empty: a number)" locale="zh" localized="ID（留空则为编号）"/>
+    <moqui.basic.LocalizedMessage original="What a record or a program names the flow by. It does not change later." locale="zh" localized="记录或程序用来指称该流程的名称。以后不会更改。"/>
+    <moqui.basic.LocalizedMessage original="Make the copy" locale="zh" localized="制作副本"/>
+    <moqui.basic.LocalizedMessage original="no type" locale="zh" localized="无类型"/>
+    <moqui.basic.LocalizedMessage original="Add a status" locale="zh" localized="添加状态"/>
+    <moqui.basic.LocalizedMessage original="A status of ${flow.description}" locale="zh" localized="${flow.description} 的一个状态"/>
+    <moqui.basic.LocalizedMessage original="Marked as a first status, for applications that use the mark" locale="zh" localized="标记为起始状态，供使用此标记的应用使用"/>
+    <moqui.basic.LocalizedMessage original="Remove the first status mark" locale="zh" localized="取消起始状态标记"/>
+    <moqui.basic.LocalizedMessage original="Mark it as a first status" locale="zh" localized="标记为起始状态"/>
+    <moqui.basic.LocalizedMessage original="Take ${description} out of the flow, with the transitions from it and to it (${transitionCount})? A record that is in it stays in it." locale="zh" localized="将 ${description} 连同进出它的转换（${transitionCount}）从流程中移出？处于该状态的记录保持不变。"/>
+    <moqui.basic.LocalizedMessage original="Add a transition" locale="zh" localized="添加转换"/>
+    <moqui.basic.LocalizedMessage original="A transition of ${flow.description}" locale="zh" localized="${flow.description} 的一个转换"/>
+    <moqui.basic.LocalizedMessage original="${fromDescription} to ${toDescription}" locale="zh" localized="从 ${fromDescription} 到 ${toDescription}"/>
+    <moqui.basic.LocalizedMessage original="Remove the transition from ${fromDescription} to ${toDescription}? A record that is in ${fromDescription} stays in it." locale="zh" localized="移除从 ${fromDescription} 到 ${toDescription} 的转换？处于 ${fromDescription} 的记录保持不变。"/>
+    <moqui.basic.LocalizedMessage original="No transitions yet" locale="zh" localized="尚无转换"/>
+    <moqui.basic.LocalizedMessage original="The flow has every status of its type." locale="zh" localized="该流程已包含其类型的所有状态。"/>
+    <moqui.basic.LocalizedMessage original="A first status (a mark, for applications that use it)" locale="zh" localized="起始状态（一个标记，供使用它的应用使用）"/>
+    <moqui.basic.LocalizedMessage original="Sequence (its place among those from the same status)" locale="zh" localized="顺序（在同一状态出发的转换中的位置）"/>
+    <moqui.basic.LocalizedMessage original="Permission (empty: everyone who may change the record)" locale="zh" localized="权限（留空：所有可更改该记录的人）"/>
+    <moqui.basic.LocalizedMessage original="A permission here does not close the transition where another flow has it for everyone, but for a request that is on this flow." locale="zh" localized="如果另一流程向所有人开放该转换，此处的权限不会将其关闭，但使用此流程的请求除外。"/>
+    <moqui.basic.LocalizedMessage original="There is no status flow ${statusFlowId}" locale="zh" localized="没有状态流 ${statusFlowId}"/>
+    <moqui.basic.LocalizedMessage original="The component ${component} keeps the status flow ${statusFlowId}: change it in that component's own settings, where it has them. A copy is a separate flow, which that application does not take by itself" locale="zh" localized="组件 ${component} 维护状态流 ${statusFlowId}：请在该组件自己的设置（如果有）中更改。副本是单独的流程，该应用不会自行采用"/>
+    <moqui.basic.LocalizedMessage original="There is no status ${statusId}" locale="zh" localized="没有状态 ${statusId}"/>
+    <moqui.basic.LocalizedMessage original="${status} is not a status of the flow's type, ${type}" locale="zh" localized="${status} 不属于该流程的类型 ${type}"/>
+    <moqui.basic.LocalizedMessage original="The component ${component} keeps this flow: it is changed in that component's own settings, where it has them. A copy is a separate flow, which that application does not take by itself." locale="zh" localized="组件 ${component} 维护此流程：请在该组件自己的设置（如果有）中更改。副本是单独的流程，该应用不会自行采用。"/>
+    <moqui.basic.LocalizedMessage original="${name} has statuses of many types: choose the type to copy" locale="zh" localized="${name} 包含多种类型的状态：请选择要复制的类型"/>
+    <moqui.basic.LocalizedMessage original="There is no status type ${statusTypeId}" locale="zh" localized="没有状态类型 ${statusTypeId}"/>
+    <moqui.basic.LocalizedMessage original="An ID has at most 40 letters, digits, dots, dashes and underscores" locale="zh" localized="ID 最多 40 个字符，可用字母、数字、点、连字符和下划线"/>
+    <moqui.basic.LocalizedMessage original="There is a status flow ${statusFlowId} already" locale="zh" localized="已有状态流 ${statusFlowId}"/>
+    <moqui.basic.LocalizedMessage original="${from} to ${to}" locale="zh" localized="从 ${from} 到 ${to}"/>
+    <moqui.basic.LocalizedMessage original="${name} made, with the statuses and transitions of ${from}" locale="zh" localized="已创建 ${name}，包含 ${from} 的状态和转换"/>
+    <moqui.basic.LocalizedMessage original="Left out, since a flow keeps them for a permission: ${transitions}" locale="zh" localized="已略去，因为有流程将其限于某个权限：${transitions}"/>
+    <moqui.basic.LocalizedMessage original="${name} stays: it is used by ${records}" locale="zh" localized="${name} 保留：仍被 ${records} 使用"/>
+    <moqui.basic.LocalizedMessage original="There is no permission ${userPermissionId}" locale="zh" localized="没有权限 ${userPermissionId}"/>
+    <moqui.basic.LocalizedMessage original="${from} to ${to} is kept for a permission in another flow, and a transition of any flow counts: give it that permission here too (${permissions})" locale="zh" localized="从 ${from} 到 ${to} 的转换在另一流程中限于某个权限，而任何流程的转换都有效：请在此处也设置该权限（${permissions}）"/>
+    <moqui.basic.LocalizedMessage original="A transition goes to another status" locale="zh" localized="转换必须通向另一个状态"/>
+    <moqui.basic.LocalizedMessage original="There is a transition from ${from} to ${to} already" locale="zh" localized="已有从 ${from} 到 ${to} 的转换"/>
+    <moqui.basic.LocalizedMessage original="${from} to ${to} added" locale="zh" localized="已添加从 ${from} 到 ${to} 的转换"/>
+    <moqui.basic.LocalizedMessage original="There is no transition from ${from} to ${to}" locale="zh" localized="没有从 ${from} 到 ${to} 的转换"/>
+    <moqui.basic.LocalizedMessage original="${from} to ${to} saved" locale="zh" localized="已保存从 ${from} 到 ${to} 的转换"/>
+    <moqui.basic.LocalizedMessage original="${from} to ${to} removed" locale="zh" localized="已移除从 ${from} 到 ${to} 的转换"/>
+    <moqui.basic.LocalizedMessage original="${status} is in the flow already" locale="zh" localized="${status} 已在流程中"/>
+    <moqui.basic.LocalizedMessage original="${status} added" locale="zh" localized="已添加 ${status}"/>
+    <moqui.basic.LocalizedMessage original="${status} is not in the flow" locale="zh" localized="${status} 不在流程中"/>
+    <moqui.basic.LocalizedMessage original="${status} taken out, with its transitions: ${count}" locale="zh" localized="已移出 ${status} 及其转换：${count}"/>
+    <moqui.basic.LocalizedMessage original="${status} is marked as a first status" locale="zh" localized="${status} 已标记为起始状态"/>
+    <moqui.basic.LocalizedMessage original="${status} is not marked as a first status any more" locale="zh" localized="${status} 不再标记为起始状态"/>
+    <moqui.basic.LocalizedMessage original="One is stored. Leave empty to keep it; a change of the send or receive URL, the username, the send authentication or the signature header clears it unless it is entered again." locale="zh" localized="已存储一个。留空则保留；更改发送或接收 URL、用户名、发送认证或签名标头会将其清除，除非重新输入。"/>
+    <moqui.basic.LocalizedMessage original="None is stored." locale="zh" localized="尚未存储。"/>
+    <moqui.basic.LocalizedMessage original="Remove the container of ${appInstanceId}? Its link to this manager ends for good and its database user is locked. With its volumes ticked, its data is deleted and cannot be brought back. Volumes kept are for recovery by hand: no new provision takes them." locale="zh" localized="移除 ${appInstanceId} 的容器？其与此管理服务器的链接将永久终止，其数据库用户将被锁定。若勾选其卷，其数据将被删除且无法恢复。保留的卷供手动恢复：新的预配不会使用它们。"/>
+    <moqui.basic.LocalizedMessage original="This is the instance's own flow. A transition added here is open to other records too, but to a work effort only when it names this flow. One removed here, or kept for a permission, stays open where another flow has it, except for requests on this flow." locale="zh" localized="这是该实例自己的流程。在此添加的转换对其他记录也开放，但对工作仅在其指定此流程时开放。在此移除或限于某权限的转换，在有它的其他流程中仍然开放，但对使用此流程的请求除外。"/>
 </entity-facade-xml>
