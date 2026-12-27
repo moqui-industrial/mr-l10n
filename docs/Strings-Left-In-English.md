@@ -231,10 +231,13 @@ message key is still used; there is no `es` or `zh` row for it:
 ## Words inside an expression
 
 A row that adds or changes a `${...}` expression of its English original is not used: the framework shows the English. Only the
-row of a message key (one word, no spaces) may have expressions of its own. So words that a screen writes inside an expression,
-such as `${template ? 'Template' : 'Add template'}`, cannot be translated by a row, whatever their length. A text that is only
+row of a message key (one word, no spaces) may have expressions of its own.
+
+The words that a screen writes inside an expression, such as `${template ? 'Template' : 'Add template'}`, have rows of their
+own (`Template`, `Add template`): the framework localizes each word an expression shows (mr-moqui
+docs/dev/Practices-App-Dev.md, Words inside an expression). A text that is only
 such an expression is listed in `data/<lang>/unchanged-*.txt`.
 
-To make the words translatable, the screen calls `ec.l10n.localize('...')` on each inside the expression, or
-`ec.resource.expand('Apply to $' + '{invoiceId}', '', {invoiceId: invoiceId})` where they hold a value, and the words get rows of
-their own.
+Words that an expression passes to a call or puts in a template literal with a `${}` of its own are not found this way. The
+screen localizes them itself, with `ec.l10n.localize('...')`, or `ec.resource.expand('Apply to $' + '{invoiceId}', '',
+{invoiceId: invoiceId})` where they hold a value.
