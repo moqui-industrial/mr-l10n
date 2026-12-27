@@ -292,4 +292,19 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Payment application ${paymentApplicationId} is not available" locale="zh" localized="付款核销 ${paymentApplicationId} 不可用"/>
     <moqui.basic.LocalizedMessage original="DETAIL_UNAVAILABLE: Detail ${budgetItemDetailId} is not of budget ${budgetId}" locale="zh" localized="DETAIL_UNAVAILABLE: 明细 ${budgetItemDetailId} 不属于预算 ${budgetId}"/>
     <moqui.basic.LocalizedMessage original="No party" locale="zh" localized="无参与方"/>
+    <moqui.basic.LocalizedMessage original="Financial account not available" locale="zh" localized="金融账户不可用"/>
+    <moqui.basic.LocalizedMessage original="Nothing is left to invoice of order ${orderId} part ${orderPartSeqId}" locale="zh" localized="订单 ${orderId} 部分 ${orderPartSeqId} 已无可开票的内容"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${originalInvoiceId} is not available" locale="zh" localized="发票 ${originalInvoiceId} 不可用"/>
+    <moqui.basic.LocalizedMessage original="No past due invoices found for customer ${toPartyId} and org ${fromPartyId} with due by ${dueLookBackDay} or invoice before ${ec.l10n.format(invoiceLookBack, 'yyyy-MM-dd HH:mm:ss')}, not sending past due invoices email" locale="zh" localized="未找到客户 ${toPartyId} 与组织 ${fromPartyId} 到期日不晚于 ${dueLookBackDay} 或发票日早于 ${ec.l10n.format(invoiceLookBack, 'yyyy-MM-dd HH:mm:ss')} 的逾期发票，不发送逾期发票邮件"/>
+    <moqui.basic.LocalizedMessage original="Not creating payment for invoice ${invoiceId}, found payments [${foundPaymentIds}] for this invoice" locale="zh" localized="未为发票 ${invoiceId} 创建付款；已找到此发票的付款 [${foundPaymentIds}]"/>
+    <moqui.basic.LocalizedMessage original="Refund ${paymentId} waits for another person's approval before it is delivered" locale="zh" localized="退款 ${paymentId} 交付前需等待另一人批准"/>
+    <moqui.basic.LocalizedMessage original="Not sending Payment ${paymentId} to the gateway: ${busyRefusal}" locale="zh" localized="未将付款 ${paymentId} 发送到网关：${busyRefusal}"/>
+    <moqui.basic.LocalizedMessage original="The answer the gateway had given for Payment ${paymentId} is recorded" locale="zh" localized="已记录网关对付款 ${paymentId} 的答复"/>
+    <moqui.basic.LocalizedMessage original="The Account Number of internal Bank Account (ID ${paymentMethodId}) could not be decrypted, no file is made" locale="zh" localized="无法解密内部银行账户（ID ${paymentMethodId}）的账号，未生成文件"/>
+    <moqui.basic.LocalizedMessage original="Left out of the file until another person approves them: payments ${waitingPaymentIds.join(', ')}" locale="zh" localized="在另一人批准之前不计入文件：付款 ${waitingPaymentIds.join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="The Account Number of Bank Account ${paymentMethodId} could not be decrypted, no file is made" locale="zh" localized="无法解密银行账户 ${paymentMethodId} 的账号，未生成文件"/>
+    <moqui.basic.LocalizedMessage original="Employment ${partyRelationshipId} is not available" locale="zh" localized="雇佣 ${partyRelationshipId} 不可用"/>
+    <moqui.basic.LocalizedMessage original="The payroll adjustment or the employment is not available" locale="zh" localized="工资调整或雇佣不可用"/>
+    <moqui.basic.LocalizedMessage original="not readable" locale="zh" localized="无法读取"/>
+    <moqui.basic.LocalizedMessage original="Journal ${glJournalId} stays open, it has transactions that are not posted" locale="zh" localized="日记账 ${glJournalId} 仍未关闭，其中有未过账的交易"/>
 </entity-facade-xml>
