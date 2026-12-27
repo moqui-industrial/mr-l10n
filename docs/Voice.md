@@ -195,6 +195,8 @@ Where two batches named the same original, the row already stored wins.
 | Fork | bifurcación | 派生 | a git fork |
 | Merge request | Solicitud de fusión | 合并请求 | |
 | Operator (person) | operador | 操作者 | Smithy; a forum mail operator is 操作员; catalog Operator stays 运算符 |
+| Recovery code (of a second factor) | código de recuperación | 恢复码 | also where the English says only code; 验证码 is the code of the authenticator app or of a message |
+| Time entry | registro de tiempo | 工时录入 | not entrada de tiempo / 工时条目 |
 | Event registration | registro | 报名 | not the account-registration row 注册 |
 
 Shop delivery sentences use Forma de entrega / 配送方式, Costo de entrega / 配送费, and Envíos de la orden / 订单发货. Do not add a second Delivery or Shipments row. A shop purchase in a new sentence is compra / 购买, not the procurement row 采购. A card ending is terminada en / 尾号. A subscription term is plazo / 期限. A rating star is estrella / 星. PASS theme phrases live in `theme/starter/locales/<locale>.json`, not in LocalizedMessage. `reviews.ofFive` is `de 5` / `（满分 5）`. Reaction keys and forum option keys stay English. Git commands stay byte for byte.

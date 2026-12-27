@@ -411,11 +411,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="All models" locale="zh" localized="全部模型"/>
     <moqui.basic.LocalizedMessage original="Bindings" locale="zh" localized="绑定"/>
     <moqui.basic.LocalizedMessage original="Set up ${name} on ${helperId}" locale="zh" localized="设置 ${name}（${helperId}）"/>
-    <moqui.basic.LocalizedMessage original="Use in place reads an existing directory on the helper. Copy takes a directory or approved mirror URL. Download uses the public catalog. Save settings before downloading. Compare uses each helper’s saved device settings at the context length below." locale="zh" localized="“就地使用”读取辅助程序上的现有目录。“复制”采用目录或已批准的镜像 URL。“下载”使用公开目录。下载前请保存设置。“比较”按下方的上下文长度，使用每个辅助程序已保存的设备设置。"/>
+    <moqui.basic.LocalizedMessage original="Use in place reads an existing directory on the helper. Copy takes a directory or approved mirror URL. Download uses the public catalog. Save settings before downloading. Compare uses each helper’s saved device settings at the context length below." locale="zh" localized="“就地使用”读取辅助程序上的现有目录。“复制”采用目录或已批准的镜像 URL。“下载”使用公开的模型目录。下载前请保存设置。“比较”按下方的上下文长度，使用每个辅助程序已保存的设备设置。"/>
     <moqui.basic.LocalizedMessage original="Check placement" locale="zh" localized="检查放置情况"/>
     <moqui.basic.LocalizedMessage original="Compare variants and helpers" locale="zh" localized="比较变体和辅助程序"/>
     <moqui.basic.LocalizedMessage original="Verify files" locale="zh" localized="校验文件"/>
-    <moqui.basic.LocalizedMessage original="Restore catalog settings" locale="zh" localized="恢复目录设置"/>
+    <moqui.basic.LocalizedMessage original="Restore catalog settings" locale="zh" localized="恢复为模型目录中的默认设置"/>
     <moqui.basic.LocalizedMessage original="Context tokens" locale="zh" localized="上下文 tokens"/>
     <moqui.basic.LocalizedMessage original="Model settings (JSON)" locale="zh" localized="模型设置（JSON）"/>
     <moqui.basic.LocalizedMessage original="Use in place" locale="zh" localized="就地使用"/>
@@ -526,11 +526,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The bare repository of a local or remote kind: a name under runtime/git, or a path under a root the conf lists; runtime/git/ID when empty" locale="zh" localized="local 或 remote 类型的裸存储库：runtime/git 下的名称，或配置所列根目录下的路径；留空则为 runtime/git/ID"/>
     <moqui.basic.LocalizedMessage original="Whether pushes run the pipelines of ci.xml; when empty they do, but not for a drive's or wiki space's repository" locale="zh" localized="推送是否运行 ci.xml 的管道；留空则运行，但网盘或 wiki 空间的代码库除外"/>
     <moqui.basic.LocalizedMessage original="Sign-in level required" locale="zh" localized="要求的登录级别"/>
-    <moqui.basic.LocalizedMessage original="The provider's acr values, separated by spaces: a sign-in with none of them is refused. Empty is not checked" locale="zh" localized="提供方的 acr 值，用空格分隔：不含其中任何一个的登录会被拒绝。留空则不检查"/>
+    <moqui.basic.LocalizedMessage original="The provider's acr values, separated by spaces: a sign-in with none of them is refused. Empty is not checked" locale="zh" localized="提供商的 acr 值，用空格分隔：不含其中任何一个的登录会被拒绝。留空则不检查"/>
     <moqui.basic.LocalizedMessage original="Sign-in method required" locale="zh" localized="要求的登录方式"/>
-    <moqui.basic.LocalizedMessage original="The provider's amr values, separated by spaces, such as mfa: a sign-in with none of them is refused. Empty is not checked" locale="zh" localized="提供方的 amr 值，用空格分隔，例如 mfa：不含其中任何一个的登录会被拒绝。留空则不检查"/>
+    <moqui.basic.LocalizedMessage original="The provider's amr values, separated by spaces, such as mfa: a sign-in with none of them is refused. Empty is not checked" locale="zh" localized="提供商的 amr 值，用空格分隔，例如 mfa：不含其中任何一个的登录会被拒绝。留空则不检查"/>
     <moqui.basic.LocalizedMessage original="Minutes since the sign-in" locale="zh" localized="登录后经过的分钟数"/>
-    <moqui.basic.LocalizedMessage original="A user who signed in at the provider longer ago is asked to sign in there again. Empty is not checked" locale="zh" localized="在提供方登录时间早于此值的用户，须在该处重新登录。留空则不检查"/>
+    <moqui.basic.LocalizedMessage original="A user who signed in at the provider longer ago is asked to sign in there again. Empty is not checked" locale="zh" localized="在提供商处登录距今超过此分钟数的用户，须在该处重新登录。留空则不检查"/>
     <moqui.basic.LocalizedMessage original="Default group for a first sign-in with no mapped role: ${defaultGroupText}." locale="zh" localized="首次登录且没有映射角色时所用的默认组：${defaultGroupText}。"/>
     <moqui.basic.LocalizedMessage original="Given once, when a sign-in makes or first links the account and no mapped role gives a group; empty for none. Now: ${defaultGroupText}" locale="zh" localized="仅授予一次：当登录创建账号或首次关联账号，且没有映射角色给出组时；留空表示无。当前：${defaultGroupText}"/>
     <moqui.basic.LocalizedMessage original="Everyone owes a second factor then, a site's customers included, and none of them can replace a lost one themselves: an administrator has to verify each person." locale="zh" localized="届时每个人都必须有第二因素，包括站点的客户，而他们都无法自行更换丢失的第二因素：须由管理员逐一核实身份。"/>
@@ -543,7 +543,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Recover" locale="zh" localized="恢复"/>
     <moqui.basic.LocalizedMessage original="Recovery code for ${recoveryCodeShown}" locale="zh" localized="${recoveryCodeShown} 的恢复码"/>
     <moqui.basic.LocalizedMessage original="Give it to the person now, in the conversation in which you verified them. They sign in with their password, choose that they lost their second factor, and enter it. It sets up one new app and is shown only now." locale="zh" localized="请在核实对方身份的同一次交谈中立即告知。对方用密码登录，选择“第二因素已丢失”，然后输入。它可设置一个新应用，且仅此时显示。"/>
-    <moqui.basic.LocalizedMessage original="Recovery Of" locale="zh" localized="恢复时间"/>
+    <moqui.basic.LocalizedMessage original="Recovery Of" locale="zh" localized="恢复请求时间"/>
     <moqui.basic.LocalizedMessage original="You vouch that the person was verified as described. Approve?" locale="zh" localized="您担保已按所述方式核实此人的身份。批准？"/>
     <moqui.basic.LocalizedMessage original="Show the Code" locale="zh" localized="显示恢复码"/>
     <moqui.basic.LocalizedMessage original="Make the code now? It is shown once." locale="zh" localized="现在生成恢复码？它只显示一次。"/>
@@ -557,7 +557,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A name that ends in -partial is for a snapshot with no restricted records: rename the file" locale="zh" localized="以 -partial 结尾的名称用于不含受限记录的快照：请重命名该文件"/>
     <moqui.basic.LocalizedMessage original="A snapshot can replace accounts, passwords, permissions and scheduled jobs. Import only a file you trust." locale="zh" localized="快照可能会替换账号、密码、权限和定时作业。请只导入您信任的文件。"/>
     <moqui.basic.LocalizedMessage original="Confirm it is you: you signed in more than five minutes ago" locale="zh" localized="请确认是您本人：您登录已超过五分钟"/>
-    <moqui.basic.LocalizedMessage original="Confirm it is you: your account signs in through its provider, so do this in a browser." locale="zh" localized="请确认是您本人：您的账号通过提供方登录，因此请在浏览器中执行此操作。"/>
+    <moqui.basic.LocalizedMessage original="Confirm it is you: your account signs in through its provider, so do this in a browser." locale="zh" localized="请确认是您本人：您的账号通过提供商登录，因此请在浏览器中执行此操作。"/>
     <moqui.basic.LocalizedMessage original="Enter a number of calls from 1 to ${most}" locale="zh" localized="请输入 1 到 ${most} 之间的调用次数"/>
     <moqui.basic.LocalizedMessage original="Of each kind, 2,000 at most" locale="zh" localized="每种最多 2,000 次"/>
     <moqui.basic.LocalizedMessage original="Total Time ${totalTimeText}s" locale="zh" localized="总时间 ${totalTimeText}s"/>
@@ -565,4 +565,5 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${left} values of encrypted fields are still in a format of Moqui Java or in plain text, with no integrity check: run org.moqui.impl.EntityServices.rewrap#EncryptedFields, then set entity-facade@crypt-read-java to false" locale="zh" localized="仍有 ${left} 个加密字段的值采用 Moqui Java 格式或明文，没有完整性校验：请运行 org.moqui.impl.EntityServices.rewrap#EncryptedFields，然后将 entity-facade@crypt-read-java 设为 false"/>
     <moqui.basic.LocalizedMessage original="Optional: connect an edge node, a server with a public address, for mail, chat and calls from outside to reach this computer" locale="zh" localized="可选：连接一个边缘节点（有公网地址的服务器），使外部的邮件、聊天和通话能够到达此计算机"/>
     <moqui.basic.LocalizedMessage original="Layers" locale="zh" localized="图层"/>
+    <moqui.basic.LocalizedMessage original="(private: All only for a user in its audience)" locale="zh" localized="（私有：“全部”仅适用于其受众中的用户）"/>
 </entity-facade-xml>

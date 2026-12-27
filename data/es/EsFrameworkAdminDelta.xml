@@ -566,9 +566,9 @@ Esta página se imprimió desde Admin para probar la impresora ${networkPrinterI
     <moqui.basic.LocalizedMessage original="Edge node: content refused at this node's queue cap" locale="es" localized="Nodo de borde: contenido rechazado por el límite de la cola de este nodo"/>
     <moqui.basic.LocalizedMessage original="Managed instance: a link from a new address was refused" locale="es" localized="Instancia administrada: se rechazó un enlace desde una dirección nueva"/>
     <moqui.basic.LocalizedMessage original="Managed instance: an unseal waits for your approval" locale="es" localized="Instancia administrada: un desprecintado espera su aprobación"/>
-    <moqui.basic.LocalizedMessage original="Managed instance: an unseal refused, or a proof key waiting for an operator" locale="es" localized="Instancia administrada: un desprecintado rechazado, o una clave de prueba que espera a un operador"/>
-    <moqui.basic.LocalizedMessage original="Managed instance: a due credential's last rotation failed" locale="es" localized="Instancia administrada: falló la última rotación de una credencial vencida"/>
-    <moqui.basic.LocalizedMessage original="Managed instance: a due credential's rotation waits for one approval" locale="es" localized="Instancia administrada: la rotación de una credencial vencida espera una aprobación"/>
+    <moqui.basic.LocalizedMessage original="Managed instance: an unseal refused, or a proof key waiting for an operator" locale="es" localized="Instancia administrada: un desprecintado rechazado, o una clave que acredita el desprecintado y espera a un operador"/>
+    <moqui.basic.LocalizedMessage original="Managed instance: a due credential's last rotation failed" locale="es" localized="Instancia administrada: falló la última rotación de una credencial que ya debe rotarse"/>
+    <moqui.basic.LocalizedMessage original="Managed instance: a due credential's rotation waits for one approval" locale="es" localized="Instancia administrada: la rotación de una credencial que ya debe rotarse espera una aprobación"/>
     <moqui.basic.LocalizedMessage original="Web Servlet Error" locale="es" localized="Error de servlet web"/>
     <moqui.basic.LocalizedMessage original="Service Job Error" locale="es" localized="Error de trabajo de servicio"/>
     <moqui.basic.LocalizedMessage original="Export Entity Data Snapshot Completed" locale="es" localized="Exportación de instantánea de datos de entidad completada"/>
@@ -626,14 +626,14 @@ Esta página se imprimió desde Admin para probar la impresora ${networkPrinterI
     <moqui.basic.LocalizedMessage original="Mitigate" locale="es" localized="Mitigar"/>
     <moqui.basic.LocalizedMessage original="Incident cause" locale="es" localized="Causa del incidente"/>
     <moqui.basic.LocalizedMessage original="Hypothesis" locale="es" localized="Hipótesis"/>
-    <moqui.basic.LocalizedMessage original="Persisted" locale="es" localized="Persistente"/>
+    <moqui.basic.LocalizedMessage original="Persisted" locale="es" localized="Registrada"/>
     <moqui.basic.LocalizedMessage original="Awaiting operator" locale="es" localized="Esperando a un operador"/>
     <moqui.basic.LocalizedMessage original="Timed out" locale="es" localized="Tiempo agotado"/>
     <moqui.basic.LocalizedMessage original="Ask Operator" locale="es" localized="Preguntar al operador"/>
     <moqui.basic.LocalizedMessage original="Time Out" locale="es" localized="Agotar el tiempo"/>
     <moqui.basic.LocalizedMessage original="Factor Recovery" locale="es" localized="Recuperación de factor"/>
     <moqui.basic.LocalizedMessage original="How a person was verified for a factor recovery" locale="es" localized="Cómo se verificó a una persona para recuperar un factor"/>
-    <moqui.basic.LocalizedMessage original="Their mailbox and a wait" locale="es" localized="Su buzón y una espera"/>
+    <moqui.basic.LocalizedMessage original="Their mailbox and a wait" locale="es" localized="El buzón de la persona y una espera"/>
     <moqui.basic.LocalizedMessage original="Deployed component" locale="es" localized="Componente desplegado"/>
     <moqui.basic.LocalizedMessage original="Pending restart" locale="es" localized="Reinicio pendiente"/>
     <moqui.basic.LocalizedMessage original="Transfer batch" locale="es" localized="Lote de transferencia"/>
@@ -654,7 +654,7 @@ Esta página se imprimió desde Admin para probar la impresora ${networkPrinterI
     <moqui.basic.LocalizedMessage original="If you did not ask for this, cancel it with the link below and tell your administrators another way. The link needs no sign-in." locale="es" localized="Si no lo pidió, cancélelo con el enlace de abajo y avise a sus administradores por otro medio. El enlace no requiere iniciar sesión."/>
     <moqui.basic.LocalizedMessage original="If you did not ask for this, tell your administrators at once, another way than by mail: they can cancel it. A sign-in with your present second factor cancels it too." locale="es" localized="Si no lo pidió, avise enseguida a sus administradores por un medio que no sea el correo: ellos pueden cancelarlo. Un inicio de sesión con su segundo factor actual también lo cancela."/>
     <moqui.basic.LocalizedMessage original="Your code to replace your second factor" locale="es" localized="Su código para reemplazar el segundo factor"/>
-    <moqui.basic.LocalizedMessage original="Sign in with your password, choose that you lost your second factor, and enter this code. It sets up one new authenticator app and works until ${expireText}." locale="es" localized="Inicie sesión con su contraseña, elija que perdió su segundo factor e introduzca este código. Configura una aplicación de autenticación nueva y funciona hasta el ${expireText}."/>
+    <moqui.basic.LocalizedMessage original="Sign in with your password, choose that you lost your second factor, and enter this code. It sets up one new authenticator app and works until ${expireText}." locale="es" localized="Inicie sesión con su contraseña, elija que perdió su segundo factor e introduzca este código. El código configura una sola aplicación de autenticación nueva y funciona hasta el ${expireText}."/>
     <moqui.basic.LocalizedMessage original="Nobody asks you for this code. If you did not ask for it, cancel it with the link below, then change your password." locale="es" localized="Nadie le pide este código. Si no lo solicitó, cancélelo con el enlace de abajo y luego cambie la contraseña."/>
     <moqui.basic.LocalizedMessage original="The second factor of your account was replaced" locale="es" localized="Se reemplazó el segundo factor de su cuenta"/>
     <moqui.basic.LocalizedMessage original="A new authenticator app was set up on ${whenText}. The earlier second factors and printed codes ended, and every other session of the account was signed out." locale="es" localized="El ${whenText} se configuró una aplicación de autenticación nueva. Los segundos factores y códigos impresos anteriores terminaron, y se cerraron todas las demás sesiones de la cuenta."/>
@@ -663,10 +663,10 @@ Esta página se imprimió desde Admin para probar la impresora ${networkPrinterI
     <moqui.basic.LocalizedMessage original="The second factor of your account can be replaced from tomorrow" locale="es" localized="El segundo factor de su cuenta se puede reemplazar a partir de mañana"/>
     <moqui.basic.LocalizedMessage original="If this was not you, cancel it" locale="es" localized="Si no fue usted, cancélelo"/>
     <moqui.basic.LocalizedMessage original="Sign in to recover a second factor" locale="es" localized="Inicie sesión para recuperar un segundo factor"/>
-    <moqui.basic.LocalizedMessage original="Another administrator recovers the second factor of your own account" locale="es" localized="Otro administrador recupera el segundo factor de su propia cuenta"/>
-    <moqui.basic.LocalizedMessage original="its second factor is not yours to recover" locale="es" localized="no le corresponde a usted recuperar su segundo factor"/>
+    <moqui.basic.LocalizedMessage original="Another administrator recovers the second factor of your own account" locale="es" localized="El segundo factor de su propia cuenta lo tiene que recuperar otro administrador"/>
+    <moqui.basic.LocalizedMessage original="its second factor is not yours to recover" locale="es" localized="recuperar el segundo factor de esa cuenta no le corresponde a usted"/>
     <moqui.basic.LocalizedMessage original="Confirm it is you: sign in again to do this" locale="es" localized="Confirme que es usted: inicie sesión de nuevo para hacer esto"/>
-    <moqui.basic.LocalizedMessage original="Say how you verified the person: in person, by a video call, or by a call to the number on their employee record" locale="es" localized="Indique cómo verificó a la persona: en persona, por videollamada o con una llamada al número de su registro de empleado"/>
+    <moqui.basic.LocalizedMessage original="Say how you verified the person: in person, by a video call, or by a call to the number on their employee record" locale="es" localized="Indique cómo verificó a la persona: en persona, por videollamada o con una llamada al número que figura en el registro de empleado de esa persona"/>
     <moqui.basic.LocalizedMessage original="Write down how you verified the person" locale="es" localized="Anote cómo verificó a la persona"/>
     <moqui.basic.LocalizedMessage original="Write at most 255 characters" locale="es" localized="Escriba 255 caracteres como máximo"/>
     <moqui.basic.LocalizedMessage original="The account is closed" locale="es" localized="La cuenta está cerrada"/>
