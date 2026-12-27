@@ -15,14 +15,10 @@ along with this software (see the LICENSE.md file). If not, see
 <entity-facade-xml type="zh">
     <moqui.basic.LocalizedMessage original="${finAccountTransId} (Account #${finAccountId})" locale="zh" localized="${finAccountTransId}（账户 #${finAccountId}）"/>
     <moqui.basic.LocalizedMessage original="${orderPartInfo.isVendorInternalOrg ? 'Sales' : 'Purchase'} Order Part ${orderPart.orderPartSeqId}" locale="zh" localized="${orderPartInfo.isVendorInternalOrg ? 'Sales' : 'Purchase'}订单部分 ${orderPart.orderPartSeqId}"/>
-    <moqui.basic.LocalizedMessage original="(${ec.l10n.format(oiss.quantityHandled, null)} of ${ec.l10n.format(oiss.shipmentQuantity, null)})" locale="zh" localized="（${ec.l10n.format(oiss.quantityHandled, null)} / ${ec.l10n.format(oiss.shipmentQuantity, null)}）"/>
     <moqui.basic.LocalizedMessage original="- Approve Part" locale="zh" localized="- 批准部分"/>
     <moqui.basic.LocalizedMessage original="- Complete Part" locale="zh" localized="- 完成部分"/>
-    <moqui.basic.LocalizedMessage original="- Due: ${ec.l10n.format(partPaymentInfo.partPayment.dueDate, 'yyyy-MM-dd')}" locale="zh" localized="- 到期：${ec.l10n.format(partPaymentInfo.partPayment.dueDate, 'yyyy-MM-dd')}"/>
     <moqui.basic.LocalizedMessage original="- Hold Part" locale="zh" localized="- 暂挂部分"/>
     <moqui.basic.LocalizedMessage original="- Place Part" locale="zh" localized="- 下达部分"/>
-    <moqui.basic.LocalizedMessage original="- Res: ${ec.l10n.format(resInfo.existingRes.quantity, null)}, Not Avail: ${ec.l10n.format(resInfo.existingRes.quantityNotAvailable, null)}, Not Issued: ${ec.l10n.format(resInfo.existingRes.quantityNotIssued, null)}" locale="zh" localized="- 预留：${ec.l10n.format(resInfo.existingRes.quantity, null)}，不可用：${ec.l10n.format(resInfo.existingRes.quantityNotAvailable, null)}，未出库：${ec.l10n.format(resInfo.existingRes.quantityNotIssued, null)}"/>
-    <moqui.basic.LocalizedMessage original="- Status: ${partPaymentInfo.statusItem?.description}" locale="zh" localized="- 状态：${partPaymentInfo.statusItem?.description}"/>
     <moqui.basic.LocalizedMessage original="Active Order Part: ${orderPartSeqId}" locale="zh" localized="有效订单部分：${orderPartSeqId}"/>
     <moqui.basic.LocalizedMessage original="Add Code" locale="zh" localized="添加代码"/>
     <moqui.basic.LocalizedMessage original="Add From Orders" locale="zh" localized="从订单添加"/>
@@ -319,4 +315,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Approved, and held for credit" locale="zh" localized="已批准，并因信用被暂挂"/>
     <moqui.basic.LocalizedMessage original="Account##Gl" locale="zh" localized="账户"/>
     <moqui.basic.LocalizedMessage original="An approval waits too: it is decided here once the holds are released." locale="zh" localized="另有一项审批在等待：解除暂挂后在此决定。"/>
+    <moqui.basic.LocalizedMessage original=" (${ec.l10n.format(oiss.quantityHandled, null)} of ${ec.l10n.format(oiss.shipmentQuantity, null)})" locale="zh" localized=" （${ec.l10n.format(oiss.quantityHandled, null)} / ${ec.l10n.format(oiss.shipmentQuantity, null)}）"/>
+    <moqui.basic.LocalizedMessage original=" - Status: ${partPaymentInfo.statusItem?.description}" locale="zh" localized=" - 状态：${partPaymentInfo.statusItem?.description}"/>
+    <moqui.basic.LocalizedMessage original=" - Due: ${ec.l10n.format(partPaymentInfo.partPayment.dueDate, 'yyyy-MM-dd')}" locale="zh" localized=" - 到期：${ec.l10n.format(partPaymentInfo.partPayment.dueDate, 'yyyy-MM-dd')}"/>
+    <moqui.basic.LocalizedMessage original=" - Res: ${ec.l10n.format(resInfo.existingRes.quantity, null)}, Not Avail: ${ec.l10n.format(resInfo.existingRes.quantityNotAvailable, null)}, Not Issued: ${ec.l10n.format(resInfo.existingRes.quantityNotIssued, null)}" locale="zh" localized=" - 预留：${ec.l10n.format(resInfo.existingRes.quantity, null)}，不可用：${ec.l10n.format(resInfo.existingRes.quantityNotAvailable, null)}，未出库：${ec.l10n.format(resInfo.existingRes.quantityNotIssued, null)}"/>
 </entity-facade-xml>
