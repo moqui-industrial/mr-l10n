@@ -520,8 +520,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Not finished: ${backgroundRun.failureMessage || ec.l10n.localize('the server stopped before it ended')}" locale="zh" localized="未完成：${backgroundRun.failureMessage || ec.l10n.localize('the server stopped before it ended')}"/>
     <moqui.basic.LocalizedMessage original="the server stopped before it ended" locale="zh" localized="服务器在其结束前已停止"/>
     <moqui.basic.LocalizedMessage original="It runs on; Check again shows where it is." locale="zh" localized="仍在进行；“再次检查”显示进度。"/>
-    <moqui.basic.LocalizedMessage original="registration still open" locale="zh" localized="个报名未关闭"/>
-    <moqui.basic.LocalizedMessage original="registrations still open" locale="zh" localized="个报名未关闭"/>
+    <moqui.basic.LocalizedMessage original="${kind}. Registrations still open: ${count} · ${title}" locale="zh" localized="${kind}。未关闭的报名：${count} 个 · ${title}"/>
     <moqui.basic.LocalizedMessage original="The event does not take place. You may cancel online for a full refund of what you paid, less anything refunded before." locale="zh" localized="活动不举行。您可以在线取消，并获得已付金额的全额退款，减去之前已退的部分。"/>
     <moqui.basic.LocalizedMessage original="The event does not take place. You may cancel your registration online." locale="zh" localized="活动不举行。您可以在线取消报名。"/>
     <moqui.basic.LocalizedMessage original="You are subscribed" locale="zh" localized="您已订阅"/>
@@ -534,7 +533,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Their address is suppressed" locale="zh" localized="其地址已被抑制"/>
     <moqui.basic.LocalizedMessage original="They left before, so only they can come back" locale="zh" localized="其之前已离开，因此只有本人可以重新加入"/>
     <moqui.basic.LocalizedMessage original="Asked already, and the link still works" locale="zh" localized="已经询问过，且链接仍然有效"/>
-    <moqui.basic.LocalizedMessage original="Their address got its confirmation messages of today" locale="zh" localized="其地址今天的确认消息已达上限"/>
+    <moqui.basic.LocalizedMessage original="Their address has had all the confirmation messages it may get today" locale="zh" localized="其地址今天的确认消息已达上限"/>
     <moqui.basic.LocalizedMessage original="Not sent: a list of phone numbers sends no notice" locale="zh" localized="未发送：电话号码列表不发送通知"/>
     <moqui.basic.LocalizedMessage original="Not sent: the template is not a published message template of the organization" locale="zh" localized="未发送：该模板不是组织已发布的消息模板"/>
     <moqui.basic.LocalizedMessage original="Not sent: the organization has no ready sending profile for transactional email" locale="zh" localized="未发送：该组织没有可用于事务性电子邮件的发送档案"/>
@@ -550,13 +549,13 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Cancelled after this date began" locale="zh" localized="在此日期开始之后取消"/>
     <moqui.basic.LocalizedMessage original="Registrations cancelled with it stay cancelled, and their refunds stay made" locale="zh" localized="随之取消的报名仍为已取消，其退款依然有效"/>
     <moqui.basic.LocalizedMessage original="Work item ${id}: ${reason}" locale="zh" localized="工作项 ${id}：${reason}"/>
-    <moqui.basic.LocalizedMessage original="${cancelled} registrations cancelled" locale="zh" localized="已取消 ${cancelled} 个报名"/>
-    <moqui.basic.LocalizedMessage original="${refunds} refunds handed to Accounting" locale="zh" localized="已将 ${refunds} 笔退款交给会计"/>
-    <moqui.basic.LocalizedMessage original="${count} refunds not confirmed: their registrations are cancelled, and the page says which refunds can be sent again" locale="zh" localized="${count} 笔退款未确认：其报名已取消，页面会显示哪些退款可以重新发送"/>
-    <moqui.basic.LocalizedMessage original="${count} checked in to a date that had begun: their registrations are left as they are" locale="zh" localized="${count} 个已在开始的日期签到：其报名保持原样"/>
-    <moqui.basic.LocalizedMessage original="The event was restored meanwhile: ${left} registrations are left as they are" locale="zh" localized="活动在此期间已恢复：${left} 个报名保持原样"/>
+    <moqui.basic.LocalizedMessage original="Registrations cancelled: ${cancelled}" locale="zh" localized="已取消的报名：${cancelled} 个"/>
+    <moqui.basic.LocalizedMessage original="Refunds handed to Accounting: ${refunds}" locale="zh" localized="已交给会计的退款：${refunds} 笔"/>
+    <moqui.basic.LocalizedMessage original="Refunds not confirmed: ${count}. Their registrations are cancelled, and the page says which refunds can be sent again" locale="zh" localized="未确认的退款：${count} 笔。其报名已取消，页面会显示哪些退款可以重新发送"/>
+    <moqui.basic.LocalizedMessage original="Checked in to a date that had begun: ${count}. Their registrations are left as they are" locale="zh" localized="已在开始的日期签到：${count} 个。其报名保持原样"/>
+    <moqui.basic.LocalizedMessage original="The event was restored meanwhile. Registrations left as they are: ${left}" locale="zh" localized="活动在此期间已恢复。保持原样的报名：${left} 个"/>
     <moqui.basic.LocalizedMessage original="Not cancelled: ${name} (${registration}): ${message}" locale="zh" localized="未取消：${name}（${registration}）：${message}"/>
     <moqui.basic.LocalizedMessage original="and ${count} more not cancelled" locale="zh" localized="还有 ${count} 个未取消"/>
-    <moqui.basic.LocalizedMessage original="${count} are asked to confirm by email; the messages go out over the next minutes" locale="zh" localized="正在通过电子邮件请 ${count} 人确认；消息会在接下来的几分钟内发出"/>
-    <moqui.basic.LocalizedMessage original="${count} wait and were not asked. ${why}" locale="zh" localized="${count} 人在等待且未被询问。${why}"/>
+    <moqui.basic.LocalizedMessage original="Asked to confirm by email: ${count}. The messages go out over the next minutes" locale="zh" localized="通过电子邮件请求确认：${count} 人。消息会在接下来的几分钟内发出"/>
+    <moqui.basic.LocalizedMessage original="Waiting, and not asked: ${count}. ${why}" locale="zh" localized="正在等待但未被询问：${count} 人。${why}"/>
 </entity-facade-xml>

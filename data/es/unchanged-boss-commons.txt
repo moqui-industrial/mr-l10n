@@ -14,7 +14,7 @@ EEE, MMM d, yyyy · h:mm a
 KeePass (CSV)
 KeePass (XML)
 ${topicFilter ? 'Approve here' : 'Approvals waiting'}
-${calendar.link ? 'Shared with nobody by name.' : 'Not shared: only you see it.'}
-${calendar.link ? 'Change the link' : 'Make a link'}
-${calendar.link?.hasPassword ? 'New password (empty: as it is)' : 'Password (optional)'}
-${calendar.link ? 'Save' : 'Make the link'}
+${ec.l10n.localize(calendar.link ? 'Shared with nobody by name.' : 'Not shared: only you see it.')}
+${ec.l10n.localize(calendar.link ? 'Change the link' : 'Make a link')}
+${ec.l10n.localize(calendar.link?.hasPassword ? 'New password (empty: as it is)' : 'Password (optional)')}
+${ec.l10n.localize(calendar.link ? 'Save' : 'Make the link')}

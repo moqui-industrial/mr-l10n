@@ -301,16 +301,16 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Delete the status flow ${flow.description} with its statuses and transitions?" locale="es" localized="¿Eliminar el flujo de estados ${flow.description} con sus estados y transiciones?"/>
     <moqui.basic.LocalizedMessage original="Used by: ${shown.usedText}" locale="es" localized="Usado por: ${shown.usedText}"/>
     <moqui.basic.LocalizedMessage original="A copy of ${flow.description}" locale="es" localized="Una copia de ${flow.description}"/>
-    <moqui.basic.LocalizedMessage original="A copy is made by who may change Tools' records" locale="es" localized="Hace una copia quien puede modificar los registros de Herramientas"/>
+    <moqui.basic.LocalizedMessage original="Only people who may change Tools' records can make a copy" locale="es" localized="Solo quien puede modificar los registros de Herramientas puede hacer una copia"/>
     <moqui.basic.LocalizedMessage original="The copy has these statuses and transitions, and is yours to change. What an application keeps beside a flow of its own is not copied." locale="es" localized="La copia tiene estos estados y transiciones, y usted puede modificarla. Lo que una aplicación guarda junto a un flujo propio no se copia."/>
-    <moqui.basic.LocalizedMessage original="ID (none: a number)" locale="es" localized="ID (vacío: un número)"/>
+    <moqui.basic.LocalizedMessage original="ID (empty: a number)" locale="es" localized="ID (vacío: un número)"/>
     <moqui.basic.LocalizedMessage original="What a record or a program names the flow by. It does not change later." locale="es" localized="El nombre con que un registro o un programa se refiere al flujo. No cambia después."/>
     <moqui.basic.LocalizedMessage original="Make the copy" locale="es" localized="Crear la copia"/>
     <moqui.basic.LocalizedMessage original="no type" locale="es" localized="sin tipo"/>
     <moqui.basic.LocalizedMessage original="Add a status" locale="es" localized="Añadir un estado"/>
     <moqui.basic.LocalizedMessage original="A status of ${flow.description}" locale="es" localized="Un estado de ${flow.description}"/>
-    <moqui.basic.LocalizedMessage original="Marked as a first status, for an application that asks" locale="es" localized="Marcado como primer estado, para una aplicación que lo consulte"/>
-    <moqui.basic.LocalizedMessage original="Take the mark of a first status off" locale="es" localized="Quitar la marca de primer estado"/>
+    <moqui.basic.LocalizedMessage original="Marked as a first status, for applications that use the mark" locale="es" localized="Marcado como primer estado, para las aplicaciones que usan la marca"/>
+    <moqui.basic.LocalizedMessage original="Remove the first status mark" locale="es" localized="Quitar la marca de primer estado"/>
     <moqui.basic.LocalizedMessage original="Mark it as a first status" locale="es" localized="Marcarlo como primer estado"/>
     <moqui.basic.LocalizedMessage original="Take ${description} out of the flow, with the transitions from it and to it (${transitionCount})? A record that is in it stays in it." locale="es" localized="¿Sacar ${description} del flujo, con las transiciones desde él y hacia él (${transitionCount})? Un registro que está en él se queda en él."/>
     <moqui.basic.LocalizedMessage original="Add a transition" locale="es" localized="Añadir una transición"/>
@@ -319,9 +319,9 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Remove the transition from ${fromDescription} to ${toDescription}? A record that is in ${fromDescription} stays in it." locale="es" localized="¿Quitar la transición de ${fromDescription} a ${toDescription}? Un registro que está en ${fromDescription} se queda en él."/>
     <moqui.basic.LocalizedMessage original="No transitions yet" locale="es" localized="Aún no hay transiciones"/>
     <moqui.basic.LocalizedMessage original="The flow has every status of its type." locale="es" localized="El flujo tiene todos los estados de su tipo."/>
-    <moqui.basic.LocalizedMessage original="A first status (a mark, for an application that asks)" locale="es" localized="Un primer estado (una marca, para una aplicación que la consulte)"/>
+    <moqui.basic.LocalizedMessage original="A first status (a mark, for applications that use it)" locale="es" localized="Un primer estado (una marca, para las aplicaciones que la usan)"/>
     <moqui.basic.LocalizedMessage original="Sequence (its place among those from the same status)" locale="es" localized="Secuencia (su lugar entre las que salen del mismo estado)"/>
-    <moqui.basic.LocalizedMessage original="Permission (none: everyone who may change the record)" locale="es" localized="Permiso (vacío: cualquiera que pueda modificar el registro)"/>
+    <moqui.basic.LocalizedMessage original="Permission (empty: everyone who may change the record)" locale="es" localized="Permiso (vacío: cualquiera que pueda modificar el registro)"/>
     <moqui.basic.LocalizedMessage original="A permission here does not close the transition where another flow has it for everyone, but for a request that is on this flow." locale="es" localized="Un permiso aquí no cierra la transición donde otro flujo la tiene para todos, salvo para una solicitud que esté en este flujo."/>
     <moqui.basic.LocalizedMessage original="There is no status flow ${statusFlowId}" locale="es" localized="No existe el flujo de estados ${statusFlowId}"/>
     <moqui.basic.LocalizedMessage original="The component ${component} keeps the status flow ${statusFlowId}: change it in that component's own settings, where it has them. A copy is a separate flow, which that application does not take by itself" locale="es" localized="El componente ${component} mantiene el flujo de estados ${statusFlowId}: modifíquelo en la configuración de ese componente, donde la tenga. Una copia es un flujo aparte, que esa aplicación no adopta por sí sola"/>
@@ -350,4 +350,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${status} taken out, with its transitions: ${count}" locale="es" localized="${status} sacado del flujo, con sus transiciones: ${count}"/>
     <moqui.basic.LocalizedMessage original="${status} is marked as a first status" locale="es" localized="${status} queda marcado como primer estado"/>
     <moqui.basic.LocalizedMessage original="${status} is not marked as a first status any more" locale="es" localized="${status} ya no está marcado como primer estado"/>
+    <moqui.basic.LocalizedMessage original="One is stored. Leave empty to keep it; a change of the send or receive URL, the username, the send authentication or the signature header clears it unless it is entered again." locale="es" localized="Hay una guardada. Déjelo vacío para conservarla; un cambio de la URL de envío o recepción, del usuario, de la autenticación de envío o del encabezado de firma la borra, salvo que se ingrese de nuevo."/>
+    <moqui.basic.LocalizedMessage original="None is stored." locale="es" localized="No hay ninguna guardada."/>
+    <moqui.basic.LocalizedMessage original="Remove the container of ${appInstanceId}? Its link to this manager ends for good and its database user is locked. With its volumes ticked, its data is deleted and cannot be brought back. Volumes kept are for recovery by hand: no new provision takes them." locale="es" localized="¿Quitar el contenedor de ${appInstanceId}? Su enlace con este servidor termina del todo y su usuario de base de datos se bloquea. Con sus volúmenes marcados, sus datos se borran sin vuelta atrás. Los conservados son para recuperar a mano: nada los reusa."/>
+    <moqui.basic.LocalizedMessage original="This is the instance's own flow. A transition added here is open to other records too, but to a work effort only when it names this flow. One removed here, or kept for a permission, stays open where another flow has it, except for requests on this flow." locale="es" localized="Este flujo es el de la instancia. Una transición añadida aquí vale también para otros registros, pero para un trabajo solo si nombra este flujo. Una quitada o reservada a un permiso sigue abierta si otro flujo la tiene, salvo en solicitudes de este."/>
 </entity-facade-xml>

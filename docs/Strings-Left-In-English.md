@@ -181,19 +181,9 @@ Texts of the budget revisions, the shop's themes and the vault over 255 characte
 - A .tar.gz of a js-fancy theme: theme.json, layouts, templates, sections, snippets, settings, locales and assets. It becomes a draft
 - The organization's recovery keys give a member of a shared vault with recovery on their vault back after they lost both their key
 
-The lists as lanes, the status flows, the limit of a payment, the merge of contacts, the import of routings and the mailing lists and registrations of Marketing have these over 255 characters:
+The import of routings has this one over 255 characters:
 
-- Remove the container of ${appInstanceId}? Its link to this manager ends for good and its database user is locked. With its
-- This flow is the instance's own. A transition added here is open to other records too, but to a work effort only when it
-- Drag a step to another lane or place, or press M on it and use the arrow keys. Drag from the handle at its corner to
-- A single outgoing payment above this amount, in the base currency, needs another person's approval before it is delivered;
-- The contact kept gets the other one's email addresses, phone numbers, addresses, books, groups, relationships, tasks, events,
 - Columns: routingName, operationName, quantityUomId; optional sequenceNum, setupTime, runTime, machineSetupTime, machineRunTime,
-- Choosing a list is not consent: give the evidence of what the people did or said, or the column that gives each row's.
-- Each row not yet applied files one subscription request, ${imported.acceptEvidence === 'Y' ? 'accepted with the evidence' :
-- Members are linked to the target as their consent allows: an acceptance is carried only with its evidence and for the same
-- Cancel the selected registrations? Each releases its place and a paid one's refund goes to Accounting. With the refund left
-- ${filed.pendingCount} requests filed and pending; ${filed.existingCount} already on the list, ${filed.refusedCount} not filed
 
 ## Words inside an expression
 

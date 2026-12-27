@@ -237,11 +237,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Zero Quantity" locale="zh" localized="零数量"/>
     <moqui.basic.LocalizedMessage original="by ${ec.resource.expand('UsernameTemplate','',Object.assign({}, paua, {userId:note.userId}))}" locale="zh" localized="由 ${ec.resource.expand('UsernameTemplate','',Object.assign({}, paua, {userId:note.userId}))}"/>
     <moqui.basic.LocalizedMessage original="or Interval UOM" locale="zh" localized="或间隔计量单位"/>
-    <moqui.basic.LocalizedMessage original="This physical inventory is no count: nothing is entered here." locale="zh" localized="此实地盘点记录不是盘点单：此处不录入任何内容。"/>
+    <moqui.basic.LocalizedMessage original="This physical inventory is not a count, so nothing can be entered here." locale="zh" localized="此实地盘点记录不是盘点单，因此无法在此录入。"/>
     <moqui.basic.LocalizedMessage original="Counts are entered while the count is in progress." locale="zh" localized="盘点进行期间才能录入数量。"/>
-    <moqui.basic.LocalizedMessage original="A count is started by who may count" locale="zh" localized="由有权盘点的人开始盘点"/>
-    <moqui.basic.LocalizedMessage original="Counts are entered by who may count" locale="zh" localized="由有权盘点的人录入"/>
-    <moqui.basic.LocalizedMessage original="${openCount} of ${lineCount} lines are still open and stay uncounted. Submit this count for review?" locale="zh" localized="仍有 ${openCount} / ${lineCount} 行未录入，将保持未盘点。提交此盘点以供复核？"/>
+    <moqui.basic.LocalizedMessage original="Only people who may count can start a count" locale="zh" localized="只有有权盘点的人才能开始盘点"/>
+    <moqui.basic.LocalizedMessage original="Only people who may count can enter counts" locale="zh" localized="只有有权盘点的人才能录入盘点结果"/>
+    <moqui.basic.LocalizedMessage original="Lines still open, which stay uncounted: ${openCount} of ${lineCount}. Submit this count for review?" locale="zh" localized="未录入且将保持未盘点的行：${openCount} / ${lineCount}。提交此盘点以供复核？"/>
     <moqui.basic.LocalizedMessage original="Every line is entered. Submit this count for review?" locale="zh" localized="所有行都已录入。提交此盘点以供复核？"/>
     <moqui.basic.LocalizedMessage original="Stock found that is no line of the count" locale="zh" localized="不属于任何盘点行的找到的库存"/>
     <moqui.basic.LocalizedMessage original="${entry.count.facilityName} · ${entry.openCount} of ${entry.lineCount} lines still open" locale="zh" localized="${entry.count.facilityName} · 仍有 ${entry.openCount} / ${entry.lineCount} 行未录入"/>
@@ -259,25 +259,25 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Counted${line.unitText ? ', ' + line.unitText : ''}" locale="zh" localized="已盘点${line.unitText ? ', ' + line.unitText : ''}"/>
     <moqui.basic.LocalizedMessage original="Back to the open lines" locale="zh" localized="返回未录入的行"/>
     <moqui.basic.LocalizedMessage original="Not counted: ${line.productName}" locale="zh" localized="未盘点：${line.productName}"/>
-    <moqui.basic.LocalizedMessage original="Nothing there is a count: enter zero." locale="zh" localized="没有库存也算盘点结果：请录入零。"/>
+    <moqui.basic.LocalizedMessage original="If nothing is there, enter zero: that is a count too." locale="zh" localized="如果没有库存，请录入零：这也算盘点结果。"/>
     <moqui.basic.LocalizedMessage original="Counts due" locale="zh" localized="到期的盘点"/>
     <moqui.basic.LocalizedMessage original="Only the first locations of a large facility are looked at: choose a facility, or narrow its schedules." locale="zh" localized="大型设施只检查前面的部分库位：请选择一个设施，或缩小其盘点计划的范围。"/>
     <moqui.basic.LocalizedMessage original="No count is due." locale="zh" localized="没有到期的盘点。"/>
     <moqui.basic.LocalizedMessage original="No count is in progress." locale="zh" localized="没有进行中的盘点。"/>
-    <moqui.basic.LocalizedMessage original="A count is posted by who may adjust stock" locale="zh" localized="由有权调整库存的人过账盘点"/>
-    <moqui.basic.LocalizedMessage original="${counted.approved} approved lines correct the stock, each once." locale="zh" localized="${counted.approved} 个已批准的行会更正库存，每行一次。"/>
-    <moqui.basic.LocalizedMessage original="${counted.conflicts} lines whose stock moved are not posted: Resolve each in the list, or Recount sends them back to be counted." locale="zh" localized="${counted.conflicts} 个行的库存已变动，不会过账：请在列表中逐行解决，或用“复盘”退回重新盘点。"/>
+    <moqui.basic.LocalizedMessage original="Only people who may adjust stock can post a count" locale="zh" localized="只有有权调整库存的人才能过账盘点"/>
+    <moqui.basic.LocalizedMessage original="Approved lines, which correct the stock once each: ${counted.approved}." locale="zh" localized="已批准的行（每行更正库存一次）：${counted.approved}。"/>
+    <moqui.basic.LocalizedMessage original="Lines whose stock moved, which are not posted: ${counted.conflicts}. Resolve each in the list, or Recount sends them back to be counted." locale="zh" localized="库存已变动而不会过账的行：${counted.conflicts}。请在列表中逐行解决，或用“复盘”退回重新盘点。"/>
     <moqui.basic.LocalizedMessage original="Empty posts now; an earlier date must be in an open period" locale="zh" localized="留空则立即过账；更早的日期必须处于开放期间内"/>
-    <moqui.basic.LocalizedMessage original="Post ${counted.approved} approved lines of count ${physicalInventoryId}?" locale="zh" localized="将 ${counted.approved} 个已批准的行过账（盘点 ${physicalInventoryId}）？"/>
-    <moqui.basic.LocalizedMessage original="A count is reviewed by who may review counts" locale="zh" localized="由有权复核盘点的人复核"/>
-    <moqui.basic.LocalizedMessage original="Send the ${counted.toResolve} lines in conflict or not posted back to be counted again?" locale="zh" localized="将 ${counted.toResolve} 个冲突或未过账的行退回重新盘点？"/>
-    <moqui.basic.LocalizedMessage original="Lines are sent back by who may review counts" locale="zh" localized="由有权复核盘点的人退回各行"/>
+    <moqui.basic.LocalizedMessage original="Post the approved lines (${counted.approved}) of count ${physicalInventoryId}?" locale="zh" localized="将已批准的行（${counted.approved} 行）过账（盘点 ${physicalInventoryId}）？"/>
+    <moqui.basic.LocalizedMessage original="Only people who may review counts can review a count" locale="zh" localized="只有有权复核盘点的人才能复核盘点"/>
+    <moqui.basic.LocalizedMessage original="Send the lines in conflict or not posted (${counted.toResolve}) back to be counted again?" locale="zh" localized="将冲突或未过账的行（${counted.toResolve} 行）退回重新盘点？"/>
+    <moqui.basic.LocalizedMessage original="Only people who may review counts can send lines back" locale="zh" localized="只有有权复核盘点的人才能退回各行"/>
     <moqui.basic.LocalizedMessage original="Submitted ${counted.count.submittedDateText}" locale="zh" localized="提交于 ${counted.count.submittedDateText}"/>
     <moqui.basic.LocalizedMessage original="Not reviewed yet: Review compares each line with the stock as it is now." locale="zh" localized="尚未复核：复核会将每一行与当前库存进行比较。"/>
     <moqui.basic.LocalizedMessage original="${counted.approved} to post · ${counted.conflicts} in conflict · ${counted.posted} posted" locale="zh" localized="${counted.approved} 待过账 · ${counted.conflicts} 冲突 · ${counted.posted} 已过账"/>
     <moqui.basic.LocalizedMessage original="In the records" locale="zh" localized="记录中"/>
     <moqui.basic.LocalizedMessage original="Resolve ${productName}${assetId ? ', ' + assetId : ''}" locale="zh" localized="解决 ${productName}${assetId ? ', ' + assetId : ''}"/>
-    <moqui.basic.LocalizedMessage original="A line is resolved by who may review counts" locale="zh" localized="由有权复核盘点的人解决"/>
+    <moqui.basic.LocalizedMessage original="Only people who may review counts can resolve a line" locale="zh" localized="只有有权复核盘点的人才能解决某一行"/>
     <moqui.basic.LocalizedMessage original="Moved since the snapshot: ${movedText}" locale="zh" localized="自快照以来的变动：${movedText}"/>
     <moqui.basic.LocalizedMessage original="Counted ${quantityOnHand}. The records then said ${countTimeQuantity}." locale="zh" localized="盘点数为 ${quantityOnHand}。当时记录为 ${countTimeQuantity}。"/>
     <moqui.basic.LocalizedMessage original="Location ${locationSeqId}" locale="zh" localized="库位 ${locationSeqId}"/>
@@ -294,11 +294,23 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Count ${physicalInventoryId} is submitted for review" locale="zh" localized="盘点 ${physicalInventoryId} 已提交复核"/>
     <moqui.basic.LocalizedMessage original="${countedCount} of ${lineCount}" locale="zh" localized="${countedCount} / ${lineCount}"/>
     <moqui.basic.LocalizedMessage original="This count is no longer due" locale="zh" localized="此盘点已不再到期"/>
-    <moqui.basic.LocalizedMessage original="Reviewed: ${approved} lines approved, ${conflict} in conflict, ${skipped} not counted" locale="zh" localized="已复核：${approved} 行已批准，${conflict} 行冲突，${skipped} 行未盘点"/>
+    <moqui.basic.LocalizedMessage original="Reviewed. Lines approved: ${approved}, in conflict: ${conflict}, not counted: ${skipped}" locale="zh" localized="已复核。已批准：${approved} 行，冲突：${conflict} 行，未盘点：${skipped} 行"/>
     <moqui.basic.LocalizedMessage original="Give the reason for carrying the variance" locale="zh" localized="请填写结转差异的原因"/>
-    <moqui.basic.LocalizedMessage original="${recounted} lines go back to be counted again: the count is in progress until it is submitted again" locale="zh" localized="${recounted} 行退回重新盘点：再次提交之前，盘点处于进行中"/>
+    <moqui.basic.LocalizedMessage original="Lines that go back to be counted again: ${recounted}. The count is in progress until it is submitted again" locale="zh" localized="退回重新盘点：${recounted} 行。再次提交之前，盘点处于进行中"/>
     <moqui.basic.LocalizedMessage original="Found stock of ${productId}" locale="zh" localized="找到的 ${productId} 库存"/>
-    <moqui.basic.LocalizedMessage original="Already posted: ${posted} stock lines" locale="zh" localized="此前已过账：${posted} 个库存行"/>
-    <moqui.basic.LocalizedMessage original="Posted: ${posted} stock lines" locale="zh" localized="已过账：${posted} 个库存行"/>
+    <moqui.basic.LocalizedMessage original="Stock lines posted already: ${posted}" locale="zh" localized="此前已过账的库存行：${posted}"/>
+    <moqui.basic.LocalizedMessage original="Stock lines posted: ${posted}" locale="zh" localized="已过账的库存行：${posted}"/>
     <moqui.basic.LocalizedMessage original="not posted" locale="zh" localized="未过账"/>
+    <moqui.basic.LocalizedMessage original="Nothing was changed: this line was resolved meanwhile" locale="zh" localized="未做更改：此行在此期间已解决"/>
+    <moqui.basic.LocalizedMessage original="Nothing was changed: this count is no longer in review" locale="zh" localized="未做更改：此盘点已不在复核中"/>
+    <moqui.basic.LocalizedMessage original="Variance carried forward: Post corrects the stock by it" locale="zh" localized="差异已结转：过账会按其更正库存"/>
+    <moqui.basic.LocalizedMessage original="The line goes back to be counted again: the count is in progress until it is submitted again" locale="zh" localized="该行退回重新盘点：再次提交之前，盘点处于进行中"/>
+    <moqui.basic.LocalizedMessage original="Nothing was posted: this count was reviewed again. Check the variances, then post" locale="zh" localized="未过账：此盘点已重新复核。请检查差异，然后过账"/>
+    <moqui.basic.LocalizedMessage original="There was nothing to post" locale="zh" localized="没有可过账的内容"/>
+    <moqui.basic.LocalizedMessage original="Somebody else had entered this line meanwhile: your entry replaces theirs" locale="zh" localized="其他人在此期间已录入此行：您的录入将取代其录入"/>
+    <moqui.basic.LocalizedMessage original="This stock is a line of the count: enter it here" locale="zh" localized="此库存是该盘点中的一行：请在此录入"/>
+    <moqui.basic.LocalizedMessage original="Created container with serial number ${serialNumber}" locale="zh" localized="已创建序列号为 ${serialNumber} 的容器"/>
+    <moqui.basic.LocalizedMessage original="Reviewed ${when}" locale="zh" localized="已于 ${when} 复核"/>
+    <moqui.basic.LocalizedMessage original="Post##Accounting" locale="zh" localized="过账"/>
+    <moqui.basic.LocalizedMessage original="Count##Inventory" locale="zh" localized="盘点"/>
 </entity-facade-xml>
