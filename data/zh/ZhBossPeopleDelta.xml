@@ -379,6 +379,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Choose the employer" locale="zh" localized="请选择雇主"/>
     <moqui.basic.LocalizedMessage original="Choose the person, or give a new person's first and last names" locale="zh" localized="请选择此人，或填写新人员的名和姓"/>
     <moqui.basic.LocalizedMessage original="Choose the policy to allocate under." locale="zh" localized="请选择要在其下分配的政策。"/>
+    <moqui.basic.LocalizedMessage original="Claim ${claim.invoiceId}" locale="zh" localized="报销 ${claim.invoiceId}"/>
     <moqui.basic.LocalizedMessage original="Claim ${claim.invoiceId}${claim.purpose ? ': ' + claim.purpose : ''}" locale="zh" localized="报销 ${claim.invoiceId}${claim.purpose ? ': ' + claim.purpose : ''}"/>
     <moqui.basic.LocalizedMessage original="Claim ${made.invoiceId} made: add your expenses" locale="zh" localized="已建立报销 ${made.invoiceId}：请添加您的费用"/>
     <moqui.basic.LocalizedMessage original="Claim saved" locale="zh" localized="报销已保存"/>
@@ -443,7 +444,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Create schedule" locale="zh" localized="新建时间表"/>
     <moqui.basic.LocalizedMessage original="Create structure" locale="zh" localized="新建结构"/>
     <moqui.basic.LocalizedMessage original="Create unit" locale="zh" localized="新建单位"/>
-    <moqui.basic.LocalizedMessage original="CSV with a header line" locale="zh" localized="带标题行的 CSV"/>
+    <moqui.basic.LocalizedMessage original="CSV, or an xlsx or ods workbook (its first sheet), with a header line" locale="zh" localized="CSV，或 xlsx 或 ods 工作簿（其第一张工作表），带标题行"/>
     <moqui.basic.LocalizedMessage original="Currency or unit" locale="zh" localized="货币或单位"/>
     <moqui.basic.LocalizedMessage original="Cutover day" locale="zh" localized="切换日"/>
     <moqui.basic.LocalizedMessage original="Cycle state" locale="zh" localized="周期状态"/>
@@ -529,7 +530,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Empty: not rounded at this stage" locale="zh" localized="空：此阶段不舍入"/>
     <moqui.basic.LocalizedMessage original="Empty: shared by every employer, which only a People administrator adds" locale="zh" localized="空：每个雇主共享，仅 People 管理员可添加"/>
     <moqui.basic.LocalizedMessage original="Empty: shared by every employer, which only a People administrator changes" locale="zh" localized="空：每个雇主共享，仅 People 管理员可更改"/>
-    <moqui.basic.LocalizedMessage original="Empty: the receipt file's text" locale="zh" localized="空：收据文件的文本"/>
+    <moqui.basic.LocalizedMessage original="Empty: the receipt file is read" locale="zh" localized="空：读取收据文件"/>
     <moqui.basic.LocalizedMessage original="Empty: the whole employer" locale="zh" localized="空：整个雇主"/>
     <moqui.basic.LocalizedMessage original="Empty: yourself" locale="zh" localized="空：您自己"/>
     <moqui.basic.LocalizedMessage original="End ${benefitText}" locale="zh" localized="结束 ${benefitText}"/>
@@ -1400,7 +1401,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The position stays planned; the reason goes to the record of the request." locale="zh" localized="职位保持计划状态；原因记入申请记录。"/>
     <moqui.basic.LocalizedMessage original="The position's department when a position is chosen" locale="zh" localized="选择职位时用该职位的部门"/>
     <moqui.basic.LocalizedMessage original="The publishing date when empty" locale="zh" localized="空则用发布日期"/>
-    <moqui.basic.LocalizedMessage original="The receipt's text (a PDF's or a text file's, or what you type here) proposes the expense's values, for you to check before you save." locale="zh" localized="收据文本（PDF 或文本文件的，或您在此输入的）提出费用的值，供您在保存前核对。"/>
+    <moqui.basic.LocalizedMessage original="The receipt file, or what you type here, proposes the expense's values, for you to check before you save. A photo is read by the model set up for documents." locale="zh" localized="收据文件或您在此输入的内容会给出费用的建议值，供您在保存前核对。照片由为文档设置的模型读取。"/>
     <moqui.basic.LocalizedMessage original="The renewal is a new qualification that waits for verification; this one and its files are kept." locale="zh" localized="续期是一份等待核验的新资质；这一份及其文件保留。"/>
     <moqui.basic.LocalizedMessage original="The request goes to the approvers of ${position.organizationName}'s rules for this department; you may not approve it yourself. A change of terms before it is decided asks again." locale="zh" localized="申请送交 ${position.organizationName} 针对此部门的规则的审批人；您不能自行批准。决定前的条款变更会再次请求。"/>
     <moqui.basic.LocalizedMessage original="The results of the group's external processor, imported in payroll exchange ${runInfo.exchangeBatchId}: they are not calculated here. Ask for approval, then finalize, as for any run." locale="zh" localized="该组外部处理方的结果，已在工资交换 ${runInfo.exchangeBatchId} 中导入：不在此计算。请请求批准，然后定稿，与任何批次一样。"/>
@@ -1641,4 +1642,32 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The records are kept until the hold ends" locale="zh" localized="记录将保留至保留结束"/>
     <moqui.basic.LocalizedMessage original="The hold has ended" locale="zh" localized="保留已结束"/>
     <moqui.basic.LocalizedMessage original="The account closes, unless another employer still employs them" locale="zh" localized="账号将关闭，除非此人仍受雇于其他雇主"/>
+    <moqui.basic.LocalizedMessage original="Fixed term ending" locale="zh" localized="固定期限即将结束"/>
+    <moqui.basic.LocalizedMessage original="In since ${time}" locale="zh" localized="自 ${time} 起在岗"/>
+    <moqui.basic.LocalizedMessage original="Workforce" locale="zh" localized="员工队伍"/>
+    <moqui.basic.LocalizedMessage original="Account request waiting for an identity operator" locale="zh" localized="等待身份操作者处理的账号请求"/>
+    <moqui.basic.LocalizedMessage original="Your payroll bank account was changed" locale="zh" localized="您的工资银行账户已更改"/>
+    <moqui.basic.LocalizedMessage original="Pay runs to approve" locale="zh" localized="待批准的发薪批次"/>
+    <moqui.basic.LocalizedMessage original="Payroll Period Process Pay Completed" locale="zh" localized="薪资期间的发薪处理已完成"/>
+    <moqui.basic.LocalizedMessage original="Your payslip is available" locale="zh" localized="您的工资单已可查看"/>
+    <moqui.basic.LocalizedMessage original="Employee advance to approve" locale="zh" localized="待批准的员工预付款"/>
+    <moqui.basic.LocalizedMessage original="Attendance correction to approve" locale="zh" localized="待批准的出勤更正"/>
+    <moqui.basic.LocalizedMessage original="Confidential case" locale="zh" localized="保密案件"/>
+    <moqui.basic.LocalizedMessage original="Employment change to approve" locale="zh" localized="待批准的雇佣变更"/>
+    <moqui.basic.LocalizedMessage original="Expense claim to approve" locale="zh" localized="待批准的费用报销"/>
+    <moqui.basic.LocalizedMessage original="A clocking badge stopped after wrong PINs" locale="zh" localized="打卡徽章因 PIN 输入错误而停用"/>
+    <moqui.basic.LocalizedMessage original="Refused attempts at a clocking kiosk" locale="zh" localized="打卡自助终端上被拒绝的尝试"/>
+    <moqui.basic.LocalizedMessage original="Leave to approve" locale="zh" localized="待批准的休假"/>
+    <moqui.basic.LocalizedMessage original="Your leave request decided" locale="zh" localized="您的休假申请已有决定"/>
+    <moqui.basic.LocalizedMessage original="Your clocking badge is stopped" locale="zh" localized="您的打卡徽章已停用"/>
+    <moqui.basic.LocalizedMessage original="Offer of employment to approve" locale="zh" localized="待批准的录用通知"/>
+    <moqui.basic.LocalizedMessage original="Pay adjustments to approve" locale="zh" localized="待批准的薪酬调整"/>
+    <moqui.basic.LocalizedMessage original="Payroll configuration to approve" locale="zh" localized="待批准的薪资配置"/>
+    <moqui.basic.LocalizedMessage original="Position activation to approve" locale="zh" localized="待批准的职位启用"/>
+    <moqui.basic.LocalizedMessage original="Review to approve" locale="zh" localized="待批准的评估"/>
+    <moqui.basic.LocalizedMessage original="Your shifts published or changed" locale="zh" localized="您的班次已发布或更改"/>
+    <moqui.basic.LocalizedMessage original="People task assigned to you" locale="zh" localized="分配给您的 People 任务"/>
+    <moqui.basic.LocalizedMessage original="Training place to approve" locale="zh" localized="待批准的培训名额"/>
+    <moqui.basic.LocalizedMessage original="Your training place decided" locale="zh" localized="您的培训名额已有决定"/>
+    <moqui.basic.LocalizedMessage original="Your qualification expiring" locale="zh" localized="您的资质即将到期"/>
 </entity-facade-xml>

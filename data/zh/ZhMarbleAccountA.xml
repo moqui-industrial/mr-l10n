@@ -24,13 +24,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="% of Revenue" locale="zh" localized="占收入 %"/>
     <moqui.basic.LocalizedMessage original="% of Sales" locale="zh" localized="占销售 %"/>
     <moqui.basic.LocalizedMessage original="0 - ${periodDays} days" locale="zh" localized="0 - ${periodDays} 天"/>
-    <moqui.basic.LocalizedMessage original="&gt; ${periodDays*3} days" locale="zh" localized="&gt; ${periodDays*3} 天"/>
     <moqui.basic.LocalizedMessage original="&gt; ${periodDays*4} days" locale="zh" localized="&gt; ${periodDays*4} 天"/>
     <moqui.basic.LocalizedMessage original="A Customer Credit Memo is a Payable Invoice that may be applied to one or more Receivable Invoices" locale="zh" localized="客户贷项通知单是应付发票，可核销到一张或多张应收发票"/>
     <moqui.basic.LocalizedMessage original="A Supplier Credit Memo is a Receivable Invoice that may be applied to one or more Payable Invoices" locale="zh" localized="供应商贷项通知单是应收发票，可核销到一张或多张应付发票"/>
     <moqui.basic.LocalizedMessage original="AR Aging Summary" locale="zh" localized="应收账龄汇总"/>
     <moqui.basic.LocalizedMessage original="AR/AP" locale="zh" localized="应收/应付"/>
-    <moqui.basic.LocalizedMessage original="AR/AP Transactions with no Invoice" locale="zh" localized="无发票的应收/应付交易"/>
     <moqui.basic.LocalizedMessage original="Account #" locale="zh" localized="账户 #"/>
     <moqui.basic.LocalizedMessage original="Account Class" locale="zh" localized="账户类别"/>
     <moqui.basic.LocalizedMessage original="Account Code" locale="zh" localized="账户代码"/>
@@ -75,7 +73,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Aging" locale="zh" localized="账龄"/>
     <moqui.basic.LocalizedMessage original="Aging - GL Difference" locale="zh" localized="账龄 - 总账差额"/>
     <moqui.basic.LocalizedMessage original="Aging Detail" locale="zh" localized="账龄明细"/>
-    <moqui.basic.LocalizedMessage original="Aging Summary (displayed records only)" locale="zh" localized="账龄汇总（仅已显示的记录）"/>
     <moqui.basic.LocalizedMessage original="All Issuances" locale="zh" localized="全部发出"/>
     <moqui.basic.LocalizedMessage original="All Periods" locale="zh" localized="全部期间"/>
     <moqui.basic.LocalizedMessage original="All Periods Posted" locale="zh" localized="全部期间已过账"/>
@@ -85,7 +82,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Appl" locale="zh" localized="核销"/>
     <moqui.basic.LocalizedMessage original="Applicable Payments" locale="zh" localized="可核销付款"/>
     <moqui.basic.LocalizedMessage original="Applicable Unpaid Invoices" locale="zh" localized="可核销的未付发票"/>
-    <moqui.basic.LocalizedMessage original="Application ID" locale="zh" localized="核销 ID"/>
     <moqui.basic.LocalizedMessage original="Applied ${ec.l10n.formatCurrency(appliedTotal, payment.amountUomId)}, Unapplied ${ec.l10n.formatCurrency(unappliedTotal, payment.amountUomId)}" locale="zh" localized="已核销 ${ec.l10n.formatCurrency(appliedTotal, payment.amountUomId)}，未核销 ${ec.l10n.formatCurrency(unappliedTotal, payment.amountUomId)}"/>
     <moqui.basic.LocalizedMessage original="Applied Date" locale="zh" localized="核销日期"/>
     <moqui.basic.LocalizedMessage original="Applied Payments ${ec.l10n.formatCurrency(appliedPaymentsTotal, invoice.currencyUomId)}, Unpaid ${ec.l10n.formatCurrency(unpaidTotal, invoice.currencyUomId)}" locale="zh" localized="已核销付款 ${ec.l10n.formatCurrency(appliedPaymentsTotal, invoice.currencyUomId)}，未付 ${ec.l10n.formatCurrency(unpaidTotal, invoice.currencyUomId)}"/>
@@ -96,7 +92,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="April" locale="zh" localized="四月"/>
     <moqui.basic.LocalizedMessage original="Are you sure? This will enable GL posting for this organization." locale="zh" localized="确定吗？这将为此组织启用总账过账。"/>
     <moqui.basic.LocalizedMessage original="As of Date" locale="zh" localized="截至日期"/>
-    <moqui.basic.LocalizedMessage original="As of Date ${ec.l10n.format(asOfDate, '')} Look Back Date ${ec.l10n.format(lookBackDate, '')}" locale="zh" localized="截至日期 ${ec.l10n.format(asOfDate, '')} 回溯日期 ${ec.l10n.format(lookBackDate, '')}"/>
+    <moqui.basic.LocalizedMessage original="As of ${report.out.asOf}; open amounts and ledger balances through ${report.out.period?.thruDay ?? ''}, in ${currencyUomId ?? ''}." locale="zh" localized="截至 ${report.out.asOf}；未结金额和账面余额截至 ${report.out.period?.thruDay ?? ''}，以 ${currencyUomId ?? ''} 计。"/>
     <moqui.basic.LocalizedMessage original="Asset Account" locale="zh" localized="资产账户"/>
     <moqui.basic.LocalizedMessage original="Asset On Hand" locale="zh" localized="现存资产"/>
     <moqui.basic.LocalizedMessage original="Asset On Hand Summary" locale="zh" localized="现存资产汇总"/>
@@ -312,4 +308,10 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Issuance Account" locale="zh" localized="发出账户"/>
     <moqui.basic.LocalizedMessage original="Issuance TX Type" locale="zh" localized="发出交易类型"/>
     <moqui.basic.LocalizedMessage original="Issued Qty" locale="zh" localized="发出数量"/>
+    <moqui.basic.LocalizedMessage original="${invoiceType == 'Payable' ? 'AP' : 'AR'} aging · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDateText ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDateText : ''}" locale="zh" localized="${invoiceType == 'Payable' ? 'AP' : 'AR'} 账龄 · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDateText ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDateText : ''}"/>
+    <moqui.basic.LocalizedMessage original="${invoiceType == 'Payable' ? 'AP' : 'AR'} aging detail · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDateText ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDateText : ''}" locale="zh" localized="${invoiceType == 'Payable' ? 'AP' : 'AR'} 账龄明细 · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDateText ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDateText : ''}"/>
+    <moqui.basic.LocalizedMessage original="as of" locale="zh" localized="截至"/>
+    <moqui.basic.LocalizedMessage original="An export holds the first 500 of these ${detailRowsCount} invoices; choose a party or currency for the rest." locale="zh" localized="导出包含前 500 张发票，共 ${detailRowsCount} 张；其余请选择参与方或货币。"/>
+    <moqui.basic.LocalizedMessage original="Inventory valuation · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDay ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDay : ''}" locale="zh" localized="库存计价 · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDay ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDay : ''}"/>
+    <moqui.basic.LocalizedMessage original="An export holds the first 1,000 of these ${valuationRowsCount} products; choose a facility or product for the rest." locale="zh" localized="导出包含前 1,000 个产品，共 ${valuationRowsCount} 个；其余请选择设施或产品。"/>
 </entity-facade-xml>

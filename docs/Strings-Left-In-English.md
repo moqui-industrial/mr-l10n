@@ -185,6 +185,27 @@ The import of routings has this one over 255 characters:
 
 - Columns: routingName, operationName, quantityUomId; optional sequenceNum, setupTime, runTime, machineSetupTime, machineRunTime,
 
+The pages for bank lines, year closes, outside links, shipments taken back and Marble's reports have these over 255 characters,
+some of them for the indentation inside an expression or a text written over several lines. The message key is still used; there is
+no `es` or `zh` row for it:
+
+- Closes each open month and quarter of ${periodTitle} in order, then the year with its closing entries, each with its own checklist
+- Customers, suppliers and others open one of your records through a link sent to them: an invoice to pay, a bill to upload
+- ${linePayment.kindText} of ${ec.l10n.formatCurrency(linePayment.amount, linePayment.currencyUomId)} on ${linePayment.effectiveDateText}
+- Only the shipment's status goes back to shipped. Its invoice, the carrier's label, the emails the customer got, the EDI ship notice
+- ${invoiceType} reconciliation · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}
+- Amounts in ${currencyUomId || (orderCurrencyUomIds.length > 1 || invoiceCurrencyUomIds.length > 1 ? 'each currency apart' :
+
+So do the descriptions of these reports and datasets; their titles have rows:
+
+- Fires when open sales invoices of the viewer's organizations were due before the start of today and are not yet paid
+- What the organization invoiced, by month and in each invoice's own currency, never added across currencies
+- Fires when stock with some on hand, available or on hold, expires within the next 30 days, by facility
+- Inventory assets by the date they expire (expectedEndOfLife, the lot's expiry when received), with their product, facility
+- The materials production runs are estimated to consume, by the run's estimated start: the product, estimated quantity
+- Order items with a product by the date their order was placed: quantity, unit price and line total, the date required
+- The products production runs are estimated to produce, by the run's estimated start: the product, estimated quantity
+
 ## Words inside an expression
 
 A row that adds or changes a `${...}` expression of its English original is not used: the framework shows the English. Only the

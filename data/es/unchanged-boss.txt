@@ -31,7 +31,7 @@ ${resource.typeLabel}${resource.site ? ' · ' + resource.site : ''}
 ${result.entityTypeName}${result.code ? ' ' + result.code : ''}${result.category ? ' · ' + result.category : ''}
 ${rowCount} ${rowCount === 1 ? 'contact' : 'contacts'}
 ${sentText ? ec.l10n.localize('Last sent') + ' ' + sentText : ''}
-${shortVersionName}${baseVersionName ? ' (published ' + (String(baseVersionName).length > 12 ? String(baseVersionName).substring(0, 10) : baseVersionName) + ')' : ''}
+${shortVersionName}${publishedVersionName ? ' (published ' + (String(publishedVersionName).length > 12 ? String(publishedVersionName).substring(0, 10) : publishedVersionName) + ')' : ''}
 ${space.restrictView === 'Y' ? 'Only its members read this space' : 'Everyone reads this space'}; ${space.restrictUpdate === 'Y' ? 'members who may edit write in it' : 'everyone who reads it may edit'}.
 ${status === 'any' ? 'Only open ones' : 'Decided ones too'}
 Agenda
