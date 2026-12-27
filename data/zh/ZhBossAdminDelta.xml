@@ -202,7 +202,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No group memberships." locale="zh" localized="没有组成员资格。"/>
     <moqui.basic.LocalizedMessage original="No invitation matches." locale="zh" localized="没有匹配的邀请。"/>
     <moqui.basic.LocalizedMessage original="No invitations yet." locale="zh" localized="还没有邀请。"/>
-    <moqui.basic.LocalizedMessage original="No keys, app passwords, SSH keys or phones." locale="zh" localized="没有密钥、应用密码、SSH 密钥或电话。"/>
     <moqui.basic.LocalizedMessage original="No kind of reference data matches." locale="zh" localized="没有匹配的参考数据类型。"/>
     <moqui.basic.LocalizedMessage original="No lifecycle operations of this account in your organizations." locale="zh" localized="您的组织中没有此账号的生命周期操作。"/>
     <moqui.basic.LocalizedMessage original="No lifecycle operations yet." locale="zh" localized="还没有生命周期操作。"/>
@@ -369,7 +368,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="the instance's own" locale="zh" localized="实例自己的"/>
     <moqui.basic.LocalizedMessage original="The internal organizations you administer: the legal companies of this instance. Departments and teams are People's." locale="zh" localized="您管理的内部组织：此实例的法律实体公司。部门和团队属于人员。"/>
     <moqui.basic.LocalizedMessage original="The invitation was made but its email was not sent: resend it from Invitations" locale="zh" localized="邀请已创建，但未发送邮件：请从邀请中重发"/>
-    <moqui.basic.LocalizedMessage original="The link is not available" locale="zh" localized="链接不可用"/>
     <moqui.basic.LocalizedMessage original="The model gateway and its clients" locale="zh" localized="模型网关及其客户端"/>
     <moqui.basic.LocalizedMessage original="The new rule gets the next unused id. Write it in the default language; translate it afterwards." locale="zh" localized="新规则使用下一个未用的 id。请用默认语言编写，之后再翻译。"/>
     <moqui.basic.LocalizedMessage original="The organization may use the gateway" locale="zh" localized="该组织可以使用此网关"/>
@@ -484,4 +482,51 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Production output index" locale="zh" localized="生产产出索引"/>
     <moqui.basic.LocalizedMessage original="The production output dataset's admission and its index's last build" locale="zh" localized="生产产出数据集的准入及其索引的上次构建"/>
     <moqui.basic.LocalizedMessage original="Rebuild the production output index" locale="zh" localized="重建生产产出索引"/>
+    <moqui.basic.LocalizedMessage original="Run extended checks" locale="zh" localized="运行扩展检查"/>
+    <moqui.basic.LocalizedMessage original="Extended checks" locale="zh" localized="扩展检查"/>
+    <moqui.basic.LocalizedMessage original="Extended checks · ${checkedText}" locale="zh" localized="扩展检查 · ${checkedText}"/>
+    <moqui.basic.LocalizedMessage original="Quick checks" locale="zh" localized="快速检查"/>
+    <moqui.basic.LocalizedMessage original="The server cannot mail the person about this. Tell them yourself that a recovery started. Readiness says what the mails lack." locale="zh" localized="服务器无法就此向其发送邮件。请自行告知对方恢复已开始。“就绪”会说明邮件缺少什么。"/>
+    <moqui.basic.LocalizedMessage original="No other administrator can approve this: on the server, moqui operator factor-recovery approves it. Then show the code here." locale="zh" localized="没有其他管理员可以批准：请在服务器上用 moqui operator factor-recovery 批准，然后在此显示恢复码。"/>
+    <moqui.basic.LocalizedMessage original="A second administrator approves this first, on this page. Then show the code here." locale="zh" localized="须先由第二位管理员在此页面批准，然后在此显示恢复码。"/>
+    <moqui.basic.LocalizedMessage original="Approved: who asked for it can show the code now" locale="zh" localized="已批准：请求者现在可以显示恢复码"/>
+    <moqui.basic.LocalizedMessage original="Access revoked: ${kinds}" locale="zh" localized="已撤销的访问权限：${kinds}"/>
+    <moqui.basic.LocalizedMessage original="Nothing was left to revoke" locale="zh" localized="没有可撤销的内容"/>
+    <moqui.basic.LocalizedMessage original="Repository mirror" locale="zh" localized="代码库镜像"/>
+    <moqui.basic.LocalizedMessage original="Repository webhook" locale="zh" localized="代码库 Webhook"/>
+    <moqui.basic.LocalizedMessage original="Chat bridge" locale="zh" localized="聊天桥接"/>
+    <moqui.basic.LocalizedMessage original="Set by this account and still working, for you to decide (${count}): ${names}" locale="zh" localized="由此账号设置且仍在运行，请您决定（${count}）：${names}"/>
+    <moqui.basic.LocalizedMessage original="${count} public file link(s) ended" locale="zh" localized="已终止 ${count} 个公开文件链接"/>
+    <moqui.basic.LocalizedMessage original="Code given" locale="zh" localized="恢复码已交付"/>
+    <moqui.basic.LocalizedMessage original="Waits for moqui operator on the server" locale="zh" localized="等待在服务器上运行 moqui operator"/>
+    <moqui.basic.LocalizedMessage original="Waits for a second administrator" locale="zh" localized="等待第二位管理员"/>
+    <moqui.basic.LocalizedMessage original="Code on ${when}" locale="zh" localized="恢复码将于 ${when} 发送"/>
+    <moqui.basic.LocalizedMessage original="approved by ${who}" locale="zh" localized="由 ${who} 批准"/>
+    <moqui.basic.LocalizedMessage original="Recovery code for ${shownCode.username}" locale="zh" localized="${shownCode.username} 的恢复码"/>
+    <moqui.basic.LocalizedMessage original="Give it to the person now, in the conversation in which you verified them. They sign in with their password, choose that they lost their second factor, and enter it before ${codeExpiresText}. It sets up one new app and is shown only now." locale="zh" localized="请在核实对方身份的同一次交谈中立即告知。对方用密码登录，选择“第二因素已丢失”，并在 ${codeExpiresText} 前输入。它可设置一个新应用，且仅此时显示。"/>
+    <moqui.basic.LocalizedMessage original="${account.userFullName} also works for an organization you do not administer: changing their access needs ADMIN_IDENTITY_GLOBAL." locale="zh" localized="${account.userFullName} 还为您不管理的组织工作：更改其访问权限需要 ADMIN_IDENTITY_GLOBAL。"/>
+    <moqui.basic.LocalizedMessage original="Recover second factor" locale="zh" localized="恢复第二因素"/>
+    <moqui.basic.LocalizedMessage original="Recover the second factor of ${account.username}" locale="zh" localized="恢复 ${account.username} 的第二因素"/>
+    <moqui.basic.LocalizedMessage original="Only after you verified the person yourself. Never act on a mail or a chat message: whoever has their account can send those." locale="zh" localized="仅在您亲自核实对方身份之后进行。切勿凭邮件或聊天消息操作：掌握其账号的人也能发送这些消息。"/>
+    <moqui.basic.LocalizedMessage original="You get a code to hand over in the same conversation. With it and their password they set up a new authenticator app. Until then their present factors work. They are told by mail and can cancel it." locale="zh" localized="您会得到一个恢复码，请在同一次交谈中交给对方。对方用它和密码设置新的验证器应用。在此之前，其现有因素仍然有效。系统会以邮件通知对方，对方可以取消。"/>
+    <moqui.basic.LocalizedMessage original="How you verified them" locale="zh" localized="您如何核实其身份"/>
+    <moqui.basic.LocalizedMessage original="In person" locale="zh" localized="当面"/>
+    <moqui.basic.LocalizedMessage original="Video call with someone who knows them" locale="zh" localized="与本人视频通话，并有认识其本人的人在场"/>
+    <moqui.basic.LocalizedMessage original="Call to the number on their employee record" locale="zh" localized="致电其员工记录中的号码"/>
+    <moqui.basic.LocalizedMessage original="What you did" locale="zh" localized="您做了什么"/>
+    <moqui.basic.LocalizedMessage original="Who was there, which number you called, what you asked. It is kept." locale="zh" localized="谁在场、您拨打了哪个号码、问了什么。此内容会保留。"/>
+    <moqui.basic.LocalizedMessage original="Recovery of" locale="zh" localized="恢复请求时间"/>
+    <moqui.basic.LocalizedMessage original="Approve this? You vouch that ${account.username} was verified as described: ${verifiedByText}. Check it with ${requestedBy} and, best, with the person." locale="zh" localized="批准此项？您担保 ${account.username} 已按所述方式核实：${verifiedByText}。请向 ${requestedBy} 确认，最好也向本人确认。"/>
+    <moqui.basic.LocalizedMessage original="Show the code" locale="zh" localized="显示恢复码"/>
+    <moqui.basic.LocalizedMessage original="Make the code now? It is shown once. Have the person in front of you or on the call." locale="zh" localized="现在生成恢复码？它只显示一次。请确保对方就在面前或正在通话中。"/>
+    <moqui.basic.LocalizedMessage original="Cancel this recovery? The second factors of ${account.username} stay as they are." locale="zh" localized="取消此恢复？${account.username} 的第二因素保持不变。"/>
+    <moqui.basic.LocalizedMessage original="No keys, app passwords, SSH keys, phones or mesh radios." locale="zh" localized="没有密钥、应用密码、SSH 密钥、电话或网状网络电台。"/>
+    <moqui.basic.LocalizedMessage original="Open public file links" locale="zh" localized="有效的公开文件链接"/>
+    <moqui.basic.LocalizedMessage original="End all ${fileLinkCount} open public file links of this account?" locale="zh" localized="终止此账号的全部 ${fileLinkCount} 个有效公开文件链接？"/>
+    <moqui.basic.LocalizedMessage original="File or folder" locale="zh" localized="文件或文件夹"/>
+    <moqui.basic.LocalizedMessage original="End this public link? Whoever has it can no longer open the file." locale="zh" localized="终止此公开链接？持有它的人将无法再打开该文件。"/>
+    <moqui.basic.LocalizedMessage original="No open public file links." locale="zh" localized="没有有效的公开文件链接。"/>
+    <moqui.basic.LocalizedMessage original="End all" locale="zh" localized="全部终止"/>
+    <moqui.basic.LocalizedMessage original="Shared device" locale="zh" localized="共享设备"/>
+    <moqui.basic.LocalizedMessage original="Mesh radio" locale="zh" localized="网状网络电台"/>
 </entity-facade-xml>

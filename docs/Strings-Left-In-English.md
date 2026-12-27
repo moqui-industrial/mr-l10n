@@ -206,6 +206,28 @@ So do the descriptions of these reports and datasets; their titles have rows:
 - Order items with a product by the date their order was placed: quantity, unit price and line total, the date required
 - The products production runs are estimated to produce, by the run's estimated start: the product, estimated quantity
 
+Second factor recovery, the account pages, the model pages and the messages of December 2026 have these over 255 characters. The
+message key is still used; there is no `es` or `zh` row for it:
+
+- A new authenticator app was not set up here: the thirty minutes for it are over, the recovery code was entered again
+- ${left} values of encrypted fields are in a format of Moqui Java or in plain text, which this server does not read: set
+- ${kioskBadge && kioskBadge.state !== 'revoked' ? 'The badge in use is revoked when the new one is issued. ' : ''}Print the
+- ${currentMatch.isLegacy === 'Y' ? 'Linked from existing billing evidence' : 'Applied by ' + currentMatch.appliedByName} on
+- ${result.resultCode === 'EXISTING' ? 'Already on' : 'Added to'} purchase request ${result.requestId} for suggestion
+- ${unit.organizationName} closes from the date given and leaves the tree; its record stays. ${unit.unitKind === 'department'
+- Pay run finalized: ${finalized.obligationCount} obligations released to Accounting, ${finalized.issuedCount}
+- ${result.alreadyApplied ? 'Already received' : 'Received'} ${result.quantityAccepted} ${String(result.quantityRejected) !==
+- Sign ${account.username} out everywhere, revoke their keys, app passwords, SSH keys, phones, mesh radios and monitoring
+- Credit ${settlement.creditTotalText} · Refund ${ settlement.refundTotalText}${settlement.replaceQuantityText !== '0' ? ' ·
+- ${disposed.result.quantity} of inspection ${qualityInspectionId} disposed: ${disposed.result.productionLossId ? 'scrapped
+- Tracking refreshed for ${tracked.okCount} shipment${tracked.okCount === 1 ? '' : 's'}${tracked.failedCount ? '; not
+- The components stay the organization's stock at their cost in the vendor-custody facility. ${transfer.kind === 'dispatch' ?
+- Followed: its AGENTS.md is followed as the repository owner's instructions by the agents of Dev Assist. Information: they
+- Storage: ${repositoryState?.objectCount ?? '?'} objects, ${repositoryState?.storedBytes != null ?
+- Give an existing directory or leave it empty to use ${modelsLocation}/${localModelId}. Use in place keeps your files
+- Who the provider must say it is. Empty takes the discovery URL without /.well-known/openid-configuration. Azure AD needs the
+- Their radios will open an admin session with unlock alone (one running Meshtastic still needs a code or a command key). This
+
 ## Words inside an expression
 
 A row that adds or changes a `${...}` expression of its English original is not used: the framework shows the English. Only the
