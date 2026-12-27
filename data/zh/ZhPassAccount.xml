@@ -21,7 +21,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${row.poll.voterCount} ${row.poll.voterCount == 1 ? 'voter' : 'voters'}  · closed" locale="zh" localized="${row.poll.voterCount} ${row.poll.voterCount == 1 ? 'voter' : 'voters'}  · 已关闭"/>
     <moqui.basic.LocalizedMessage original="${row.unreadCount} unread" locale="zh" localized="${row.unreadCount} 条未读"/>
     <moqui.basic.LocalizedMessage original="${row.visiblePostCount} ${Number(row.visiblePostCount) == 1 ? 'post' : 'posts'}  · solved" locale="zh" localized="${row.visiblePostCount} ${Number(row.visiblePostCount) == 1 ? 'post' : 'posts'}  · 已解决"/>
-    <moqui.basic.LocalizedMessage original="${timer.action} at ${timer.dueAt}" locale="zh" localized="${timer.action}，时间 ${timer.dueAt}"/>
     <moqui.basic.LocalizedMessage original="Accept answer" locale="zh" localized="采纳回答"/>
     <moqui.basic.LocalizedMessage original="Accepted answer" locale="zh" localized="已采纳的回答"/>
     <moqui.basic.LocalizedMessage original="Access and subscriptions" locale="zh" localized="访问和订阅"/>
@@ -200,7 +199,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Slow mode: one reply every ${view.topic.slowIntervalSeconds} seconds per member." locale="zh" localized="慢速模式：每位成员每 ${view.topic.slowIntervalSeconds} 秒一条回复。"/>
     <moqui.basic.LocalizedMessage original="Something changed. Review the details and try again." locale="zh" localized="有内容已更改。请核对详情后再试。"/>
     <moqui.basic.LocalizedMessage original="Staff actions" locale="zh" localized="工作人员操作"/>
-    <moqui.basic.LocalizedMessage original="Staff note · ${note.createdAt}" locale="zh" localized="工作人员备注 · ${note.createdAt}"/>
     <moqui.basic.LocalizedMessage original="Staged rows" locale="zh" localized="暂存行"/>
     <moqui.basic.LocalizedMessage original="Stop forum email" locale="zh" localized="停止论坛邮件"/>
     <moqui.basic.LocalizedMessage original="subscription" locale="zh" localized="订阅"/>
@@ -259,7 +257,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Your payment of ${attempt.amountText} is not confirmed yet." locale="zh" localized="您的付款 ${attempt.amountText} 尚未确认。"/>
     <moqui.basic.LocalizedMessage original="Your purchases" locale="zh" localized="您的购买"/>
     <moqui.basic.LocalizedMessage original="Your sites" locale="zh" localized="您的站点"/>
-    <moqui.basic.LocalizedMessage original="· ${file.kind} · until ${file.expiresAt} · SHA-256 ${file.checksum}" locale="zh" localized="· ${file.kind} · 直至 ${file.expiresAt} · SHA-256 ${file.checksum}"/>
     <moqui.basic.LocalizedMessage original="· by a member" locale="zh" localized="· 由一位成员"/>
     <moqui.basic.LocalizedMessage original="· closed" locale="zh" localized="· 已关闭"/>
     <moqui.basic.LocalizedMessage original="· not public" locale="zh" localized="· 不公开"/>
@@ -274,4 +271,43 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Continue with" locale="zh" localized="继续使用"/>
     <moqui.basic.LocalizedMessage original="Go on to the payment provider's page" locale="zh" localized="继续前往支付服务商的页面"/>
     <moqui.basic.LocalizedMessage original="The code was not accepted. Check it and try again, or sign in again." locale="zh" localized="代码未被接受。请检查后重试，或重新登录。"/>
+    <moqui.basic.LocalizedMessage original="Too many tries. Wait some minutes before the next." locale="zh" localized="尝试次数过多。请等待几分钟后再试。"/>
+    <moqui.basic.LocalizedMessage original="That code is not valid." locale="zh" localized="该验证码无效。"/>
+    <moqui.basic.LocalizedMessage original="Your present second factor stays as it is, and the code to replace it does not work." locale="zh" localized="您现有的第二因素保持不变，用于更换的验证码无效。"/>
+    <moqui.basic.LocalizedMessage original="Cancel the replacement" locale="zh" localized="取消更换"/>
+    <moqui.basic.LocalizedMessage original="Go on only if you lost your second factor. We tell every address of your account, and then send a code to replace it after some days. A sign-in with your present second factor cancels this." locale="zh" localized="仅在您丢失了第二因素时才继续。我们会通知您账号的所有地址，并在几天后发送用于更换的验证码。用现有的第二因素登录会取消此操作。"/>
+    <moqui.basic.LocalizedMessage original="Ask for the replacement" locale="zh" localized="请求更换"/>
+    <moqui.basic.LocalizedMessage original="Your request was taken. The code comes by email when the wait is over. Then sign in with your password, choose that you lost your second factor, and enter it." locale="zh" localized="已收到您的请求。等待期结束后，验证码会通过电子邮件送达。届时请用密码登录，选择“第二因素已丢失”，然后输入它。"/>
+    <moqui.basic.LocalizedMessage original="The replacement is cancelled. If you did not ask for it, someone knows your password: change it now." locale="zh" localized="更换已取消。如果不是您提出的，说明有人知道您的密码：请立即更改。"/>
+    <moqui.basic.LocalizedMessage original="That link no longer works: it was used, cancelled or has ended." locale="zh" localized="该链接已失效：它已被使用、取消或已结束。"/>
+    <moqui.basic.LocalizedMessage original="Your new authenticator app is your second factor now. Sign in with your password and its code." locale="zh" localized="您的新验证器应用现在是您的第二因素。请用密码和其中的代码登录。"/>
+    <moqui.basic.LocalizedMessage original="Scan this with an authenticator app, or enter the key by hand. Then enter the code that the app shows." locale="zh" localized="请用验证器应用扫描，或手工输入密钥。然后输入应用显示的代码。"/>
+    <moqui.basic.LocalizedMessage original="The earlier second factors and printed codes of your account end now, and its other sessions are signed out." locale="zh" localized="您账号以前的第二因素和打印的验证码现已失效，其他会话也已退出登录。"/>
+    <moqui.basic.LocalizedMessage original="If this account can replace its second factor here, a link is on its way to the email address of the account." locale="zh" localized="如果此账号可以在这里更换第二因素，链接正在发送到该账号的电子邮件地址。"/>
+    <moqui.basic.LocalizedMessage original="Ask for a replacement" locale="zh" localized="请求更换第二因素"/>
+    <moqui.basic.LocalizedMessage original="We send a link to the email address of your account. Follow it, and a code comes after some days. If you also work here, ask an administrator instead: they can help you sooner." locale="zh" localized="我们会向您账号的电子邮件地址发送链接。点击后，验证码会在几天后送达。如果您也在此工作，请改为联系管理员：他们可以更快地帮助您。"/>
+    <moqui.basic.LocalizedMessage original="Send me the link" locale="zh" localized="将链接发送给我"/>
+    <moqui.basic.LocalizedMessage original="This site does not replace a second factor by email. Ask the people who run it: once they verified you, they give you a recovery code to enter here." locale="zh" localized="此网站不通过电子邮件更换第二因素。请联系网站的管理者：他们核实您的身份后，会给您一个恢复码，在此输入。"/>
+    <moqui.basic.LocalizedMessage original="Enter the code" locale="zh" localized="输入验证码"/>
+    <moqui.basic.LocalizedMessage original="Set up a new authenticator app" locale="zh" localized="设置新的验证器应用"/>
+    <moqui.basic.LocalizedMessage original="Sign in with your password first. Where the code is asked for, choose that you lost your second factor." locale="zh" localized="请先用密码登录。在要求输入验证码的地方，选择“第二因素已丢失”。"/>
+    <moqui.basic.LocalizedMessage original="If you were setting up a new authenticator app here, its thirty minutes are over: enter the same recovery code again." locale="zh" localized="如果您正在此设置新的验证器应用，三十分钟时限已过：请再次输入同一个恢复码。"/>
+    <moqui.basic.LocalizedMessage original="Unknown browser" locale="zh" localized="未知浏览器"/>
+    <moqui.basic.LocalizedMessage original="Signed in ${when}" locale="zh" localized="登录时间：${when}"/>
+    <moqui.basic.LocalizedMessage original="last seen ${when}" locale="zh" localized="上次活动：${when}"/>
+    <moqui.basic.LocalizedMessage original="And ${count} more, which “Sign out everywhere else” ends too." locale="zh" localized="以及另外 ${count} 个，“在其他位置全部退出登录”也会将其终止。"/>
+    <moqui.basic.LocalizedMessage original="Sign out everywhere else" locale="zh" localized="在其他位置全部退出登录"/>
+    <moqui.basic.LocalizedMessage original="Signed out there." locale="zh" localized="已在该处退出登录。"/>
+    <moqui.basic.LocalizedMessage original="A code was asked for. It is good for a few minutes: enter it in the form, with your password." locale="zh" localized="已请求验证码。它在几分钟内有效：请在表单中连同密码一起输入。"/>
+    <moqui.basic.LocalizedMessage original="If a sign-in waits for a code, it was sent. It is good for a few minutes, in this sign-in only." locale="zh" localized="如果有登录正在等待验证码，它已发送。验证码在几分钟内有效，且仅用于本次登录。"/>
+    <moqui.basic.LocalizedMessage original="No code was sent: too many were asked for. Wait half a minute, or up to an hour after several, before asking for another." locale="zh" localized="未发送验证码：请求次数过多。请等待半分钟再请求；多次请求后最长需等待一小时。"/>
+    <moqui.basic.LocalizedMessage original="No code at hand? Have one sent." locale="zh" localized="手边没有验证码？可以请求发送一个。"/>
+    <moqui.basic.LocalizedMessage original="Send me a code" locale="zh" localized="向我发送验证码"/>
+    <moqui.basic.LocalizedMessage original="Sign-in failed. Check your email or username and password." locale="zh" localized="登录失败。请检查您的电子邮件或用户名以及密码。"/>
+    <moqui.basic.LocalizedMessage original="I lost my second factor" locale="zh" localized="我的第二因素已丢失"/>
+    <moqui.basic.LocalizedMessage original="Staff note · ${note.createdDate}" locale="zh" localized="工作人员备注 · ${note.createdDate}"/>
+    <moqui.basic.LocalizedMessage original="· ${file.kind} · until ${file.expireDate} · SHA-256 ${file.checksum}" locale="zh" localized="· ${file.kind} · 直至 ${file.expireDate} · SHA-256 ${file.checksum}"/>
+    <moqui.basic.LocalizedMessage original="${timer.action} at ${timer.dueDate}" locale="zh" localized="${timer.action}，时间 ${timer.dueDate}"/>
+    <moqui.basic.LocalizedMessage original="Also end my login keys, app passwords, connected AI clients and mesh radios. My SSH keys and desk phones stay." locale="zh" localized="同时终止我的登录密钥、应用密码、已连接的 AI 客户端和网状网络电台。我的 SSH 密钥和桌面电话保留。"/>
+    <moqui.basic.LocalizedMessage original="Replace a lost second factor" locale="zh" localized="更换丢失的第二因素"/>
 </entity-facade-xml>
