@@ -42,7 +42,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Count requested" locale="es" localized="Conteo solicitado"/>
     <moqui.basic.LocalizedMessage original="Count schedule saved" locale="es" localized="Programación de conteo guardada"/>
     <moqui.basic.LocalizedMessage original="Counting needs the count, count review or adjust permission" locale="es" localized="Contar requiere el permiso de conteo, de revisión del conteo o de ajuste"/>
-    <moqui.basic.LocalizedMessage original="Create shipment${partRows.length &gt; 1 ? &apos; of part &apos; + partRow.orderPartSeqId : &apos;&apos;}" locale="es" localized="Crear envío${partRows.length &gt; 1 ? &apos; de la parte &apos; + partRow.orderPartSeqId : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Create shipment${partRows.length &gt; 1 ? &apos; of part &apos; + partRow.orderPartSeqId : &apos;&apos;}" locale="es" localized="Crear envío${partRows.length &gt; 1 ? ' of part ' + partRow.orderPartSeqId : ''}"/>
     <moqui.basic.LocalizedMessage original="Depreciation at year start" locale="es" localized="Depreciación al inicio del año"/>
     <moqui.basic.LocalizedMessage original="Depreciation method" locale="es" localized="Método de depreciación"/>
     <moqui.basic.LocalizedMessage original="Earlier labels" locale="es" localized="Etiquetas anteriores"/>
@@ -53,7 +53,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="On receipts" locale="es" localized="En recepciones"/>
     <moqui.basic.LocalizedMessage original="Order ${orderId} is not available: it does not exist, or none of its parts                                         ships from or is received at a facility you work in." locale="es" localized="La orden ${orderId} no está disponible: no existe, o ninguna de sus partes se envía desde una instalación en la que usted trabaja ni se recibe en ella."/>
     <moqui.basic.LocalizedMessage original="Order ${orderId} · ${order.otherPartyName}" locale="es" localized="Orden ${orderId} · ${order.otherPartyName}"/>
-    <moqui.basic.LocalizedMessage original="Receive${partRows.length &gt; 1 ? &apos; part &apos; + partRow.orderPartSeqId : &apos;&apos;}" locale="es" localized="Recibir${partRows.length &gt; 1 ? &apos; parte &apos; + partRow.orderPartSeqId : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Receive${partRows.length &gt; 1 ? &apos; part &apos; + partRow.orderPartSeqId : &apos;&apos;}" locale="es" localized="Recibir${partRows.length &gt; 1 ? ' part ' + partRow.orderPartSeqId : ''}"/>
     <moqui.basic.LocalizedMessage original="Supplier return shipment" locale="es" localized="Envío de devolución al proveedor"/>
     <moqui.basic.LocalizedMessage original="This order is on hold." locale="es" localized="Esta orden está en retención."/>
     <moqui.basic.LocalizedMessage original="To supplier" locale="es" localized="Al proveedor"/>
@@ -194,4 +194,184 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Tracking ${tracked.result.trackingCode} recorded on                 ${tracked.result.packages.length} package${tracked.result.packages.length === 1 ? '' : 's'}" locale="es" localized="Seguimiento ${tracked.result.trackingCode} registrado en ${tracked.result.packages.length} paquete${tracked.result.packages.length === 1 ? '' : 's'}"/>
     <moqui.basic.LocalizedMessage original="Shipment ${shipmentId} shipped with ${shipped.result.packageCount}                 package${shipped.result.packageCount === 1 ? '' : 's'}" locale="es" localized="Envío ${shipmentId} despachado con ${shipped.result.packageCount} paquete${shipped.result.packageCount === 1 ? '' : 's'}"/>
     <moqui.basic.LocalizedMessage original="Request ${requestId} is ${toStatusId === 'ReqSubmitted' ? 'submitted'                 : toStatusId === 'ReqCompleted' ? 'complete' : 'cancelled'}" locale="es" localized="Solicitud ${requestId}: ${toStatusId === 'ReqSubmitted' ? 'submitted'                 : toStatusId === 'ReqCompleted' ? 'complete' : 'cancelled'}"/>
+    <moqui.basic.LocalizedMessage original="This label cannot be opened" locale="es" localized="No se puede abrir esta etiqueta"/>
+    <moqui.basic.LocalizedMessage original="Posting unavailable" locale="es" localized="Contabilización no disponible"/>
+    <moqui.basic.LocalizedMessage original="No posting" locale="es" localized="Sin contabilización"/>
+    <moqui.basic.LocalizedMessage original="Count ${physicalInventoryId} planned" locale="es" localized="Conteo ${physicalInventoryId} planificado"/>
+    <moqui.basic.LocalizedMessage original="Count ${physicalInventoryId} started with ${started.lineCount} lines to count" locale="es" localized="Conteo ${physicalInventoryId} iniciado con ${started.lineCount} líneas por contar"/>
+    <moqui.basic.LocalizedMessage original="Count ${physicalInventoryId} submitted for review" locale="es" localized="Conteo ${physicalInventoryId} enviado a revisión"/>
+    <moqui.basic.LocalizedMessage original="Count ${physicalInventoryId} saved" locale="es" localized="Conteo ${physicalInventoryId} guardado"/>
+    <moqui.basic.LocalizedMessage original="Count ${physicalInventoryId} cancelled" locale="es" localized="Conteo ${physicalInventoryId} cancelado"/>
+    <moqui.basic.LocalizedMessage original="Reviewed: ${reviewed.approvedCount} approved, ${reviewed.conflictCount} with stock moved,                 ${reviewed.skippedCount} not counted" locale="es" localized="Revisado: ${reviewed.approvedCount} aprobadas, ${reviewed.conflictCount} con existencias movidas, ${reviewed.skippedCount} sin contar"/>
+    <moqui.basic.LocalizedMessage original="${recounted.recountCount} lines go back to be counted again" locale="es" localized="${recounted.recountCount} líneas vuelven para contarse de nuevo"/>
+    <moqui.basic.LocalizedMessage original="${posted.result.alreadyApplied ? 'Already posted: ' : 'Posted: '}${                     posted.result.postedCount} adjustments${posted.result.failedCount ? ', ' + posted.result.failedCount                     + ' failed' : ''}" locale="es" localized="${posted.result.alreadyApplied ? 'Already posted: ' : 'Posted: '}${                     posted.result.postedCount} ajustes${posted.result.failedCount ? ', ' + posted.result.failedCount                     + ' failed' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Lines ${row.lineIds.join(', ')}: not posted, ${row.message}" locale="es" localized="Líneas ${row.lineIds.join(', ')}: sin contabilizar, ${row.message}"/>
+    <moqui.basic.LocalizedMessage original="Line ${ec.web.parameters[rowKey]}: not saved; check the quantity                             and that the count is still being counted" locale="es" localized="Línea ${ec.web.parameters[rowKey]}: no se guardó; compruebe la cantidad y que el conteo siga en curso"/>
+    <moqui.basic.LocalizedMessage original="Saved ${savedCount} counts" locale="es" localized="${savedCount} conteos guardados"/>
+    <moqui.basic.LocalizedMessage original="Stock found recorded on line ${recorded.physicalInventoryCountId}; a reviewer checks                 it" locale="es" localized="Existencias encontradas registradas en la línea ${recorded.physicalInventoryCountId}; un revisor las comprueba"/>
+    <moqui.basic.LocalizedMessage original="Checked: ${imported.results.length - imported.failedCount} rows can be saved,                     ${imported.failedCount} cannot" locale="es" localized="Comprobado: ${imported.results.length - imported.failedCount} filas se pueden guardar, ${imported.failedCount} no"/>
+    <moqui.basic.LocalizedMessage original="Saved ${imported.savedCount} rows, ${imported.failedCount} not                     saved" locale="es" localized="${imported.savedCount} filas guardadas, ${imported.failedCount} sin guardar"/>
+    <moqui.basic.LocalizedMessage original="Row ${row.rowNumber}: ${row.message}" locale="es" localized="Fila ${row.rowNumber}: ${row.message}"/>
+    <moqui.basic.LocalizedMessage original="${selectedId}: not requested, it is not available to you to                         count" locale="es" localized="${selectedId}: no se solicitó, no está disponible para que usted lo cuente"/>
+    <moqui.basic.LocalizedMessage original="Count ${requested.physicalInventoryId} requested for                         ${byFacility[requestFacilityId].length} assets" locale="es" localized="Conteo ${requested.physicalInventoryId} solicitado para ${byFacility[requestFacilityId].length} activos"/>
+    <moqui.basic.LocalizedMessage original="The count at ${requestFacilityId} was not requested" locale="es" localized="No se solicitó el conteo en ${requestFacilityId}"/>
+    <moqui.basic.LocalizedMessage original="Inspection ${qualityInspectionId} assigned" locale="es" localized="Inspección ${qualityInspectionId} asignada"/>
+    <moqui.basic.LocalizedMessage original="Inspection ${rowInspectionId} assigned" locale="es" localized="Inspección ${rowInspectionId} asignada"/>
+    <moqui.basic.LocalizedMessage original="Inspection ${rowInspectionId}: not assigned" locale="es" localized="Inspección ${rowInspectionId}: sin asignar"/>
+    <moqui.basic.LocalizedMessage original="Inspection ${qualityInspectionId} submitted for verification" locale="es" localized="Inspección ${qualityInspectionId} enviada para verificación"/>
+    <moqui.basic.LocalizedMessage original="Inspection ${reinspection.qualityInspectionId} opened for the held stock" locale="es" localized="Inspección ${reinspection.qualityInspectionId} abierta para las existencias retenidas"/>
+    <moqui.basic.LocalizedMessage original="Inspection ${qualityInspectionId} cancelled" locale="es" localized="Inspección ${qualityInspectionId} cancelada"/>
+    <moqui.basic.LocalizedMessage original="${emptyRows} selected rows list no assets to move here; move their stock from                     Assets" locale="es" localized="${emptyRows} filas seleccionadas no tienen activos que mover aquí; mueva sus existencias desde Activos"/>
+    <moqui.basic.LocalizedMessage original="${selectedId}: not moved, it is not available to you to move" locale="es" localized="${selectedId}: no se movió, no está disponible para que usted lo mueva"/>
+    <moqui.basic.LocalizedMessage original="${row.key}: ${row.result.alreadyApplied ? 'already moved' :                                 'moved'} to ${row.result.toLocationSeqId}" locale="es" localized="${row.key}: ${row.result.alreadyApplied ? 'already moved' :                                 'moved'} a ${row.result.toLocationSeqId}"/>
+    <moqui.basic.LocalizedMessage original="${row.key}: not moved, ${row.message}" locale="es" localized="${row.key}: no se movió, ${row.message}"/>
+    <moqui.basic.LocalizedMessage original="${packed.result.alreadyApplied ? 'Already packed' : 'Packed'}                 ${packed.result.issuedQuantity || packed.result.quantity} into package                 ${packed.result.shipmentPackageSeqId}" locale="es" localized="${packed.result.alreadyApplied ? 'Already packed' : 'Packed'} ${packed.result.issuedQuantity || packed.result.quantity} en el paquete ${packed.result.shipmentPackageSeqId}"/>
+    <moqui.basic.LocalizedMessage original="Package ${edited.result.shipmentPackageSeqId || ''}                 ${({CREATED: 'added', UPDATED: 'saved', WEIGHED: 'weighed', DELETED: 'removed',                     MOVED: 'contents moved'})[edited.result.resultCode] || ''}" locale="es" localized="Paquete ${edited.result.shipmentPackageSeqId || ''} ${({CREATED: 'added', UPDATED: 'saved', WEIGHED: 'weighed', DELETED: 'removed',                     MOVED: 'contents moved'})[edited.result.resultCode] || ''}"/>
+    <moqui.basic.LocalizedMessage original="Package ${reopened.result.shipmentPackageSeqId} is open again                 ${reopened.result.releasedInvoiceIds.length ? '; invoice ' + reopened.result.releasedInvoiceIds.join(', ') +                     ' released' : ''}" locale="es" localized="El paquete ${reopened.result.shipmentPackageSeqId} está abierto de nuevo${reopened.result.releasedInvoiceIds.length ? '; invoice ' + reopened.result.releasedInvoiceIds.join(', ') +                     ' released' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Short ${shorted.result.quantityShort} of ${shorted.result.productId}                 ${shorted.result.physicalInventoryId ? '; recount ' + shorted.result.physicalInventoryId + ' requested' : ''};                 on-hand is not changed" locale="es" localized="Faltan ${shorted.result.quantityShort} de ${shorted.result.productId}${shorted.result.physicalInventoryId ? '; recount ' + shorted.result.physicalInventoryId + ' requested' : ''}; la cantidad en existencia no cambia"/>
+    <moqui.basic.LocalizedMessage original="Put back ${reversed.result.quantity} of ${reversed.result.productId}                 ${putBackTo ? 'to ' + putBackTo : ''}" locale="es" localized="Se devolvieron ${reversed.result.quantity} de ${reversed.result.productId} ${putBackTo ? 'to ' + putBackTo : ''}"/>
+    <moqui.basic.LocalizedMessage original="Picklist ${stored.workEffortId} ${stored.created ? 'created' : 'saved'}" locale="es" localized="Lista de surtido ${stored.workEffortId} ${stored.created ? 'created' : 'saved'}"/>
+    <moqui.basic.LocalizedMessage original="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} ${moved.result.quantity}                 of ${moved.result.productId} to ${moved.result.toLocationSeqId}" locale="es" localized="${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} ${moved.result.quantity} de ${moved.result.productId} a ${moved.result.toLocationSeqId}"/>
+    <moqui.basic.LocalizedMessage original="Shipment ${shipmentId} created for order ${orderId}" locale="es" localized="Envío ${shipmentId} creado para la orden ${orderId}"/>
+    <moqui.basic.LocalizedMessage original="Created return ${returnId}: add its items, then submit it for authorization" locale="es" localized="Devolución ${returnId} creada: añada sus artículos y luego envíela para su autorización"/>
+    <moqui.basic.LocalizedMessage original="Return ${returnId} is submitted for authorization" locale="es" localized="La devolución ${returnId} se envió para su autorización"/>
+    <moqui.basic.LocalizedMessage original="Created shipment ${shipped.shipmentId} for return ${returnId}" locale="es" localized="Envío ${shipped.shipmentId} creado para la devolución ${returnId}"/>
+    <moqui.basic.LocalizedMessage original="Shipped supplier return ${shipmentId}" locale="es" localized="Devolución al proveedor ${shipmentId} enviada"/>
+    <moqui.basic.LocalizedMessage original="Address checked" locale="es" localized="Dirección comprobada"/>
+    <moqui.basic.LocalizedMessage original="Delivery recorded${delivered.result.shipmentDelivered                 ? '; shipment ' + shipmentId + ' is delivered' : ''}" locale="es" localized="Entrega registrada${delivered.result.shipmentDelivered                 ? '; shipment ' + shipmentId + ' is delivered' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Created ${created.result.subcontract ? 'subcontract dispatch' : 'transfer'} ${shipmentId}                 with ${created.result.lines.length} lines" locale="es" localized="Creado: ${created.result.subcontract ? 'subcontract dispatch' : 'transfer'} ${shipmentId} con ${created.result.lines.length} líneas"/>
+    <moqui.basic.LocalizedMessage original="Picked ${picked.result.quantity}; ${picked.result.remainingQuantity} left to pick on the                 line" locale="es" localized="Se surtieron ${picked.result.quantity}; quedan ${picked.result.remainingQuantity} por surtir en la línea"/>
+    <moqui.basic.LocalizedMessage original="Sent ${issued.result.quantity} from ${issued.result.assetId};                 ${issued.result.remainingQuantity} left to send on the line" locale="es" localized="Se enviaron ${issued.result.quantity} de ${issued.result.assetId}; quedan ${issued.result.remainingQuantity} por enviar en la línea"/>
+    <moqui.basic.LocalizedMessage original="Shipped ${shipmentId}${shipped.result.shortLines.length ? '; ' +                 shipped.result.shortLines.length + ' lines shipped short' : ''}; it is in transit" locale="es" localized="Envío ${shipmentId} despachado${shipped.result.shortLines.length ? '; ' +                 shipped.result.shortLines.length + ' lines shipped short' : ''}; está en tránsito"/>
+    <moqui.basic.LocalizedMessage original="Moved ${dispatched.result.quantity} to ${dispatched.result.toFacilityId}                 ${dispatched.result.toLocationSeqId}; it stays the organization's${dispatched.result.delivered                 ? '; the dispatch is complete' : ''}" locale="es" localized="Se movieron ${dispatched.result.quantity} a ${dispatched.result.toFacilityId} ${dispatched.result.toLocationSeqId}; siguen siendo de la organización${dispatched.result.delivered                 ? '; the dispatch is complete' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Received ${received.result.output.quantity} on run ${received.result.workEffortId}                 (${received.result.issues.length} component issues at the vendor); the service line is accepted                 (${received.result.acceptedQuantity})" locale="es" localized="Se recibieron ${received.result.output.quantity} en la ejecución ${received.result.workEffortId} (${received.result.issues.length} entregas de componentes en el proveedor); la línea de servicio está aceptada (${received.result.acceptedQuantity})"/>
+    <moqui.basic.LocalizedMessage original="Created stock request ${requestId}" locale="es" localized="Solicitud de existencias ${requestId} creada"/>
+    <moqui.basic.LocalizedMessage original="Added ${productId} to request ${requestId}" locale="es" localized="${productId} añadido a la solicitud ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="Approved request ${requestId}: requirements                 ${approved.result.requirementIds.join(', ')}" locale="es" localized="Solicitud ${requestId} aprobada: requisitos ${approved.result.requirementIds.join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Template " locale="es" localized="Plantilla "/>
+    <moqui.basic.LocalizedMessage original=" (fail)" locale="es" localized=" (no pasa)"/>
+    <moqui.basic.LocalizedMessage original="not submitted" locale="es" localized="sin enviar"/>
+    <moqui.basic.LocalizedMessage original=" accepted and " locale="es" localized=" aceptadas y "/>
+    <moqui.basic.LocalizedMessage original=" rejected" locale="es" localized=" rechazada(s)"/>
+    <moqui.basic.LocalizedMessage original="Adjust this asset" locale="es" localized="Ajustar este activo"/>
+    <moqui.basic.LocalizedMessage original="Choose the stock and the adjustment" locale="es" localized="Elegir las existencias y el ajuste"/>
+    <moqui.basic.LocalizedMessage original=" assets" locale="es" localized=" activos"/>
+    <moqui.basic.LocalizedMessage original="the container" locale="es" localized="el contenedor"/>
+    <moqui.basic.LocalizedMessage original="Stock movements of shipment " locale="es" localized="Movimientos de existencias del envío "/>
+    <moqui.basic.LocalizedMessage original="step has" locale="es" localized="paso es"/>
+    <moqui.basic.LocalizedMessage original="steps have" locale="es" localized="pasos son"/>
+    <moqui.basic.LocalizedMessage original="Carrier code removed" locale="es" localized="Código de transportista quitado"/>
+    <moqui.basic.LocalizedMessage original="Carrier code saved" locale="es" localized="Código de transportista guardado"/>
+    <moqui.basic.LocalizedMessage original="Hide retired" locale="es" localized="Ocultar retirados"/>
+    <moqui.basic.LocalizedMessage original="Show retired" locale="es" localized="Mostrar retirados"/>
+    <moqui.basic.LocalizedMessage original="Method added" locale="es" localized="Método añadido"/>
+    <moqui.basic.LocalizedMessage original="Method saved" locale="es" localized="Método guardado"/>
+    <moqui.basic.LocalizedMessage original="Method removed" locale="es" localized="Método quitado"/>
+    <moqui.basic.LocalizedMessage original="Gateway bound" locale="es" localized="Pasarela vinculada"/>
+    <moqui.basic.LocalizedMessage original="Binding saved" locale="es" localized="Vinculación guardada"/>
+    <moqui.basic.LocalizedMessage original="Binding removed" locale="es" localized="Vinculación quitada"/>
+    <moqui.basic.LocalizedMessage original="Putaway rule " locale="es" localized="Regla de ubicación "/>
+    <moqui.basic.LocalizedMessage original=" ended" locale="es" localized=" finalizada"/>
+    <moqui.basic.LocalizedMessage original=" saved" locale="es" localized=" con cambios guardados"/>
+    <moqui.basic.LocalizedMessage original=" order parts" locale="es" localized=" partes de órdenes"/>
+    <moqui.basic.LocalizedMessage original=" (line)" locale="es" localized=" (línea)"/>
+    <moqui.basic.LocalizedMessage original=" · the first " locale="es" localized=" · los primeros "/>
+    <moqui.basic.LocalizedMessage original=" shown" locale="es" localized=" mostrados"/>
+    <moqui.basic.LocalizedMessage original="and rejected " locale="es" localized="y rechazados "/>
+    <moqui.basic.LocalizedMessage original="to " locale="es" localized="a "/>
+    <moqui.basic.LocalizedMessage original="already received" locale="es" localized="ya se habían recibido"/>
+    <moqui.basic.LocalizedMessage original="received" locale="es" localized="recibidos"/>
+    <moqui.basic.LocalizedMessage original="Received or shipped" locale="es" localized="Recibido o enviado"/>
+    <moqui.basic.LocalizedMessage original="no facility" locale="es" localized="ninguna instalación"/>
+    <moqui.basic.LocalizedMessage original=" (organization)" locale="es" localized=" (organización)"/>
+    <moqui.basic.LocalizedMessage original="This policy is not available to you." locale="es" localized="Esta política no está disponible para usted."/>
+    <moqui.basic.LocalizedMessage original=" not packed ships later on another shipment" locale="es" localized=" sin empacar se envían después en otro envío"/>
+    <moqui.basic.LocalizedMessage original="No carrier" locale="es" localized="Sin transportista"/>
+    <moqui.basic.LocalizedMessage original="the carrier" locale="es" localized="el transportista"/>
+    <moqui.basic.LocalizedMessage original="no shipping origin address" locale="es" localized="sin dirección de origen de envío"/>
+    <moqui.basic.LocalizedMessage original="no address" locale="es" localized="sin dirección"/>
+    <moqui.basic.LocalizedMessage original="none; record tracking by hand" locale="es" localized="ninguna; registre el seguimiento a mano"/>
+    <moqui.basic.LocalizedMessage original="Variance carried forward" locale="es" localized="Variación arrastrada"/>
+    <moqui.basic.LocalizedMessage original="The line goes back to be counted again" locale="es" localized="La línea vuelve para contarse de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Already posted: " locale="es" localized="Ya contabilizado: "/>
+    <moqui.basic.LocalizedMessage original="Posted: " locale="es" localized="Contabilizado: "/>
+    <moqui.basic.LocalizedMessage original="Counted " locale="es" localized="Contado: "/>
+    <moqui.basic.LocalizedMessage original=" maintenance jobs open" locale="es" localized=" trabajos de mantenimiento abiertos"/>
+    <moqui.basic.LocalizedMessage original="No maintenance job is open." locale="es" localized="No hay ningún trabajo de mantenimiento abierto."/>
+    <moqui.basic.LocalizedMessage original=": out of limits" locale="es" localized=": fuera de los límites"/>
+    <moqui.basic.LocalizedMessage original="verified" locale="es" localized="verificada"/>
+    <moqui.basic.LocalizedMessage original="returned to its inspector" locale="es" localized="devuelta a su inspector"/>
+    <moqui.basic.LocalizedMessage original="scrapped back to its work order" locale="es" localized="devuelto como merma a su orden de trabajo"/>
+    <moqui.basic.LocalizedMessage original="released" locale="es" localized="liberado"/>
+    <moqui.basic.LocalizedMessage original="scrapped" locale="es" localized="desechado"/>
+    <moqui.basic.LocalizedMessage original="kept in quarantine" locale="es" localized="mantenido en cuarentena"/>
+    <moqui.basic.LocalizedMessage original=", reserved to order " locale="es" localized=", reservado para la orden "/>
+    <moqui.basic.LocalizedMessage original=" and published" locale="es" localized=" y publicada"/>
+    <moqui.basic.LocalizedMessage original=" and retired" locale="es" localized=" y retirada"/>
+    <moqui.basic.LocalizedMessage original="already changed" locale="es" localized="ya se había cambiado"/>
+    <moqui.basic.LocalizedMessage original="quarantined" locale="es" localized="en cuarentena"/>
+    <moqui.basic.LocalizedMessage original="already moved" locale="es" localized="ya se había movido"/>
+    <moqui.basic.LocalizedMessage original="moved" locale="es" localized="movido"/>
+    <moqui.basic.LocalizedMessage original=" part " locale="es" localized=" la parte "/>
+    <moqui.basic.LocalizedMessage original=" of part " locale="es" localized=" de la parte "/>
+    <moqui.basic.LocalizedMessage original="Already packed" locale="es" localized="Ya empacado"/>
+    <moqui.basic.LocalizedMessage original="weighed" locale="es" localized="con el peso registrado"/>
+    <moqui.basic.LocalizedMessage original="contents moved" locale="es" localized="con el contenido movido"/>
+    <moqui.basic.LocalizedMessage original="; invoice " locale="es" localized="; factura "/>
+    <moqui.basic.LocalizedMessage original=" requested" locale="es" localized=" solicitado"/>
+    <moqui.basic.LocalizedMessage original=" is picked" locale="es" localized=" está surtido"/>
+    <moqui.basic.LocalizedMessage original="Picklist " locale="es" localized="Lista de surtido "/>
+    <moqui.basic.LocalizedMessage original=" is " locale="es" localized=" está "/>
+    <moqui.basic.LocalizedMessage original="complete" locale="es" localized="completa"/>
+    <moqui.basic.LocalizedMessage original="created" locale="es" localized="creada"/>
+    <moqui.basic.LocalizedMessage original="Taken off" locale="es" localized="Quitado de la lista:"/>
+    <moqui.basic.LocalizedMessage original="Bin set on" locale="es" localized="Cas establecido en"/>
+    <moqui.basic.LocalizedMessage original="Opened the open receipt" locale="es" localized="Se abrió la recepción ya abierta"/>
+    <moqui.basic.LocalizedMessage original="Created receipt" locale="es" localized="Se creó la recepción"/>
+    <moqui.basic.LocalizedMessage original="your organization" locale="es" localized="su organización"/>
+    <moqui.basic.LocalizedMessage original="No notes." locale="es" localized="Sin notas."/>
+    <moqui.basic.LocalizedMessage original="supplier" locale="es" localized="proveedor"/>
+    <moqui.basic.LocalizedMessage original="customer" locale="es" localized="cliente"/>
+    <moqui.basic.LocalizedMessage original="no accepted receipt is left to send back" locale="es" localized="no queda ninguna recepción aceptada que devolver"/>
+    <moqui.basic.LocalizedMessage original="no invoiced order line of the last year is left" locale="es" localized="no queda ninguna línea de orden facturada del último año"/>
+    <moqui.basic.LocalizedMessage original="Print supplier-return slip" locale="es" localized="Imprimir comprobante de devolución al proveedor"/>
+    <moqui.basic.LocalizedMessage original="Print RMA receiving slip" locale="es" localized="Imprimir comprobante de recepción de RMA"/>
+    <moqui.basic.LocalizedMessage original="Carrier and tracking" locale="es" localized="Transportista y seguimiento"/>
+    <moqui.basic.LocalizedMessage original="Taken back to shipped" locale="es" localized="Revertido a enviado"/>
+    <moqui.basic.LocalizedMessage original="Taken back to packed" locale="es" localized="Revertido a empacado"/>
+    <moqui.basic.LocalizedMessage original="Labels bought" locale="es" localized="Etiquetas compradas"/>
+    <moqui.basic.LocalizedMessage original="Some labels bought" locale="es" localized="Algunas etiquetas compradas"/>
+    <moqui.basic.LocalizedMessage original="No label bought" locale="es" localized="Ninguna etiqueta comprada"/>
+    <moqui.basic.LocalizedMessage original="The carrier has not answered; buy the labels again to ask it" locale="es" localized="El transportista no ha respondido; vuelva a comprar las etiquetas para consultarlo"/>
+    <moqui.basic.LocalizedMessage original="Labels sent to the printer" locale="es" localized="Etiquetas enviadas a la impresora"/>
+    <moqui.basic.LocalizedMessage original="Not printed (" locale="es" localized="No impreso ("/>
+    <moqui.basic.LocalizedMessage original=". The labels are kept; use Reprint on each package that did not print." locale="es" localized=". Las etiquetas se conservan; use Reimprimir en cada paquete que no se imprimió."/>
+    <moqui.basic.LocalizedMessage original="Sent to the printer again" locale="es" localized="Enviada de nuevo a la impresora"/>
+    <moqui.basic.LocalizedMessage original="; not refreshed: " locale="es" localized="; sin actualizar: "/>
+    <moqui.basic.LocalizedMessage original="; shipment " locale="es" localized="; el envío "/>
+    <moqui.basic.LocalizedMessage original=" is delivered" locale="es" localized=" está entregado"/>
+    <moqui.basic.LocalizedMessage original="Printer binding ended" locale="es" localized="Vinculación de impresora finalizada"/>
+    <moqui.basic.LocalizedMessage original="Printer binding saved" locale="es" localized="Vinculación de impresora guardada"/>
+    <moqui.basic.LocalizedMessage original="Test page sent" locale="es" localized="Página de prueba enviada"/>
+    <moqui.basic.LocalizedMessage original="Take shipment " locale="es" localized="Revertir el envío "/>
+    <moqui.basic.LocalizedMessage original=" back to shipped" locale="es" localized=" a enviado"/>
+    <moqui.basic.LocalizedMessage original=" back to packed" locale="es" localized=" a empacado"/>
+    <moqui.basic.LocalizedMessage original="Sending stock needs the issue or move permission." locale="es" localized="Enviar existencias requiere el permiso de salida o de movimiento."/>
+    <moqui.basic.LocalizedMessage original="Sent; nothing more goes on this transfer." locale="es" localized="Enviada; nada más entra en esta transferencia."/>
+    <moqui.basic.LocalizedMessage original="Received in full." locale="es" localized="Recibida por completo."/>
+    <moqui.basic.LocalizedMessage original="Receiving needs the receive permission." locale="es" localized="Recibir requiere el permiso de recepción."/>
+    <moqui.basic.LocalizedMessage original="Received once it ships." locale="es" localized="Se recibe una vez enviada."/>
+    <moqui.basic.LocalizedMessage original="Unused components come back on a subcontract return from " locale="es" localized="Los componentes sin usar vuelven en una devolución de subcontrato desde "/>
+    <moqui.basic.LocalizedMessage original="This is the return of unused components." locale="es" localized="Esta es la devolución de los componentes sin usar."/>
+    <moqui.basic.LocalizedMessage original="run " locale="es" localized="ejecución "/>
+    <moqui.basic.LocalizedMessage original="subcontract dispatch" locale="es" localized="despacho de subcontrato"/>
+    <moqui.basic.LocalizedMessage original="transfer" locale="es" localized="transferencia"/>
+    <moqui.basic.LocalizedMessage original=" lines shipped short" locale="es" localized=" líneas enviadas incompletas"/>
+    <moqui.basic.LocalizedMessage original="the facility" locale="es" localized="la instalación"/>
+    <moqui.basic.LocalizedMessage original=", held for inspection" locale="es" localized=", retenido para inspección"/>
+    <moqui.basic.LocalizedMessage original="the transfer is delivered" locale="es" localized="la transferencia está entregada"/>
+    <moqui.basic.LocalizedMessage original=" still in transit" locale="es" localized=" aún en tránsito"/>
+    <moqui.basic.LocalizedMessage original="; the dispatch is complete" locale="es" localized="; el despacho está completo"/>
+    <moqui.basic.LocalizedMessage original="Allocated on transfer " locale="es" localized="Asignado en la transferencia "/>
+    <moqui.basic.LocalizedMessage original="Moved the stock for item " locale="es" localized="Se movieron las existencias del artículo "/>
 </entity-facade-xml>

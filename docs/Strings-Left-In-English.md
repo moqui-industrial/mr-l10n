@@ -43,9 +43,6 @@
 - With a token stored, fetch, pull and push on that root use it in place of the server's own credentials: a user's own t
 - You need your email address and its password. Gmail and Outlook.com sign in with Google or Microsoft where this server
 - Your contacts are the people your address book knows, when this system has one. People inside the organization are the
-
-Mantle and marble texts over 255 characters stay in English. The message key is still used; there is no `es` row for it:
-
 - Found similar order ${nearOrder.orderId} (OrderApproveNearOrder)
 - The postal-address info template (PostalAddressInfoTemplate)
 - Recurring orders in the Approved status will be automatically cloned according to the schedule
@@ -57,9 +54,6 @@ Mantle and marble texts over 255 characters stay in English. The message key is 
 - Moved quantity from Asset ... to Asset ...
 - Found GlAccount Org TimePeriod ...
 - Set quantity on details for an invoice item, when the message names every facility
-
-Commons and Projects texts over 255 characters stay in English. The message key is still used; there is no `es` or `zh` row for it:
-
 - Your phone and desktop apps read and change your calendars, tasks, contacts and files here: the calendar, contacts and files apps
 - Settings, Calendar (or Contacts), Accounts, Add Account, Other: Add CalDAV Account for calendars and reminders, Add CardDAV Account
 - Install DAVx⁵ (from Google Play or F-Droid), add an account with Login with URL and user name: the URL ${davUrl}
@@ -72,11 +66,6 @@ Commons and Projects texts over 255 characters stay in English. The message key 
 - A CSV file with a header line and a row per entry: date (yyyy-MM-dd), person (email or user name), work item or project key, hours
 - Assignees and reporters are matched by user name, email or full name; one not found is left unassigned and named in the preview
 - The estimate is kept as a file of the project's Estimate milestone, and its approval is asked of the client's manager (else the client)
-
-Products, Accounting, Warehouse, Manufacturing, Purchasing, and Customer Service texts over 255 characters stay in English. The message key is still used; there is no `es` or `zh` row for it:
-
-Accounting:
-
 - Link earlier bills to their orders and receipts from the billing links and receipts they already have. A
 - Post ${totalText} over ${preview.allocationRows.length} receipts? The stock on hand takes its share in its
 - ${bill.referenceNumber ? 'Supplier reference ' + bill.referenceNumber + ' · ' : ''}${ bill.invoiceDateText
@@ -86,9 +75,6 @@ Accounting:
 - A CSV with the headers direction (receivable or payable), partyId, documentNumber, documentDate and dueDate
 - The chart and conventions the books start from, and the day they open. An organization that has its own
 - Activation posts the opening balances once, on the opening day: the receivable and payable balances against
-
-Warehouse:
-
 - ${[inspection.organizationName + ', ' + inspection.facilityName, inspection.productName +
 - Result: ${inspection.resultText || 'not submitted'}${inspection.resultEnumId ? ', ' +
 - ${[(returnShipment.supplierReturn ? 'to ' : 'from ') + returnShipment.partyName,
@@ -100,9 +86,6 @@ Warehouse:
 - From ${sheet.transfer.originName} to ${sheet.transfer.destinationName} · owner ${sheet.transfer.ownerName}
 - ${[selectedAsset.identityText, 'at ' + (selectedAsset.sourceText || 'no location'),
 - ${[receipt.organizationName + ', ' + receipt.facilityName, 'from ' + receipt.supplierName,
-
-Manufacturing:
-
 - ${materialsFound?.vendorFacilityName ? 'At ' + materialsFound.vendorFacilityName + ', in the custody of ' +
 - Plan ${planRun?.planningRunId} revision ${planRun?.revision}, calculated
 - ${load.utilizationFormula} Calendar-adjusted hours are the slots over the work hours less holidays, at the
@@ -115,9 +98,6 @@ Manufacturing:
 - ${[inspection.organizationName + ', ' + inspection.facilityName, inspection.productName +
 - Result: ${inspection.resultText || 'not submitted'}${inspection.resultEnumId ? ', ' +
 - ${['Work order ' + workEffortId + (checklist.run.workEffortName ? ' ' + checklist.run.workEffortName : ''),
-
-Purchasing:
-
 - ${[quote.organizationName, quote.reference ? 'their reference ' + quote.reference : '', quote.quoteDateText
 - ${[rfq.organizationName, rfq.dueText ? 'respond by ' + rfq.dueText : '', rfq.facilityName ? 'deliver to ' +
 - ${[rfq.organizationName, rfq.currencyUomId, rfq.respondedText, {start: '1 Review · 2 Place · 3 Close',
@@ -126,9 +106,6 @@ Purchasing:
 - Link earlier bills to their orders and receipts from the billing links and receipts they already have. A
 - ${['To ' + returnHeader.supplierName, 'from ' + returnHeader.organizationName, returnHeader.facilityName ?
 - ${run ? ['Calculated ' + run.ageText, 'as of ' + run.planDateText, run.suggestionCount + ' suggestions',
-
-Shared product, order, and inventory screens:
-
 - ${previewed.policy.stateText} policy: overhead ${previewed.policy.overheadBasisText}, co-products by
 - ${currentMatch.isLegacy == 'Y' ? 'Linked from existing billing evidence' : 'Applied by ' +
 - ${[inspection.inspectorName ? 'Inspector ' + inspection.inspectorName : 'Not assigned', inspection.dueText
@@ -171,33 +148,17 @@ Shared product, order, and inventory screens:
 - From ${warehouseInvoice.invoice.fromName} · ${warehouseInvoice.invoice.invoiceDateText}
 - ${[pr.organizationName, pr.filedByName ? 'requested by ' + pr.filedByName : '', pr.facilityName ? 'for ' +
 - ${['Stock request ' + requestId, 'for ' + stockRequest.facilityName, stockRequest.requesterName ? 'by ' +
-
-Sales, Marketing, Commerce, Maintenance, People, Insights, Admin, and PASS (Account, the customer and supplier portals, Smithy, Forum, and Shop) had no user-visible message over 255 characters in this pass. Code fragments the extractor joined across lines are not catalog keys and are not listed here.
 - Applies to Assist in the browser and the terminal from the next message, and to a run at work from its next step, as a c
-
-Texts of the budget revisions, the shop's themes and the vault over 255 characters stay in English. The message key is still used; there is no `es` or `zh` row for it:
-
 - Total ${ec.l10n.formatCurrency(revisionRequest.currentTotal, ...)}, with the revision ... The budget keeps its amounts until
 - A .tar.gz of a js-fancy theme: theme.json, layouts, templates, sections, snippets, settings, locales and assets. It becomes a draft
 - The organization's recovery keys give a member of a shared vault with recovery on their vault back after they lost both their key
-
-The import of routings has this one over 255 characters:
-
 - Columns: routingName, operationName, quantityUomId; optional sequenceNum, setupTime, runTime, machineSetupTime, machineRunTime,
-
-The pages for bank lines, year closes, outside links, shipments taken back and Marble's reports have these over 255 characters,
-some of them for the indentation inside an expression or a text written over several lines. The message key is still used; there is
-no `es` or `zh` row for it:
-
 - Closes each open month and quarter of ${periodTitle} in order, then the year with its closing entries, each with its own checklist
 - Customers, suppliers and others open one of your records through a link sent to them: an invoice to pay, a bill to upload
 - ${linePayment.kindText} of ${ec.l10n.formatCurrency(linePayment.amount, linePayment.currencyUomId)} on ${linePayment.effectiveDateText}
 - Only the shipment's status goes back to shipped. Its invoice, the carrier's label, the emails the customer got, the EDI ship notice
 - ${invoiceType} reconciliation · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}
 - Amounts in ${currencyUomId || (orderCurrencyUomIds.length > 1 || invoiceCurrencyUomIds.length > 1 ? 'each currency apart' :
-
-So do the descriptions of these reports and datasets; their titles have rows:
-
 - Fires when open sales invoices of the viewer's organizations were due before the start of today and are not yet paid
 - What the organization invoiced, by month and in each invoice's own currency, never added across currencies
 - Fires when stock with some on hand, available or on hold, expires within the next 30 days, by facility
@@ -205,10 +166,6 @@ So do the descriptions of these reports and datasets; their titles have rows:
 - The materials production runs are estimated to consume, by the run's estimated start: the product, estimated quantity
 - Order items with a product by the date their order was placed: quantity, unit price and line total, the date required
 - The products production runs are estimated to produce, by the run's estimated start: the product, estimated quantity
-
-Second factor recovery, the account pages, the model pages and the messages of December 2026 have these over 255 characters. The
-message key is still used; there is no `es` or `zh` row for it:
-
 - A new authenticator app was not set up here: the thirty minutes for it are over, the recovery code was entered again
 - ${left} values of encrypted fields are in a format of Moqui Java or in plain text, which this server does not read: set
 - ${kioskBadge && kioskBadge.state !== 'revoked' ? 'The badge in use is revoked when the new one is issued. ' : ''}Print the
@@ -227,14 +184,156 @@ message key is still used; there is no `es` or `zh` row for it:
 - Give an existing directory or leave it empty to use ${modelsLocation}/${localModelId}. Use in place keeps your files
 - Who the provider must say it is. Empty takes the discovery URL without /.well-known/openid-configuration. Azure AD needs the
 - Their radios will open an admin session with unlock alone (one running Meshtastic still needs a code or a command key). This
+- ${allPassed ? 'Every example gives its amount.' : 'Not every example gives its amount yet: publishing is refused until t
+- ${delivery.handedOffCount} handed off: ${delivery.sentCount} sent, ${delivery.inFlightCount} in flight, ${delivery.faile
+- ${experiment.stateText} · ${experiment.samplePercent}% sample split equally, the rest held for the winner · ${experiment
+- ${found.itemsOwnerApp}: ${found.itemCount} ${found.itemCount === 1 ? 'item' : 'items'}${run.failedItemCount ? ', ' + run
+- ${front.name}: this node and every other member of its cluster dial it with the shared .env, as one pairing there, and g
+- ${isInvoicePayment ? 'Payment' : (paymentTypeEnum?.description ?? 'Payment')} ${paymentId} · ${statusItem?.description ?
+- ${mode == 'count' ? 'Counted' : 'Change'} ${quantity}: on hand ${preview.quantityBefore}, change ${preview.quantityChang
+- ${moved.result.alreadyApplied ? 'Already moved' : 'Moved'} ${moved.result.quantity} of ${moved.result.productId} to ${mo
+- ${preview?.characters ?? 0} characters, ${preview?.bytes ?? 0} bytes in UTF-8, in ${preview?.locale ?? locale}. A run ke
+- ${previewed.rowCount} rows: ${previewed.addCount} new contacts, ${previewed.matchCount} existing, ${previewed.excludeCou
+- ${received.result.alreadyApplied ? 'Already received' : 'Received'} ${received.result.quantityAccepted} of ${received.re
+- ${releasePreview.heldCount} recipients wait for the winner; ${releasePreview.excludedSinceCount} of the ${releasePreview
+- ${returnKind} ${returnId} · ${statusItem?.description || statusId} · ${customerName} → ${vendorName} · entered ${ec.l10n
+- ${send.eligibleCount} prepared recipients at revision ${send.sendRevision}, ${send.scheduledDate ? 'from ' + send.schedu
+- ${sent.result.alreadyApplied ? 'Already sent' : 'Sent'} ${sent.result.quantity} of ${sent.result.productId}; ${sent.resu
+- ${settlement.supplierReturn ? 'Supplier credit' : 'Credit'} ${ec.l10n.formatCurrency(settlement.creditTotal ?? 0, settle
+- ${shipped.result.alreadyApplied ? 'Already shipped' : 'Shipped'} transfer ${shipmentId}${ shipped.result.shortLines?.len
+- ); out.push_str(&expression[start..end]); out.push(')'); copied = end; } out.push_str(&expression[copied..]); Cow::Owned
+- A Bitwarden export (JSON, not encrypted), a KeePass export (XML or CSV), or an encrypted vault export. The file is read 
+- A GeoJSON, TopoJSON, EsriJSON, GPX, KML, GML, WKT, WKB or CSV file, or a shapefile zipped with its .dbf and .prj, of at 
+- A MeshCore companion radio on this server's USB port, or a Wi-Fi companion on the local network (port 5000); or a radio 
+- A PMTiles archive or a Cloud Optimized GeoTIFF on this server draws a map with no outside request: place a regional extr
+- A correction is a pay run of its own: it recalculates ${slip.personName}'s pay for the period as the sources and rules a
+- A directory or a safetensors or GGUF file under ${modelsLocation}${modelRootsText ? ' or ' + modelRootsText : ''}, and t
+- A formula uses numbers, its declared inputs and the codes of other components of the employer; + - * / and parentheses; 
+- A group server hosts the team's repositories, work items and LLM gateway. Connect signs you in there in the browser, as 
+- A local node links to each live member at its link address, and reaches a member with none only through the address it p
+- A navigation tile: an icon in a tonal avatar, a title and one line saying what is there. The whole card is one link, and
+- A node with a new instance id took these pairings over while none of their members was linked, such as a standby started
+- A number is trusted for everyone by an admin, or by ${count} people here who said Not spam (more than reported it); one 
+- A processor's signed-off results of a pay group in external processing: one line per employee and pay component (columns
+- A provider is enabled only after a test of its configuration as it is now passes. The test reads an OpenID provider's di
+- A radio attached to this server carries chat over a mesh when there is no other network: channels mapped to rooms (ch:#n
+- A radio running Meshtastic is driven through moqui-gpl-helper, a separate program under the GPL-3.0 that comes beside mo
+- A region of your map, built from what you may see now, to download to the Android app or the desktop client and browse w
+- A regression spec tests a task of its designs (the screen outlines, process outlines, system interfaces and their data m
+- A round has an item for each activity of ${found.storyTitle} and of its detailed stories, to be marked functionally supp
+- A rule evaluates a query and tracks the state of each of its series. An operational rule tells its contact points; a rul
+- A run of a pay group for one of its prepared periods: the regular run pays the period; an off-cycle run pays only the pe
+- A scorer attached to an agent scores that share of the agent's completed runs, chosen by run ID, every five minutes from
+- A scorer gives an output a score from 0 to 1 and says why. Service: code you write (a service with input, output, ground
+- Accepted ${totals.acceptedCount} of ${totals.attemptedCount} handed off · Delivered ${totals.deliveredCount} (${totals.d
+- After a standby is restored from a backup, its database lacks what was delivered since. Items delivered are kept for the
+- An ACME certificate proves control of the domain name and nothing about who runs it. It is free, issued in seconds, shor
+- An experiment runs every item of a dataset through an agent (or a service) and scores each output with the scorers attac
+- An item the manager rotates is changed at its source, then on the instances that use it, then written as its next revisi
+- An owner-mode schedule is rendered as you and delivered to one address line, a group or a server location as set here. A
+- Another certificate is the better choice where more assurance is wanted: an organization-validated or extended-validatio
+- Back to ${shipment.statusId == 'ShipDelivered' ? 'Shipped' : 'Packed'}. What shipping did stays: a sent email, a finaliz
+- Budget ${budgetId} · ${statusItem?.description ?? statusId} · ${typeEnum?.description ?? ''} · ${orgDetail ? ec.resource
+- CSV: one row per order line with the columns externalId, lineId, productId, quantity and unitAmount, and optionally curr
+- Carries the text members of chat rooms: one room per outside number on it, and that number's texts to it go to the room 
+- Category ${category.pseudoId || productCategoryId} · ${category.categoryName || ''}${categoryType ? ' · ' + categoryType
+- Channel order ${detail.summary?.externalId}${detail.summary?.placedDateText ? ', placed ' + detail.summary.placedDateTex
+- Debits ${ec.l10n.formatCurrency(postReview.debitTotal, acctgTrans.amountUomId)} · credits ${ec.l10n.formatCurrency(postR
+- Each device a user gets notifications on: a browser, the app through Firebase, or the app through a UnifiedPush distribu
+- Each draft line applies from its own date, or the date given. Every component needs published terms then and on each lat
+- Each employee's approved hours, leave, pieces and payroll claims for ${period.text} become pay inputs once; what changed
+- Each employee's payslip becomes final and their pay obligations are made: net pay as a draft invoice from the person, th
+- Each merged case's messages, linked records and work are added to the kept case as they are, each keeping who could see 
+- Each pairing's work goes to its live members: web requests to a terminate name by request, sticky by a cookie, so a brow
+- Each registered map archive is still the registered revision, read by range (in git, a Git LFS object), each archive lay
+- Edge nodes on one database with one .env, so one link key, that each take links. Every member's answer to a local node l
+- Editing ${locale}${isDefaultLocale ? ', the default language: its text is required' : ': an empty field uses the default
+- End-to-end encrypted, for good: only the devices of its members read it. No server search, link previews, agents, polls,
+- Error in authorization for financial account ${ec.resource.expand('FinancialAccountNameTemplate','',financialAccount)}, 
+- Every member of a local node's cluster links on its own. A member joins when a linked member's cluster lists it as live;
+- Every member of this node's cluster links to the edge node on its own, with the pairing's key, and the edge node balance
+- Extended by ${extensions.length}: ${extensions.map(e => (e.other ? e.other.component + ' ' + e.other.kind + ' ' + (e.oth
+- Financial account ${finAccountId} · ${financialAccount.finAccountName ?? ''} · ${statusItem?.description ?? statusId ?? 
+- Found GlAccount Org TimePeriod (org ${glAccountOrgTimePeriod.organizationPartyId}, period ${glAccountOrgTimePeriod.timeP
+- From the radio with the key you choose (compare it with the one the radio shows): unlock with your authenticator code or
+- From your radio, send the server's radio: rooms (the rooms you follow, numbered), follow ROOM, 1 text (to room 1), a lin
+- GL account ${glAccount.accountCode ?? glAccountId} · ${glAccount.accountName ?? ''} · ${classEnum?.description ?? ''}${t
+- Gross ${totalsText.gross} · deductions ${totalsText.deductions} · employer contributions ${totalsText.contributions} · l
+- Gross ${totalsText.gross} · deductions ${totalsText.deductions} · localization ${totalsText.localEmployee} · net ${total
+- Imports ${countries} countries one after another, each its own run: about ${fileRows} postal code rows, about ${database
+- In the phone or app, add a SIP account with this username, password and domain (the domain is also the server, or regist
+- Intake ${integration.enabled ? 'on' : 'stopped'} · Credentials: ${integration.credentialsText}${integration.authText ? '
+- Invoices by Customer Classification (${{d:'Day', w:'Week', M:'Month', q:'Quarter', y:'Year'}[interval||'w']} from ${ec.l
+- Leads created ${conversion.cohortFromText} – ${conversion.cohortThruText}: ${conversion.leadCount}, qualified ${conversi
+- Memory used: ${processInfo.MemoryUsed != null ? ec.l10n.format(processInfo.MemoryUsed, '#,##0.00') + ' MiB' : ec.l10n.lo
+- Messages here are end-to-end encrypted, and that cannot be turned off. Only the devices of its members read them; the se
+- Moved ${quantity?.toString()} from Asset ${ec.resource.expand('AssetNameTemplate', '', asset)} from ${facLoc ? ec.resour
+- Newer or same revision (${existingOrder.externalRevision}) order ${orderId} found for customer ID ${header.customerParty
+- Off: over MCP the outside agent reads (screens too) and replies only. On: it may also ask to post elsewhere, save throug
+- Optional regional data from an Overture Maps release: places for the search of Browse, building footprints as a map laye
+- Paired ${appInstance.linkPairedDate ? ec.l10n.format(appInstance.linkPairedDate, 'yyyy-MM-dd HH:mm') : '-'}; bootstrap b
+- Partner ledger · ${invoiceType == 'payable' ? ec.l10n.localize('Payable') : ec.l10n.localize('Receivable')} · ${organiza
+- Pay records of a former system before the day People's pay starts: each becomes a historical pay record, shown as record
+- Postal codes, counties and cities with their points, imported from registered public data sets or a file of your own, fo
+- Production order ${run.workEffortId} · ${run.statusText} · ${run.productName} ${run.quantity} · received ${run.received}
+- Quantity specified (${ec.l10n.format(quantity, null)}) differs from current on hand (${ec.l10n.format(currentQoh, null)}
+- Received ${received.result.quantityAccepted} at ${received.result.locationSeqId || 'the facility'}${received.result.qual
+- Records a local node replicated that claim an item another owner holds: a mail address, a chat bridge or a phone number 
+- Routine setup. The routine reaches the MCP server at ${routineSetup.mcpUrl} as this agent's chat member: commit this .mc
+- SSH goes to the node's SSH server. XMPP goes to its XMPP server, which ends the TLS: STARTTLS on a port like 5222, direc
+- Set in the conf (maps@external-requests, maps@max-features, maps@import-max-bytes, or moqui_conf__maps__external_request
+- Set quantity on ${detailsToUpdate.length} details for item ${invoiceItemSeqId}, total facility size: ${ec.l10n.format(to
+- Statement import ${statementImportId} · ${statementReview.statementImport.formatText} · ${statementReview.statementImpor
+- Statements · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ec.l10n.localize('
+- Stop ${reported.productionDowntimeId} reported${reported.outageLinked ? '; the equipment was already out of service' : '
+- TCP ports whose connections go to one local node each, unopened: to its SSH server, or to its XMPP server, which ends th
+- The Agent Code policy limits.maxRuntimeMode (settings-schema.json): the highest runtime mode a thread may run in, an env
+- The code editor's keys, over the keymap: modifiers (Mod is Ctrl, or Cmd on a Mac; Ctrl, Alt, Shift) and a key joined by 
+- The edge node is a cluster: this node links to each of its members at the address the members list, takes requests and i
+- The key is the radio's identity: whoever has it can be this radio on the mesh, read what is sent to it and post as it. K
+- The keys of this server and what they protect, never a key itself. A rotation makes a new version at once: the one befor
+- The most specific policy whose conditions hold applies to a new case: a service agreement, then the customer, the queue,
+- The number is blocked for you: its calls are refused and its texts stay in Spam & blocked. Your report counts toward mar
+- The page's Content-Security-Policy has no 'wasm-unsafe-eval': a map's GeoTIFF decoder worker has no policy of its own he
+- The planned parts at their approved standard cost and the estimated hours at the costing rate of the assigned technician
+- The projections a map may be drawn in, a COG may be in and an overlay may be converted from. A map registers each defini
+- The value of the priced stock and the inventory accounts agree as of ${asOfDay}. Stock on hand with no cost (quantity ${
+- The work this instance does on a schedule: what runs when, what is failing or late, and what is paused. Times are in ${f
+- This backs up the whole instance's database: every organization's data, in one archive, kept on this server with the oth
+- This looks up the name the configuration gives clients and makes one connection to its port from this server, closed at 
+- This message may or may not have been sent. Look in the mail server's own log for it, then record what you found. The re
+- This node orders the name's certificate from the authority, which checks that the name's DNS points here by a TLS connec
+- This schedule delivers in owner mode, as it was set when it was made: to one address line or a server location, without 
+- Transaction ${acctgTransId} · ${transPosted ? ec.l10n.localize('Posted') : ec.l10n.localize('Draft')} · ${orgName}${othe
+- Trial balance · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${period ? '
+- Upload hold music you may use (any audio file of up to 10 MB; the first minute is kept, looped, its loudness evened), an
+- Used: the provider asks the user to sign in on every authorization, so signing in again through it confirms who they are
+- Variance · budget ${budgetId}${variance.budget?.description ? ' ' + variance.budget.description : ''} · ${variance.perio
+- Visitors counts each visitor key once and each visit without a key on its own (${observations.period.coverageText}). Aut
+- Web Mercator (EPSG:3857) unless another is chosen: EPSG:4326 or a registered projection, such as a polar one. A basemap 
+- What became of the mail this instance sent: what was not sent, what a server refused, and what may or may not have gone.
+- What became of the messages this instance sends to and receives from other systems: what failed, what is tried again, an
+- What was exported here, and how the deliveries of scheduled reports and business alerts went. Status only: an export's f
+- When a site turns on two-step sign-in it shows a QR code and a setup key. Scan the QR code, read it from a screenshot, o
+- When the server cannot be reached by its name, the app tries it on the local network. Add its addresses here for a netwo
+- Who changed what, when and why, for the records registered as administrative evidence: what belongs to the whole instanc
+- Who reads an archive: in a drive, those the drive's members and shares let view the file; in a git repository outside an
+- Who requested or received report output, and what was done in monitoring. ${found?.scopeText}. Addresses and values are 
+- Writes the spec test/acceptance/(name).spec.js in ${hempHead.component}'s acceptance suite, as a scenario that walks the
+
+A refusal that begins with a code (`WIDGET_IN_USE: ...`), as some 435 messages of the services do, is English too where it
+has no row.
 
 ## Words inside an expression
 
 A row that adds or changes a `${...}` expression of its English original is not used: the framework shows the English. Only the
-row of a message key (one word, no spaces) may have expressions of its own. So words that a screen writes inside an expression,
-such as `${template ? 'Template' : 'Add template'}`, cannot be translated by a row, whatever their length. A text that is only
+row of a message key (one word, no spaces) may have expressions of its own.
+
+The words that a screen writes inside an expression, such as `${template ? 'Template' : 'Add template'}`, have rows of their
+own (`Template`, `Add template`): the framework localizes each word an expression shows (mr-moqui
+docs/dev/Practices-App-Dev.md, Words inside an expression). A text that is only
 such an expression is listed in `data/<lang>/unchanged-*.txt`.
 
-To make the words translatable, the screen calls `ec.l10n.localize('...')` on each inside the expression, or
-`ec.resource.expand('Apply to $' + '{invoiceId}', '', {invoiceId: invoiceId})` where they hold a value, and the words get rows of
-their own.
+Words that an expression passes to a call or puts in a template literal with a `${}` of its own are not found this way. The
+screen localizes them itself, with `ec.l10n.localize('...')`, or `ec.resource.expand('Apply to $' + '{invoiceId}', '',
+{invoiceId: invoiceId})` where they hold a value.

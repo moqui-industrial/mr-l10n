@@ -1074,7 +1074,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Payslips (${runInfo.payslipCount})" locale="es" localized="Recibos (${runInfo.payslipCount})"/>
     <moqui.basic.LocalizedMessage original="People ${capability} is required" locale="es" localized="Se requiere People ${capability}"/>
     <moqui.basic.LocalizedMessage original="People and skills (page ${pageShown} of ${pageMax}, ${peopleCount} people)" locale="es" localized="Personas y habilidades (página ${pageShown} de ${pageMax}, ${peopleCount} personas)"/>
-    <moqui.basic.LocalizedMessage original="People approvals" locale="es" localized="Aprobaciones de People"/>
+    <moqui.basic.LocalizedMessage original="People approvals" locale="es" localized="Aprobaciones de Personas"/>
     <moqui.basic.LocalizedMessage original="People context is not available" locale="es" localized="El contexto de People no está disponible"/>
     <moqui.basic.LocalizedMessage original="People decisions waiting" locale="es" localized="Decisiones de People en espera"/>
     <moqui.basic.LocalizedMessage original="People have followed it: copy the schedule for another zone" locale="es" localized="Hay gente que lo ha seguido: copie el horario para otra zona"/>
@@ -1666,7 +1666,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Position activation to approve" locale="es" localized="Activación de puesto por aprobar"/>
     <moqui.basic.LocalizedMessage original="Review to approve" locale="es" localized="Evaluación por aprobar"/>
     <moqui.basic.LocalizedMessage original="Your shifts published or changed" locale="es" localized="Sus turnos se publicaron o cambiaron"/>
-    <moqui.basic.LocalizedMessage original="People task assigned to you" locale="es" localized="Tarea de People asignada a usted"/>
+    <moqui.basic.LocalizedMessage original="People task assigned to you" locale="es" localized="Tarea de Personas asignada a usted"/>
     <moqui.basic.LocalizedMessage original="Training place to approve" locale="es" localized="Plaza de capacitación por aprobar"/>
     <moqui.basic.LocalizedMessage original="Your training place decided" locale="es" localized="Su plaza de capacitación se decidió"/>
     <moqui.basic.LocalizedMessage original="Your qualification expiring" locale="es" localized="Su cualificación está por vencer"/>
@@ -1688,4 +1688,485 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Try again to end it too." locale="es" localized="Vuelva a intentarlo para terminarlo también."/>
     <moqui.basic.LocalizedMessage original="${punched.directionEnumId === 'AtdIn' ? 'Clocked in' : 'Clocked out'} at ${punched.punchDateText}" locale="es" localized="${punched.directionEnumId === 'AtdIn' ? 'Clocked in' : 'Clocked out'}: ${punched.punchDateText}"/>
     <moqui.basic.LocalizedMessage original="Mesh radios" locale="es" localized="Radios de malla"/>
+    <moqui.basic.LocalizedMessage original="Employee directory" locale="es" localized="Directorio de empleados"/>
+    <moqui.basic.LocalizedMessage original="People home" locale="es" localized="Inicio de Personas"/>
+    <moqui.basic.LocalizedMessage original="Qualifications" locale="es" localized="Cualificaciones"/>
+    <moqui.basic.LocalizedMessage original="Request leave" locale="es" localized="Solicitar permiso"/>
+    <moqui.basic.LocalizedMessage original="Explain my balance" locale="es" localized="Explicar mi saldo"/>
+    <moqui.basic.LocalizedMessage original="Draft a job description" locale="es" localized="Redactar una descripción del puesto"/>
+    <moqui.basic.LocalizedMessage original="Assessment forms" locale="es" localized="Formularios de evaluación"/>
+    <moqui.basic.LocalizedMessage original="Add qualification" locale="es" localized="Añadir cualificación"/>
+    <moqui.basic.LocalizedMessage original="Verify ${personName}'s ${typeText.toLowerCase()}?" locale="es" localized="¿Verificar ${typeText.toLowerCase()} de ${personName}?"/>
+    <moqui.basic.LocalizedMessage original="Revoke ${personName}'s ${typeText.toLowerCase()}?" locale="es" localized="¿Revocar ${typeText.toLowerCase()} de ${personName}?"/>
+    <moqui.basic.LocalizedMessage original="Skills matrix" locale="es" localized="Matriz de habilidades"/>
+    <moqui.basic.LocalizedMessage original="Find available" locale="es" localized="Buscar disponibles"/>
+    <moqui.basic.LocalizedMessage original="People and skills" locale="es" localized="Personas y habilidades"/>
+    <moqui.basic.LocalizedMessage original="people" locale="es" localized="personas"/>
+    <moqui.basic.LocalizedMessage original="Gap" locale="es" localized="Brecha"/>
+    <moqui.basic.LocalizedMessage original="Self-declared" locale="es" localized="Declarado por la persona"/>
+    <moqui.basic.LocalizedMessage original="gap" locale="es" localized="brecha"/>
+    <moqui.basic.LocalizedMessage original="gaps" locale="es" localized="brechas"/>
+    <moqui.basic.LocalizedMessage original="none" locale="es" localized="ninguno"/>
+    <moqui.basic.LocalizedMessage original="No one with the skill or free time in these days." locale="es" localized="Nadie con la habilidad o con tiempo libre en estos días."/>
+    <moqui.basic.LocalizedMessage original="weeks short" locale="es" localized="semanas sin horas suficientes"/>
+    <moqui.basic.LocalizedMessage original="desired" locale="es" localized="deseada"/>
+    <moqui.basic.LocalizedMessage original="open the list of people and skills" locale="es" localized="abrir la lista de personas y habilidades"/>
+    <moqui.basic.LocalizedMessage original="Schedule session" locale="es" localized="Programar sesión"/>
+    <moqui.basic.LocalizedMessage original="Assessment" locale="es" localized="Evaluación"/>
+    <moqui.basic.LocalizedMessage original="New course" locale="es" localized="Nuevo curso"/>
+    <moqui.basic.LocalizedMessage original="End the course ${title}? It takes no new session; its sessions and places are kept." locale="es" localized="¿Terminar el curso ${title}? No admite sesiones nuevas; sus sesiones y plazas se conservan."/>
+    <moqui.basic.LocalizedMessage original="Change session" locale="es" localized="Cambiar sesión"/>
+    <moqui.basic.LocalizedMessage original="Cancel the session of ${training.title} on ${training.startText}?" locale="es" localized="¿Cancelar la sesión de ${training.title} del ${training.startText}?"/>
+    <moqui.basic.LocalizedMessage original="Withdraw ${personName}'s place in ${training.title}?" locale="es" localized="¿Retirar la plaza de ${personName} en ${training.title}?"/>
+    <moqui.basic.LocalizedMessage original="Record this result? It is not changed after." locale="es" localized="¿Registrar este resultado? No se cambia después."/>
+    <moqui.basic.LocalizedMessage original="Clocking badge" locale="es" localized="Insignia de fichaje"/>
+    <moqui.basic.LocalizedMessage original="Keep your PIN to yourself. If this badge is lost, ask HR to revoke it." locale="es" localized="No comparta su PIN con nadie. Si pierde esta insignia, pida a Recursos Humanos que la revoque."/>
+    <moqui.basic.LocalizedMessage original="Print a clocking badge with Print badge in Employee360." locale="es" localized="Imprima una insignia de fichaje con Imprimir insignia en Employee360."/>
+    <moqui.basic.LocalizedMessage original="Print a clocking badge with Print badge in Employee360, in a browser." locale="es" localized="Imprima una insignia de fichaje con Imprimir insignia en Employee360, en un navegador."/>
+    <moqui.basic.LocalizedMessage original="End the checklist ${workEffortName}?" locale="es" localized="¿Terminar la lista de comprobación ${workEffortName}?"/>
+    <moqui.basic.LocalizedMessage original="End the step ${workEffortName}?" locale="es" localized="¿Terminar el paso ${workEffortName}?"/>
+    <moqui.basic.LocalizedMessage original="Discard the change you started and start again?" locale="es" localized="¿Descartar el cambio que inició y empezar de nuevo?"/>
+    <moqui.basic.LocalizedMessage original="This employment change is not available" locale="es" localized="Este cambio de empleo no está disponible"/>
+    <moqui.basic.LocalizedMessage original="This letter is issued: open it as it was stored, from the employee record" locale="es" localized="Esta carta ya se emitió: ábrala tal como se guardó, desde el registro del empleado"/>
+    <moqui.basic.LocalizedMessage original="Open the printable letter" locale="es" localized="Abrir la carta imprimible"/>
+    <moqui.basic.LocalizedMessage original="Grievances" locale="es" localized="Quejas laborales"/>
+    <moqui.basic.LocalizedMessage original="Discard the hire you started and start again?" locale="es" localized="¿Descartar la contratación que inició y empezar de nuevo?"/>
+    <moqui.basic.LocalizedMessage original="Hire ${applicantName} from their accepted offer? The hire you started is replaced." locale="es" localized="¿Contratar a ${applicantName} a partir de su oferta aceptada? Se reemplaza la contratación que inició."/>
+    <moqui.basic.LocalizedMessage original="Joined in the last 30 days" locale="es" localized="Incorporados en los últimos 30 días"/>
+    <moqui.basic.LocalizedMessage original="Left in the last 30 days" locale="es" localized="Salieron en los últimos 30 días"/>
+    <moqui.basic.LocalizedMessage original="Work email" locale="es" localized="Correo electrónico del trabajo"/>
+    <moqui.basic.LocalizedMessage original="The line to ${managerName || 'no manager'} ends on the date given and the new one starts then; the line before is kept. Leave the manager empty to end the line." locale="es" localized="La línea con ${managerName || 'no manager'} termina en la fecha indicada y entonces empieza la nueva; la línea anterior se conserva. Deje vacío el gerente para terminar la línea."/>
+    <moqui.basic.LocalizedMessage original="Change ${personName}'s manager at ${organizationName} from the date given?" locale="es" localized="¿Cambiar el gerente de ${personName} en ${organizationName} desde la fecha indicada?"/>
+    <moqui.basic.LocalizedMessage original="Belongs to" locale="es" localized="Pertenece a"/>
+    <moqui.basic.LocalizedMessage original="Save ${unit.organizationName}? A move or a new lead takes effect from the date given." locale="es" localized="¿Guardar ${unit.organizationName}? Un traslado o un nuevo responsable tiene efecto desde la fecha indicada."/>
+    <moqui.basic.LocalizedMessage original="Close ${unit.organizationName}? It leaves the tree from the date given." locale="es" localized="¿Cerrar ${unit.organizationName}? Sale del árbol desde la fecha indicada."/>
+    <moqui.basic.LocalizedMessage original="End ${personName}'s membership" locale="es" localized="Finalizar la membresía de ${personName}"/>
+    <moqui.basic.LocalizedMessage original="End ${personName}'s membership of ${unit.organizationName}?" locale="es" localized="¿Finalizar la membresía de ${personName} en ${unit.organizationName}?"/>
+    <moqui.basic.LocalizedMessage original="Ask for this advance? Your approver decides it." locale="es" localized="¿Pedir este anticipo? Lo decide su aprobador."/>
+    <moqui.basic.LocalizedMessage original="Advance" locale="es" localized="Anticipo"/>
+    <moqui.basic.LocalizedMessage original="Withdraw advance ${employeeAdvanceId}?" locale="es" localized="¿Retirar el anticipo ${employeeAdvanceId}?"/>
+    <moqui.basic.LocalizedMessage original="Submit claim ${claim.invoiceId} for ${claim.totalText}?${found.receiptsMissing ? ' ' + found.receiptsMissing + ' expenses have no receipt.' : ''}" locale="es" localized="¿Enviar el reclamo ${claim.invoiceId} por ${claim.totalText}?${found.receiptsMissing ? ' ' + found.receiptsMissing + ' expenses have no receipt.' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Refuse claim ${claim.invoiceId}?" locale="es" localized="¿Rechazar el reclamo ${claim.invoiceId}?"/>
+    <moqui.basic.LocalizedMessage original="Withdraw claim ${claim.invoiceId}? It becomes a draft again." locale="es" localized="¿Retirar el reclamo ${claim.invoiceId}? Vuelve a ser un borrador."/>
+    <moqui.basic.LocalizedMessage original="Cancel claim ${claim.invoiceId}? It is closed and not paid." locale="es" localized="¿Cancelar el reclamo ${claim.invoiceId}? Se cierra y no se paga."/>
+    <moqui.basic.LocalizedMessage original="Add expense" locale="es" localized="Añadir gasto"/>
+    <moqui.basic.LocalizedMessage original="Amount (${claim.currencyUomId || ''})" locale="es" localized="Importe (${claim.currencyUomId || ''})"/>
+    <moqui.basic.LocalizedMessage original="Remove ${description}?" locale="es" localized="¿Quitar ${description}?"/>
+    <moqui.basic.LocalizedMessage original="Settled through ${claim.reservedRouteText || claim.routeText}." locale="es" localized="Liquidado mediante ${claim.reservedRouteText || claim.routeText}."/>
+    <moqui.basic.LocalizedMessage original="Open the printable claim" locale="es" localized="Abrir el reclamo imprimible"/>
+    <moqui.basic.LocalizedMessage original="Remind the selected people to submit last week's time?" locale="es" localized="¿Recordar a las personas seleccionadas que envíen las horas de la semana pasada?"/>
+    <moqui.basic.LocalizedMessage original="Work phone" locale="es" localized="Teléfono del trabajo"/>
+    <moqui.basic.LocalizedMessage original="New adjustment" locale="es" localized="Nuevo ajuste"/>
+    <moqui.basic.LocalizedMessage original="Approve the selected adjustments?" locale="es" localized="¿Aprobar los ajustes seleccionados?"/>
+    <moqui.basic.LocalizedMessage original="Withdraw the adjustment of ${personName}${seriesText ? ' and the rest of its recurrence' : ''}?" locale="es" localized="¿Retirar el ajuste de ${personName}${seriesText ? ' and the rest of its recurrence' : ''}?"/>
+    <moqui.basic.LocalizedMessage original="Primary" locale="es" localized="Principal"/>
+    <moqui.basic.LocalizedMessage original="Assign this pay structure and group to the employees chosen?" locale="es" localized="¿Asignar esta estructura de pago y este grupo a los empleados elegidos?"/>
+    <moqui.basic.LocalizedMessage original="Pay rate" locale="es" localized="Tarifa de pago"/>
+    <moqui.basic.LocalizedMessage original="End assignment" locale="es" localized="Terminar asignación"/>
+    <moqui.basic.LocalizedMessage original="End the pay assignment of ${employment.personName} to ${structureName}?" locale="es" localized="¿Terminar la asignación de pago de ${employment.personName} a ${structureName}?"/>
+    <moqui.basic.LocalizedMessage original="Edit tax profile" locale="es" localized="Editar perfil fiscal"/>
+    <moqui.basic.LocalizedMessage original="End ${benefitText} of ${employment.personName}?" locale="es" localized="¿Terminar ${benefitText} de ${employment.personName}?"/>
+    <moqui.basic.LocalizedMessage original="Ask to publish the draft of ${component.componentCode}? A published term is not changed afterwards." locale="es" localized="¿Pedir la publicación del borrador de ${component.componentCode}? Una condición publicada no se cambia después."/>
+    <moqui.basic.LocalizedMessage original="Start a draft" locale="es" localized="Iniciar un borrador"/>
+    <moqui.basic.LocalizedMessage original="Edit name" locale="es" localized="Editar nombre"/>
+    <moqui.basic.LocalizedMessage original="End ${component.componentCode}, ${component.componentName}?" locale="es" localized="¿Terminar ${component.componentCode}, ${component.componentName}?"/>
+    <moqui.basic.LocalizedMessage original="Remove the example ${exampleName}?" locale="es" localized="¿Quitar el ejemplo ${exampleName}?"/>
+    <moqui.basic.LocalizedMessage original="No example yet.${canEdit &amp;&amp; isDraft ? ' Add one: publishing needs an example that gives its amount.' : ''}" locale="es" localized="Aún no hay ejemplo.${canEdit &amp;&amp; isDraft ? ' Add one: publishing needs an example that gives its amount.' : ''}"/>
+    <moqui.basic.LocalizedMessage original="End the pay group ${group.groupName}?" locale="es" localized="¿Terminar el grupo de nómina ${group.groupName}?"/>
+    <moqui.basic.LocalizedMessage original="Prepare periods" locale="es" localized="Preparar periodos"/>
+    <moqui.basic.LocalizedMessage original="Prepare the next periods of ${group.groupName}?" locale="es" localized="¿Preparar los próximos periodos de ${group.groupName}?"/>
+    <moqui.basic.LocalizedMessage original="Recovery deduction: ${opened.componentText || 'Not set'}. Most a period: ${opened.capText}." locale="es" localized="Deducción de recuperación: ${opened.componentText || 'Not set'}. Máximo por periodo: ${opened.capText}."/>
+    <moqui.basic.LocalizedMessage original="Cancel this pay run?" locale="es" localized="¿Cancelar este ciclo de nómina?"/>
+    <moqui.basic.LocalizedMessage original="Bring in step with the group" locale="es" localized="Poner al día con el grupo"/>
+    <moqui.basic.LocalizedMessage original="Exclude ${personName} from this run?" locale="es" localized="¿Excluir a ${personName} de este ciclo?"/>
+    <moqui.basic.LocalizedMessage original="Prepare the pay inputs of ${runInfo.periodText}?" locale="es" localized="¿Preparar los datos de pago de ${runInfo.periodText}?"/>
+    <moqui.basic.LocalizedMessage original="${counts.calculated || 0} employees calculated, ${counts.excluded || 0} excluded, ${counts.error || 0} in error, ${counts.stale || 0} changed since calculated." locale="es" localized="${counts.calculated || 0} empleados calculados, ${counts.excluded || 0} excluidos, ${counts.error || 0} con error, ${counts.stale || 0} modificados desde el cálculo."/>
+    <moqui.basic.LocalizedMessage original="End ${structure.structureName}?" locale="es" localized="¿Terminar ${structure.structureName}?"/>
+    <moqui.basic.LocalizedMessage original="Remove the draft line of ${componentCode}?" locale="es" localized="¿Quitar la línea en borrador de ${componentCode}?"/>
+    <moqui.basic.LocalizedMessage original="End ${componentCode} in ${structure.structureName}?" locale="es" localized="¿Terminar ${componentCode} en ${structure.structureName}?"/>
+    <moqui.basic.LocalizedMessage original="New structure" locale="es" localized="Nueva estructura"/>
+    <moqui.basic.LocalizedMessage original="Issue the payslip of ${slip.personName}?" locale="es" localized="¿Emitir el recibo de nómina de ${slip.personName}?"/>
+    <moqui.basic.LocalizedMessage original="Correct pay" locale="es" localized="Corregir el pago"/>
+    <moqui.basic.LocalizedMessage original="Update progress" locale="es" localized="Actualizar avance"/>
+    <moqui.basic.LocalizedMessage original="Close ${title}? It is not changed after." locale="es" localized="¿Cerrar ${title}? No se cambia después."/>
+    <moqui.basic.LocalizedMessage original="Cancel ${title}?" locale="es" localized="¿Cancelar ${title}?"/>
+    <moqui.basic.LocalizedMessage original="New cycle" locale="es" localized="Nuevo ciclo"/>
+    <moqui.basic.LocalizedMessage original="Start ${participants.filter(row =&gt; !row.problem).length} reviews of ${previewing.cycleName}? Each person and reviewer is told." locale="es" localized="¿Iniciar ${participants.filter(row =&gt; !row.problem).length} evaluaciones de ${previewing.cycleName}? Se avisa a cada persona y a cada evaluador."/>
+    <moqui.basic.LocalizedMessage original="Close ${cycleName}? It starts no review after." locale="es" localized="¿Cerrar ${cycleName}? Después no inicia ninguna evaluación."/>
+    <moqui.basic.LocalizedMessage original="End the template ${templateName}? It starts no new cycle; its cycles and reviews are kept." locale="es" localized="¿Terminar la plantilla ${templateName}? No inicia ciclos nuevos; sus ciclos y evaluaciones se conservan."/>
+    <moqui.basic.LocalizedMessage original="Release the review of ${review.personName}? It is stored as it is now and the person reads it; it is not changed after." locale="es" localized="¿Publicar la evaluación de ${review.personName}? Se guarda tal como está ahora y la persona la lee; no se cambia después."/>
+    <moqui.basic.LocalizedMessage original="Finalize the review of ${review.personName}? ${review.approvalRequired ? 'It then waits for approval.' : 'You release it next.'}" locale="es" localized="¿Finalizar la evaluación de ${review.personName}? ${review.approvalRequired ? 'It then waits for approval.' : 'You release it next.'}"/>
+    <moqui.basic.LocalizedMessage original="Return self assessment" locale="es" localized="Devolver autoevaluación"/>
+    <moqui.basic.LocalizedMessage original="Return reviewer's assessment" locale="es" localized="Devolver la evaluación del evaluador"/>
+    <moqui.basic.LocalizedMessage original="Exclude the review of ${review.personName}?" locale="es" localized="¿Excluir la evaluación de ${review.personName}?"/>
+    <moqui.basic.LocalizedMessage original="Submit it? It is not changed after." locale="es" localized="¿Enviarlo? No se cambia después."/>
+    <moqui.basic.LocalizedMessage original="Review forms" locale="es" localized="Formularios de evaluación"/>
+    <moqui.basic.LocalizedMessage original="New approval rule" locale="es" localized="Nueva regla de aprobación"/>
+    <moqui.basic.LocalizedMessage original="Include ended rules" locale="es" localized="Incluir reglas terminadas"/>
+    <moqui.basic.LocalizedMessage original="Change this rule of ${organizationName}?" locale="es" localized="¿Cambiar esta regla de ${organizationName}?"/>
+    <moqui.basic.LocalizedMessage original="End the rule ${scopeText}, ${stepText} of ${organizationName}?" locale="es" localized="¿Terminar la regla ${scopeText}, ${stepText} de ${organizationName}?"/>
+    <moqui.basic.LocalizedMessage original="Schedule interview" locale="es" localized="Programar entrevista"/>
+    <moqui.basic.LocalizedMessage original="Move to stage" locale="es" localized="Mover a otra etapa"/>
+    <moqui.basic.LocalizedMessage original="Move the application of ${app.applicantName}?" locale="es" localized="¿Mover la solicitud de ${app.applicantName}?"/>
+    <moqui.basic.LocalizedMessage original="Edit application" locale="es" localized="Editar solicitud"/>
+    <moqui.basic.LocalizedMessage original="Choose what the panel reads" locale="es" localized="Elegir lo que lee el panel"/>
+    <moqui.basic.LocalizedMessage original="Offers" locale="es" localized="Ofertas"/>
+    <moqui.basic.LocalizedMessage original="Send the invitations of the interview of ${whenText} again? Who was told already is not told again." locale="es" localized="¿Enviar de nuevo las invitaciones de la entrevista del ${whenText}? A quien ya se avisó no se le avisa otra vez."/>
+    <moqui.basic.LocalizedMessage original="Cancel the interview of ${whenText} and tell the attendees?" locale="es" localized="¿Cancelar la entrevista del ${whenText} y avisar a los asistentes?"/>
+    <moqui.basic.LocalizedMessage original="Add application" locale="es" localized="Añadir solicitud"/>
+    <moqui.basic.LocalizedMessage original="Move the selected applications?" locale="es" localized="¿Mover las solicitudes seleccionadas?"/>
+    <moqui.basic.LocalizedMessage original="Edit profile" locale="es" localized="Editar perfil"/>
+    <moqui.basic.LocalizedMessage original="End ${jobClass.title}? Its positions keep it; no new position takes it." locale="es" localized="¿Terminar ${jobClass.title}? Sus puestos la conservan; ningún puesto nuevo la toma."/>
+    <moqui.basic.LocalizedMessage original="Remove ${skillName} from ${jobClass.title}? The requirement is ended and kept." locale="es" localized="¿Quitar ${skillName} de ${jobClass.title}? El requisito se termina y se conserva."/>
+    <moqui.basic.LocalizedMessage original="Submit the offer to ${offer.applicantName} for approval?" locale="es" localized="¿Enviar la oferta a ${offer.applicantName} para aprobación?"/>
+    <moqui.basic.LocalizedMessage original="Issue the offer to ${offer.applicantName}? Its letter is stored as it reads now and is not changed after." locale="es" localized="¿Emitir la oferta a ${offer.applicantName}? Su carta se guarda tal como está ahora y no se cambia después."/>
+    <moqui.basic.LocalizedMessage original="Refuse the offer to ${offer.applicantName}?" locale="es" localized="¿Rechazar la oferta a ${offer.applicantName}?"/>
+    <moqui.basic.LocalizedMessage original="Declined by the candidate" locale="es" localized="Declinada por el candidato"/>
+    <moqui.basic.LocalizedMessage original="Record that ${offer.applicantName} declined the offer?" locale="es" localized="¿Registrar que ${offer.applicantName} declinó la oferta?"/>
+    <moqui.basic.LocalizedMessage original="Reports to" locale="es" localized="Depende de"/>
+    <moqui.basic.LocalizedMessage original="Set pay" locale="es" localized="Establecer el pago"/>
+    <moqui.basic.LocalizedMessage original="Email the issued letter to ${offer.applicantName} again?" locale="es" localized="¿Enviar de nuevo por correo electrónico la carta emitida a ${offer.applicantName}?"/>
+    <moqui.basic.LocalizedMessage original="Withdraw the offer to ${offer.applicantName}?" locale="es" localized="¿Retirar la oferta a ${offer.applicantName}?"/>
+    <moqui.basic.LocalizedMessage original="This offer is not available" locale="es" localized="Esta oferta no está disponible"/>
+    <moqui.basic.LocalizedMessage original="This offer is issued: open its letter as it was stored, from the offer" locale="es" localized="Esta oferta ya se emitió: abra su carta tal como se guardó, desde la oferta"/>
+    <moqui.basic.LocalizedMessage original="New opening" locale="es" localized="Nueva vacante"/>
+    <moqui.basic.LocalizedMessage original="Open ${title} to applicants?" locale="es" localized="¿Abrir ${title} a candidatos?"/>
+    <moqui.basic.LocalizedMessage original="Close ${title}? It takes no new application; its applicants stay." locale="es" localized="¿Cerrar ${title}? No admite solicitudes nuevas; sus candidatos permanecen."/>
+    <moqui.basic.LocalizedMessage original="New band" locale="es" localized="Nuevo tramo"/>
+    <moqui.basic.LocalizedMessage original="Set a new band of ${gradeName} from the date given?" locale="es" localized="¿Fijar un nuevo tramo de ${gradeName} desde la fecha indicada?"/>
+    <moqui.basic.LocalizedMessage original="Approve the activation of ${position.positionName}?" locale="es" localized="¿Aprobar la activación de ${position.positionName}?"/>
+    <moqui.basic.LocalizedMessage original="Ask for the activation of ${position.positionName}?" locale="es" localized="¿Pedir la activación de ${position.positionName}?"/>
+    <moqui.basic.LocalizedMessage original="Save the terms of ${position.positionName}?" locale="es" localized="¿Guardar las condiciones de ${position.positionName}?"/>
+    <moqui.basic.LocalizedMessage original="Refuse the activation of ${position.positionName}?" locale="es" localized="¿Rechazar la activación de ${position.positionName}?"/>
+    <moqui.basic.LocalizedMessage original="End ${position.positionName}?" locale="es" localized="¿Terminar ${position.positionName}?"/>
+    <moqui.basic.LocalizedMessage original="New position" locale="es" localized="Nuevo puesto"/>
+    <moqui.basic.LocalizedMessage original="Recorded: ${day.firstInText || 'no in-punch'} to ${day.lastOutText || 'no out-punch'}${day.flagsText ? ' (' + day.flagsText.toLowerCase() + ')' : ''}. The punches stay as they are; the correction is the day's time once approved." locale="es" localized="Registrado: de ${day.firstInText || 'no in-punch'} a ${day.lastOutText || 'no out-punch'}${day.flagsText ? ' (' + day.flagsText.toLowerCase() + ')' : ''}. Los fichajes se quedan como están; la corrección es el tiempo del día una vez aprobada."/>
+    <moqui.basic.LocalizedMessage original="Refuse this correction?" locale="es" localized="¿Rechazar esta corrección?"/>
+    <moqui.basic.LocalizedMessage original="Withdraw the correction of ${day.attendanceDate}?" locale="es" localized="¿Retirar la corrección del ${day.attendanceDate}?"/>
+    <moqui.basic.LocalizedMessage original="Approve the corrections of the selected days?" locale="es" localized="¿Aprobar las correcciones de los días seleccionados?"/>
+    <moqui.basic.LocalizedMessage original="Turn clocking on" locale="es" localized="Activar el fichaje"/>
+    <moqui.basic.LocalizedMessage original="Employer's default" locale="es" localized="Valor predeterminado del empleador"/>
+    <moqui.basic.LocalizedMessage original="Turn clocking off for ${personName}?" locale="es" localized="¿Desactivar el fichaje para ${personName}?"/>
+    <moqui.basic.LocalizedMessage original="clocked in at" locale="es" localized="entrada registrada a las"/>
+    <moqui.basic.LocalizedMessage original="clocked out at" locale="es" localized="salida registrada a las"/>
+    <moqui.basic.LocalizedMessage original="Remove ${workEffortName} on ${dayText}?" locale="es" localized="¿Quitar ${workEffortName} del ${dayText}?"/>
+    <moqui.basic.LocalizedMessage original="Prepare the pay inputs of ${period.text}?" locale="es" localized="¿Preparar los datos de pago de ${period.text}?"/>
+    <moqui.basic.LocalizedMessage original="Resolve a day" locale="es" localized="Resolver un día"/>
+    <moqui.basic.LocalizedMessage original="Assign ${policy.policyName} to the employees chosen?" locale="es" localized="¿Asignar ${policy.policyName} a los empleados elegidos?"/>
+    <moqui.basic.LocalizedMessage original="Post the accruals due under ${policy.policyName}?" locale="es" localized="¿Contabilizar las acumulaciones pendientes según ${policy.policyName}?"/>
+    <moqui.basic.LocalizedMessage original="Close ${policy.policyName} on the date given?" locale="es" localized="¿Cerrar ${policy.policyName} en la fecha indicada?"/>
+    <moqui.basic.LocalizedMessage original="End the step from ${serviceMonthsFrom} months of service?" locale="es" localized="¿Terminar el paso desde ${serviceMonthsFrom} meses de servicio?"/>
+    <moqui.basic.LocalizedMessage original="End ${personName}'s assignment to ${policy.policyName}?" locale="es" localized="¿Terminar la asignación de ${personName} a ${policy.policyName}?"/>
+    <moqui.basic.LocalizedMessage original="Add blocked days" locale="es" localized="Añadir días bloqueados"/>
+    <moqui.basic.LocalizedMessage original="Cancel the days from ${fromDay} to ${thruDay}?" locale="es" localized="¿Cancelar los días del ${fromDay} al ${thruDay}?"/>
+    <moqui.basic.LocalizedMessage original="Cancel this leave now?" locale="es" localized="¿Cancelar este permiso ahora?"/>
+    <moqui.basic.LocalizedMessage original="Blocked from" locale="es" localized="Bloqueado desde"/>
+    <moqui.basic.LocalizedMessage original="Request ${preview.chargedAmount} ${unitWord} of ${preview.leaveTypeText}?" locale="es" localized="¿Solicitar ${preview.chargedAmount} ${unitWord} de ${preview.leaveTypeText}?"/>
+    <moqui.basic.LocalizedMessage original="h rostered" locale="es" localized="h en turnos"/>
+    <moqui.basic.LocalizedMessage original="On leave" locale="es" localized="De permiso"/>
+    <moqui.basic.LocalizedMessage original="The first 200 people are drawn; choose an employer to see the others." locale="es" localized="Se muestran las primeras 200 personas; elija un empleador para ver a las demás."/>
+    <moqui.basic.LocalizedMessage original="Remove this shift of {title}? A published shift's worker is told." locale="es" localized="¿Quitar este turno de {title}? Se avisa al trabajador si el turno está publicado."/>
+    <moqui.basic.LocalizedMessage original="Drag a shift to preview a move, or click a free time to add one; the dialog saves it. Publish tells the workers." locale="es" localized="Arrastre un turno para previsualizar un traslado, o haga clic en un tiempo libre para añadir uno; el diálogo lo guarda. Publicar avisa a los trabajadores."/>
+    <moqui.basic.LocalizedMessage original="Work location" locale="es" localized="Lugar de trabajo"/>
+    <moqui.basic.LocalizedMessage original="shift published" locale="es" localized="turno publicado"/>
+    <moqui.basic.LocalizedMessage original="shifts published" locale="es" localized="turnos publicados"/>
+    <moqui.basic.LocalizedMessage original="The shift roster opens in the browser app (the qvue render mode)." locale="es" localized="La lista de turnos se abre en la aplicación del navegador (el modo de presentación qvue)."/>
+    <moqui.basic.LocalizedMessage original="${employerText}${roster.fromDay} to ${roster.thruDay} · as of ${roster.nowText} (${roster.timeZone || ec.user.timeZone || 'server time'})" locale="es" localized="${employerText}${roster.fromDay} a ${roster.thruDay} · al ${roster.nowText} (${roster.timeZone || ec.user.timeZone || 'server time'})"/>
+    <moqui.basic.LocalizedMessage original="Remove this shift?" locale="es" localized="¿Quitar este turno?"/>
+    <moqui.basic.LocalizedMessage original="Record ${batch.readyCount} new events as attendance?" locale="es" localized="¿Registrar ${batch.readyCount} eventos nuevos como asistencia?"/>
+    <moqui.basic.LocalizedMessage original="Edit schedule" locale="es" localized="Editar horario"/>
+    <moqui.basic.LocalizedMessage original="End ${schedule.scheduleName} on the date given?" locale="es" localized="¿Terminar ${schedule.scheduleName} en la fecha indicada?"/>
+    <moqui.basic.LocalizedMessage original="Add working hours" locale="es" localized="Añadir horas de trabajo"/>
+    <moqui.basic.LocalizedMessage original="End ${dayText} ${startTime}–${endTime} on the date given?" locale="es" localized="¿Terminar ${dayText} ${startTime}–${endTime} en la fecha indicada?"/>
+    <moqui.basic.LocalizedMessage original="End ${schedule.scheduleName} for ${personName} from the date given?" locale="es" localized="¿Terminar ${schedule.scheduleName} para ${personName} desde la fecha indicada?"/>
+    <moqui.basic.LocalizedMessage original="Scorecard submitted" locale="es" localized="Hoja de puntuación enviada"/>
+    <moqui.basic.LocalizedMessage original="Shared with the panel" locale="es" localized="Compartido con el panel"/>
+    <moqui.basic.LocalizedMessage original="Only you and the opening's recruiters read your scorecard; the rest of the panel does not. You submit it once." locale="es" localized="Solo usted y los reclutadores de la vacante leen su hoja de puntuación; el resto del panel no. Se envía una sola vez."/>
+    <moqui.basic.LocalizedMessage original="Submit scorecard" locale="es" localized="Enviar hoja de puntuación"/>
+    <moqui.basic.LocalizedMessage original="Submit your scorecard? It is not changed after." locale="es" localized="¿Enviar su hoja de puntuación? No se cambia después."/>
+    <moqui.basic.LocalizedMessage original="Download statement" locale="es" localized="Descargar recibo"/>
+    <moqui.basic.LocalizedMessage original="Gross ${totalsText.gross} · net ${totalsText.net} · taxable ${totalsText.taxable} · taxable year to date as recorded ${totalsText.taxableYearToDate}" locale="es" localized="Bruto ${totalsText.gross} · neto ${totalsText.net} · gravable ${totalsText.taxable} · gravable acumulado del año según lo registrado ${totalsText.taxableYearToDate}"/>
+    <moqui.basic.LocalizedMessage original="Year to date" locale="es" localized="Acumulado del año"/>
+    <moqui.basic.LocalizedMessage original="${yearToDate.basisText}. Gross ${yearToDate.grossText}, net ${yearToDate.netText}." locale="es" localized="${yearToDate.basisText}. Bruto ${yearToDate.grossText}, neto ${yearToDate.netText}."/>
+    <moqui.basic.LocalizedMessage original="Original and corrections" locale="es" localized="Original y correcciones"/>
+    <moqui.basic.LocalizedMessage original="Quantity or amount" locale="es" localized="Cantidad o importe"/>
+    <moqui.basic.LocalizedMessage original="Scorecard" locale="es" localized="Hoja de puntuación"/>
+    <moqui.basic.LocalizedMessage original="Charged" locale="es" localized="Descontado"/>
+    <moqui.basic.LocalizedMessage original="Team calendar" locale="es" localized="Calendario del equipo"/>
+    <moqui.basic.LocalizedMessage original="This expense claim is not available" locale="es" localized="Este reclamo de gastos no está disponible"/>
+    <moqui.basic.LocalizedMessage original="No receipt" locale="es" localized="Sin recibo"/>
+    <moqui.basic.LocalizedMessage original="Department" locale="es" localized="Departamento"/>
+    <moqui.basic.LocalizedMessage original="Payments applied" locale="es" localized="Pagos aplicados"/>
+    <moqui.basic.LocalizedMessage original="Case ${requestId} is ${changed.stateText.toLowerCase()}" locale="es" localized="El caso ${requestId} está: ${changed.stateText.toLowerCase()}"/>
+    <moqui.basic.LocalizedMessage original="The task is asked; its assignee reads nothing of the case" locale="es" localized="La tarea está pedida; su responsable no lee nada del caso"/>
+    <moqui.basic.LocalizedMessage original="Case ${requestId} is not available: it does not exist, or you are not one of its people." locale="es" localized="El caso ${requestId} no está disponible: no existe, o usted no es una de sus personas."/>
+    <moqui.basic.LocalizedMessage original="Back to grievances" locale="es" localized="Volver a las quejas laborales"/>
+    <moqui.basic.LocalizedMessage original="Start work on case ${requestId}?" locale="es" localized="¿Empezar a trabajar en el caso ${requestId}?"/>
+    <moqui.basic.LocalizedMessage original="Resolve case ${requestId}" locale="es" localized="Resolver el caso ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="Its people read it" locale="es" localized="Lo leen sus personas"/>
+    <moqui.basic.LocalizedMessage original="Resolve case ${requestId}?" locale="es" localized="¿Resolver el caso ${requestId}?"/>
+    <moqui.basic.LocalizedMessage original="Reopen case ${requestId}?" locale="es" localized="¿Reabrir el caso ${requestId}?"/>
+    <moqui.basic.LocalizedMessage original="Withdraw case ${requestId}? Its handlers are told it is closed." locale="es" localized="¿Retirar el caso ${requestId}? Se avisa a sus responsables de que está cerrado."/>
+    <moqui.basic.LocalizedMessage original="Close without action" locale="es" localized="Cerrar sin medidas"/>
+    <moqui.basic.LocalizedMessage original="Close case ${requestId} without action" locale="es" localized="Cerrar el caso ${requestId} sin medidas"/>
+    <moqui.basic.LocalizedMessage original="Close case ${requestId} without action?" locale="es" localized="¿Cerrar el caso ${requestId} sin medidas?"/>
+    <moqui.basic.LocalizedMessage original="Add a handler" locale="es" localized="Añadir un responsable"/>
+    <moqui.basic.LocalizedMessage original="Add a handler to case ${requestId}" locale="es" localized="Añadir un responsable al caso ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="A case handler of the employer; they read the whole case." locale="es" localized="Un responsable de casos del empleador; lee el caso completo."/>
+    <moqui.basic.LocalizedMessage original="Handler" locale="es" localized="Responsable del caso"/>
+    <moqui.basic.LocalizedMessage original="Remove a handler" locale="es" localized="Quitar un responsable"/>
+    <moqui.basic.LocalizedMessage original="Remove a handler from case ${requestId}" locale="es" localized="Quitar un responsable del caso ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="Take this handler off case ${requestId}?" locale="es" localized="¿Quitar a este responsable del caso ${requestId}?"/>
+    <moqui.basic.LocalizedMessage original="Ask for work" locale="es" localized="Pedir un trabajo"/>
+    <moqui.basic.LocalizedMessage original="Ask someone for work on case ${requestId}" locale="es" localized="Pedir a alguien un trabajo para el caso ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="A task for someone, such as IT or facilities: they read the task alone, never the case. Name it in words that say nothing of the case." locale="es" localized="Una tarea para alguien, por ejemplo de TI o de instalaciones: solo lee la tarea, nunca el caso. Descríbala con palabras que no digan nada del caso."/>
+    <moqui.basic.LocalizedMessage original="Happened ${pc.incidentDateText}" locale="es" localized="Ocurrió el ${pc.incidentDateText}"/>
+    <moqui.basic.LocalizedMessage original="Contact: ${pc.contactPreference}" locale="es" localized="Contacto: ${pc.contactPreference}"/>
+    <moqui.basic.LocalizedMessage original="Notes here are read by the case's people alone." locale="es" localized="Las notas de aquí solo las leen las personas del caso."/>
+    <moqui.basic.LocalizedMessage original="Filed by ${pc.filedByText}" locale="es" localized="Presentado por ${pc.filedByText}"/>
+    <moqui.basic.LocalizedMessage original="Handled by ${pc.handlersText}" locale="es" localized="Atendido por ${pc.handlersText}"/>
+    <moqui.basic.LocalizedMessage original="Work asked of others" locale="es" localized="Trabajo pedido a otros"/>
+    <moqui.basic.LocalizedMessage original="No work asked of others. Ask for work in More asks someone for a task without showing them the case." locale="es" localized="No se ha pedido trabajo a otros. Pedir un trabajo, en Más, pide una tarea a alguien sin mostrarle el caso."/>
+    <moqui.basic.LocalizedMessage original="Emergency contacts" locale="es" localized="Contactos de emergencia"/>
+    <moqui.basic.LocalizedMessage original="Add an emergency contact for ${contactOwnerName}" locale="es" localized="Añadir un contacto de emergencia para ${contactOwnerName}"/>
+    <moqui.basic.LocalizedMessage original="Relation" locale="es" localized="Relación"/>
+    <moqui.basic.LocalizedMessage original="Such as spouse, parent or friend" locale="es" localized="Por ejemplo cónyuge, padre, madre o amistad"/>
+    <moqui.basic.LocalizedMessage original="Edit the emergency contact ${name}" locale="es" localized="Editar el contacto de emergencia ${name}"/>
+    <moqui.basic.LocalizedMessage original="End the emergency contact ${name}" locale="es" localized="Finalizar el contacto de emergencia ${name}"/>
+    <moqui.basic.LocalizedMessage original="${name} is no longer an emergency contact of ${contactOwnerName} from now; the record is kept." locale="es" localized="${name} deja de ser contacto de emergencia de ${contactOwnerName} desde ahora; el registro se conserva."/>
+    <moqui.basic.LocalizedMessage original="End the emergency contact ${name}?" locale="es" localized="¿Finalizar el contacto de emergencia ${name}?"/>
+    <moqui.basic.LocalizedMessage original="No emergency contact is recorded." locale="es" localized="No hay ningún contacto de emergencia registrado."/>
+    <moqui.basic.LocalizedMessage original="Custody" locale="es" localized="Custodia"/>
+    <moqui.basic.LocalizedMessage original="Return ${peopleEquipment.asset.assetName} from ${holderName}" locale="es" localized="Devolver ${peopleEquipment.asset.assetName} de ${holderName}"/>
+    <moqui.basic.LocalizedMessage original="The equipment goes to the person receiving it; the holding of ${holderName} ends now and its return task is completed." locale="es" localized="El equipo pasa a la persona que lo recibe; la tenencia de ${holderName} termina ahora y su tarea de devolución se completa."/>
+    <moqui.basic.LocalizedMessage original="An employee of the employer, who now holds it" locale="es" localized="Un empleado del empleador, que pasa a tenerlo"/>
+    <moqui.basic.LocalizedMessage original="Return ${peopleEquipment.asset.assetName} from ${holderName}?" locale="es" localized="¿Devolver ${peopleEquipment.asset.assetName} de ${holderName}?"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${invoiceId} is not available: it is no expense claim of an employer whose expenses you manage, nor a pay obligation of an employer whose payroll you read." locale="es" localized="La factura ${invoiceId} no está disponible: no es un reclamo de gastos de un empleador cuyos gastos usted gestione, ni una obligación de pago de un empleador cuya nómina usted lea."/>
+    <moqui.basic.LocalizedMessage original="Back to payroll" locale="es" localized="Volver a la nómina"/>
+    <moqui.basic.LocalizedMessage original="Expense claim invoice ${invoiceId}" locale="es" localized="Factura del reclamo de gastos ${invoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Settled through ${peopleClaim.claim.reservedRouteText || peopleClaim.claim.routeText}." locale="es" localized="Liquidado mediante ${peopleClaim.claim.reservedRouteText || peopleClaim.claim.routeText}."/>
+    <moqui.basic.LocalizedMessage original="${peopleObligation.obligation.kindText} invoice ${invoiceId}" locale="es" localized="Factura de ${peopleObligation.obligation.kindText} ${invoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Open the pay run" locale="es" localized="Abrir el ciclo de nómina"/>
+    <moqui.basic.LocalizedMessage original="Open the payslip" locale="es" localized="Abrir el recibo de nómina"/>
+    <moqui.basic.LocalizedMessage original="From ${peopleObligation.invoice?.fromName} to ${peopleObligation.invoice?.toName}, due ${peopleObligation.invoice?.dueDateText}. Accounting approves, posts and pays it." locale="es" localized="De ${peopleObligation.invoice?.fromName} a ${peopleObligation.invoice?.toName}, vence el ${peopleObligation.invoice?.dueDateText}. Contabilidad la aprueba, la contabiliza y la paga."/>
+    <moqui.basic.LocalizedMessage original="Week of ${week.title}" locale="es" localized="Semana de ${week.title}"/>
+    <moqui.basic.LocalizedMessage original="No one to roster in these days." locale="es" localized="No hay nadie a quien asignar turnos en estos días."/>
+    <moqui.basic.LocalizedMessage original="Exit interview recorded" locale="es" localized="Entrevista de salida registrada"/>
+    <moqui.basic.LocalizedMessage original="Read only: you are not one of this task's people." locale="es" localized="Solo lectura: usted no es una de las personas de esta tarea."/>
+    <moqui.basic.LocalizedMessage original="Protected: kept off phones." locale="es" localized="Protegido: no se guarda en teléfonos."/>
+    <moqui.basic.LocalizedMessage original="Equipment:" locale="es" localized="Equipo:"/>
+    <moqui.basic.LocalizedMessage original="Ending the holding on the equipment's page, or a custody change elsewhere, completes this task." locale="es" localized="Esta tarea se completa al terminar la tenencia en la página del equipo, o con un cambio de custodia en otro lugar."/>
+    <moqui.basic.LocalizedMessage original="Exit interview: ${pplContext.exitInterview.stateText}" locale="es" localized="Entrevista de salida: ${pplContext.exitInterview.stateText}"/>
+    <moqui.basic.LocalizedMessage original="Record the leaver's answers once: HR of the employer reads them, the leaver does not." locale="es" localized="Registre una sola vez las respuestas de quien se va: las lee Recursos Humanos del empleador, no la persona que se va."/>
+    <moqui.basic.LocalizedMessage original="Record exit interview" locale="es" localized="Registrar entrevista de salida"/>
+    <moqui.basic.LocalizedMessage original="Record the exit interview? It is not changed after." locale="es" localized="¿Registrar la entrevista de salida? No se cambia después."/>
+    <moqui.basic.LocalizedMessage original="Account request: ${pplContext.access.statusText}" locale="es" localized="Solicitud de cuenta: ${pplContext.access.statusText}"/>
+    <moqui.basic.LocalizedMessage original="The checklist's other tasks" locale="es" localized="Las demás tareas de la lista de comprobación"/>
+    <moqui.basic.LocalizedMessage original="Qualification rejected" locale="es" localized="Cualificación rechazada"/>
+    <moqui.basic.LocalizedMessage original="Qualification revoked" locale="es" localized="Cualificación revocada"/>
+    <moqui.basic.LocalizedMessage original="Qualification verified" locale="es" localized="Cualificación verificada"/>
+    <moqui.basic.LocalizedMessage original=" Add qualification submits a certificate, licence or document for verification." locale="es" localized=" Añadir cualificación envía un certificado, una licencia o un documento para su verificación."/>
+    <moqui.basic.LocalizedMessage original=" weeks short" locale="es" localized=" semanas sin horas suficientes"/>
+    <moqui.basic.LocalizedMessage original="Course ended" locale="es" localized="Curso finalizado"/>
+    <moqui.basic.LocalizedMessage original="Course saved" locale="es" localized="Curso guardado"/>
+    <moqui.basic.LocalizedMessage original="No certificate was issued for this training." locale="es" localized="No se emitió ningún certificado para esta capacitación."/>
+    <moqui.basic.LocalizedMessage original="This certificate is not available." locale="es" localized="Este certificado no está disponible."/>
+    <moqui.basic.LocalizedMessage original="Session saved" locale="es" localized="Sesión guardada"/>
+    <moqui.basic.LocalizedMessage original="Marked attended" locale="es" localized="Asistencia registrada"/>
+    <moqui.basic.LocalizedMessage original="Marked absent" locale="es" localized="Ausencia registrada"/>
+    <moqui.basic.LocalizedMessage original="Passed: the training is completed" locale="es" localized="Aprobada: la capacitación está completada"/>
+    <moqui.basic.LocalizedMessage original="Failed: the result is kept, and another attempt may follow" locale="es" localized="No aprobada: el resultado se conserva y puede haber otro intento"/>
+    <moqui.basic.LocalizedMessage original=" attempts)" locale="es" localized=" intentos)"/>
+    <moqui.basic.LocalizedMessage original="No one holds a place yet." locale="es" localized="Nadie tiene plaza todavía."/>
+    <moqui.basic.LocalizedMessage original="You hold no place in this session." locale="es" localized="Usted no tiene plaza en esta sesión."/>
+    <moqui.basic.LocalizedMessage original=" and grants " locale="es" localized=" y otorga "/>
+    <moqui.basic.LocalizedMessage original="Checklist ended" locale="es" localized="Lista de comprobación finalizada"/>
+    <moqui.basic.LocalizedMessage original="Checklist saved" locale="es" localized="Lista de comprobación guardada"/>
+    <moqui.basic.LocalizedMessage original="Step ended" locale="es" localized="Paso finalizado"/>
+    <moqui.basic.LocalizedMessage original="Step saved" locale="es" localized="Paso guardado"/>
+    <moqui.basic.LocalizedMessage original=" Raise a concern files one, in confidence, with the case handlers of your employer." locale="es" localized=" Plantear una inquietud presenta uno, de forma confidencial, ante los responsables de casos de su empleador."/>
+    <moqui.basic.LocalizedMessage original="no manager" locale="es" localized="ningún gerente"/>
+    <moqui.basic.LocalizedMessage original=" person moved" locale="es" localized=" persona trasladada"/>
+    <moqui.basic.LocalizedMessage original=" people moved" locale="es" localized=" personas trasladadas"/>
+    <moqui.basic.LocalizedMessage original="Its people move to the department you choose. Move or end its positions, and the units under it, first." locale="es" localized="Sus personas pasan al departamento que elija. Traslade o finalice antes sus puestos y las unidades que dependen de ella."/>
+    <moqui.basic.LocalizedMessage original="Its memberships end." locale="es" localized="Sus membresías finalizan."/>
+    <moqui.basic.LocalizedMessage original="Already done" locale="es" localized="Ya estaba hecho"/>
+    <moqui.basic.LocalizedMessage original="Advance " locale="es" localized="Anticipo "/>
+    <moqui.basic.LocalizedMessage original="Already waiting for approval" locale="es" localized="Ya espera aprobación"/>
+    <moqui.basic.LocalizedMessage original="Submitted: it waits for approval" locale="es" localized="Enviado: espera aprobación"/>
+    <moqui.basic.LocalizedMessage original=" expenses have no receipt." locale="es" localized=" gastos no tienen recibo."/>
+    <moqui.basic.LocalizedMessage original=" (to review)" locale="es" localized=" (por revisar)"/>
+    <moqui.basic.LocalizedMessage original=" adjustments made" locale="es" localized=" ajustes creados"/>
+    <moqui.basic.LocalizedMessage original="Adjustment made" locale="es" localized="Ajuste creado"/>
+    <moqui.basic.LocalizedMessage original="Adjustment withdrawn" locale="es" localized="Ajuste retirado"/>
+    <moqui.basic.LocalizedMessage original="Adjustment changed; it waits for approval again" locale="es" localized="Ajuste cambiado; vuelve a esperar aprobación"/>
+    <moqui.basic.LocalizedMessage original="Adjustment refused" locale="es" localized="Ajuste rechazado"/>
+    <moqui.basic.LocalizedMessage original="Adjustment approved" locale="es" localized="Ajuste aprobado"/>
+    <moqui.basic.LocalizedMessage original=" and the rest of its recurrence" locale="es" localized=" y el resto de su recurrencia"/>
+    <moqui.basic.LocalizedMessage original="No adjustment waits for your decision." locale="es" localized="Ningún ajuste espera su decisión."/>
+    <moqui.basic.LocalizedMessage original="No adjustment matches." locale="es" localized="Ningún ajuste coincide."/>
+    <moqui.basic.LocalizedMessage original=" New adjustment pays an earning or a deduction once or each period." locale="es" localized=" Nuevo ajuste paga un ingreso o aplica una deducción una vez o cada período."/>
+    <moqui.basic.LocalizedMessage original="Benefit ended" locale="es" localized="Prestación finalizada"/>
+    <moqui.basic.LocalizedMessage original="Benefit added" locale="es" localized="Prestación añadida"/>
+    <moqui.basic.LocalizedMessage original=" Assign pay puts employees on a pay structure and group." locale="es" localized=" Asignar pago incorpora empleados a una estructura de pago y a un grupo."/>
+    <moqui.basic.LocalizedMessage original=" Assign pay puts them on a structure and group." locale="es" localized=" Asignar pago lo incorpora a una estructura y a un grupo."/>
+    <moqui.basic.LocalizedMessage original=", from " locale="es" localized=", desde "/>
+    <moqui.basic.LocalizedMessage original=": no profile yet" locale="es" localized=": aún sin perfil"/>
+    <moqui.basic.LocalizedMessage original="Component ended" locale="es" localized="Componente finalizado"/>
+    <moqui.basic.LocalizedMessage original="Component saved" locale="es" localized="Componente guardado"/>
+    <moqui.basic.LocalizedMessage original="Example removed" locale="es" localized="Ejemplo quitado"/>
+    <moqui.basic.LocalizedMessage original="Example saved" locale="es" localized="Ejemplo guardado"/>
+    <moqui.basic.LocalizedMessage original="Publishing refused" locale="es" localized="Publicación rechazada"/>
+    <moqui.basic.LocalizedMessage original="Every example gives its amount." locale="es" localized="Todos los ejemplos dan su importe."/>
+    <moqui.basic.LocalizedMessage original="Not every example gives its amount yet: publishing is refused until they do." locale="es" localized="No todos los ejemplos dan su importe todavía: la publicación se rechaza hasta que lo hagan."/>
+    <moqui.basic.LocalizedMessage original="Asked by " locale="es" localized="Solicitado por "/>
+    <moqui.basic.LocalizedMessage original="Draft terms" locale="es" localized="Términos en borrador"/>
+    <moqui.basic.LocalizedMessage original="Terms " locale="es" localized="Términos "/>
+    <moqui.basic.LocalizedMessage original="Edit calculation" locale="es" localized="Editar cálculo"/>
+    <moqui.basic.LocalizedMessage original="Set calculation" locale="es" localized="Definir cálculo"/>
+    <moqui.basic.LocalizedMessage original=" Set one with Set calculation." locale="es" localized=" Defina uno con Definir cálculo."/>
+    <moqui.basic.LocalizedMessage original=" Add one: publishing needs an example that gives its amount." locale="es" localized=" Añada uno: publicar requiere un ejemplo que dé su importe."/>
+    <moqui.basic.LocalizedMessage original=" Start one with New component." locale="es" localized=" Empiece uno con Componente nuevo."/>
+    <moqui.basic.LocalizedMessage original="Pay group ended" locale="es" localized="Grupo de nómina finalizado"/>
+    <moqui.basic.LocalizedMessage original="Pay group saved" locale="es" localized="Grupo de nómina guardado"/>
+    <moqui.basic.LocalizedMessage original="Pay group created" locale="es" localized="Grupo de nómina creado"/>
+    <moqui.basic.LocalizedMessage original=" Start one with New pay group." locale="es" localized=" Empiece uno con Nuevo grupo de nómina."/>
+    <moqui.basic.LocalizedMessage original=" Prepare them with Prepare periods." locale="es" localized=" Prepárelos con Preparar periodos."/>
+    <moqui.basic.LocalizedMessage original=" still to calculate: calculate again to go on" locale="es" localized=" aún por calcular: calcule de nuevo para continuar"/>
+    <moqui.basic.LocalizedMessage original=" not issued: issue them from the payslip" locale="es" localized=" sin emitir: emítalos desde el recibo de nómina"/>
+    <moqui.basic.LocalizedMessage original="Finalize again" locale="es" localized="Finalizar de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Structure ended" locale="es" localized="Estructura finalizada"/>
+    <moqui.basic.LocalizedMessage original="Structure saved" locale="es" localized="Estructura guardada"/>
+    <moqui.basic.LocalizedMessage original="Component removed" locale="es" localized="Componente quitado"/>
+    <moqui.basic.LocalizedMessage original="Component changed" locale="es" localized="Componente cambiado"/>
+    <moqui.basic.LocalizedMessage original="Component added" locale="es" localized="Componente añadido"/>
+    <moqui.basic.LocalizedMessage original=" through " locale="es" localized=" hasta el "/>
+    <moqui.basic.LocalizedMessage original=" Add one with Add component." locale="es" localized=" Añada uno con Añadir componente."/>
+    <moqui.basic.LocalizedMessage original=" (no total)" locale="es" localized=" (sin total)"/>
+    <moqui.basic.LocalizedMessage original="Computed" locale="es" localized="Calculado"/>
+    <moqui.basic.LocalizedMessage original=" (not blocking)" locale="es" localized=" (no bloquea)"/>
+    <moqui.basic.LocalizedMessage original=" Start one with New structure." locale="es" localized=" Empiece una con Nueva estructura."/>
+    <moqui.basic.LocalizedMessage original=" (here)" locale="es" localized=" (aquí)"/>
+    <moqui.basic.LocalizedMessage original="Export a period's approved inputs" locale="es" localized="Exportar las entradas aprobadas de un período"/>
+    <moqui.basic.LocalizedMessage original="Import payroll history" locale="es" localized="Importar historial de nómina"/>
+    <moqui.basic.LocalizedMessage original="Import a processor's results" locale="es" localized="Importar los resultados de un procesador"/>
+    <moqui.basic.LocalizedMessage original="Processor" locale="es" localized="Procesador"/>
+    <moqui.basic.LocalizedMessage original="Source system" locale="es" localized="Sistema de origen"/>
+    <moqui.basic.LocalizedMessage original="Employees signed off" locale="es" localized="Empleados con visto bueno"/>
+    <moqui.basic.LocalizedMessage original="Records signed off" locale="es" localized="Registros con visto bueno"/>
+    <moqui.basic.LocalizedMessage original="Reconcile again" locale="es" localized="Conciliar de nuevo"/>
+    <moqui.basic.LocalizedMessage original="The inputs are as previewed." locale="es" localized="Las entradas están como en la vista previa."/>
+    <moqui.basic.LocalizedMessage original="No difference from what was signed off." locale="es" localized="Sin diferencias con lo que recibió el visto bueno."/>
+    <moqui.basic.LocalizedMessage original="Input or component" locale="es" localized="Entrada o componente"/>
+    <moqui.basic.LocalizedMessage original="Pay record" locale="es" localized="Registro de pago"/>
+    <moqui.basic.LocalizedMessage original="Correction payslip" locale="es" localized="Recibo de nómina de corrección"/>
+    <moqui.basic.LocalizedMessage original="Goal cancelled" locale="es" localized="Objetivo cancelado"/>
+    <moqui.basic.LocalizedMessage original="Goal closed" locale="es" localized="Objetivo cerrado"/>
+    <moqui.basic.LocalizedMessage original="Goal saved" locale="es" localized="Objetivo guardado"/>
+    <moqui.basic.LocalizedMessage original="Goal added" locale="es" localized="Objetivo añadido"/>
+    <moqui.basic.LocalizedMessage original=" (part of " locale="es" localized=" (parte de "/>
+    <moqui.basic.LocalizedMessage original="Cycle closed" locale="es" localized="Ciclo cerrado"/>
+    <moqui.basic.LocalizedMessage original="Cycle saved" locale="es" localized="Ciclo guardado"/>
+    <moqui.basic.LocalizedMessage original="Cycle added: preview it, then start its reviews" locale="es" localized="Ciclo añadido: véalo en vista previa y luego inicie sus evaluaciones"/>
+    <moqui.basic.LocalizedMessage original="Template ended" locale="es" localized="Plantilla finalizada"/>
+    <moqui.basic.LocalizedMessage original=" reviews are not released yet; closing excludes them, with your reason." locale="es" localized=" evaluaciones aún no se han liberado; al cerrar se excluyen, con su motivo."/>
+    <moqui.basic.LocalizedMessage original="Every review is released or excluded." locale="es" localized="Todas las evaluaciones están liberadas o excluidas."/>
+    <moqui.basic.LocalizedMessage original="Feedback asked for" locale="es" localized="Comentarios solicitados"/>
+    <moqui.basic.LocalizedMessage original="Feedback withdrawn" locale="es" localized="Comentarios retirados"/>
+    <moqui.basic.LocalizedMessage original="Reviewer changed" locale="es" localized="Revisor cambiado"/>
+    <moqui.basic.LocalizedMessage original="Note removed" locale="es" localized="Nota quitada"/>
+    <moqui.basic.LocalizedMessage original="Note saved" locale="es" localized="Nota guardada"/>
+    <moqui.basic.LocalizedMessage original="It then waits for approval." locale="es" localized="Después espera aprobación."/>
+    <moqui.basic.LocalizedMessage original="You release it next." locale="es" localized="El siguiente paso es que usted la libere."/>
+    <moqui.basic.LocalizedMessage original=", and the person once the review is released, with who gave it" locale="es" localized=", y también la persona una vez liberada la evaluación, junto con quién los dio"/>
+    <moqui.basic.LocalizedMessage original="Your self assessment" locale="es" localized="Su autoevaluación"/>
+    <moqui.basic.LocalizedMessage original="Your assessment of " locale="es" localized="Su evaluación de "/>
+    <moqui.basic.LocalizedMessage original="Your feedback on " locale="es" localized="Sus comentarios sobre "/>
+    <moqui.basic.LocalizedMessage original="Your reviewer reads it; you submit it once." locale="es" localized="Su revisor la lee; usted la envía una sola vez."/>
+    <moqui.basic.LocalizedMessage original=" reads it once the review is released; you submit it once." locale="es" localized=" la lee una vez liberada la evaluación; usted la envía una sola vez."/>
+    <moqui.basic.LocalizedMessage original="The reviewer who asked reads it; you submit it once." locale="es" localized="El revisor que los pidió los lee; usted los envía una sola vez."/>
+    <moqui.basic.LocalizedMessage original="This review is not released yet." locale="es" localized="Esta evaluación aún no se ha liberado."/>
+    <moqui.basic.LocalizedMessage original="This review is not available." locale="es" localized="Esta evaluación no está disponible."/>
+    <moqui.basic.LocalizedMessage original="This report is not available for these choices." locale="es" localized="Este informe no está disponible para estas opciones."/>
+    <moqui.basic.LocalizedMessage original="Rule ended" locale="es" localized="Regla finalizada"/>
+    <moqui.basic.LocalizedMessage original="No file is shared with the panel: it reads the name of the applicant and the opening only." locale="es" localized="No se comparte ningún archivo con el panel de entrevista: solo lee el nombre del candidato y la vacante."/>
+    <moqui.basic.LocalizedMessage original="The recruiter shared no material with the panel." locale="es" localized="El reclutador no compartió material con el panel de entrevista."/>
+    <moqui.basic.LocalizedMessage original=" Schedule one: the panel each get the scorecard." locale="es" localized=" Programe una: cada miembro del panel recibe la hoja de puntuación."/>
+    <moqui.basic.LocalizedMessage original="Application recorded; the person has another open application, flagged for review" locale="es" localized="Solicitud registrada; la persona tiene otra solicitud abierta, marcada para revisión"/>
+    <moqui.basic.LocalizedMessage original="Application recorded" locale="es" localized="Solicitud registrada"/>
+    <moqui.basic.LocalizedMessage original=" Record one with Add application, or let an opening take them by mail." locale="es" localized=" Registre una con Añadir solicitud, o deje que una vacante las reciba por correo."/>
+    <moqui.basic.LocalizedMessage original="Skill removed" locale="es" localized="Habilidad quitada"/>
+    <moqui.basic.LocalizedMessage original="Requirement changed" locale="es" localized="Requisito cambiado"/>
+    <moqui.basic.LocalizedMessage original="Skill added" locale="es" localized="Habilidad añadida"/>
+    <moqui.basic.LocalizedMessage original=" positions" locale="es" localized=" puestos"/>
+    <moqui.basic.LocalizedMessage original=" Add the skills the work needs." locale="es" localized=" Añada las habilidades que el trabajo necesita."/>
+    <moqui.basic.LocalizedMessage original=" Start one with New job class." locale="es" localized=" Empiece una con Nueva clase de puesto."/>
+    <moqui.basic.LocalizedMessage original="Terms saved; the offer is a draft to submit" locale="es" localized="Términos guardados; la oferta es un borrador por enviar"/>
+    <moqui.basic.LocalizedMessage original="Terms saved" locale="es" localized="Términos guardados"/>
+    <moqui.basic.LocalizedMessage original="Pay saved" locale="es" localized="Pago guardado"/>
+    <moqui.basic.LocalizedMessage original="Not approved" locale="es" localized="No aprobada"/>
+    <moqui.basic.LocalizedMessage original="Opening open" locale="es" localized="Vacante abierta"/>
+    <moqui.basic.LocalizedMessage original="Opening closed" locale="es" localized="Vacante cerrada"/>
+    <moqui.basic.LocalizedMessage original="Opening saved" locale="es" localized="Vacante guardada"/>
+    <moqui.basic.LocalizedMessage original=" Open one with New opening over an approved seat." locale="es" localized=" Abra una con Nueva vacante sobre una plaza aprobada."/>
+    <moqui.basic.LocalizedMessage original="Band set" locale="es" localized="Banda fijada"/>
+    <moqui.basic.LocalizedMessage original="Pay grade created" locale="es" localized="Grado salarial creado"/>
+    <moqui.basic.LocalizedMessage original=" Start one with New pay grade." locale="es" localized=" Empiece uno con Nuevo grado salarial."/>
+    <moqui.basic.LocalizedMessage original="Activation asked for; no one may decide it yet, so it waits" locale="es" localized="Activación solicitada; aún nadie puede decidirla, así que queda en espera"/>
+    <moqui.basic.LocalizedMessage original="Activation asked for" locale="es" localized="Activación solicitada"/>
+    <moqui.basic.LocalizedMessage original="Approved; the position is active" locale="es" localized="Aprobado; el puesto está activo"/>
+    <moqui.basic.LocalizedMessage original=" Plan one with New position." locale="es" localized=" Planifique uno con Nuevo puesto."/>
+    <moqui.basic.LocalizedMessage original="Clocking is on" locale="es" localized="El fichaje está activado"/>
+    <moqui.basic.LocalizedMessage original="Clocking is off" locale="es" localized="El fichaje está desactivado"/>
+    <moqui.basic.LocalizedMessage original="This day is not available to you." locale="es" localized="Este día no está disponible para usted."/>
+    <moqui.basic.LocalizedMessage original="no in-punch" locale="es" localized="sin fichaje de entrada"/>
+    <moqui.basic.LocalizedMessage original="no out-punch" locale="es" localized="sin fichaje de salida"/>
+    <moqui.basic.LocalizedMessage original="they clock" locale="es" localized="fichan"/>
+    <moqui.basic.LocalizedMessage original="they do not clock" locale="es" localized="no fichan"/>
+    <moqui.basic.LocalizedMessage original="Calendar renamed" locale="es" localized="Calendario renombrado"/>
+    <moqui.basic.LocalizedMessage original="Calendar created" locale="es" localized="Calendario creado"/>
+    <moqui.basic.LocalizedMessage original="Holiday removed" locale="es" localized="Día festivo quitado"/>
+    <moqui.basic.LocalizedMessage original="Holiday changed" locale="es" localized="Día festivo cambiado"/>
+    <moqui.basic.LocalizedMessage original="Holiday added" locale="es" localized="Día festivo añadido"/>
+    <moqui.basic.LocalizedMessage original=" Start one with New calendar." locale="es" localized=" Empiece uno con Nuevo calendario."/>
+    <moqui.basic.LocalizedMessage original=" Start one with New policy." locale="es" localized=" Empiece una con Nueva política."/>
+    <moqui.basic.LocalizedMessage original="Policy closed" locale="es" localized="Política cerrada"/>
+    <moqui.basic.LocalizedMessage original="Policy saved" locale="es" localized="Política guardada"/>
+    <moqui.basic.LocalizedMessage original="Accrual step ended" locale="es" localized="Paso de acumulación finalizado"/>
+    <moqui.basic.LocalizedMessage original="Accrual step changed" locale="es" localized="Paso de acumulación cambiado"/>
+    <moqui.basic.LocalizedMessage original="Accrual step added" locale="es" localized="Paso de acumulación añadido"/>
+    <moqui.basic.LocalizedMessage original="Blocked days cancelled" locale="es" localized="Días bloqueados cancelados"/>
+    <moqui.basic.LocalizedMessage original="Blocked days added" locale="es" localized="Días bloqueados añadidos"/>
+    <moqui.basic.LocalizedMessage original=" Assign it to employees from a date." locale="es" localized=" Asígnela a empleados a partir de una fecha."/>
+    <moqui.basic.LocalizedMessage original="Approving gives back what was taken and frees the days." locale="es" localized="Al aprobar se devuelve lo tomado y se liberan los días."/>
+    <moqui.basic.LocalizedMessage original="The days are counted again and the balance checked with the other requests waiting; the leave is then taken." locale="es" localized="Los días se cuentan de nuevo y el saldo se comprueba con las demás solicitudes en espera; entonces se toma el permiso."/>
+    <moqui.basic.LocalizedMessage original=", which keeps no balance" locale="es" localized=", que no lleva saldo"/>
+    <moqui.basic.LocalizedMessage original="server time" locale="es" localized="hora del servidor"/>
+    <moqui.basic.LocalizedMessage original="shift" locale="es" localized="turno"/>
+    <moqui.basic.LocalizedMessage original="shifts" locale="es" localized="turnos"/>
+    <moqui.basic.LocalizedMessage original="; only the first 200 people" locale="es" localized="; solo las primeras 200 personas"/>
+    <moqui.basic.LocalizedMessage original="Schedule ended" locale="es" localized="Horario finalizado"/>
+    <moqui.basic.LocalizedMessage original="Working hours ended" locale="es" localized="Horas de trabajo finalizadas"/>
+    <moqui.basic.LocalizedMessage original="Working hours changed" locale="es" localized="Horas de trabajo cambiadas"/>
+    <moqui.basic.LocalizedMessage original="Working hours added" locale="es" localized="Horas de trabajo añadidas"/>
+    <moqui.basic.LocalizedMessage original="Schedule ended for the employee" locale="es" localized="Horario finalizado para el empleado"/>
+    <moqui.basic.LocalizedMessage original="Schedule assigned" locale="es" localized="Horario asignado"/>
+    <moqui.basic.LocalizedMessage original=" (next day)" locale="es" localized=" (día siguiente)"/>
+    <moqui.basic.LocalizedMessage original=" Add them with Add working hours." locale="es" localized=" Añádalas con Añadir horas de trabajo."/>
+    <moqui.basic.LocalizedMessage original="The schedule's" locale="es" localized="El del horario"/>
+    <moqui.basic.LocalizedMessage original=" Assign it to employees with Assign." locale="es" localized=" Asígnelo a empleados con Asignar."/>
+    <moqui.basic.LocalizedMessage original="Schedule copied" locale="es" localized="Horario copiado"/>
+    <moqui.basic.LocalizedMessage original="Schedule created" locale="es" localized="Horario creado"/>
+    <moqui.basic.LocalizedMessage original=" Start one with New schedule." locale="es" localized=" Empiece uno con Nueva programación."/>
+    <moqui.basic.LocalizedMessage original="Set my PIN" locale="es" localized="Establecer mi PIN"/>
+    <moqui.basic.LocalizedMessage original="Change my PIN" locale="es" localized="Cambiar mi PIN"/>
+    <moqui.basic.LocalizedMessage original="The handler is off the case" locale="es" localized="El responsable ya no lleva el caso"/>
+    <moqui.basic.LocalizedMessage original="The handler is on the case" locale="es" localized="El responsable lleva el caso"/>
+    <moqui.basic.LocalizedMessage original="Nothing more was written." locale="es" localized="No se escribió nada más."/>
+    <moqui.basic.LocalizedMessage original="Clocked in" locale="es" localized="Entrada fichada"/>
+    <moqui.basic.LocalizedMessage original="Clocked out" locale="es" localized="Salida fichada"/>
+    <moqui.basic.LocalizedMessage original="Emergency contact ended" locale="es" localized="Contacto de emergencia finalizado"/>
+    <moqui.basic.LocalizedMessage original="Emergency contact saved" locale="es" localized="Contacto de emergencia guardado"/>
+    <moqui.basic.LocalizedMessage original="Serial " locale="es" localized="Serie "/>
+    <moqui.basic.LocalizedMessage original="New schedule##Working" locale="es" localized="Nuevo horario"/>
 </entity-facade-xml>

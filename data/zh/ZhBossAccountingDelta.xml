@@ -446,4 +446,122 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A stored tax ID is shown by its last four characters. Leave it as it is to keep it." locale="zh" localized="已保存的税号仅显示后四位。保持原样即可保留。"/>
     <moqui.basic.LocalizedMessage original="A regular expression that the whole number of a registration must match" locale="zh" localized="登记号码整体须匹配的正则表达式"/>
     <moqui.basic.LocalizedMessage original="${orderPayable === 'Y' ? 'Bill' : 'Invoice'} ${sourced.invoiceId} created" locale="zh" localized="${orderPayable === 'Y' ? 'Bill' : 'Invoice'} ${sourced.invoiceId} 已创建"/>
+    <moqui.basic.LocalizedMessage original="Posts to the books of ${postingOrganizationName} on ${postingDayText || 'its transaction day'}, in ${                                     record.amountUomId || 'no currency'}: ${totalsText}." locale="zh" localized="于 ${postingDayText || 'its transaction day'} 过账到 ${postingOrganizationName} 的账簿，货币 ${                                     record.amountUomId || 'no currency'}：${totalsText}。"/>
+    <moqui.basic.LocalizedMessage original="Post ${entryName} to ${postingOrganizationName} on ${postingDayText || 'its transaction day'}, ${postingDebitText} each side?" locale="zh" localized="将 ${entryName} 于 ${postingDayText || 'its transaction day'} 过账到 ${postingOrganizationName}，借贷各 ${postingDebitText}？"/>
+    <moqui.basic.LocalizedMessage original="${linked.matchedCount} bills linked from their evidence${linked.failedCount                 ? '; ' + linked.failedCount + ' failed' : ''}" locale="zh" localized="已根据证据关联 ${linked.matchedCount} 张账单${linked.failedCount                 ? '; ' + linked.failedCount + ' failed' : ''}"/>
+    <moqui.basic.LocalizedMessage original="From ${document.fromMethodLabel || ''} to ${document.toMethodLabel || ''}" locale="zh" localized="从 ${document.fromMethodLabel || ''} 到 ${document.toMethodLabel || ''}"/>
+    <moqui.basic.LocalizedMessage original="Fee ${document.feeAmountText || ''} · total paid out ${document.totalAmountText || ''}" locale="zh" localized="手续费 ${document.feeAmountText || ''} · 支付总额 ${document.totalAmountText || ''}"/>
+    <moqui.basic.LocalizedMessage original="The books differ" locale="zh" localized="账簿不一致"/>
+    <moqui.basic.LocalizedMessage original="Owes this organization" locale="zh" localized="欠此组织"/>
+    <moqui.basic.LocalizedMessage original="Owed by this organization" locale="zh" localized="此组织所欠"/>
+    <moqui.basic.LocalizedMessage original="Correct the two books before settling this balance" locale="zh" localized="请先更正两方账簿，再结算此余额"/>
+    <moqui.basic.LocalizedMessage original="Settling needs payment authority in both organizations, with all organizations chosen" locale="zh" localized="结算需要在两个组织中都有付款权限，并选择所有组织"/>
+    <moqui.basic.LocalizedMessage original="End the rate in effect and start the new one?" locale="zh" localized="结束现行费率并启用新费率？"/>
+    <moqui.basic.LocalizedMessage original="End this labor costing rate now? Labor from now on finds another rate, or is unpriced." locale="zh" localized="现在结束此人工成本费率？此后的人工将采用其他费率，或不计价。"/>
+    <moqui.basic.LocalizedMessage original="The two organizations' books disagree about this balance. Correct them before settling it." locale="zh" localized="两个组织的账簿在此余额上不一致。请先更正，再结算。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is due between the two organizations in this currency." locale="zh" localized="两个组织之间在此货币下没有应付款项。"/>
+    <moqui.basic.LocalizedMessage original="Pay ${amount} from ${from} to ${to}? Both books post." locale="zh" localized="从 ${from} 向 ${to} 支付 ${amount}？两方账簿都会过账。"/>
+    <moqui.basic.LocalizedMessage original="Due through the day" locale="zh" localized="截至当日应付"/>
+    <moqui.basic.LocalizedMessage original="What the organization and each other one owe one another." locale="zh" localized="该组织与其他各组织之间的相互欠款。"/>
+    <moqui.basic.LocalizedMessage original="Apply advance ${employeeAdvanceId} to a claim" locale="zh" localized="将预支 ${employeeAdvanceId} 核销到报销"/>
+    <moqui.basic.LocalizedMessage original="Empty: what is outstanding, up to the claim's unpaid" locale="zh" localized="留空：未结清金额，以报销的未付金额为限"/>
+    <moqui.basic.LocalizedMessage original="Apply advance ${employeeAdvanceId} to the claim?" locale="zh" localized="将预支 ${employeeAdvanceId} 核销到该报销？"/>
+    <moqui.basic.LocalizedMessage original="No approved employee advance: People approves them, and each is a bill to approve and pay like any other." locale="zh" localized="没有已批准的员工预支：预支由人员应用批准，每笔都是一张账单，与其他账单一样审批和支付。"/>
+    <moqui.basic.LocalizedMessage original="Contact recorded${recorded.nextWorkEffortId ? '; the next action is scheduled' : ''}" locale="zh" localized="已记录联系${recorded.nextWorkEffortId ? '; the next action is scheduled' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Credit hold of order ${orderId} released${released.stillHeld                 ? '; another hold remains' : ''}" locale="zh" localized="订单 ${orderId} 的信用暂挂已解除${released.stillHeld                 ? '; another hold remains' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Needs accounts receivable or accounts payable access, which an administrator can grant." locale="zh" localized="需要应收账款或应付账款权限，管理员可以授予。"/>
+    <moqui.basic.LocalizedMessage original="New identification" locale="zh" localized="新的识别信息"/>
+    <moqui.basic.LocalizedMessage original="Saved the GL mapping" locale="zh" localized="已保存 GL 映射"/>
+    <moqui.basic.LocalizedMessage original="Send this link to the supplier; it is shown once: ${issued.url}" locale="zh" localized="请将此链接发送给供应商；它只显示一次：${issued.url}"/>
+    <moqui.basic.LocalizedMessage original=" open lines" locale="zh" localized=" 条未结行"/>
+    <moqui.basic.LocalizedMessage original="No open lines" locale="zh" localized="没有未结行"/>
+    <moqui.basic.LocalizedMessage original="Not reconciled yet" locale="zh" localized="尚未对账"/>
+    <moqui.basic.LocalizedMessage original="Hide ended rules" locale="zh" localized="隐藏已结束的规则"/>
+    <moqui.basic.LocalizedMessage original=" open lines match; " locale="zh" localized=" 条未结行匹配； "/>
+    <moqui.basic.LocalizedMessage original=" would be reconciled, " locale="zh" localized=" 条将对账， "/>
+    <moqui.basic.LocalizedMessage original=" are ambiguous. Nothing was changed." locale="zh" localized=" 条不明确。未做任何更改。"/>
+    <moqui.basic.LocalizedMessage original="The rule could not be tested." locale="zh" localized="无法测试该规则。"/>
+    <moqui.basic.LocalizedMessage original="Bank statement" locale="zh" localized="银行对账单"/>
+    <moqui.basic.LocalizedMessage original="they are part of the difference." locale="zh" localized="它们计入差额。"/>
+    <moqui.basic.LocalizedMessage original="In statement " locale="zh" localized="在对账单 "/>
+    <moqui.basic.LocalizedMessage original="Not cleared" locale="zh" localized="未清账"/>
+    <moqui.basic.LocalizedMessage original="Imported statement" locale="zh" localized="已导入的对账单"/>
+    <moqui.basic.LocalizedMessage original="Review the statement" locale="zh" localized="核对对账单"/>
+    <moqui.basic.LocalizedMessage original=", posted to " locale="zh" localized="，已过账到 "/>
+    <moqui.basic.LocalizedMessage original=", posted as a payment to apply" locale="zh" localized="，已作为待核销付款过账"/>
+    <moqui.basic.LocalizedMessage original="Hide ended" locale="zh" localized="隐藏已结束的"/>
+    <moqui.basic.LocalizedMessage original="Show ended" locale="zh" localized="显示已结束的"/>
+    <moqui.basic.LocalizedMessage original="Revise budget" locale="zh" localized="修订预算"/>
+    <moqui.basic.LocalizedMessage original="Save amounts" locale="zh" localized="保存金额"/>
+    <moqui.basic.LocalizedMessage original="Posting allowed" locale="zh" localized="允许过账"/>
+    <moqui.basic.LocalizedMessage original="Journal entry " locale="zh" localized="日记账分录 "/>
+    <moqui.basic.LocalizedMessage original="its transaction day" locale="zh" localized="其交易日"/>
+    <moqui.basic.LocalizedMessage original="no currency" locale="zh" localized="无币种"/>
+    <moqui.basic.LocalizedMessage original="no description" locale="zh" localized="无说明"/>
+    <moqui.basic.LocalizedMessage original="debit" locale="zh" localized="借方"/>
+    <moqui.basic.LocalizedMessage original="credit" locale="zh" localized="贷方"/>
+    <moqui.basic.LocalizedMessage original="Finish setting up accounting" locale="zh" localized="完成会计设置"/>
+    <moqui.basic.LocalizedMessage original="Set up accounting" locale="zh" localized="设置会计"/>
+    <moqui.basic.LocalizedMessage original="Start setup" locale="zh" localized="开始设置"/>
+    <moqui.basic.LocalizedMessage original="Supplier reference " locale="zh" localized="供应商参考号 "/>
+    <moqui.basic.LocalizedMessage original="No bill date" locale="zh" localized="无账单日期"/>
+    <moqui.basic.LocalizedMessage original="File attached to bill " locale="zh" localized="文件已附加到账单 "/>
+    <moqui.basic.LocalizedMessage original="Bill " locale="zh" localized="账单 "/>
+    <moqui.basic.LocalizedMessage original=" created" locale="zh" localized=" 已创建"/>
+    <moqui.basic.LocalizedMessage original=" · On hold" locale="zh" localized=" · 已暂挂"/>
+    <moqui.basic.LocalizedMessage original=" is not available." locale="zh" localized=" 不可用。"/>
+    <moqui.basic.LocalizedMessage original="To allocate" locale="zh" localized="待分配"/>
+    <moqui.basic.LocalizedMessage original="Not a charge" locale="zh" localized="不是费用"/>
+    <moqui.basic.LocalizedMessage original=" failed" locale="zh" localized=" 失败"/>
+    <moqui.basic.LocalizedMessage original="Payment run " locale="zh" localized="付款运行 "/>
+    <moqui.basic.LocalizedMessage original=" (self-approved)" locale="zh" localized=" （自行批准）"/>
+    <moqui.basic.LocalizedMessage original=" · check " locale="zh" localized=" · 支票 "/>
+    <moqui.basic.LocalizedMessage original="Run " locale="zh" localized="运行 "/>
+    <moqui.basic.LocalizedMessage original="Default terms" locale="zh" localized="默认条款"/>
+    <moqui.basic.LocalizedMessage original=" · Self-billed" locale="zh" localized=" · 自开票"/>
+    <moqui.basic.LocalizedMessage original="Supplier terms changed" locale="zh" localized="供应商条款已更改"/>
+    <moqui.basic.LocalizedMessage original="the default terms" locale="zh" localized="默认条款"/>
+    <moqui.basic.LocalizedMessage original=" owes " locale="zh" localized=" 欠 "/>
+    <moqui.basic.LocalizedMessage original="detail" locale="zh" localized="明细"/>
+    <moqui.basic.LocalizedMessage original="unavailable" locale="zh" localized="不可用"/>
+    <moqui.basic.LocalizedMessage original="Group " locale="zh" localized="组 "/>
+    <moqui.basic.LocalizedMessage original="Create draft invoice" locale="zh" localized="创建发票草稿"/>
+    <moqui.basic.LocalizedMessage original="Create bill from approved work" locale="zh" localized="根据已批准的工作创建账单"/>
+    <moqui.basic.LocalizedMessage original="Create invoice from approved work" locale="zh" localized="根据已批准的工作创建发票"/>
+    <moqui.basic.LocalizedMessage original=" disputed" locale="zh" localized=" 有争议"/>
+    <moqui.basic.LocalizedMessage original=" failed: see each reason below" locale="zh" localized=" 失败：请查看下方各项原因"/>
+    <moqui.basic.LocalizedMessage original="No invoice date" locale="zh" localized="无发票日期"/>
+    <moqui.basic.LocalizedMessage original="Already made for " locale="zh" localized="已生成过，日期 "/>
+    <moqui.basic.LocalizedMessage original=": draft " locale="zh" localized="：草稿 "/>
+    <moqui.basic.LocalizedMessage original="Draft made for " locale="zh" localized="已生成草稿，日期 "/>
+    <moqui.basic.LocalizedMessage original=" existing entries stay as they are" locale="zh" localized=" 个现有条目保持不变"/>
+    <moqui.basic.LocalizedMessage original="Nothing here conflicts" locale="zh" localized="此处没有冲突"/>
+    <moqui.basic.LocalizedMessage original="Reminder level ended" locale="zh" localized="提醒级别已结束"/>
+    <moqui.basic.LocalizedMessage original="Reminder level saved" locale="zh" localized="提醒级别已保存"/>
+    <moqui.basic.LocalizedMessage original="Default credit policy saved" locale="zh" localized="默认信用策略已保存"/>
+    <moqui.basic.LocalizedMessage original="No row yet: the default applies, overhead at each work center overhead rate times the actual hours and co-products by quantity." locale="zh" localized="尚无记录行：适用默认值，间接费用按各工作中心的间接费用率乘以实际工时计算，联产品按数量分配。"/>
+    <moqui.basic.LocalizedMessage original="Show rows in effect" locale="zh" localized="显示生效的行"/>
+    <moqui.basic.LocalizedMessage original="Show ended rows too" locale="zh" localized="同时显示已结束的行"/>
+    <moqui.basic.LocalizedMessage original="Due in full" locale="zh" localized="全额到期"/>
+    <moqui.basic.LocalizedMessage original="check blocks" locale="zh" localized="阻止"/>
+    <moqui.basic.LocalizedMessage original="checks block" locale="zh" localized="阻止"/>
+    <moqui.basic.LocalizedMessage original="Opening balance saved" locale="zh" localized="期初余额已保存"/>
+    <moqui.basic.LocalizedMessage original="Opening balance removed" locale="zh" localized="期初余额已移除"/>
+    <moqui.basic.LocalizedMessage original="No nexus" locale="zh" localized="无纳税关联"/>
+    <moqui.basic.LocalizedMessage original="; the next action is scheduled" locale="zh" localized="；下一步行动已安排"/>
+    <moqui.basic.LocalizedMessage original="Promise cancelled" locale="zh" localized="承诺已取消"/>
+    <moqui.basic.LocalizedMessage original="Promise recorded" locale="zh" localized="承诺已登记"/>
+    <moqui.basic.LocalizedMessage original="Credit policy saved" locale="zh" localized="信用策略已保存"/>
+    <moqui.basic.LocalizedMessage original="The credit policy is unchanged" locale="zh" localized="信用策略未更改"/>
+    <moqui.basic.LocalizedMessage original="; another hold remains" locale="zh" localized="；仍有其他暂挂"/>
+    <moqui.basic.LocalizedMessage original="Save payment" locale="zh" localized="保存付款"/>
+    <moqui.basic.LocalizedMessage original="Create payment" locale="zh" localized="创建付款"/>
+    <moqui.basic.LocalizedMessage original="Bill from order" locale="zh" localized="由订单创建账单"/>
+    <moqui.basic.LocalizedMessage original="Invoice from order" locale="zh" localized="由订单创建发票"/>
+    <moqui.basic.LocalizedMessage original=" · entered " locale="zh" localized=" · 录入于 "/>
+    <moqui.basic.LocalizedMessage original=" · Replace " locale="zh" localized=" · 更换 "/>
+    <moqui.basic.LocalizedMessage original="Nothing on this return may be settled now." locale="zh" localized="此退货目前没有可结算的内容。"/>
+    <moqui.basic.LocalizedMessage original="Comparison" locale="zh" localized="比较"/>
+    <moqui.basic.LocalizedMessage original="Reconcile each open line with its one matching payment? Lines with more than one match stay open." locale="zh" localized="将每条未结行与其唯一匹配的付款对账？匹配项不止一项的行保持未结。"/>
+    <moqui.basic.LocalizedMessage original="Import ${statement.newCount} new lines? Duplicates and rejected rows are left out." locale="zh" localized="导入 ${statement.newCount} 条新行？重复行和被拒绝的行将被排除。"/>
 </entity-facade-xml>

@@ -263,4 +263,92 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Supplier response to review" locale="zh" localized="待审核的供应商答复"/>
     <moqui.basic.LocalizedMessage original="Placed; it is ${placed.statusId === 'OrderApproved' ? 'approved' : 'waiting for approval'}" locale="zh" localized="已下达；状态：${placed.statusId === 'OrderApproved' ? 'approved' : 'waiting for approval'}"/>
     <moqui.basic.LocalizedMessage original="${ensured.result.resultCode === 'EXISTING' ? 'Opened the expected receipt'                     : 'Expected receipt created:'} ${shipmentId} for order ${partKey[0]}" locale="zh" localized="${ensured.result.resultCode === 'EXISTING' ? 'Opened the expected receipt'                     : 'Expected receipt created:'} ${shipmentId}（订单 ${partKey[0]}）"/>
+    <moqui.basic.LocalizedMessage original="Buying policy of ${policy.organizationName}: a new period ends the one before it and a correction keeps the selected period; a document keeps the policy it was checked against." locale="zh" localized="${policy.organizationName} 的采购策略：新期间会结束前一期间，更正则保留所选期间；单据保留其检查时所依据的策略。"/>
+    <moqui.basic.LocalizedMessage original="The bill is not available" locale="zh" localized="该账单不可用"/>
+    <moqui.basic.LocalizedMessage original="Released to draft purchase order ${orderId}${released.overCap ? ', within the tolerance over the cap' : ''}; place it when ready" locale="zh" localized="已发放到采购订单草稿 ${orderId}${released.overCap ? ', within the tolerance over the cap' : ''}；准备好后请下单"/>
+    <moqui.basic.LocalizedMessage original="Release of the hold asked for; finance decides it" locale="zh" localized="已请求解除暂挂；由财务决定"/>
+    <moqui.basic.LocalizedMessage original="Refused; the purchase order is rejected" locale="zh" localized="已拒绝；该采购订单被驳回"/>
+    <moqui.basic.LocalizedMessage original="Draft bill ${sourced.invoiceId} created" locale="zh" localized="账单草稿 ${sourced.invoiceId} 已创建"/>
+    <moqui.basic.LocalizedMessage original="Supplier prepayment ${requested.paymentId} asked for; finance pays it" locale="zh" localized="已请求供应商预付款 ${requested.paymentId}；由财务支付"/>
+    <moqui.basic.LocalizedMessage original="A new draft from the order" locale="zh" localized="已从该订单创建新草稿"/>
+    <moqui.basic.LocalizedMessage original="Acceptance recorded" locale="zh" localized="验收已记录"/>
+    <moqui.basic.LocalizedMessage original="The order is held while it changes" locale="zh" localized="订单在更改期间处于暂挂状态"/>
+    <moqui.basic.LocalizedMessage original="Acknowledgement of revision ${recorded.acknowledgedRevision} recorded" locale="zh" localized="已记录修订 ${recorded.acknowledgedRevision} 的回执"/>
+    <moqui.basic.LocalizedMessage original="Promise of line ${orderItemSeqId} recorded" locale="zh" localized="已记录行 ${orderItemSeqId} 的承诺"/>
+    <moqui.basic.LocalizedMessage original="Received ${received.result.quantityAccepted} accepted and ${                     received.result.quantityRejected} rejected of ${productId}${inspectionText}" locale="zh" localized="已收货 ${productId}：验收 ${received.result.quantityAccepted}，拒收 ${                     received.result.quantityRejected}${inspectionText}"/>
+    <moqui.basic.LocalizedMessage original="Received ${receivedAll.result.lines.length} lines as expected; receipt ${shipmentId}                 is delivered" locale="zh" localized="已按预期收货 ${receivedAll.result.lines.length} 行；收货 ${shipmentId} 已送达"/>
+    <moqui.basic.LocalizedMessage original="Draft bill ${sourced.invoiceId} created from the accepted quantity of receipt                 ${shipmentId}" locale="zh" localized="已按收货 ${shipmentId} 的验收数量创建账单草稿 ${sourced.invoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Needs purchasing or receiving access, which an administrator can grant." locale="zh" localized="需要采购或收货权限，管理员可以授予。"/>
+    <moqui.basic.LocalizedMessage original="Reorder rule of ${productId} at ${facilityId} saved" locale="zh" localized="${productId} 在 ${facilityId} 的再订货规则已保存"/>
+    <moqui.basic.LocalizedMessage original="Saved the line of request ${requestId}" locale="zh" localized="已保存请求 ${requestId} 的行"/>
+    <moqui.basic.LocalizedMessage original="Submitted request ${requestId} for approval" locale="zh" localized="请求 ${requestId} 已提交审批"/>
+    <moqui.basic.LocalizedMessage original="From work order" locale="zh" localized="来自工单"/>
+    <moqui.basic.LocalizedMessage original="Added item ${added.returnItemSeqId} to return ${returnId}" locale="zh" localized="已将条目 ${added.returnItemSeqId} 添加到退货 ${returnId}"/>
+    <moqui.basic.LocalizedMessage original="Replacement order ${orderId} is approved with its expected receipt" locale="zh" localized="替换订单 ${orderId} 已批准，并已生成预期收货"/>
+    <moqui.basic.LocalizedMessage original="Submitted for approval to ${submitted.notifiedCount} approvers" locale="zh" localized="已提交给 ${submitted.notifiedCount} 位审批人审批"/>
+    <moqui.basic.LocalizedMessage original="Saved as revision " locale="zh" localized="已保存为修订 "/>
+    <moqui.basic.LocalizedMessage original="Item saved; the agreement is at revision " locale="zh" localized="条目已保存；协议现为修订 "/>
+    <moqui.basic.LocalizedMessage original="Item saved" locale="zh" localized="条目已保存"/>
+    <moqui.basic.LocalizedMessage original="Approved; waiting for " locale="zh" localized="已批准；正在等待 "/>
+    <moqui.basic.LocalizedMessage original="Approved; the agreement is active at revision " locale="zh" localized="已批准；协议已生效，修订 "/>
+    <moqui.basic.LocalizedMessage original="A template has no balance: start an agreement from it" locale="zh" localized="模板没有余额：请由其创建协议"/>
+    <moqui.basic.LocalizedMessage original="No items yet. Add the products the agreement covers with Add item." locale="zh" localized="尚无条目。用“添加项目”添加协议涵盖的产品。"/>
+    <moqui.basic.LocalizedMessage original="This agreement has no items." locale="zh" localized="此协议没有条目。"/>
+    <moqui.basic.LocalizedMessage original="No bill of your organizations is held." locale="zh" localized="您的组织没有被暂挂的账单。"/>
+    <moqui.basic.LocalizedMessage original="No match has a variance to resolve." locale="zh" localized="没有存在待解决差异的匹配。"/>
+    <moqui.basic.LocalizedMessage original="Every accepted receipt of your approved orders is billed." locale="zh" localized="您已批准订单的所有已接受收货均已开票。"/>
+    <moqui.basic.LocalizedMessage original="No bill covers more than was accepted." locale="zh" localized="没有账单超出已接受的数量。"/>
+    <moqui.basic.LocalizedMessage original=", changing to revision " locale="zh" localized="，正在更改为修订 "/>
+    <moqui.basic.LocalizedMessage original="arrives " locale="zh" localized="到达 "/>
+    <moqui.basic.LocalizedMessage original="Until " locale="zh" localized="直到 "/>
+    <moqui.basic.LocalizedMessage original="No levels" locale="zh" localized="无水平"/>
+    <moqui.basic.LocalizedMessage original="No supplier" locale="zh" localized="无供应商"/>
+    <moqui.basic.LocalizedMessage original="one purchase approver decides (no policy)" locale="zh" localized="由一位采购批准人决定（无策略）"/>
+    <moqui.basic.LocalizedMessage original=" steps" locale="zh" localized=" 步"/>
+    <moqui.basic.LocalizedMessage original="quotes" locale="zh" localized="份报价"/>
+    <moqui.basic.LocalizedMessage original="usable" locale="zh" localized="可用"/>
+    <moqui.basic.LocalizedMessage original="not controlled" locale="zh" localized="不受控制"/>
+    <moqui.basic.LocalizedMessage original="decided at the order approval" locale="zh" localized="在订单批准时决定"/>
+    <moqui.basic.LocalizedMessage original="within" locale="zh" localized="在限额内"/>
+    <moqui.basic.LocalizedMessage original="warns" locale="zh" localized="警告"/>
+    <moqui.basic.LocalizedMessage original="stops" locale="zh" localized="阻止"/>
+    <moqui.basic.LocalizedMessage original="Fails: " locale="zh" localized="不符合： "/>
+    <moqui.basic.LocalizedMessage original="Over the demand" locale="zh" localized="超出需求"/>
+    <moqui.basic.LocalizedMessage original="Failed: " locale="zh" localized="失败： "/>
+    <moqui.basic.LocalizedMessage original="Waiting for the award approval" locale="zh" localized="等待授标批准"/>
+    <moqui.basic.LocalizedMessage original="Not sent: " locale="zh" localized="未发送： "/>
+    <moqui.basic.LocalizedMessage original=" will be cancelled as not awarded." locale="zh" localized=" 将因未中标而取消。"/>
+    <moqui.basic.LocalizedMessage original="No quote is left to cancel." locale="zh" localized="没有需要取消的报价。"/>
+    <moqui.basic.LocalizedMessage original="Awarded: " locale="zh" localized="已授标： "/>
+    <moqui.basic.LocalizedMessage original="No address: not sent" locale="zh" localized="无地址：不发送"/>
+    <moqui.basic.LocalizedMessage original="Invalid address: not sent" locale="zh" localized="地址无效：不发送"/>
+    <moqui.basic.LocalizedMessage original="No address to send from: not sent" locale="zh" localized="无发件地址：不发送"/>
+    <moqui.basic.LocalizedMessage original="no item" locale="zh" localized="（无条目）"/>
+    <moqui.basic.LocalizedMessage original="Not comparable" locale="zh" localized="不可比较"/>
+    <moqui.basic.LocalizedMessage original="Record the answer" locale="zh" localized="登记答复"/>
+    <moqui.basic.LocalizedMessage original="not given" locale="zh" localized="未提供"/>
+    <moqui.basic.LocalizedMessage original="No items yet. Add what you want quoted with Add item, then invite suppliers." locale="zh" localized="尚无条目。用“添加项目”添加需要报价的内容，然后邀请供应商。"/>
+    <moqui.basic.LocalizedMessage original="This RFQ has no items." locale="zh" localized="此 RFQ 没有条目。"/>
+    <moqui.basic.LocalizedMessage original="Drop-ship facility added" locale="zh" localized="直运设施已添加"/>
+    <moqui.basic.LocalizedMessage original="Drop-ship facility saved" locale="zh" localized="直运设施已保存"/>
+    <moqui.basic.LocalizedMessage original=", within the tolerance over the cap" locale="zh" localized="，超出上限但在容差之内"/>
+    <moqui.basic.LocalizedMessage original="Not matched yet: a match operator matches it to its order lines and receipts." locale="zh" localized="尚未匹配：由匹配操作员将其与订单行和收货匹配。"/>
+    <moqui.basic.LocalizedMessage original=" (waiting for re-evaluation)" locale="zh" localized=" （等待重新评估）"/>
+    <moqui.basic.LocalizedMessage original="Line " locale="zh" localized="行 "/>
+    <moqui.basic.LocalizedMessage original=" is on drop-ship purchase order " locale="zh" localized=" 已在直运采购订单上： "/>
+    <moqui.basic.LocalizedMessage original=" drops from the supplier when the order is approved" locale="zh" localized=" 将在订单批准后由供应商直运"/>
+    <moqui.basic.LocalizedMessage original=" of " locale="zh" localized=" / "/>
+    <moqui.basic.LocalizedMessage original="Opened the expected receipt" locale="zh" localized="已打开预计收货"/>
+    <moqui.basic.LocalizedMessage original="Expected receipt created:" locale="zh" localized="预计收货已创建："/>
+    <moqui.basic.LocalizedMessage original="Order " locale="zh" localized="订单 "/>
+    <moqui.basic.LocalizedMessage original=" is already reserved" locale="zh" localized=" 先前已预留"/>
+    <moqui.basic.LocalizedMessage original="Reserved " locale="zh" localized="已预留 "/>
+    <moqui.basic.LocalizedMessage original=" of the received stock for order " locale="zh" localized=" （来自已收库存），用于订单 "/>
+    <moqui.basic.LocalizedMessage original="No lines yet. Add what is needed with Add line, then submit the request." locale="zh" localized="尚无行。用“添加行”添加所需内容，然后提交请求。"/>
+    <moqui.basic.LocalizedMessage original="This request has no lines." locale="zh" localized="此请求没有行。"/>
+    <moqui.basic.LocalizedMessage original=" (earlier)" locale="zh" localized=" （较早）"/>
+    <moqui.basic.LocalizedMessage original="Authorizing the return makes its shipment; the warehouse then sends it back." locale="zh" localized="授权退货会创建其发货单；随后由仓库发回。"/>
+    <moqui.basic.LocalizedMessage original="No shipment." locale="zh" localized="无发货单。"/>
+    <moqui.basic.LocalizedMessage original="Nothing credited yet." locale="zh" localized="尚未贷记任何金额。"/>
+    <moqui.basic.LocalizedMessage original="Approved; waiting for the next step" locale="zh" localized="已批准；等待下一步骤"/>
 </entity-facade-xml>
