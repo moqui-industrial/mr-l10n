@@ -42,7 +42,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Count requested" locale="zh" localized="请求的盘点"/>
     <moqui.basic.LocalizedMessage original="Count schedule saved" locale="zh" localized="盘点计划已保存"/>
     <moqui.basic.LocalizedMessage original="Counting needs the count, count review or adjust permission" locale="zh" localized="盘点需要盘点、盘点复核或调整权限"/>
-    <moqui.basic.LocalizedMessage original="Create shipment${partRows.length &gt; 1 ? &apos; of part &apos; + partRow.orderPartSeqId : &apos;&apos;}" locale="zh" localized="创建发货单${partRows.length &gt; 1 ? &apos;，部分 &apos; + partRow.orderPartSeqId : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Create shipment${partRows.length &gt; 1 ? &apos; of part &apos; + partRow.orderPartSeqId : &apos;&apos;}" locale="zh" localized="创建发货单${partRows.length &gt; 1 ? ' of part ' + partRow.orderPartSeqId : ''}"/>
     <moqui.basic.LocalizedMessage original="Depreciation at year start" locale="zh" localized="年初折旧"/>
     <moqui.basic.LocalizedMessage original="Depreciation method" locale="zh" localized="折旧方法"/>
     <moqui.basic.LocalizedMessage original="Earlier labels" locale="zh" localized="之前的标签"/>
@@ -53,7 +53,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="On receipts" locale="zh" localized="在收货单上"/>
     <moqui.basic.LocalizedMessage original="Order ${orderId} is not available: it does not exist, or none of its parts                                         ships from or is received at a facility you work in." locale="zh" localized="订单 ${orderId} 不可用：它不存在，或其任何部分都不从您工作的设施发货或在该设施收货。"/>
     <moqui.basic.LocalizedMessage original="Order ${orderId} · ${order.otherPartyName}" locale="zh" localized="订单 ${orderId} · ${order.otherPartyName}"/>
-    <moqui.basic.LocalizedMessage original="Receive${partRows.length &gt; 1 ? &apos; part &apos; + partRow.orderPartSeqId : &apos;&apos;}" locale="zh" localized="收货${partRows.length &gt; 1 ? &apos;，部分 &apos; + partRow.orderPartSeqId : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Receive${partRows.length &gt; 1 ? &apos; part &apos; + partRow.orderPartSeqId : &apos;&apos;}" locale="zh" localized="收货${partRows.length &gt; 1 ? ' part ' + partRow.orderPartSeqId : ''}"/>
     <moqui.basic.LocalizedMessage original="Supplier return shipment" locale="zh" localized="供应商退货发货单"/>
     <moqui.basic.LocalizedMessage original="This order is on hold." locale="zh" localized="此订单已暂挂。"/>
     <moqui.basic.LocalizedMessage original="To supplier" locale="zh" localized="退给供应商"/>
@@ -248,4 +248,130 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Created stock request ${requestId}" locale="zh" localized="已创建库存请求 ${requestId}"/>
     <moqui.basic.LocalizedMessage original="Added ${productId} to request ${requestId}" locale="zh" localized="已将 ${productId} 添加到请求 ${requestId}"/>
     <moqui.basic.LocalizedMessage original="Approved request ${requestId}: requirements                 ${approved.result.requirementIds.join(', ')}" locale="zh" localized="已批准请求 ${requestId}：需求 ${approved.result.requirementIds.join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Template " locale="zh" localized="模板 "/>
+    <moqui.basic.LocalizedMessage original=" (fail)" locale="zh" localized=" （不合格）"/>
+    <moqui.basic.LocalizedMessage original="not submitted" locale="zh" localized="未提交"/>
+    <moqui.basic.LocalizedMessage original=" accepted and " locale="zh" localized=" 件已接受， "/>
+    <moqui.basic.LocalizedMessage original=" rejected" locale="zh" localized=" 已拒绝"/>
+    <moqui.basic.LocalizedMessage original="Adjust this asset" locale="zh" localized="调整此资产"/>
+    <moqui.basic.LocalizedMessage original="Choose the stock and the adjustment" locale="zh" localized="选择库存和调整"/>
+    <moqui.basic.LocalizedMessage original=" assets" locale="zh" localized=" 项资产"/>
+    <moqui.basic.LocalizedMessage original="the container" locale="zh" localized="该容器"/>
+    <moqui.basic.LocalizedMessage original="Stock movements of shipment " locale="zh" localized="库存移动，发货单 "/>
+    <moqui.basic.LocalizedMessage original="step has" locale="zh" localized="个步骤"/>
+    <moqui.basic.LocalizedMessage original="steps have" locale="zh" localized="个步骤"/>
+    <moqui.basic.LocalizedMessage original="Carrier code removed" locale="zh" localized="承运商代码已移除"/>
+    <moqui.basic.LocalizedMessage original="Carrier code saved" locale="zh" localized="承运商代码已保存"/>
+    <moqui.basic.LocalizedMessage original="Hide retired" locale="zh" localized="隐藏已停用的"/>
+    <moqui.basic.LocalizedMessage original="Show retired" locale="zh" localized="显示已停用的"/>
+    <moqui.basic.LocalizedMessage original="Method added" locale="zh" localized="方式已添加"/>
+    <moqui.basic.LocalizedMessage original="Method saved" locale="zh" localized="方式已保存"/>
+    <moqui.basic.LocalizedMessage original="Method removed" locale="zh" localized="方式已移除"/>
+    <moqui.basic.LocalizedMessage original="Gateway bound" locale="zh" localized="网关已绑定"/>
+    <moqui.basic.LocalizedMessage original="Binding saved" locale="zh" localized="绑定已保存"/>
+    <moqui.basic.LocalizedMessage original="Binding removed" locale="zh" localized="绑定已移除"/>
+    <moqui.basic.LocalizedMessage original="Putaway rule " locale="zh" localized="上架规则 "/>
+    <moqui.basic.LocalizedMessage original=" ended" locale="zh" localized=" 已结束"/>
+    <moqui.basic.LocalizedMessage original=" saved" locale="zh" localized=" 已保存"/>
+    <moqui.basic.LocalizedMessage original=" order parts" locale="zh" localized=" 个订单部分"/>
+    <moqui.basic.LocalizedMessage original=" (line)" locale="zh" localized=" （行）"/>
+    <moqui.basic.LocalizedMessage original=" · the first " locale="zh" localized=" · 前 "/>
+    <moqui.basic.LocalizedMessage original=" shown" locale="zh" localized=" 项已显示"/>
+    <moqui.basic.LocalizedMessage original="and rejected " locale="zh" localized="，拒收 "/>
+    <moqui.basic.LocalizedMessage original="to " locale="zh" localized="至 "/>
+    <moqui.basic.LocalizedMessage original="already received" locale="zh" localized="已收货过"/>
+    <moqui.basic.LocalizedMessage original="received" locale="zh" localized="已收货"/>
+    <moqui.basic.LocalizedMessage original="Received or shipped" locale="zh" localized="已收货或已发货"/>
+    <moqui.basic.LocalizedMessage original="no facility" locale="zh" localized="无设施"/>
+    <moqui.basic.LocalizedMessage original=" (organization)" locale="zh" localized=" （组织）"/>
+    <moqui.basic.LocalizedMessage original="This policy is not available to you." locale="zh" localized="您无法查看此策略。"/>
+    <moqui.basic.LocalizedMessage original=" not packed ships later on another shipment" locale="zh" localized=" 件未装箱，稍后随另一发货单发出"/>
+    <moqui.basic.LocalizedMessage original="No carrier" locale="zh" localized="无承运商"/>
+    <moqui.basic.LocalizedMessage original="the carrier" locale="zh" localized="承运商"/>
+    <moqui.basic.LocalizedMessage original="no shipping origin address" locale="zh" localized="无发货地址"/>
+    <moqui.basic.LocalizedMessage original="no address" locale="zh" localized="无地址"/>
+    <moqui.basic.LocalizedMessage original="none; record tracking by hand" locale="zh" localized="无；请手动登记跟踪号"/>
+    <moqui.basic.LocalizedMessage original="Variance carried forward" locale="zh" localized="差异已结转"/>
+    <moqui.basic.LocalizedMessage original="The line goes back to be counted again" locale="zh" localized="该行已退回重新盘点"/>
+    <moqui.basic.LocalizedMessage original="Already posted: " locale="zh" localized="先前已过账： "/>
+    <moqui.basic.LocalizedMessage original="Posted: " locale="zh" localized="已过账： "/>
+    <moqui.basic.LocalizedMessage original="Counted " locale="zh" localized="已盘点 "/>
+    <moqui.basic.LocalizedMessage original=" maintenance jobs open" locale="zh" localized=" 项未结维护作业"/>
+    <moqui.basic.LocalizedMessage original="No maintenance job is open." locale="zh" localized="没有未结的维护作业。"/>
+    <moqui.basic.LocalizedMessage original=": out of limits" locale="zh" localized="：超出限值"/>
+    <moqui.basic.LocalizedMessage original="verified" locale="zh" localized="已验证"/>
+    <moqui.basic.LocalizedMessage original="returned to its inspector" locale="zh" localized="已退回其检验员"/>
+    <moqui.basic.LocalizedMessage original="scrapped back to its work order" locale="zh" localized="报废并退回其工单"/>
+    <moqui.basic.LocalizedMessage original="released" locale="zh" localized="已释放"/>
+    <moqui.basic.LocalizedMessage original="scrapped" locale="zh" localized="已报废"/>
+    <moqui.basic.LocalizedMessage original="kept in quarantine" locale="zh" localized="继续隔离"/>
+    <moqui.basic.LocalizedMessage original=", reserved to order " locale="zh" localized="，已预留给订单 "/>
+    <moqui.basic.LocalizedMessage original=" and published" locale="zh" localized=" 并发布"/>
+    <moqui.basic.LocalizedMessage original=" and retired" locale="zh" localized=" 并停用"/>
+    <moqui.basic.LocalizedMessage original="already changed" locale="zh" localized="先前已更改"/>
+    <moqui.basic.LocalizedMessage original="quarantined" locale="zh" localized="已隔离"/>
+    <moqui.basic.LocalizedMessage original="already moved" locale="zh" localized="先前已移动"/>
+    <moqui.basic.LocalizedMessage original="moved" locale="zh" localized="已移动"/>
+    <moqui.basic.LocalizedMessage original=" part " locale="zh" localized=" ，部分 "/>
+    <moqui.basic.LocalizedMessage original=" of part " locale="zh" localized=" ，部分 "/>
+    <moqui.basic.LocalizedMessage original="Already packed" locale="zh" localized="先前已装箱"/>
+    <moqui.basic.LocalizedMessage original="weighed" locale="zh" localized="已称重"/>
+    <moqui.basic.LocalizedMessage original="contents moved" locale="zh" localized="内容已移动"/>
+    <moqui.basic.LocalizedMessage original="; invoice " locale="zh" localized="；发票 "/>
+    <moqui.basic.LocalizedMessage original=" requested" locale="zh" localized=" 已请求"/>
+    <moqui.basic.LocalizedMessage original=" is picked" locale="zh" localized=" 已拣货"/>
+    <moqui.basic.LocalizedMessage original="Picklist " locale="zh" localized="拣货单 "/>
+    <moqui.basic.LocalizedMessage original=" is " locale="zh" localized=" 的状态为 "/>
+    <moqui.basic.LocalizedMessage original="complete" locale="zh" localized="完成"/>
+    <moqui.basic.LocalizedMessage original="created" locale="zh" localized="已创建"/>
+    <moqui.basic.LocalizedMessage original="Taken off" locale="zh" localized="已从拣货单移除："/>
+    <moqui.basic.LocalizedMessage original="Bin set on" locale="zh" localized="已设置货位："/>
+    <moqui.basic.LocalizedMessage original="Opened the open receipt" locale="zh" localized="已打开未结收货"/>
+    <moqui.basic.LocalizedMessage original="Created receipt" locale="zh" localized="已创建收货"/>
+    <moqui.basic.LocalizedMessage original="your organization" locale="zh" localized="您的组织"/>
+    <moqui.basic.LocalizedMessage original="No notes." locale="zh" localized="无备注。"/>
+    <moqui.basic.LocalizedMessage original="supplier" locale="zh" localized="供应商"/>
+    <moqui.basic.LocalizedMessage original="customer" locale="zh" localized="客户"/>
+    <moqui.basic.LocalizedMessage original="no accepted receipt is left to send back" locale="zh" localized="没有可退回的已接受收货"/>
+    <moqui.basic.LocalizedMessage original="no invoiced order line of the last year is left" locale="zh" localized="过去一年内没有剩余的已开票订单行"/>
+    <moqui.basic.LocalizedMessage original="Print supplier-return slip" locale="zh" localized="打印供应商退货单"/>
+    <moqui.basic.LocalizedMessage original="Print RMA receiving slip" locale="zh" localized="打印 RMA 收货单"/>
+    <moqui.basic.LocalizedMessage original="Carrier and tracking" locale="zh" localized="承运商和跟踪号"/>
+    <moqui.basic.LocalizedMessage original="Taken back to shipped" locale="zh" localized="已退回为已发货"/>
+    <moqui.basic.LocalizedMessage original="Taken back to packed" locale="zh" localized="已退回为已装箱"/>
+    <moqui.basic.LocalizedMessage original="Labels bought" locale="zh" localized="标签已购买"/>
+    <moqui.basic.LocalizedMessage original="Some labels bought" locale="zh" localized="部分标签已购买"/>
+    <moqui.basic.LocalizedMessage original="No label bought" locale="zh" localized="未购买标签"/>
+    <moqui.basic.LocalizedMessage original="The carrier has not answered; buy the labels again to ask it" locale="zh" localized="承运商尚未答复；请再次购买标签以向其查询"/>
+    <moqui.basic.LocalizedMessage original="Labels sent to the printer" locale="zh" localized="标签已发送到打印机"/>
+    <moqui.basic.LocalizedMessage original="Not printed (" locale="zh" localized="未打印 ("/>
+    <moqui.basic.LocalizedMessage original=". The labels are kept; use Reprint on each package that did not print." locale="zh" localized="。标签已保留；请对每个未打印的包裹使用“重新打印”。"/>
+    <moqui.basic.LocalizedMessage original="Sent to the printer again" locale="zh" localized="已再次发送到打印机"/>
+    <moqui.basic.LocalizedMessage original="; not refreshed: " locale="zh" localized="；未刷新： "/>
+    <moqui.basic.LocalizedMessage original="; shipment " locale="zh" localized="；发货单 "/>
+    <moqui.basic.LocalizedMessage original=" is delivered" locale="zh" localized=" 已送达"/>
+    <moqui.basic.LocalizedMessage original="Printer binding ended" locale="zh" localized="打印机绑定已结束"/>
+    <moqui.basic.LocalizedMessage original="Printer binding saved" locale="zh" localized="打印机绑定已保存"/>
+    <moqui.basic.LocalizedMessage original="Test page sent" locale="zh" localized="测试页已发送"/>
+    <moqui.basic.LocalizedMessage original="Take shipment " locale="zh" localized="将发货单 "/>
+    <moqui.basic.LocalizedMessage original=" back to shipped" locale="zh" localized=" 退回为已发货"/>
+    <moqui.basic.LocalizedMessage original=" back to packed" locale="zh" localized=" 退回为已装箱"/>
+    <moqui.basic.LocalizedMessage original="Sending stock needs the issue or move permission." locale="zh" localized="发送库存需要发放或移动权限。"/>
+    <moqui.basic.LocalizedMessage original="Sent; nothing more goes on this transfer." locale="zh" localized="已发送；此调拨不再加入任何内容。"/>
+    <moqui.basic.LocalizedMessage original="Received in full." locale="zh" localized="已全部收货。"/>
+    <moqui.basic.LocalizedMessage original="Receiving needs the receive permission." locale="zh" localized="收货需要收货权限。"/>
+    <moqui.basic.LocalizedMessage original="Received once it ships." locale="zh" localized="发货后方可收货。"/>
+    <moqui.basic.LocalizedMessage original="Unused components come back on a subcontract return from " locale="zh" localized="未使用的组件通过外协退回单退回，来自 "/>
+    <moqui.basic.LocalizedMessage original="This is the return of unused components." locale="zh" localized="这是未使用组件的退回。"/>
+    <moqui.basic.LocalizedMessage original="run " locale="zh" localized="生产运行 "/>
+    <moqui.basic.LocalizedMessage original="subcontract dispatch" locale="zh" localized="外协发料"/>
+    <moqui.basic.LocalizedMessage original="transfer" locale="zh" localized="调拨"/>
+    <moqui.basic.LocalizedMessage original=" lines shipped short" locale="zh" localized=" 行短缺发货"/>
+    <moqui.basic.LocalizedMessage original="the facility" locale="zh" localized="该设施"/>
+    <moqui.basic.LocalizedMessage original=", held for inspection" locale="zh" localized="，待检验暂扣"/>
+    <moqui.basic.LocalizedMessage original="the transfer is delivered" locale="zh" localized="调拨已送达"/>
+    <moqui.basic.LocalizedMessage original=" still in transit" locale="zh" localized=" 仍在途"/>
+    <moqui.basic.LocalizedMessage original="; the dispatch is complete" locale="zh" localized="；发料已完成"/>
+    <moqui.basic.LocalizedMessage original="Allocated on transfer " locale="zh" localized="已分配到调拨 "/>
+    <moqui.basic.LocalizedMessage original="Moved the stock for item " locale="zh" localized="已移动库存，条目 "/>
 </entity-facade-xml>

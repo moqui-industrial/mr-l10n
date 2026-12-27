@@ -43,7 +43,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A placed, approved or held order of your organization" locale="es" localized="Una orden realizada, aprobada o retenida de su organización"/>
     <moqui.basic.LocalizedMessage original="A product, or a category below, not both" locale="es" localized="Un producto, o una categoría de abajo, no ambos"/>
     <moqui.basic.LocalizedMessage original="A published template is not changed: start its successor, change that and publish it to replace this one." locale="es" localized="Una plantilla publicada no se cambia: inicie su sucesora, cámbiela y publíquela para reemplazar esta."/>
-    <moqui.basic.LocalizedMessage original="A quote from ${rq.repair ? &apos;repair&apos; : &apos;request&apos;} ${requestId}" locale="es" localized="Una cotización de la ${rq.repair ? &apos;reparación&apos; : &apos;solicitud&apos;} ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="A quote from ${rq.repair ? &apos;repair&apos; : &apos;request&apos;} ${requestId}" locale="es" localized="Una cotización de la ${rq.repair ? 'repair' : 'request'} ${requestId}"/>
     <moqui.basic.LocalizedMessage original="A representative, a sales team or the organization itself" locale="es" localized="Un representante, un equipo de ventas o la organización misma"/>
     <moqui.basic.LocalizedMessage original="A sales approver" locale="es" localized="Un aprobador de ventas"/>
     <moqui.basic.LocalizedMessage original="A sales approver decides the change; then the change operator                                 applies it to the order as it is then. Customer Service cancels a remainder or substitutes a short pick." locale="es" localized="Un aprobador de ventas decide el cambio; luego el operador de cambios lo aplica a la orden como esté entonces. Servicio al cliente cancela un remanente o sustituye un surtido incompleto."/>
@@ -116,7 +116,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Create quote" locale="es" localized="Crear cotización"/>
     <moqui.basic.LocalizedMessage original="Customer Service asks for the quote of a repair it will charge for. Its claim stays with Customer Service; the quote carries its products and your prices only." locale="es" localized="Servicio al cliente pide la cotización de una reparación que cobrará. Su reclamo permanece en Servicio al cliente; la cotización lleva solo sus productos y los precios de usted."/>
     <moqui.basic.LocalizedMessage original="Customer and terms" locale="es" localized="Cliente y condiciones"/>
-    <moqui.basic.LocalizedMessage original="Customer&apos;s purchase order${qi.poRequired ? &apos; (required)&apos; : &apos;&apos;}" locale="es" localized="Orden de compra del cliente${qi.poRequired ? &apos; (obligatoria)&apos; : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Customer&apos;s purchase order${qi.poRequired ? &apos; (required)&apos; : &apos;&apos;}" locale="es" localized="Orden de compra del cliente${qi.poRequired ? ' (required)' : ''}"/>
     <moqui.basic.LocalizedMessage original="Decline recorded · quote cancelled" locale="es" localized="Rechazo registrado · cotización cancelada"/>
     <moqui.basic.LocalizedMessage original="Decline request" locale="es" localized="Rechazar solicitud"/>
     <moqui.basic.LocalizedMessage original="Decline request ${requestId}" locale="es" localized="Rechazar la solicitud ${requestId}"/>
@@ -451,7 +451,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Propose quote ${orderId} as it is now (revision ${sq.orderRevision})? Its lines are then fixed until you revise it." locale="es" localized="¿Proponer la cotización ${orderId} como está ahora (revisión ${sq.orderRevision})? Sus líneas quedan fijas hasta que la revise."/>
     <moqui.basic.LocalizedMessage original="Publish new Sales defaults" locale="es" localized="Publicar nuevos valores predeterminados de Ventas"/>
     <moqui.basic.LocalizedMessage original="Publish template ${orderId}" locale="es" localized="Publicar la plantilla ${orderId}"/>
-    <moqui.basic.LocalizedMessage original="Publish template ${orderId}? It is then fixed${tp.predecessorOrderId ? &apos; and replaces &apos; + tp.predecessorName + &apos; from its start&apos; : &apos;&apos;}; change it later through its successor." locale="es" localized="¿Publicar la plantilla ${orderId}? Después queda fija${tp.predecessorOrderId ? &apos; y reemplaza a &apos; + tp.predecessorName + &apos; desde su inicio&apos; : &apos;&apos;}; cámbiela después mediante su sucesora."/>
+    <moqui.basic.LocalizedMessage original="Publish template ${orderId}? It is then fixed${tp.predecessorOrderId ? &apos; and replaces &apos; + tp.predecessorName + &apos; from its start&apos; : &apos;&apos;}; change it later through its successor." locale="es" localized="¿Publicar la plantilla ${orderId}? Después queda fija${tp.predecessorOrderId ? ' and replaces ' + tp.predecessorName + ' from its start' : ''}; cámbiela después mediante su sucesora."/>
     <moqui.basic.LocalizedMessage original="Published from" locale="es" localized="Publicada desde"/>
     <moqui.basic.LocalizedMessage original="Published through" locale="es" localized="Publicado hasta"/>
     <moqui.basic.LocalizedMessage original="Qualified ${deal.convertedText}" locale="es" localized="Calificado ${deal.convertedText}"/>
@@ -806,7 +806,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Invite to Sales: ${salesInvite?.reason || 'not available for this contact'}" locale="es" localized="Invitar a Ventas: ${salesInvite?.reason || 'not available for this contact'}"/>
     <moqui.basic.LocalizedMessage original="Stage changed" locale="es" localized="Etapa cambiada"/>
     <moqui.basic.LocalizedMessage original="Lead ${salesOpportunityId} qualified" locale="es" localized="Prospecto ${salesOpportunityId} calificado"/>
-    <moqui.basic.LocalizedMessage original="Refresh the people on this deal" locale="es" localized="Actualizar las personas de este negocio"/>
+    <moqui.basic.LocalizedMessage original="Refresh the people on this deal" locale="es" localized="Actualice las personas de este negocio"/>
     <moqui.basic.LocalizedMessage original="Activity scheduled" locale="es" localized="Actividad programada"/>
     <moqui.basic.LocalizedMessage original="The selling organization" locale="es" localized="La organización que vende"/>
     <moqui.basic.LocalizedMessage original="The pipeline's first stage when empty" locale="es" localized="La primera etapa del canal, si está vacío"/>
@@ -841,4 +841,90 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Quote ${cloned.orderId} copied from ${orderId}" locale="es" localized="Cotización ${cloned.orderId} copiada de ${orderId}"/>
     <moqui.basic.LocalizedMessage original="Not made: ${changed.failure}" locale="es" localized="No creada: ${changed.failure}"/>
     <moqui.basic.LocalizedMessage original="Follow-up scheduled · it is in Today" locale="es" localized="Seguimiento programado · está en Hoy"/>
+    <moqui.basic.LocalizedMessage original="No accounts match" locale="es" localized="Ninguna cuenta coincide"/>
+    <moqui.basic.LocalizedMessage original="No accounts yet" locale="es" localized="Aún no hay cuentas"/>
+    <moqui.basic.LocalizedMessage original=" · Create one with New account" locale="es" localized=" · Cree una con Nueva cuenta"/>
+    <moqui.basic.LocalizedMessage original=" · Add one with New contact" locale="es" localized=" · Añada uno con Nuevo contacto"/>
+    <moqui.basic.LocalizedMessage original="No pairs match" locale="es" localized="Ningún par coincide"/>
+    <moqui.basic.LocalizedMessage original="No duplicate accounts found" locale="es" localized="No se encontraron cuentas duplicadas"/>
+    <moqui.basic.LocalizedMessage original="No agreements match" locale="es" localized="Ningún acuerdo coincide"/>
+    <moqui.basic.LocalizedMessage original="No agreements yet · Start one with New agreement" locale="es" localized="Aún no hay acuerdos · Empiece uno con Nuevo acuerdo"/>
+    <moqui.basic.LocalizedMessage original="No agreements yet" locale="es" localized="Aún no hay acuerdos"/>
+    <moqui.basic.LocalizedMessage original="No recurring orders match" locale="es" localized="Ninguna orden recurrente coincide"/>
+    <moqui.basic.LocalizedMessage original="No recurring orders yet · Start one with New recurring order" locale="es" localized="Aún no hay órdenes recurrentes · Empiece una con Nueva orden recurrente"/>
+    <moqui.basic.LocalizedMessage original="No recurring orders yet" locale="es" localized="Aún no hay órdenes recurrentes"/>
+    <moqui.basic.LocalizedMessage original=" · Create one with New order" locale="es" localized=" · Cree una con Orden nueva"/>
+    <moqui.basic.LocalizedMessage original=": it must be proposed, valid, and yours to send." locale="es" localized=": debe estar propuesta, vigente y corresponderle a usted enviarla."/>
+    <moqui.basic.LocalizedMessage original="Sending issues revision " locale="es" localized="Al enviar se emite la revisión "/>
+    <moqui.basic.LocalizedMessage original=" of the quote and stores its PDF, " locale="es" localized=" de la cotización y se guarda su PDF, "/>
+    <moqui.basic.LocalizedMessage original="Revision " locale="es" localized="La revisión "/>
+    <moqui.basic.LocalizedMessage original=" was issued already; this sends its stored PDF, " locale="es" localized=" ya se emitió; esto envía su PDF guardado, "/>
+    <moqui.basic.LocalizedMessage original=", again." locale="es" localized=", de nuevo."/>
+    <moqui.basic.LocalizedMessage original=", filed on the quote." locale="es" localized=", archivado en la cotización."/>
+    <moqui.basic.LocalizedMessage original="From the organization, with its template " locale="es" localized="De la organización, con su plantilla "/>
+    <moqui.basic.LocalizedMessage original="; each delivery is tracked and a failed one can be sent again." locale="es" localized="; se da seguimiento a cada entrega y una fallida se puede volver a enviar."/>
+    <moqui.basic.LocalizedMessage original="Allocation removed" locale="es" localized="Asignación quitada"/>
+    <moqui.basic.LocalizedMessage original="Allocation saved" locale="es" localized="Asignación guardada"/>
+    <moqui.basic.LocalizedMessage original="This forecast is not available to you." locale="es" localized="Este pronóstico no está disponible para usted."/>
+    <moqui.basic.LocalizedMessage original=" · rolls up to " locale="es" localized=" · se consolida en "/>
+    <moqui.basic.LocalizedMessage original=" · team " locale="es" localized=" · equipo "/>
+    <moqui.basic.LocalizedMessage original=" · tracking code " locale="es" localized=" · código de seguimiento "/>
+    <moqui.basic.LocalizedMessage original=" · Schedule one." locale="es" localized=" · Programe una."/>
+    <moqui.basic.LocalizedMessage original=" quotes" locale="es" localized=" cotizaciones"/>
+    <moqui.basic.LocalizedMessage original=" · Make one with New request, or Create RFQ on a message in Comms" locale="es" localized=" · Cree una con Nueva solicitud, o con Crear RFQ en un mensaje de Comunicaciones"/>
+    <moqui.basic.LocalizedMessage original=" and replaces " locale="es" localized=" y reemplaza a "/>
+    <moqui.basic.LocalizedMessage original=" from its start" locale="es" localized=" desde su inicio"/>
+    <moqui.basic.LocalizedMessage original="Set aside the draft template " locale="es" localized="¿Descartar la plantilla en borrador "/>
+    <moqui.basic.LocalizedMessage original="? It is never published." locale="es" localized="? Nunca se publica."/>
+    <moqui.basic.LocalizedMessage original="End template " locale="es" localized="¿Finalizar la plantilla "/>
+    <moqui.basic.LocalizedMessage original="? No quote starts from it after that; quotes made from it keep their terms." locale="es" localized="? Después ninguna cotización empieza a partir de ella; las cotizaciones hechas con ella conservan sus términos."/>
+    <moqui.basic.LocalizedMessage original=" · Create one with New quote" locale="es" localized=" · Cree una con Cotización nueva"/>
+    <moqui.basic.LocalizedMessage original="Source offered" locale="es" localized="Origen ofrecido"/>
+    <moqui.basic.LocalizedMessage original="Source no longer offered" locale="es" localized="Origen ya no ofrecido"/>
+    <moqui.basic.LocalizedMessage original="Source saved" locale="es" localized="Origen guardado"/>
+    <moqui.basic.LocalizedMessage original="Mapping ended" locale="es" localized="Asignación finalizada"/>
+    <moqui.basic.LocalizedMessage original="Mapping added" locale="es" localized="Asignación añadida"/>
+    <moqui.basic.LocalizedMessage original="Publishing would change " locale="es" localized="Publicar cambiaría "/>
+    <moqui.basic.LocalizedMessage original="Publishing would change nothing" locale="es" localized="Publicar no cambiaría nada"/>
+    <moqui.basic.LocalizedMessage original="Pipeline ended" locale="es" localized="Canal finalizado"/>
+    <moqui.basic.LocalizedMessage original="Pipeline saved" locale="es" localized="Canal guardado"/>
+    <moqui.basic.LocalizedMessage original="Stage retired" locale="es" localized="Etapa retirada"/>
+    <moqui.basic.LocalizedMessage original=" open deals moved" locale="es" localized=" negocios abiertos movidos"/>
+    <moqui.basic.LocalizedMessage original="Stage moved" locale="es" localized="Etapa movida"/>
+    <moqui.basic.LocalizedMessage original="Stage saved" locale="es" localized="Etapa guardada"/>
+    <moqui.basic.LocalizedMessage original=" holds " locale="es" localized=" tiene "/>
+    <moqui.basic.LocalizedMessage original=" open deals: choose the stage they move to. Closed deals keep it." locale="es" localized=" negocios abiertos: elija la etapa a la que pasan. Los negocios cerrados la conservan."/>
+    <moqui.basic.LocalizedMessage original="No open deal is on " locale="es" localized="Ningún negocio abierto está en "/>
+    <moqui.basic.LocalizedMessage original=". Closed deals keep it." locale="es" localized=". Los negocios cerrados la conservan."/>
+    <moqui.basic.LocalizedMessage original="Team ended" locale="es" localized="Equipo finalizado"/>
+    <moqui.basic.LocalizedMessage original="Team saved" locale="es" localized="Equipo guardado"/>
+    <moqui.basic.LocalizedMessage original="Reason ended" locale="es" localized="Motivo finalizado"/>
+    <moqui.basic.LocalizedMessage original="Reason saved" locale="es" localized="Motivo guardado"/>
+    <moqui.basic.LocalizedMessage original="No lost reason yet: add the first." locale="es" localized="Aún no hay motivos de pérdida: añada el primero."/>
+    <moqui.basic.LocalizedMessage original="No lost reason yet." locale="es" localized="Aún no hay motivos de pérdida."/>
+    <moqui.basic.LocalizedMessage original="Party removed" locale="es" localized="Participante quitado"/>
+    <moqui.basic.LocalizedMessage original="Party added" locale="es" localized="Participante añadido"/>
+    <moqui.basic.LocalizedMessage original="Term removed" locale="es" localized="Término quitado"/>
+    <moqui.basic.LocalizedMessage original="Item removed" locale="es" localized="Artículo quitado"/>
+    <moqui.basic.LocalizedMessage original=" · it ends " locale="es" localized=" · finaliza el "/>
+    <moqui.basic.LocalizedMessage original="ends on its new date" locale="es" localized="finaliza en su nueva fecha"/>
+    <moqui.basic.LocalizedMessage original="Closed as won" locale="es" localized="Cerrada como ganada"/>
+    <moqui.basic.LocalizedMessage original="Closed as lost" locale="es" localized="Cerrada como perdida"/>
+    <moqui.basic.LocalizedMessage original="Competitor removed" locale="es" localized="Competidor quitado"/>
+    <moqui.basic.LocalizedMessage original="Competitor saved" locale="es" localized="Competidor guardado"/>
+    <moqui.basic.LocalizedMessage original=" (required)" locale="es" localized=" (obligatoria)"/>
+    <moqui.basic.LocalizedMessage original="repair" locale="es" localized="reparación"/>
+    <moqui.basic.LocalizedMessage original="request" locale="es" localized="solicitud"/>
+    <moqui.basic.LocalizedMessage original="saved" locale="es" localized="con cambios guardados"/>
+    <moqui.basic.LocalizedMessage original="scheduled" locale="es" localized="programada"/>
+    <moqui.basic.LocalizedMessage original=" · it replaces " locale="es" localized=" · reemplaza a "/>
+    <moqui.basic.LocalizedMessage original="Acceptance recorded · order " locale="es" localized="Aceptación registrada · orden "/>
+    <moqui.basic.LocalizedMessage original="Recurring order " locale="es" localized="Orden recurrente "/>
+    <moqui.basic.LocalizedMessage original=" started" locale="es" localized=" iniciada"/>
+    <moqui.basic.LocalizedMessage original="Recurrence saved" locale="es" localized="Recurrencia guardada"/>
+    <moqui.basic.LocalizedMessage original=" · next order " locale="es" localized=" · próxima orden "/>
+    <moqui.basic.LocalizedMessage original=" made" locale="es" localized=" creada"/>
+    <moqui.basic.LocalizedMessage original="Recurrence paused" locale="es" localized="Recurrencia en pausa"/>
+    <moqui.basic.LocalizedMessage original="Recurrence resumed" locale="es" localized="Recurrencia reanudada"/>
+    <moqui.basic.LocalizedMessage original="Recurrence ended" locale="es" localized="Recurrencia finalizada"/>
 </entity-facade-xml>

@@ -129,7 +129,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="All printers" locale="zh" localized="全部打印机"/>
     <moqui.basic.LocalizedMessage original="All quotes" locale="zh" localized="全部报价"/>
     <moqui.basic.LocalizedMessage original="All returns" locale="zh" localized="全部退货"/>
-    <moqui.basic.LocalizedMessage original="All review forms" locale="zh" localized="全部审阅表单"/>
+    <moqui.basic.LocalizedMessage original="All review forms" locale="zh" localized="全部评估表"/>
     <moqui.basic.LocalizedMessage original="All RFQs" locale="zh" localized="全部 RFQ"/>
     <moqui.basic.LocalizedMessage original="All surveys and forms" locale="zh" localized="全部调查和表单"/>
     <moqui.basic.LocalizedMessage original="Alternates" locale="zh" localized="备选"/>
@@ -178,7 +178,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Back to People" locale="zh" localized="返回人员"/>
     <moqui.basic.LocalizedMessage original="Back to Promotion codes" locale="zh" localized="返回促销代码"/>
     <moqui.basic.LocalizedMessage original="Back to Promotions" locale="zh" localized="返回促销活动"/>
-    <moqui.basic.LocalizedMessage original="Back to review forms" locale="zh" localized="返回审阅表单"/>
+    <moqui.basic.LocalizedMessage original="Back to review forms" locale="zh" localized="返回评估表"/>
     <moqui.basic.LocalizedMessage original="Back to self-service" locale="zh" localized="返回自助服务"/>
     <moqui.basic.LocalizedMessage original="Back to the quote" locale="zh" localized="返回报价"/>
     <moqui.basic.LocalizedMessage original="Back to Work orders" locale="zh" localized="返回工单"/>
@@ -515,7 +515,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Propose a change of line ${orderItemSeqId}" locale="zh" localized="提议变更行 ${orderItemSeqId}"/>
     <moqui.basic.LocalizedMessage original="Propose a change of order ${orderId}" locale="zh" localized="提议变更订单 ${orderId}"/>
     <moqui.basic.LocalizedMessage original="Proposed changes" locale="zh" localized="提议的变更"/>
-    <moqui.basic.LocalizedMessage original="Quantity${found.line.uomText ? &apos; (&apos; + found.line.uomText + &apos;)&apos; : &apos;&apos;}" locale="zh" localized="数量${found.line.uomText ? &apos;（&apos; + found.line.uomText + &apos;）&apos; : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Quantity${found.line.uomText ? &apos; (&apos; + found.line.uomText + &apos;)&apos; : &apos;&apos;}" locale="zh" localized="数量${found.line.uomText ? ' (' + found.line.uomText + ')' : ''}"/>
     <moqui.basic.LocalizedMessage original="RFQs" locale="zh" localized="RFQ"/>
     <moqui.basic.LocalizedMessage original="Reason for a new price" locale="zh" localized="新单价的原因"/>
     <moqui.basic.LocalizedMessage original="Related orders" locale="zh" localized="相关订单"/>
@@ -1533,7 +1533,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The inventory dataset's admission and its index's last build" locale="zh" localized="库存数据集的准入及其索引的上次构建"/>
     <moqui.basic.LocalizedMessage original="The store checkouts dataset's admission and its index's last build" locale="zh" localized="商店结账数据集的准入及其索引的上次构建"/>
     <moqui.basic.LocalizedMessage original="The store payment attempts dataset's admission and its index's last build" locale="zh" localized="商店付款尝试数据集的准入及其索引的上次构建"/>
-    <moqui.basic.LocalizedMessage original="The store feed builds dataset's admission and its index's last build" locale="zh" localized="商店信息流构建数据集的准入及其索引的上次构建"/>
+    <moqui.basic.LocalizedMessage original="The store feed builds dataset's admission and its index's last build" locale="zh" localized="商店馈送构建数据集的准入及其索引的上次构建"/>
     <moqui.basic.LocalizedMessage original="The service clocks dataset's admission and its index's last build" locale="zh" localized="服务计时数据集的准入及其索引的上次构建"/>
     <moqui.basic.LocalizedMessage original="The service level breaches dataset's admission and its index's last build" locale="zh" localized="服务级别违约数据集的准入及其索引的上次构建"/>
     <moqui.basic.LocalizedMessage original="Clock start date, as of a time" locale="zh" localized="计时开始日期，按截至时间"/>
@@ -1547,7 +1547,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Cart date by period" locale="zh" localized="按期间的购物车日期"/>
     <moqui.basic.LocalizedMessage original="Promotion use" locale="zh" localized="促销使用情况"/>
     <moqui.basic.LocalizedMessage original="Channel health" locale="zh" localized="渠道健康度"/>
-    <moqui.basic.LocalizedMessage original="Channel messages received, processed, failed and retried, and each feed's last complete build." locale="zh" localized="已接收、已处理、失败和已重试的渠道消息，以及每个信息流最近一次完整构建。"/>
+    <moqui.basic.LocalizedMessage original="Channel messages received, processed, failed and retried, and each feed's last complete build." locale="zh" localized="已接收、已处理、失败和已重试的渠道消息，以及每个馈送最近一次完整构建。"/>
     <moqui.basic.LocalizedMessage original="Received date by period" locale="zh" localized="按期间的接收日期"/>
     <moqui.basic.LocalizedMessage original="Posted, fiscal period end" locale="zh" localized="已过账，会计期间期末"/>
     <moqui.basic.LocalizedMessage original="Posted, fiscal period" locale="zh" localized="已过账，会计期间"/>
@@ -1652,7 +1652,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Each campaign's budget and cost, reach, accepted sends, visits, leads, orders and invoiced net by currency." locale="zh" localized="每个营销活动的预算与成本、触达、已接受的发送、访问、线索、订单和按货币的已开票净额。"/>
     <moqui.basic.LocalizedMessage original="Deliveries accepted, visits, leads and placed orders in the period; amounts by currency" locale="zh" localized="期间内已接受的投递、访问、线索和已下达订单；金额按货币"/>
     <moqui.basic.LocalizedMessage original="The sends of a period: accepted, delivered, failed, uncertain, bounces and complaints, opens and clicks with their denominators." locale="zh" localized="某期间的发送：已接受、已投递、失败、不确定、退信和投诉、打开和点击及其分母。"/>
-    <moqui.basic.LocalizedMessage original="Sends released in the period, each recipient once" locale="zh" localized="期间内发放的发送，每位收件人只计一次"/>
+    <moqui.basic.LocalizedMessage original="Sends released in the period, each recipient once" locale="zh" localized="期间内发出的发送，每位收件人只计一次"/>
     <moqui.basic.LocalizedMessage original="Each list's opening and closing subscribers, grants, withdrawals and expiries, and why people leave." locale="zh" localized="每个列表的期初和期末订阅者、授予、撤回和过期，以及人们离开的原因。"/>
     <moqui.basic.LocalizedMessage original="Evidenced consent records of each list, as of the period's boundaries" locale="zh" localized="每个列表有证据的同意记录，截至期间起止时点"/>
     <moqui.basic.LocalizedMessage original="Placed orders and leads by their primary campaign, value and invoiced net by currency, unattributed apart." locale="zh" localized="按主要营销活动的已下达订单和线索，按货币的金额和已开票净额，未归因的单列。"/>
@@ -1787,7 +1787,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Revoke ${overview.personName}'s clocking badge? Every kiosk refuses it from now on." locale="zh" localized="撤销 ${overview.personName} 的打卡徽章？从现在起，所有自助终端都会拒绝它。"/>
     <moqui.basic.LocalizedMessage original="Pay grade" locale="zh" localized="薪级"/>
     <moqui.basic.LocalizedMessage original="Ask for the pay change of ${overview.personName}?" locale="zh" localized="申请 ${overview.personName} 的薪酬变更？"/>
-    <moqui.basic.LocalizedMessage original="Pay assignments" locale="zh" localized="薪酬分配"/>
+    <moqui.basic.LocalizedMessage original="Pay assignments" locale="zh" localized="工资分派"/>
     <moqui.basic.LocalizedMessage original="Pay structure" locale="zh" localized="工资结构"/>
     <moqui.basic.LocalizedMessage original="Pay group" locale="zh" localized="工资组"/>
     <moqui.basic.LocalizedMessage original="Edit equipment" locale="zh" localized="编辑设备"/>
@@ -1809,10 +1809,10 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Publish this draft? It becomes the template's content from its date." locale="zh" localized="发布此草稿？自其日期起，它将成为模板的内容。"/>
     <moqui.basic.LocalizedMessage original="End this template?" locale="zh" localized="结束此模板？"/>
     <moqui.basic.LocalizedMessage original="Sample values" locale="zh" localized="示例值"/>
-    <moqui.basic.LocalizedMessage original="Saved as version ${name}; publish it to show it on the site" locale="zh" localized="已保存为版本 ${name}；发布后才会在网站上显示"/>
-    <moqui.basic.LocalizedMessage original="Shows at ${sitePage.publicUrl || sitePage.routeText}. The site's caches move to its next generation." locale="zh" localized="显示于 ${sitePage.publicUrl || sitePage.routeText}。网站的缓存将进入下一代。"/>
+    <moqui.basic.LocalizedMessage original="Saved as version ${name}; publish it to show it on the site" locale="zh" localized="已保存为版本 ${name}；发布后才会在站点上显示"/>
+    <moqui.basic.LocalizedMessage original="Shows at ${sitePage.publicUrl || sitePage.routeText}. The site's caches move to its next generation." locale="zh" localized="显示于 ${sitePage.publicUrl || sitePage.routeText}。站点的缓存将进入下一代。"/>
     <moqui.basic.LocalizedMessage original="Publish this version of ${sitePage.title}?" locale="zh" localized="发布 ${sitePage.title} 的此版本？"/>
-    <moqui.basic.LocalizedMessage original="Withdraw ${sitePage.title} from the site?" locale="zh" localized="从网站撤下 ${sitePage.title}？"/>
+    <moqui.basic.LocalizedMessage original="Withdraw ${sitePage.title} from the site?" locale="zh" localized="从站点撤回 ${sitePage.title}？"/>
     <moqui.basic.LocalizedMessage original="Cancel the publication that waits for its date?" locale="zh" localized="取消等待到期发布的内容？"/>
     <moqui.basic.LocalizedMessage original="Stop listing ${toProductName} as a spare part?" locale="zh" localized="不再将 ${toProductName} 列为备件？"/>
     <moqui.basic.LocalizedMessage original="Expire the code ${code.promoCode} now? It stays readable with its usage." locale="zh" localized="现在使促销码 ${code.promoCode} 失效？它及其使用记录仍可查看。"/>
@@ -1859,7 +1859,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Already application ${id}" locale="zh" localized="已是求职申请 ${id}"/>
     <moqui.basic.LocalizedMessage original="Task ${id} made from the message" locale="zh" localized="已根据消息创建任务 ${id}"/>
     <moqui.basic.LocalizedMessage original="Request ${id} made from the message" locale="zh" localized="已根据消息创建请求 ${id}"/>
-    <moqui.basic.LocalizedMessage original="Event ${id} made from the message" locale="zh" localized="已根据消息创建事件 ${id}"/>
+    <moqui.basic.LocalizedMessage original="Event ${id} made from the message" locale="zh" localized="已根据消息创建活动 ${id}"/>
     <moqui.basic.LocalizedMessage original="${n} unread" locale="zh" localized="${n} 条未读"/>
     <moqui.basic.LocalizedMessage original="On ${date}, ${name} wrote:" locale="zh" localized="${date}，${name} 写道："/>
     <moqui.basic.LocalizedMessage original="You may not post to mailbox ${name}" locale="zh" localized="您不能向邮箱 ${name} 发送消息"/>
@@ -1919,4 +1919,142 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Version ${version} of ${name} restored" locale="zh" localized="${name} 的版本 ${version} 已恢复"/>
     <moqui.basic.LocalizedMessage original="${recordName} takes no files from Files" locale="zh" localized="${recordName} 不接受来自“文件”的文件"/>
     <moqui.basic.LocalizedMessage original="${recordName} has no folder for files yet: upload a file first" locale="zh" localized="${recordName} 尚无文件文件夹：请先上传文件"/>
+    <moqui.basic.LocalizedMessage original="Lead##Team" locale="zh" localized="负责人"/>
+    <moqui.basic.LocalizedMessage original="list##Price" locale="zh" localized="标价"/>
+    <moqui.basic.LocalizedMessage original="No consent recorded yet · Record consent, or subscribe contacts to a list" locale="zh" localized="尚无同意记录 · 请记录同意，或将联系人订阅到列表"/>
+    <moqui.basic.LocalizedMessage original=" not changed" locale="zh" localized=" 项未更改"/>
+    <moqui.basic.LocalizedMessage original="Cancel draft" locale="zh" localized="取消草稿"/>
+    <moqui.basic.LocalizedMessage original="End agreement" locale="zh" localized="结束协议"/>
+    <moqui.basic.LocalizedMessage original=" · Add one with Add item" locale="zh" localized=" · 用“添加项目”添加一个"/>
+    <moqui.basic.LocalizedMessage original="Manufacturing method" locale="zh" localized="制造方法"/>
+    <moqui.basic.LocalizedMessage original="No recipient matches these filters." locale="zh" localized="没有符合这些筛选条件的收件人。"/>
+    <moqui.basic.LocalizedMessage original="The send has no prepared recipient." locale="zh" localized="此发送没有已准备的收件人。"/>
+    <moqui.basic.LocalizedMessage original="Complete estimate" locale="zh" localized="估算完整"/>
+    <moqui.basic.LocalizedMessage original="Incomplete — review findings" locale="zh" localized="不完整 — 请查看发现"/>
+    <moqui.basic.LocalizedMessage original="its owner" locale="zh" localized="其所属应用"/>
+    <moqui.basic.LocalizedMessage original="its app" locale="zh" localized="其应用"/>
+    <moqui.basic.LocalizedMessage original=" skipped" locale="zh" localized=" 已跳过"/>
+    <moqui.basic.LocalizedMessage original="An empty cell preserves the existing value unless an optional field is explicitly selected for clearing. " locale="zh" localized="空单元格保留现有值，除非明确选择清空某个可选字段。 "/>
+    <moqui.basic.LocalizedMessage original=" for " locale="zh" localized=" 对应 "/>
+    <moqui.basic.LocalizedMessage original="document" locale="zh" localized="文档"/>
+    <moqui.basic.LocalizedMessage original="Approved and applied" locale="zh" localized="已批准并应用"/>
+    <moqui.basic.LocalizedMessage original="Salary set" locale="zh" localized="薪金已设置"/>
+    <moqui.basic.LocalizedMessage original="Pay change asked: " locale="zh" localized="已请求薪资变更： "/>
+    <moqui.basic.LocalizedMessage original="The return was withdrawn" locale="zh" localized="归还已撤回"/>
+    <moqui.basic.LocalizedMessage original="Resume line removed" locale="zh" localized="简历行已移除"/>
+    <moqui.basic.LocalizedMessage original="Resume saved" locale="zh" localized="简历已保存"/>
+    <moqui.basic.LocalizedMessage original="The letter was issued already" locale="zh" localized="该信函已签发过"/>
+    <moqui.basic.LocalizedMessage original="Letter issued" locale="zh" localized="信函已签发"/>
+    <moqui.basic.LocalizedMessage original="Issue a new badge" locale="zh" localized="发放新徽章"/>
+    <moqui.basic.LocalizedMessage original="The badge in use is revoked when the new one is issued. " locale="zh" localized="发放新徽章时，正在使用的徽章会被撤销。 "/>
+    <moqui.basic.LocalizedMessage original="Change salary" locale="zh" localized="更改薪金"/>
+    <moqui.basic.LocalizedMessage original="Set salary" locale="zh" localized="设置薪金"/>
+    <moqui.basic.LocalizedMessage original="Change the salary" locale="zh" localized="更改薪金"/>
+    <moqui.basic.LocalizedMessage original="Set the salary" locale="zh" localized="设置薪金"/>
+    <moqui.basic.LocalizedMessage original="A pay change from a date: it waits for approval (a payroll approver by default), then the salary in effect ends on that date." locale="zh" localized="从某日期起的薪资变更：等待批准（默认由工资审批人批准），随后现行薪金在该日期结束。"/>
+    <moqui.basic.LocalizedMessage original="The first salary of this employment, from a date: it waits for approval (a payroll approver by default)." locale="zh" localized="此雇佣关系的首份薪金，从某日期起：等待批准（默认由工资审批人批准）。"/>
+    <moqui.basic.LocalizedMessage original="; its return task is complete" locale="zh" localized="；其归还任务已完成"/>
+    <moqui.basic.LocalizedMessage original=" · net book " locale="zh" localized=" · 账面净值 "/>
+    <moqui.basic.LocalizedMessage original="; ordered on " locale="zh" localized="；所属订单 "/>
+    <moqui.basic.LocalizedMessage original="Box type removed from this facility" locale="zh" localized="箱型已从此设施移除"/>
+    <moqui.basic.LocalizedMessage original="Box type added" locale="zh" localized="箱型已添加"/>
+    <moqui.basic.LocalizedMessage original=" · from " locale="zh" localized=" · 自 "/>
+    <moqui.basic.LocalizedMessage original=" · until " locale="zh" localized=" · 至 "/>
+    <moqui.basic.LocalizedMessage original="No work order is open here." locale="zh" localized="此处没有未结工单。"/>
+    <moqui.basic.LocalizedMessage original="Work orders are not yours to read." locale="zh" localized="您无权查看工单。"/>
+    <moqui.basic.LocalizedMessage original=" (optional)" locale="zh" localized=" （可选）"/>
+    <moqui.basic.LocalizedMessage original=" units" locale="zh" localized=" 个单位"/>
+    <moqui.basic.LocalizedMessage original="any product" locale="zh" localized="任何产品"/>
+    <moqui.basic.LocalizedMessage original=", attached to the " locale="zh" localized="，附于 "/>
+    <moqui.basic.LocalizedMessage original="Projected availability is unknown, not zero. " locale="zh" localized="预计可用量未知，并非为零。 "/>
+    <moqui.basic.LocalizedMessage original="Inputs changed or the review expired. Preview again." locale="zh" localized="输入已更改或审核已过期。请重新预览。"/>
+    <moqui.basic.LocalizedMessage original="Reviewed inputs are complete." locale="zh" localized="已审核的输入完整。"/>
+    <moqui.basic.LocalizedMessage original="Resolve the findings before posting." locale="zh" localized="过账前请解决这些发现。"/>
+    <moqui.basic.LocalizedMessage original="The draft is approved first. " locale="zh" localized="先批准草稿。 "/>
+    <moqui.basic.LocalizedMessage original="Its milestone share is due again." locale="zh" localized="其里程碑份额重新变为应开票。"/>
+    <moqui.basic.LocalizedMessage original="Its time is unbilled again." locale="zh" localized="其工时重新变为未开票。"/>
+    <moqui.basic.LocalizedMessage original="Reached " locale="zh" localized="达成于 "/>
+    <moqui.basic.LocalizedMessage original="it is not a supplier bill, or you may not see it" locale="zh" localized="它不是供应商账单，或您无权查看"/>
+    <moqui.basic.LocalizedMessage original="Matched sources" locale="zh" localized="已匹配的来源"/>
+    <moqui.basic.LocalizedMessage original="Order and receipt sources" locale="zh" localized="订单和收货来源"/>
+    <moqui.basic.LocalizedMessage original="Within the policy" locale="zh" localized="符合策略"/>
+    <moqui.basic.LocalizedMessage original="Linked from existing billing evidence" locale="zh" localized="根据现有开票证据关联"/>
+    <moqui.basic.LocalizedMessage original="Applied by " locale="zh" localized="应用者： "/>
+    <moqui.basic.LocalizedMessage original="prepared" locale="zh" localized="已准备"/>
+    <moqui.basic.LocalizedMessage original=" · a draft waits" locale="zh" localized=" · 有待处理的草稿"/>
+    <moqui.basic.LocalizedMessage original="Content in effect" locale="zh" localized="生效的内容"/>
+    <moqui.basic.LocalizedMessage original=" · draft" locale="zh" localized=" · 草稿"/>
+    <moqui.basic.LocalizedMessage original="No template matches these filters." locale="zh" localized="没有符合这些筛选条件的模板。"/>
+    <moqui.basic.LocalizedMessage original="No template yet." locale="zh" localized="还没有模板。"/>
+    <moqui.basic.LocalizedMessage original="Ambiguous code" locale="zh" localized="代码不明确"/>
+    <moqui.basic.LocalizedMessage original="No matching product" locale="zh" localized="没有匹配的产品"/>
+    <moqui.basic.LocalizedMessage original="Approved at this version" locale="zh" localized="已在此版本批准"/>
+    <moqui.basic.LocalizedMessage original="The version waits for its date; it is checked again then." locale="zh" localized="该版本等待其日期；届时会再次检查。"/>
+    <moqui.basic.LocalizedMessage original="Published: the site shows this version." locale="zh" localized="已发布：网站显示此版本。"/>
+    <moqui.basic.LocalizedMessage original="Withdrawn: the site no longer shows the page." locale="zh" localized="已撤下：网站不再显示该页面。"/>
+    <moqui.basic.LocalizedMessage original="Nothing waits to publish now." locale="zh" localized="目前没有等待发布的内容。"/>
+    <moqui.basic.LocalizedMessage original=" (on the site)" locale="zh" localized=" （在网站上）"/>
+    <moqui.basic.LocalizedMessage original=" · the customer’s own price" locale="zh" localized=" · 客户专属单价"/>
+    <moqui.basic.LocalizedMessage original=" · price list " locale="zh" localized=" · 价目表 "/>
+    <moqui.basic.LocalizedMessage original=" · list price " locale="zh" localized=" · 标价 "/>
+    <moqui.basic.LocalizedMessage original="not selected" locale="zh" localized="未选择"/>
+    <moqui.basic.LocalizedMessage original="stock units" locale="zh" localized="库存单位"/>
+    <moqui.basic.LocalizedMessage original="products" locale="zh" localized="个产品"/>
+    <moqui.basic.LocalizedMessage original="Ready to assign" locale="zh" localized="可以分配"/>
+    <moqui.basic.LocalizedMessage original="Review approved; the cost close waits for another approver and is posted once the review is complete" locale="zh" localized="复核已批准；成本结算等待另一位审批人，复核完成后过账"/>
+    <moqui.basic.LocalizedMessage original="Cost adjustment posted" locale="zh" localized="成本调整已过账"/>
+    <moqui.basic.LocalizedMessage original="Cost close posted; the work order is closed" locale="zh" localized="成本结算已过账；工单已关闭"/>
+    <moqui.basic.LocalizedMessage original=" · cost closed " locale="zh" localized=" · 成本结算于 "/>
+    <moqui.basic.LocalizedMessage original=" · accounting date " locale="zh" localized=" · 会计日期 "/>
+    <moqui.basic.LocalizedMessage original="Ready to post" locale="zh" localized="可以过账"/>
+    <moqui.basic.LocalizedMessage original="Preview not available" locale="zh" localized="预览不可用"/>
+    <moqui.basic.LocalizedMessage original="Post cost close" locale="zh" localized="过账成本结算"/>
+    <moqui.basic.LocalizedMessage original="Post the cost adjustment of" locale="zh" localized="过账成本调整："/>
+    <moqui.basic.LocalizedMessage original="Post the cost close of" locale="zh" localized="过账成本结算："/>
+    <moqui.basic.LocalizedMessage original=" and closes the work order" locale="zh" localized=" （并关闭工单）"/>
+    <moqui.basic.LocalizedMessage original=" · after the close" locale="zh" localized=" · 结算之后"/>
+    <moqui.basic.LocalizedMessage original=" (adjustment)" locale="zh" localized=" （调整）"/>
+    <moqui.basic.LocalizedMessage original="This request is a support case: it is resolved or cancelled in Customer Service." locale="zh" localized="此请求是支持案例：在客户服务中解决或取消。"/>
+    <moqui.basic.LocalizedMessage original="This request is a support case: resolving or cancelling it here records it on the case." locale="zh" localized="此请求是支持案例：在此处解决或取消会记录到该案例。"/>
+    <moqui.basic.LocalizedMessage original="Ready: mail may go out from this profile." locale="zh" localized="已就绪：可以从此档案发送邮件。"/>
+    <moqui.basic.LocalizedMessage original="Not ready: nothing goes out from this profile until each blocked check is fixed." locale="zh" localized="未就绪：在修正每项受阻的检查之前，不会从此档案发送任何内容。"/>
+    <moqui.basic.LocalizedMessage original="Profile " locale="zh" localized="档案 "/>
+    <moqui.basic.LocalizedMessage original="New text message profile" locale="zh" localized="新建短信档案"/>
+    <moqui.basic.LocalizedMessage original="the server zone" locale="zh" localized="服务器时区"/>
+    <moqui.basic.LocalizedMessage original="Already on" locale="zh" localized="已在"/>
+    <moqui.basic.LocalizedMessage original="Added to" locale="zh" localized="已添加到"/>
+    <moqui.basic.LocalizedMessage original="Added to draft" locale="zh" localized="已添加到草稿"/>
+    <moqui.basic.LocalizedMessage original="Already covered by" locale="zh" localized="已涵盖于"/>
+    <moqui.basic.LocalizedMessage original="Purchase request, as the buying policy says" locale="zh" localized="按采购策略创建采购请求"/>
+    <moqui.basic.LocalizedMessage original=" held for inspection" locale="zh" localized=" 待检验暂扣"/>
+    <moqui.basic.LocalizedMessage original="Purchase order " locale="zh" localized="采购订单 "/>
+    <moqui.basic.LocalizedMessage original="Suppression ended" locale="zh" localized="抑制已结束"/>
+    <moqui.basic.LocalizedMessage original="Suppression added" locale="zh" localized="抑制已添加"/>
+    <moqui.basic.LocalizedMessage original="Already suppressed" locale="zh" localized="已被抑制"/>
+    <moqui.basic.LocalizedMessage original="No suppression matches these filters." locale="zh" localized="没有符合这些筛选条件的抑制。"/>
+    <moqui.basic.LocalizedMessage original="No address is suppressed." locale="zh" localized="没有被抑制的地址。"/>
+    <moqui.basic.LocalizedMessage original="Saved as a new question that replaces the old one when it starts; publish it if it has no date" locale="zh" localized="已保存为新问题，生效时替换旧问题；如果没有日期，请将其发布"/>
+    <moqui.basic.LocalizedMessage original="Saved the question" locale="zh" localized="问题已保存"/>
+    <moqui.basic.LocalizedMessage original="it does not exist or is not one of your organization's forms." locale="zh" localized="它不存在，或不是您组织的表单之一。"/>
+    <moqui.basic.LocalizedMessage original="Choice buttons (a rating)" locale="zh" localized="选项按钮（评分）"/>
+    <moqui.basic.LocalizedMessage original="For a choice: one a line, as value | label. A rating's values are its scores (1 | 1 - Poor)" locale="zh" localized="用于选择题：每行一个，值与标签以竖线分隔。评分题的值即其分数（如值 1，标签 1 - 差）"/>
+    <moqui.basic.LocalizedMessage original="For a choice: one a line, as value | label, or value | label | score for a scored single choice (yes | Yes | 2)" locale="zh" localized="用于选择题：每行一个，值与标签以竖线分隔；计分的单选题再加一条竖线和分数（如 yes、是、2）"/>
+    <moqui.basic.LocalizedMessage original="For a choice: one a line, as value | label (1 | No hire)" locale="zh" localized="用于选择题：每行一个，值与标签以竖线分隔（如 1 和“不录用”）"/>
+    <moqui.basic.LocalizedMessage original="Delete the draft question " locale="zh" localized="删除草稿问题 "/>
+    <moqui.basic.LocalizedMessage original="End the question " locale="zh" localized="结束问题 "/>
+    <moqui.basic.LocalizedMessage original="? Answers given before keep it." locale="zh" localized="？之前给出的回答会保留它。"/>
+    <moqui.basic.LocalizedMessage original="Options and scores" locale="zh" localized="选项和分数"/>
+    <moqui.basic.LocalizedMessage original="The option's score in a summary" locale="zh" localized="该选项在汇总中的分数"/>
+    <moqui.basic.LocalizedMessage original="The rating's value is the score" locale="zh" localized="评分的值即为分数"/>
+    <moqui.basic.LocalizedMessage original="This response is not available: it does not exist or was not submitted to one of your organization's publications." locale="zh" localized="此回复不可用：它不存在，或不是提交给您组织的发布项。"/>
+    <moqui.basic.LocalizedMessage original="This response is not available: it does not exist, it answers no invitation of your organization's, or you do not follow it up." locale="zh" localized="此回复不可用：它不存在、不是对您组织邀请的答复，或不由您跟进。"/>
+    <moqui.basic.LocalizedMessage original="Back to responses" locale="zh" localized="返回回复"/>
+    <moqui.basic.LocalizedMessage original="Back to satisfaction results" locale="zh" localized="返回满意度结果"/>
+    <moqui.basic.LocalizedMessage original="Response to " locale="zh" localized="回复： "/>
+    <moqui.basic.LocalizedMessage original="Feedback " locale="zh" localized="反馈 "/>
+    <moqui.basic.LocalizedMessage original="Rated " locale="zh" localized="评分 "/>
+    <moqui.basic.LocalizedMessage original=" · due " locale="zh" localized=" · 到期 "/>
+    <moqui.basic.LocalizedMessage original="The responses are not available to you." locale="zh" localized="您无法查看这些回复。"/>
+    <moqui.basic.LocalizedMessage original="Satisfaction results are not available to you." locale="zh" localized="您无法查看满意度结果。"/>
+    <moqui.basic.LocalizedMessage original=" (no change)" locale="zh" localized=" （无更改）"/>
 </entity-facade-xml>

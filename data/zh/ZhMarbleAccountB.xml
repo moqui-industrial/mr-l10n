@@ -418,7 +418,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="no posting" locale="zh" localized="不可过账"/>
     <moqui.basic.LocalizedMessage original="posting" locale="zh" localized="可过账"/>
     <moqui.basic.LocalizedMessage original="organizations" locale="zh" localized="个组织"/>
-    <moqui.basic.LocalizedMessage original="This account is not assigned to an organization you work in: it is changed where it is assigned." locale="zh" localized="此账户未分配给您所在工作的组织：请在其分配到的组织中更改。"/>
+    <moqui.basic.LocalizedMessage original="This account is not assigned to an organization you work in: it is changed where it is assigned." locale="zh" localized="此账户未分配给您工作的组织：请在其分配到的组织中更改。"/>
     <moqui.basic.LocalizedMessage original="Assign to organization" locale="zh" localized="分配给组织"/>
     <moqui.basic.LocalizedMessage original="Lines need a facility" locale="zh" localized="行须填写设施"/>
     <moqui.basic.LocalizedMessage original="Lines need a cost centre" locale="zh" localized="行须填写成本中心"/>
@@ -432,7 +432,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Period3" locale="zh" localized="期间 3"/>
     <moqui.basic.LocalizedMessage original="Period4" locale="zh" localized="期间 4"/>
     <moqui.basic.LocalizedMessage original="Period Remaining" locale="zh" localized="其余期间"/>
-    <moqui.basic.LocalizedMessage original="Total Due" locale="zh" localized="应付总额"/>
+    <moqui.basic.LocalizedMessage original="Total Due" locale="zh" localized="欠款总额"/>
     <moqui.basic.LocalizedMessage original="Applied ${ec.l10n.formatCurrency(creditApplied.amountApplied, null)} of credit ${invoiceId} to invoice ${toInvoiceId}" locale="zh" localized="已将贷项 ${invoiceId} 中的 ${ec.l10n.formatCurrency(creditApplied.amountApplied, null)} 核销到发票 ${toInvoiceId}"/>
     <moqui.basic.LocalizedMessage original="Email message ${emailMessageId ?? ''} not found for this invoice" locale="zh" localized="未找到此发票的电子邮件消息 ${emailMessageId ?? ''}"/>
     <moqui.basic.LocalizedMessage original="Invoice ${invoiceId} not found" locale="zh" localized="未找到发票 ${invoiceId}"/>
@@ -505,7 +505,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Send ${statementRows.length} statements" locale="zh" localized="发送 ${statementRows.length} 份对账单"/>
     <moqui.basic.LocalizedMessage original="Email these statements now?" locale="zh" localized="现在通过电子邮件发送这些对账单？"/>
     <moqui.basic.LocalizedMessage original="no billing address" locale="zh" localized="无账单地址"/>
-    <moqui.basic.LocalizedMessage original="The accounting settings of ${partyId} are not available: not an organization you work in" locale="zh" localized="${partyId} 的会计设置不可用：不是您所在工作的组织"/>
+    <moqui.basic.LocalizedMessage original="The accounting settings of ${partyId} are not available: not an organization you work in" locale="zh" localized="${partyId} 的会计设置不可用：不是您工作的组织"/>
     <moqui.basic.LocalizedMessage original="The accounting settings of ${organizationPartyId} are not available here: these are ${partyId}'s" locale="zh" localized="${organizationPartyId} 的会计设置在此不可用：此处为 ${partyId} 的设置"/>
     <moqui.basic.LocalizedMessage original="Accounting settings of ${partyId}" locale="zh" localized="${partyId} 的会计设置"/>
     <moqui.basic.LocalizedMessage original="${uomId} - ${description} - Local Currency Amounts are calculated for each GL Transaction IF a current exchange rate is set in a UomConversion record between Base Currency and Local Currency" locale="zh" localized="${uomId} - ${description} - 仅当 UomConversion 记录中设有基础货币与本地货币之间的当前汇率时，才会为每笔总账交易计算本地货币金额"/>
@@ -692,4 +692,26 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Client rate: ${whichAnswer.client.text}${whichAnswer.client.why ? ' · ' + whichAnswer.client.why : ''}" locale="zh" localized="客户费率：${whichAnswer.client.text}${whichAnswer.client.why ? ' · ' + whichAnswer.client.why : ''}"/>
     <moqui.basic.LocalizedMessage original="Worker rate: ${whichAnswer.worker.text}${whichAnswer.worker.why ? ' · ' + whichAnswer.worker.why : ''}" locale="zh" localized="作业人员费率：${whichAnswer.worker.text}${whichAnswer.worker.why ? ' · ' + whichAnswer.worker.why : ''}"/>
     <moqui.basic.LocalizedMessage original="Rate Currency Uom ID" locale="zh" localized="费率币种"/>
+    <moqui.basic.LocalizedMessage original=" · rev " locale="zh" localized=" · 修订 "/>
+    <moqui.basic.LocalizedMessage original="No Class" locale="zh" localized="无类别"/>
+    <moqui.basic.LocalizedMessage original=" invoice" locale="zh" localized=" 张发票"/>
+    <moqui.basic.LocalizedMessage original="queued for delivery" locale="zh" localized="已排队等待投递"/>
+    <moqui.basic.LocalizedMessage original=" · review " locale="zh" localized=" · 审核 "/>
+    <moqui.basic.LocalizedMessage original=" · release asked by " locale="zh" localized=" · 解除请求人 "/>
+    <moqui.basic.LocalizedMessage original="Receipt " locale="zh" localized="收货 "/>
+    <moqui.basic.LocalizedMessage original="Issuance " locale="zh" localized="发放 "/>
+    <moqui.basic.LocalizedMessage original="Assigned on delivery: the next check number of the bank account" locale="zh" localized="交付时分配：该银行账户的下一个支票号"/>
+    <moqui.basic.LocalizedMessage original="Already transferred" locale="zh" localized="先前已转账"/>
+    <moqui.basic.LocalizedMessage original="No Period Selected" locale="zh" localized="未选择期间"/>
+    <moqui.basic.LocalizedMessage original="(from " locale="zh" localized="(自 "/>
+    <moqui.basic.LocalizedMessage original=" thru " locale="zh" localized=" 至 "/>
+    <moqui.basic.LocalizedMessage original="AP" locale="zh" localized="应付"/>
+    <moqui.basic.LocalizedMessage original="AR" locale="zh" localized="应收"/>
+    <moqui.basic.LocalizedMessage original="Days old" locale="zh" localized="账龄天数"/>
+    <moqui.basic.LocalizedMessage original="Days past due" locale="zh" localized="逾期天数"/>
+    <moqui.basic.LocalizedMessage original=" with " locale="zh" localized=" 含 "/>
+    <moqui.basic.LocalizedMessage original=" Period MA" locale="zh" localized=" 期移动平均"/>
+    <moqui.basic.LocalizedMessage original="each currency apart" locale="zh" localized="各币种分列"/>
+    <moqui.basic.LocalizedMessage original="one currency" locale="zh" localized="单一币种"/>
+    <moqui.basic.LocalizedMessage original="; statistics and charts in " locale="zh" localized="；统计和图表币种： "/>
 </entity-facade-xml>
