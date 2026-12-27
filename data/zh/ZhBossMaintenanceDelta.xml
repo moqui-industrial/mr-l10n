@@ -25,7 +25,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${hours} h approved with no costing rate" locale="zh" localized="${hours} h 已批准，无成本费率"/>
     <moqui.basic.LocalizedMessage original="${hours} h not approved yet" locale="zh" localized="${hours} h 尚未批准"/>
     <moqui.basic.LocalizedMessage original="${leftOut} of the equipment asked for is not available to you." locale="zh" localized="所要的设备中有 ${leftOut} 对您不可用。"/>
-    <moqui.basic.LocalizedMessage original="${missedCount} due date(s) passed without a completion. Coalesce them into one catch-up (late for each), or skip the next due date ${nextText}; either keeps its reason." locale="zh" localized="${missedCount} 个到期日已过且未完成。将它们合并为一次补做（每一项都算逾期），或跳过下一个到期日 ${nextText}；两者都保留原因。"/>
+    <moqui.basic.LocalizedMessage original="${missedCount} due dates passed without a completion. Coalesce them into one catch-up (late for each), or skip the next due date ${nextText}; either keeps its reason." locale="zh" localized="${missedCount} 个到期日已过且未完成。请将它们合并为一次补做（每一项都算逾期），或跳过下一个到期日 ${nextText}；两者都保留原因。"/>
     <moqui.basic.LocalizedMessage original="${missedList.length} due date(s) missed" locale="zh" localized="已错过 ${missedList.length} 个到期日"/>
     <moqui.basic.LocalizedMessage original="${name} (${count}), moved in Maintenance by ${who}" locale="zh" localized="${name}（${count}），由 ${who} 在维护中移交"/>
     <moqui.basic.LocalizedMessage original="${pendingCount} request(s) waiting" locale="zh" localized="${pendingCount} 个请求等待中"/>
@@ -50,7 +50,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A number of the unit, or of the meter's unit" locale="zh" localized="该单位的数值，或仪表单位的数值"/>
     <moqui.basic.LocalizedMessage original="A part" locale="zh" localized="一个零件"/>
     <moqui.basic.LocalizedMessage original="A plan starts as a draft; activate it on the plan once its time zone is set. With no procedure, its work is made from its name and estimate." locale="zh" localized="计划以草稿开始；设定时区后在计划上激活。没有规程时，其工作按其名称和估算创建。"/>
-    <moqui.basic.LocalizedMessage original="A procedure's last author may approve it" locale="zh" localized="规程的最后一位作者可以批准它"/>
+    <moqui.basic.LocalizedMessage original="A procedure's authors may approve it" locale="zh" localized="规程的作者可以批准该规程"/>
     <moqui.basic.LocalizedMessage original="A resource administrator records the reading; ask one for it." locale="zh" localized="资源管理员登记读数；请向其索取。"/>
     <moqui.basic.LocalizedMessage original="A site, building or floor, with what is inside it" locale="zh" localized="一个场地、建筑或楼层，及其内部内容"/>
     <moqui.basic.LocalizedMessage original="A skill" locale="zh" localized="一项技能"/>
@@ -328,7 +328,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Nothing is recorded yet." locale="zh" localized="尚未记录任何内容。"/>
     <moqui.basic.LocalizedMessage original="Now when empty: the end of the period, when the backlog is counted" locale="zh" localized="空则为现在：期间结束、统计待办之时"/>
     <moqui.basic.LocalizedMessage original="Obligations due ${summary.fromText} to ${summary.thruText}: ${percentText}" locale="zh" localized="到期义务 ${summary.fromText} 至 ${summary.thruText}：${percentText}"/>
-    <moqui.basic.LocalizedMessage original="Off: another approver approves each change" locale="zh" localized="关闭：每次更改由另一名批准人审批"/>
+    <moqui.basic.LocalizedMessage original="No: who changed it since it was last approved does not approve it" locale="zh" localized="否：自上次批准以来更改过它的人不能批准它"/>
     <moqui.basic.LocalizedMessage original="On ${dayText}" locale="zh" localized="于 ${dayText}"/>
     <moqui.basic.LocalizedMessage original="On time is satisfied by its due date, over every obligation due; a skipped or coalesced one is not compliant. ${summary.excludedText}." locale="zh" localized="准时以其到期日判定，针对每一项到期义务；已跳过或已合并的不算符合。${summary.excludedText}。"/>
     <moqui.basic.LocalizedMessage original="On-time preventive maintenance" locale="zh" localized="准时的预防性维护"/>
@@ -550,4 +550,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Outside service is accepted while the work is in progress, on hold or complete" locale="zh" localized="外部服务在工作进行中、暂停或完成时可以接受"/>
     <moqui.basic.LocalizedMessage original="Accepting outside service needs purchase order editing or receiving access, which an administrator can grant" locale="zh" localized="接受外部服务需要采购订单编辑或收货权限，管理员可以授予"/>
     <moqui.basic.LocalizedMessage original="All organizations share these values. A Maintenance administrator of all of them changes them, with all organizations chosen." locale="zh" localized="所有组织共用这些值。由所有组织的维护管理员在选择所有组织后进行更改。"/>
+    <moqui.basic.LocalizedMessage original="${missedCount} due dates passed without a completion, and work order ${openWorkEffortId} is open for ${nextText}. Coalesce them into one catch-up, done by that work order (late for each); the reason is kept." locale="zh" localized="${missedCount} 个到期日已过且未完成，工单 ${openWorkEffortId} 正为 ${nextText} 开放。请将它们合并为一次补做，由该工单完成（每一项都算逾期）；原因会保留。"/>
+    <moqui.basic.LocalizedMessage original="Skip the due date ${nextText}: the plan goes on to the one after it, and the reason is kept." locale="zh" localized="跳过到期日 ${nextText}：计划转到其后的到期日，原因会保留。"/>
+    <moqui.basic.LocalizedMessage original="Work order ${openWorkEffortId} is open for ${nextText}: finish or cancel it first." locale="zh" localized="工单 ${openWorkEffortId} 正为 ${nextText} 开放：请先完成或取消它。"/>
+    <moqui.basic.LocalizedMessage original="Skip the due date missed: the plan goes on to the one after it, and the reason is kept." locale="zh" localized="跳过已错过的到期日：计划转到其后的到期日，原因会保留。"/>
 </entity-facade-xml>
