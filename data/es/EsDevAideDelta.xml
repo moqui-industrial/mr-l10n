@@ -585,4 +585,843 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The entity has no primary key yet. Check PK on ${field}, or add its key field" locale="es" localized="La entidad aún no tiene clave primaria. Marque PK en ${field}, o añada su campo clave"/>
     <moqui.basic.LocalizedMessage original="The entity has no primary key yet. Add field here: ${field}, for example, with the type id and Primary key checked" locale="es" localized="La entidad aún no tiene clave primaria. Añada un campo aquí: ${field}, por ejemplo, con el tipo id y Clave primaria marcada"/>
     <moqui.basic.LocalizedMessage original="The entity has a field ${name} already: change it in its row" locale="es" localized="La entidad ya tiene un campo ${name}: cámbielo en su fila"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE worktree kept" locale="es" localized="Árbol de trabajo de Dev AIDE conservado"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE reload" locale="es" localized="Recarga de Dev AIDE"/>
+    <moqui.basic.LocalizedMessage original="End User Documentation" locale="es" localized="Documentación de usuario final"/>
+    <moqui.basic.LocalizedMessage original="Deployment and Migration Plan" locale="es" localized="Plan de despliegue y migración"/>
+    <moqui.basic.LocalizedMessage original="Dev Assist's models" locale="es" localized="Modelos de Dev Assist"/>
+    <moqui.basic.LocalizedMessage original="Each agent's model is the one bound to its feature. A worker agent whose feature is bound to none has the model of its own tier when it names one, else that of the agent that calls it." locale="es" localized="El modelo de cada agente es el vinculado a su función. Un agente de apoyo cuya función no tiene ninguno usa el modelo de su propio nivel, si indica uno, o el del agente que lo llama."/>
+    <moqui.basic.LocalizedMessage original="Models and bindings" locale="es" localized="Modelos y vinculaciones"/>
+    <moqui.basic.LocalizedMessage original="Container for agents" locale="es" localized="Contenedor para agentes"/>
+    <moqui.basic.LocalizedMessage original="An agent's specs and commands run in a container on this machine, on a copy of the checkout with its session's worktree in it and with no network." locale="es" localized="Las especificaciones y los comandos de un agente se ejecutan en un contenedor de esta máquina, sobre una copia del repositorio de trabajo que incluye el árbol de trabajo de su sesión, y sin red."/>
+    <moqui.basic.LocalizedMessage original="Check the image" locale="es" localized="Comprobar la imagen"/>
+    <moqui.basic.LocalizedMessage original="The components this site owns, comma separated, the first the default target of an extension. A component in a root not developed here (Roots, below) is upstream: read only, and extended from the site component instead of edited." locale="es" localized="Los componentes que posee este sitio, separados por comas; el primero es el destino predeterminado de una extensión. Un componente de una raíz no desarrollada aquí (Raíces, abajo) es de origen: de solo lectura, y se extiende desde el del sitio."/>
+    <moqui.basic.LocalizedMessage original="Editing an upstream component in place is a fork: every upgrade of it has to merge your change. Roots developed here are not upstream and need no switch." locale="es" localized="Editar un componente de origen in situ es una bifurcación: cada actualización de él tiene que fusionar su cambio. Las raíces desarrolladas aquí no son de origen y no necesitan esta opción."/>
+    <moqui.basic.LocalizedMessage original="AGENTS.md Followed: its AGENTS.md is followed as the repository owner's instructions by the agents of Dev Assist; an administrator sets it." locale="es" localized="AGENTS.md Se sigue: los agentes de Dev Assist siguen su AGENTS.md como instrucciones del propietario del repositorio; lo establece un administrador."/>
+    <moqui.basic.LocalizedMessage original="Its components are changed in place, as every root's are until this is unticked. Unticked, they are upstream: read only, and extended from the site component" locale="es" localized="Sus componentes se cambian in situ, como los de toda raíz mientras esto esté marcado. Sin marcar, son de origen: de solo lectura, y se extienden desde el componente del sitio"/>
+    <moqui.basic.LocalizedMessage original="As found" locale="es" localized="Según el origen"/>
+    <moqui.basic.LocalizedMessage original="Followed" locale="es" localized="Se sigue"/>
+    <moqui.basic.LocalizedMessage original="Graphic Design" locale="es" localized="Diseño gráfico"/>
+    <moqui.basic.LocalizedMessage original="touched, filtered by git" locale="es" localized="tocado, filtrado por git"/>
+    <moqui.basic.LocalizedMessage original="Hide definitions" locale="es" localized="Ocultar definiciones"/>
+    <moqui.basic.LocalizedMessage original="Show definitions" locale="es" localized="Mostrar definiciones"/>
+    <moqui.basic.LocalizedMessage original=" (upstream)" locale="es" localized=" (de origen)"/>
+    <moqui.basic.LocalizedMessage original=" (not found)" locale="es" localized=" (no encontrado)"/>
+    <moqui.basic.LocalizedMessage original="; narrow the search to see more specific results" locale="es" localized="; acote la búsqueda para ver resultados más específicos"/>
+    <moqui.basic.LocalizedMessage original="Open the trace of an artifact from the Browser: what it came from and what it led to." locale="es" localized="Abra la traza de un artefacto desde el Navegador: de dónde provino y a qué dio lugar."/>
+    <moqui.basic.LocalizedMessage original="Layout sketch of " locale="es" localized="Boceto de distribución de "/>
+    <moqui.basic.LocalizedMessage original="This component has no Screen Outline to sketch" locale="es" localized="Este componente no tiene ningún esquema de pantalla que bosquejar"/>
+    <moqui.basic.LocalizedMessage original="The first 50 lines" locale="es" localized="Las primeras 50 líneas"/>
+    <moqui.basic.LocalizedMessage original=" line" locale="es" localized=" línea"/>
+    <moqui.basic.LocalizedMessage original=" lines" locale="es" localized=" líneas"/>
+    <moqui.basic.LocalizedMessage original="No line of the book has " locale="es" localized="Ninguna línea del libro contiene "/>
+    <moqui.basic.LocalizedMessage original="the component" locale="es" localized="el componente"/>
+    <moqui.basic.LocalizedMessage original="not described" locale="es" localized="sin describir"/>
+    <moqui.basic.LocalizedMessage original=" (deleted)" locale="es" localized=" (eliminado)"/>
+    <moqui.basic.LocalizedMessage original=" anchor" locale="es" localized=" (ancla)"/>
+    <moqui.basic.LocalizedMessage original=" in " locale="es" localized=" en "/>
+    <moqui.basic.LocalizedMessage original=" (a new file)" locale="es" localized=" (un archivo nuevo)"/>
+    <moqui.basic.LocalizedMessage original=" (replaced)" locale="es" localized=" (reemplazada)"/>
+    <moqui.basic.LocalizedMessage original=" · site" locale="es" localized=" · sitio"/>
+    <moqui.basic.LocalizedMessage original="name a screen file or an app page" locale="es" localized="indique un archivo de pantalla o una página de aplicación"/>
+    <moqui.basic.LocalizedMessage original=", through the site's form merge" locale="es" localized=", mediante la fusión de formularios del sitio"/>
+    <moqui.basic.LocalizedMessage original=" (made on its first save)" locale="es" localized=" (se crea al guardarlo por primera vez)"/>
+    <moqui.basic.LocalizedMessage original=", staged" locale="es" localized=", preparado"/>
+    <moqui.basic.LocalizedMessage original=" as staged" locale="es" localized=" como está preparado"/>
+    <moqui.basic.LocalizedMessage original=" as on disk" locale="es" localized=" como está en disco"/>
+    <moqui.basic.LocalizedMessage original=", read only here: edit it in the Workspace" locale="es" localized=", aquí solo de lectura: edítelo en el Espacio de trabajo"/>
+    <moqui.basic.LocalizedMessage original="No file to show" locale="es" localized="No hay ningún archivo que mostrar"/>
+    <moqui.basic.LocalizedMessage original=" (when " locale="es" localized=" (cuando "/>
+    <moqui.basic.LocalizedMessage original=" (hidden)" locale="es" localized=" (oculto)"/>
+    <moqui.basic.LocalizedMessage original=" · default" locale="es" localized=" · predeterminado"/>
+    <moqui.basic.LocalizedMessage original="no service named" locale="es" localized="no se indicó ningún servicio"/>
+    <moqui.basic.LocalizedMessage original=" (the first ones)" locale="es" localized=" (las primeras)"/>
+    <moqui.basic.LocalizedMessage original=" (and " locale="es" localized=" (y "/>
+    <moqui.basic.LocalizedMessage original=" more)" locale="es" localized=" más)"/>
+    <moqui.basic.LocalizedMessage original="The spec passed (run in sim)" locale="es" localized="La especificación pasó (ejecutada en sim)"/>
+    <moqui.basic.LocalizedMessage original="The spec failed" locale="es" localized="La especificación falló"/>
+    <moqui.basic.LocalizedMessage original=" and the parameters in it" locale="es" localized=" y los parámetros que contiene"/>
+    <moqui.basic.LocalizedMessage original="No actions." locale="es" localized="Sin acciones."/>
+    <moqui.basic.LocalizedMessage original=" (changed on disk since: Save will ask)" locale="es" localized=" (cambiado en disco desde entonces: Guardar preguntará)"/>
+    <moqui.basic.LocalizedMessage original=", the first 500 shown" locale="es" localized=", se muestran los primeros 500"/>
+    <moqui.basic.LocalizedMessage original=" (site)" locale="es" localized=" (sitio)"/>
+    <moqui.basic.LocalizedMessage original="Got " locale="es" localized="Se obtuvo "/>
+    <moqui.basic.LocalizedMessage original=": Load it now, or it loads at the next restart" locale="es" localized=": cárguelo ahora o se cargará en el próximo reinicio"/>
+    <moqui.basic.LocalizedMessage original=": it loads after a restart (Overview)" locale="es" localized=": se carga tras un reinicio (Resumen)"/>
+    <moqui.basic.LocalizedMessage original="Cloned into " locale="es" localized="Clonado en "/>
+    <moqui.basic.LocalizedMessage original="not loaded" locale="es" localized="no cargado"/>
+    <moqui.basic.LocalizedMessage original="its default branch" locale="es" localized="su rama predeterminada"/>
+    <moqui.basic.LocalizedMessage original=": no git on the server, so every root is shown as plain" locale="es" localized=": no hay git en el servidor, por lo que todas se muestran como simples"/>
+    <moqui.basic.LocalizedMessage original=" (developed here)" locale="es" localized=" (desarrollado aquí)"/>
+    <moqui.basic.LocalizedMessage original="hosted" locale="es" localized="alojado"/>
+    <moqui.basic.LocalizedMessage original="plain" locale="es" localized="simple"/>
+    <moqui.basic.LocalizedMessage original="Delete the activity “" locale="es" localized="¿Eliminar la actividad «"/>
+    <moqui.basic.LocalizedMessage original="”? It is kept, marked deleted, and can be restored." locale="es" localized="»? Se conserva, marcada como eliminada, y se puede restaurar."/>
+    <moqui.basic.LocalizedMessage original="Delete the paragraph break?" locale="es" localized="¿Eliminar el salto de párrafo?"/>
+    <moqui.basic.LocalizedMessage original="Delete the row?" locale="es" localized="¿Eliminar la fila?"/>
+    <moqui.basic.LocalizedMessage original="In the alternate flow after: " locale="es" localized="En el flujo alternativo después de: "/>
+    <moqui.basic.LocalizedMessage original="Below: " locale="es" localized="Debajo de: "/>
+    <moqui.basic.LocalizedMessage original="Hide detailed stories" locale="es" localized="Ocultar historias detalladas"/>
+    <moqui.basic.LocalizedMessage original="Show detailed stories" locale="es" localized="Mostrar historias detalladas"/>
+    <moqui.basic.LocalizedMessage original="Every story of this component has a scenario" locale="es" localized="Todas las historias de este componente tienen un escenario"/>
+    <moqui.basic.LocalizedMessage original="not saved as a spec yet" locale="es" localized="aún no guardado como especificación"/>
+    <moqui.basic.LocalizedMessage original=" as " locale="es" localized=" como "/>
+    <moqui.basic.LocalizedMessage original=" (the full tier, not on a shared server)" locale="es" localized=" (el nivel completo, no en un servidor compartido)"/>
+    <moqui.basic.LocalizedMessage original=", opening in " locale="es" localized=", que se abren en "/>
+    <moqui.basic.LocalizedMessage original="Write the gateway lines to runtime/.env (a restart applies them)" locale="es" localized="Escribir las líneas de la pasarela en runtime/.env (se aplican con un reinicio)"/>
+    <moqui.basic.LocalizedMessage original="The server offers no gateway" locale="es" localized="El servidor no ofrece ninguna pasarela"/>
+    <moqui.basic.LocalizedMessage original="On, with " locale="es" localized="Activado, con "/>
+    <moqui.basic.LocalizedMessage original=", browser specs too" locale="es" localized=", también especificaciones de navegador"/>
+    <moqui.basic.LocalizedMessage original=", without a Chromium for browser specs" locale="es" localized=", sin un Chromium para especificaciones de navegador"/>
+    <moqui.basic.LocalizedMessage original="Not now. " locale="es" localized="Ahora no. "/>
+    <moqui.basic.LocalizedMessage original="An agent may build Rust there too, with Rust " locale="es" localized="Un agente también puede compilar Rust allí, con Rust "/>
+    <moqui.basic.LocalizedMessage original=". On this machine a build has " locale="es" localized=". En esta máquina, una compilación dispone de "/>
+    <moqui.basic.LocalizedMessage original=" MB of memory now and " locale="es" localized=" MB de memoria ahora y "/>
+    <moqui.basic.LocalizedMessage original=" jobs of cargo." locale="es" localized=" trabajos de cargo."/>
+    <moqui.basic.LocalizedMessage original="No Rust is built there. " locale="es" localized="Allí no se compila Rust. "/>
+    <moqui.basic.LocalizedMessage original="Not a git repository" locale="es" localized="No es un repositorio git"/>
+    <moqui.basic.LocalizedMessage original=", developed here" locale="es" localized=", desarrollado aquí"/>
+    <moqui.basic.LocalizedMessage original=", upstream" locale="es" localized=", de origen"/>
+    <moqui.basic.LocalizedMessage original="Deploy token (everyone)" locale="es" localized="Token de despliegue (todos)"/>
+    <moqui.basic.LocalizedMessage original="no remote: store it again" locale="es" localized="sin remoto: guárdelo de nuevo"/>
+    <moqui.basic.LocalizedMessage original="Current task of " locale="es" localized="Tarea actual de "/>
+    <moqui.basic.LocalizedMessage original="No current task for " locale="es" localized="No hay tarea actual para "/>
+    <moqui.basic.LocalizedMessage original=" open tasks from " locale="es" localized=" tareas abiertas de "/>
+    <moqui.basic.LocalizedMessage original="No field maps to " locale="es" localized="Ningún campo se asigna a "/>
+    <moqui.basic.LocalizedMessage original=" yet." locale="es" localized=" todavía."/>
+    <moqui.basic.LocalizedMessage original="No outline or interface field maps to an entity field yet." locale="es" localized="Ningún campo de esquema o de interfaz se asigna aún a un campo de entidad."/>
+    <moqui.basic.LocalizedMessage original="no entity named" locale="es" localized="no se indicó ninguna entidad"/>
+    <moqui.basic.LocalizedMessage original=" · staged, loads after Save" locale="es" localized=" · preparado, se carga después de Guardar"/>
+    <moqui.basic.LocalizedMessage original=" · developed here" locale="es" localized=" · desarrollado aquí"/>
+    <moqui.basic.LocalizedMessage original="Make a data concept first (New data concept)" locale="es" localized="Cree primero un concepto de datos (Nuevo concepto de datos)"/>
+    <moqui.basic.LocalizedMessage original=", the first 1000 shown" locale="es" localized=", se muestran los primeros 1000"/>
+    <moqui.basic.LocalizedMessage original="not given yet" locale="es" localized="aún no indicado"/>
+    <moqui.basic.LocalizedMessage original=" (shown)" locale="es" localized=" (mostrado)"/>
+    <moqui.basic.LocalizedMessage original="Add a section first" locale="es" localized="Añada primero una sección"/>
+    <moqui.basic.LocalizedMessage original="Add an element first" locale="es" localized="Añada primero un elemento"/>
+    <moqui.basic.LocalizedMessage original="Hide the diff" locale="es" localized="Ocultar las diferencias"/>
+    <moqui.basic.LocalizedMessage original="A binary file: open it in the browser." locale="es" localized="Un archivo binario: ábralo en el navegador."/>
+    <moqui.basic.LocalizedMessage original="This file has no text to show." locale="es" localized="Este archivo no tiene texto que mostrar."/>
+    <moqui.basic.LocalizedMessage original="Staged changes" locale="es" localized="Cambios preparados"/>
+    <moqui.basic.LocalizedMessage original="The commit's author" locale="es" localized="El autor de la confirmación"/>
+    <moqui.basic.LocalizedMessage original=" · leaves out " locale="es" localized=" · omite "/>
+    <moqui.basic.LocalizedMessage original="Version " locale="es" localized="Versión "/>
+    <moqui.basic.LocalizedMessage original=" (not current)" locale="es" localized=" (no actual)"/>
+    <moqui.basic.LocalizedMessage original=" · published " locale="es" localized=" · publicada "/>
+    <moqui.basic.LocalizedMessage original="(default)" locale="es" localized="(predeterminado)"/>
+    <moqui.basic.LocalizedMessage original="The query has no rows, so the data is an inline sample and the type list comes from it." locale="es" localized="La consulta no tiene filas, por lo que los datos son una muestra incorporada y la lista de tipos sale de ella."/>
+    <moqui.basic.LocalizedMessage original="The data is the live artifact metric intervals." locale="es" localized="Los datos son los intervalos reales de métricas de artefactos."/>
+    <moqui.basic.LocalizedMessage original="the top" locale="es" localized="el nivel superior"/>
+    <moqui.basic.LocalizedMessage original="The chosen chip: six columns of twelve" locale="es" localized="La opción elegida: seis columnas de doce"/>
+    <moqui.basic.LocalizedMessage original="Three columns" locale="es" localized="Tres columnas"/>
+    <moqui.basic.LocalizedMessage original="Yes, monthly" locale="es" localized="Sí, mensual"/>
+    <moqui.basic.LocalizedMessage original="someone" locale="es" localized="alguien"/>
+    <moqui.basic.LocalizedMessage original="Rebuild (./moq build)" locale="es" localized="Recompilar (./moq build)"/>
+    <moqui.basic.LocalizedMessage original="DbForm converted to a site extension" locale="es" localized="DbForm convertido en una extensión del sitio"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE publish branch ({user} is the username)" locale="es" localized="Rama de publicación de Dev AIDE ({user} es el nombre de usuario)"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE editor settings (JSON: font size, tab size, wrap, white space, keymap, keys)" locale="es" localized="Configuración del editor de Dev AIDE (JSON: tamaño de letra, tamaño de tabulación, ajuste de línea, espacios en blanco, mapa de teclas, teclas)"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE site components" locale="es" localized="Componentes de sitio de Dev AIDE"/>
+    <moqui.basic.LocalizedMessage original="The components the site owns, comma separated, the first the default target of an extension; over the conf's dev-aide@site-component" locale="es" localized="Los componentes que son del sitio, separados por comas, el primero es el destino predeterminado de una extensión; prevalece sobre dev-aide@site-component de la configuración"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE network git commands" locale="es" localized="Comandos git de red de Dev AIDE"/>
+    <moqui.basic.LocalizedMessage original="Y on a shared dev server whose admin enabled the network git commands (fetch, pull, push)" locale="es" localized="Y en un servidor de desarrollo compartido cuyo administrador activó los comandos git de red (fetch, pull, push)"/>
+    <moqui.basic.LocalizedMessage original="Existing System" locale="es" localized="Sistema existente"/>
+    <moqui.basic.LocalizedMessage original="User Interface Design" locale="es" localized="Diseño de la interfaz de usuario"/>
+    <moqui.basic.LocalizedMessage original="Technical Design" locale="es" localized="Diseño técnico"/>
+    <moqui.basic.LocalizedMessage original="Implementation" locale="es" localized="Implementación"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE Workspace" locale="es" localized="Espacio de trabajo de Dev AIDE"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE Overview: publish site changes" locale="es" localized="Resumen de Dev AIDE: publicar los cambios del sitio"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE Settings" locale="es" localized="Configuración de Dev AIDE"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE Data Model: the entity modeler" locale="es" localized="Modelo de datos de Dev AIDE: el modelador de entidades"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE Screen: the screen builder" locale="es" localized="Pantalla de Dev AIDE: el constructor de pantallas"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE Service &amp; API: the service writer" locale="es" localized="Servicio y API de Dev AIDE: el editor de servicios"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE ECA Rules" locale="es" localized="Reglas ECA de Dev AIDE"/>
+    <moqui.basic.LocalizedMessage original="Go to artifact" locale="es" localized="Ir al artefacto"/>
+    <moqui.basic.LocalizedMessage original="Dev AIDE Customizations: what the site extends" locale="es" localized="Personalizaciones de Dev AIDE: lo que extiende el sitio"/>
+    <moqui.basic.LocalizedMessage original="Customize this screen" locale="es" localized="Personalizar esta pantalla"/>
+    <moqui.basic.LocalizedMessage original="Open in screen builder" locale="es" localized="Abrir en el constructor de pantallas"/>
+    <moqui.basic.LocalizedMessage original="Explain this artifact" locale="es" localized="Explicar este artefacto"/>
+    <moqui.basic.LocalizedMessage original="Where is this used?" locale="es" localized="¿Dónde se usa esto?"/>
+    <moqui.basic.LocalizedMessage original="What does my site customize here?" locale="es" localized="¿Qué personaliza mi sitio aquí?"/>
+    <moqui.basic.LocalizedMessage original="Fix the problems in this file" locale="es" localized="Corregir los problemas de este archivo"/>
+    <moqui.basic.LocalizedMessage original="Check this story" locale="es" localized="Comprobar esta historia"/>
+    <moqui.basic.LocalizedMessage original="@hemp-interview Check the story I have open against the book's rules (an actor in each sentence, no system as an actor, record and review as the verbs, no why and no design) and propose the fixes as a change set." locale="es" localized="@hemp-interview Compruebe la historia que tengo abierta con las reglas del libro (un actor en cada oración, ningún sistema como actor, registrar y revisar como verbos, sin porqués ni diseño) y proponga las correcciones como un conjunto de cambios."/>
+    <moqui.basic.LocalizedMessage original="What comes next in this story?" locale="es" localized="¿Qué sigue en esta historia?"/>
+    <moqui.basic.LocalizedMessage original="@hemp-interview Interview me about the story I have open: ask what happens next and what is missing, then write the activities." locale="es" localized="@hemp-interview Entrevísteme sobre la historia que tengo abierta: pregunte qué ocurre después y qué falta, y luego escriba las actividades."/>
+    <moqui.basic.LocalizedMessage original="Incorporate the open ideas" locale="es" localized="Incorporar las ideas abiertas"/>
+    <moqui.basic.LocalizedMessage original="@hemp-interview Incorporate the open ideas of the requirement statements I have open into the activities of the component's stories, as a change set." locale="es" localized="@hemp-interview Incorpore las ideas abiertas de las declaraciones de requisitos que tengo abiertas en las actividades de las historias del componente, como un conjunto de cambios."/>
+    <moqui.basic.LocalizedMessage original="Analyse this story" locale="es" localized="Analizar esta historia"/>
+    <moqui.basic.LocalizedMessage original="@hemp-analysis Analyse the story I have open against the upstream components: propose an overlap or a gap for each activity not analysed yet." locale="es" localized="@hemp-analysis Analice la historia que tengo abierta frente a los componentes de origen: proponga un solapamiento o una brecha para cada actividad aún no analizada."/>
+    <moqui.basic.LocalizedMessage original="Outline the gaps of this story" locale="es" localized="Esbozar las brechas de esta historia"/>
+    <moqui.basic.LocalizedMessage original="@hemp-outline Draft Screen Outlines for the gap activities that no outline designs yet, of the story the outline I have open designs (or of the component's stories)." locale="es" localized="@hemp-outline Redacte esquemas de pantalla para las actividades con brecha que ningún esquema diseña aún, de la historia que diseña el esquema que tengo abierto (o de las historias del componente)."/>
+    <moqui.basic.LocalizedMessage original="Review this outline's screen" locale="es" localized="Revisar la pantalla de este esquema"/>
+    <moqui.basic.LocalizedMessage original="@hemp-review Compare the screen built from the outline I have open with the outline, and list the differences." locale="es" localized="@hemp-review Compare la pantalla creada a partir del esquema que tengo abierto con el esquema, y enumere las diferencias."/>
+    <moqui.basic.LocalizedMessage original="Write data statements" locale="es" localized="Escribir declaraciones de datos"/>
+    <moqui.basic.LocalizedMessage original="@hemp-data Write Data Statements for the activities of the component I have open that no statement covers, and propose their mapping to the data model." locale="es" localized="@hemp-data Escriba declaraciones de datos para las actividades del componente que tengo abierto que ninguna declaración cubre, y proponga su asignación al modelo de datos."/>
+    <moqui.basic.LocalizedMessage original="Review this process outline's service" locale="es" localized="Revisar el servicio de este esquema de proceso"/>
+    <moqui.basic.LocalizedMessage original="@hemp-review Compare the service built from the process outline I have open with the outline, and list the differences." locale="es" localized="@hemp-review Compare el servicio creado a partir del esquema de proceso que tengo abierto con el esquema, y enumere las diferencias."/>
+    <moqui.basic.LocalizedMessage original="Review this interface's service" locale="es" localized="Revisar el servicio de esta interfaz"/>
+    <moqui.basic.LocalizedMessage original="@hemp-review Compare the service built from the system interface I have open with the interface, and list the differences." locale="es" localized="@hemp-review Compare el servicio creado a partir de la interfaz de sistema que tengo abierta con la interfaz, y enumere las diferencias."/>
+    <moqui.basic.LocalizedMessage original="Review what was built for this story" locale="es" localized="Revisar lo que se creó para esta historia"/>
+    <moqui.basic.LocalizedMessage original="@hemp-review Compare what was built for the story I have open with its designs, activity by activity, and list the differences, with its scenario's steps that have no written feature." locale="es" localized="@hemp-review Compare lo que se creó para la historia que tengo abierta con sus diseños, actividad por actividad, y enumere las diferencias, con los pasos de su escenario que no tienen una prueba escrita."/>
+    <moqui.basic.LocalizedMessage original="Business case" locale="es" localized="Caso de negocio"/>
+    <moqui.basic.LocalizedMessage original="Actor definitions" locale="es" localized="Definiciones de actores"/>
+    <moqui.basic.LocalizedMessage original="Requirement statement" locale="es" localized="Declaración de requisito"/>
+    <moqui.basic.LocalizedMessage original="Experience story" locale="es" localized="Historia de experiencia"/>
+    <moqui.basic.LocalizedMessage original="Experience paragraph" locale="es" localized="Párrafo de experiencia"/>
+    <moqui.basic.LocalizedMessage original="Overlap" locale="es" localized="Solapamiento"/>
+    <moqui.basic.LocalizedMessage original="Screen outline" locale="es" localized="Esquema de pantalla"/>
+    <moqui.basic.LocalizedMessage original="Outline section" locale="es" localized="Sección del esquema"/>
+    <moqui.basic.LocalizedMessage original="Outline element" locale="es" localized="Elemento del esquema"/>
+    <moqui.basic.LocalizedMessage original="Outline field" locale="es" localized="Campo del esquema"/>
+    <moqui.basic.LocalizedMessage original="Data statement" locale="es" localized="Declaración de datos"/>
+    <moqui.basic.LocalizedMessage original="Process outline" locale="es" localized="Esquema de proceso"/>
+    <moqui.basic.LocalizedMessage original="Process step" locale="es" localized="Paso del proceso"/>
+    <moqui.basic.LocalizedMessage original="System interface" locale="es" localized="Interfaz de sistema"/>
+    <moqui.basic.LocalizedMessage original="Interface field" locale="es" localized="Campo de la interfaz"/>
+    <moqui.basic.LocalizedMessage original="Test scenario" locale="es" localized="Escenario de prueba"/>
+    <moqui.basic.LocalizedMessage original="Scenario step" locale="es" localized="Paso del escenario"/>
+    <moqui.basic.LocalizedMessage original="Implementation review" locale="es" localized="Revisión de la implementación"/>
+    <moqui.basic.LocalizedMessage original="Review item" locale="es" localized="Elemento de la revisión"/>
+    <moqui.basic.LocalizedMessage original="Tagged file" locale="es" localized="Archivo etiquetado"/>
+    <moqui.basic.LocalizedMessage original="Open the Browser" locale="es" localized="Abrir el explorador"/>
+    <moqui.basic.LocalizedMessage original="Did you mean one of these?" locale="es" localized="¿Quiso decir uno de estos?"/>
+    <moqui.basic.LocalizedMessage original="Trace of ${center.kind} ${center.label || center.shortName}" locale="es" localized="Rastreo de ${center.kind} ${center.label || center.shortName}"/>
+    <moqui.basic.LocalizedMessage original="Each step is one link from the artifact: toward requirements what it came from, toward implementation what it led to." locale="es" localized="Cada paso es un enlace desde el artefacto: hacia los requisitos, de dónde vino; hacia la implementación, a qué dio lugar."/>
+    <moqui.basic.LocalizedMessage original="The trace stopped at its limit; open a row in the Browser to go further." locale="es" localized="El rastreo se detuvo en su límite; abra una fila en el explorador para ir más lejos."/>
+    <moqui.basic.LocalizedMessage original="Links to nothing and files with no tag" locale="es" localized="Enlaces a nada y archivos sin etiqueta"/>
+    <moqui.basic.LocalizedMessage original="Toward" locale="es" localized="Hacia"/>
+    <moqui.basic.LocalizedMessage original="Add what it lacks" locale="es" localized="Agregar lo que le falta"/>
+    <moqui.basic.LocalizedMessage original="Regenerate the flow" locale="es" localized="Volver a generar el flujo"/>
+    <moqui.basic.LocalizedMessage original="Link to" locale="es" localized="Enlazar a"/>
+    <moqui.basic.LocalizedMessage original="About Boards" locale="es" localized="Acerca de las pizarras"/>
+    <moqui.basic.LocalizedMessage original="Read only:" locale="es" localized="Solo lectura:"/>
+    <moqui.basic.LocalizedMessage original="This outline has a sketch already: it is not drawn again. Add what it lacks adds only the elements it does not show." locale="es" localized="Este esquema ya tiene un boceto: no se dibuja de nuevo. Agregar lo que le falta agrega solo los elementos que no muestra."/>
+    <moqui.basic.LocalizedMessage original="Someone saved this board after you opened it, so yours was not saved over theirs." locale="es" localized="Alguien guardó esta pizarra después de que usted la abrió, así que la suya no se guardó encima."/>
+    <moqui.basic.LocalizedMessage original="Download yours" locale="es" localized="Descargar la suya"/>
+    <moqui.basic.LocalizedMessage original="Open theirs" locale="es" localized="Abrir la de la otra persona"/>
+    <moqui.basic.LocalizedMessage original="not there: a broken link" locale="es" localized="no está allí: un enlace roto"/>
+    <moqui.basic.LocalizedMessage original="Opening the board…" locale="es" localized="Abriendo la pizarra…"/>
+    <moqui.basic.LocalizedMessage original="Link the shape to" locale="es" localized="Enlazar la forma a"/>
+    <moqui.basic.LocalizedMessage original="A HEMP item (an activity, an outline element, a story...) or an entity, service or screen, from the artifact index." locale="es" localized="Un elemento HEMP (una actividad, un elemento de esquema, una historia...) o una entidad, un servicio o una pantalla, del índice de artefactos."/>
+    <moqui.basic.LocalizedMessage original="Search the artifacts" locale="es" localized="Buscar en los artefactos"/>
+    <moqui.basic.LocalizedMessage original="Layout sketch of" locale="es" localized="Boceto de distribución de"/>
+    <moqui.basic.LocalizedMessage original="Not saved yet: Save makes" locale="es" localized="Aún no se ha guardado: Guardar crea"/>
+    <moqui.basic.LocalizedMessage original="A board is one person's at a time: a Save after someone else's is refused, never written over." locale="es" localized="Una pizarra es de una persona a la vez: guardar después de que otra persona guardó se rechaza, nunca se escribe encima."/>
+    <moqui.basic.LocalizedMessage original="Drawn from the outline" locale="es" localized="Dibujado a partir del esquema"/>
+    <moqui.basic.LocalizedMessage original="elements in its sections, each linked to its element." locale="es" localized="elementos en sus secciones, cada uno enlazado a su elemento."/>
+    <moqui.basic.LocalizedMessage original="The sketch shows every element of the outline." locale="es" localized="El boceto muestra todos los elementos del esquema."/>
+    <moqui.basic.LocalizedMessage original="Added to the right, from the outline:" locale="es" localized="Agregados a la derecha, a partir del esquema:"/>
+    <moqui.basic.LocalizedMessage original="Save keeps them." locale="es" localized="Guardar los conserva."/>
+    <moqui.basic.LocalizedMessage original="the flow is drawn from the story; marks outside its frame stay. Save keeps it." locale="es" localized="el flujo se dibuja a partir de la historia; las marcas fuera de su marco se conservan. Guardar lo conserva."/>
+    <moqui.basic.LocalizedMessage original="Select the shape to link first" locale="es" localized="Seleccione antes la forma que desea enlazar"/>
+    <moqui.basic.LocalizedMessage original="with problems:" locale="es" localized="con problemas:"/>
+    <moqui.basic.LocalizedMessage original="Read the board" locale="es" localized="Leer la pizarra"/>
+    <moqui.basic.LocalizedMessage original="Not saved yet: a board is drawn in the browser, and its first Save makes the file." locale="es" localized="Aún no se ha guardado: una pizarra se dibuja en el navegador, y al guardarla por primera vez se crea el archivo."/>
+    <moqui.basic.LocalizedMessage original="Read only: ${found.readOnlyReason}" locale="es" localized="Solo lectura: ${found.readOnlyReason}"/>
+    <moqui.basic.LocalizedMessage original="Draw it in the browser: ${browserUrl}" locale="es" localized="Dibújela en el navegador: ${browserUrl}"/>
+    <moqui.basic.LocalizedMessage original="Its shapes link to nothing yet." locale="es" localized="Sus formas aún no enlazan a nada."/>
+    <moqui.basic.LocalizedMessage original="Text on the board" locale="es" localized="Texto en la pizarra"/>
+    <moqui.basic.LocalizedMessage original="No text yet." locale="es" localized="Aún no hay texto."/>
+    <moqui.basic.LocalizedMessage original="Boards of ${hempHead.component}" locale="es" localized="Pizarras de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="board/(name).excalidraw: letters, digits, - and _; its first Save makes the file" locale="es" localized="board/(name).excalidraw: letras, dígitos, - y _; al guardarla por primera vez se crea el archivo"/>
+    <moqui.basic.LocalizedMessage original="Open the new board" locale="es" localized="Abrir la pizarra nueva"/>
+    <moqui.basic.LocalizedMessage original="Draw sketch" locale="es" localized="Dibujar boceto"/>
+    <moqui.basic.LocalizedMessage original="A layout sketch beside the outline: a frame per section and a wireframe shape per element, each linked to its element. On an outline that has a sketch, Add what it lacks adds only the elements it does not show." locale="es" localized="Un boceto de distribución junto al esquema: un marco por sección y una forma por elemento, cada una enlazada a su elemento. En un esquema con boceto, Agregar lo que le falta agrega solo los elementos que no muestra."/>
+    <moqui.basic.LocalizedMessage original="Open a story as a board" locale="es" localized="Abrir una historia como pizarra"/>
+    <moqui.basic.LocalizedMessage original="The story's activities in order as a flow, a lane per actor, each shape linked to its activity: a copy to talk the story through, saved under board/. Regenerate makes it again from the story; marks outside it stay." locale="es" localized="Las actividades de la historia en orden, como un flujo con un carril por actor y cada forma enlazada a su actividad: una copia para comentar la historia, guardada en board/. Volver a generar la rehace; las marcas fuera de ella se conservan."/>
+    <moqui.basic.LocalizedMessage original="no preview yet" locale="es" localized="aún sin vista previa"/>
+    <moqui.basic.LocalizedMessage original="The HEMP items and artifacts its shapes link to" locale="es" localized="Los elementos HEMP y artefactos a los que enlazan sus formas"/>
+    <moqui.basic.LocalizedMessage original="A board is a drawing kept with the designs: an Excalidraw file in the component's hemp/ directory, saved and committed like any file, whose shapes may link to the HEMP artifacts and the entities, services and screens they show." locale="es" localized="Una pizarra es un dibujo guardado con los diseños: un archivo Excalidraw en el directorio hemp/ del componente, cuyas formas pueden enlazar a los artefactos HEMP y a las entidades, los servicios y las pantallas que muestran."/>
+    <moqui.basic.LocalizedMessage original="Who: anyone working on the designs. A board is an aid for talking about a design; the HEMP artifacts it shows stay the record. A board is one person's at a time: a Save after someone else's is refused, never written over." locale="es" localized="Quién: cualquiera que trabaje en los diseños. Una pizarra ayuda a conversar sobre un diseño; los artefactos HEMP siguen siendo el registro. Es de una persona a la vez: guardar después de otra persona se rechaza, nunca se escribe encima."/>
+    <moqui.basic.LocalizedMessage original="Kinds of board" locale="es" localized="Tipos de pizarra"/>
+    <moqui.basic.LocalizedMessage original="The component's boards" locale="es" localized="Las pizarras del componente"/>
+    <moqui.basic.LocalizedMessage original="Search the book" locale="es" localized="Buscar en el libro"/>
+    <moqui.basic.LocalizedMessage original="Released with MR Moqui ${bookVersion}" locale="es" localized="Publicado con MR Moqui ${bookVersion}"/>
+    <moqui.basic.LocalizedMessage original="The book has no chapter ${chapterFile}. Pick one from the contents." locale="es" localized="El libro no tiene ningún capítulo ${chapterFile}. Elija uno del índice."/>
+    <moqui.basic.LocalizedMessage original="Overlaps and Gaps" locale="es" localized="Solapamientos y brechas"/>
+    <moqui.basic.LocalizedMessage original="Nothing to analyse yet: ${componentShown || 'the component'} has no Process Story. Write its stories under Requirements first." locale="es" localized="Aún no hay nada que analizar: ${componentShown || 'the component'} no tiene ninguna historia del proceso. Escriba antes sus historias en Requisitos."/>
+    <moqui.basic.LocalizedMessage original="${analysis.path} is made when the first description is saved." locale="es" localized="${analysis.path} se crea cuando se guarda la primera descripción."/>
+    <moqui.basic.LocalizedMessage original="Activities of ${analysis.title}" locale="es" localized="Actividades de ${analysis.title}"/>
+    <moqui.basic.LocalizedMessage original="Describe the selected" locale="es" localized="Describir las seleccionadas"/>
+    <moqui.basic.LocalizedMessage original="Describe the selected activities with the existing system" locale="es" localized="Describir las actividades seleccionadas con el sistema existente"/>
+    <moqui.basic.LocalizedMessage original="The existing system has" locale="es" localized="El sistema existente tiene"/>
+    <moqui.basic.LocalizedMessage original="An overlap's instructions for an end user, what a gap misses, or why no system is involved" locale="es" localized="Las instrucciones de un solapamiento para un usuario final, qué le falta a una brecha, o por qué no interviene ningún sistema"/>
+    <moqui.basic.LocalizedMessage original="Overlap or gap" locale="es" localized="Solapamiento o brecha"/>
+    <moqui.basic.LocalizedMessage original="Upstream" locale="es" localized="Origen"/>
+    <moqui.basic.LocalizedMessage original="Overlap and Gap Descriptions" locale="es" localized="Descripciones de solapamientos y brechas"/>
+    <moqui.basic.LocalizedMessage original="None yet: select activities above and Describe the selected." locale="es" localized="Aún no hay ninguna: seleccione actividades arriba y elija Describir las seleccionadas."/>
+    <moqui.basic.LocalizedMessage original="Upstream screens and services" locale="es" localized="Pantallas y servicios de origen"/>
+    <moqui.basic.LocalizedMessage original="Edit the description" locale="es" localized="Editar la descripción"/>
+    <moqui.basic.LocalizedMessage original="The upstream screens and services that do it" locale="es" localized="Las pantallas y los servicios de origen que lo hacen"/>
+    <moqui.basic.LocalizedMessage original="Screen or service" locale="es" localized="Pantalla o servicio"/>
+    <moqui.basic.LocalizedMessage original="Named now" locale="es" localized="Nombrados ahora"/>
+    <moqui.basic.LocalizedMessage original="Delete the ${kindText} of activities ${activityNumbers}? It stays in the file as deleted, to restore." locale="es" localized="¿Eliminar ${kindText} de las actividades ${activityNumbers}? Permanece en el archivo con la marca de eliminación, para poder restaurar."/>
+    <moqui.basic.LocalizedMessage original="Service &amp; API" locale="es" localized="Servicio y API"/>
+    <moqui.basic.LocalizedMessage original="ECA Rule" locale="es" localized="Regla ECA"/>
+    <moqui.basic.LocalizedMessage original="Customization" locale="es" localized="Personalización"/>
+    <moqui.basic.LocalizedMessage original="Wrote ${converted.path} and deleted DbForm ${formId}" locale="es" localized="Se escribió ${converted.path} y se eliminó el DbForm ${formId}"/>
+    <moqui.basic.LocalizedMessage original="No site component is set: Repositories creates one, Settings names one." locale="es" localized="No se ha establecido ningún componente de sitio: Repositorios crea uno, Configuración lo indica."/>
+    <moqui.basic.LocalizedMessage original="DbForm changes: ${dbForms.length}" locale="es" localized="Cambios de DbForm: ${dbForms.length}"/>
+    <moqui.basic.LocalizedMessage original="Forms changed by DbForm rows in the database. Convert writes the same fields into the site component's screen-extend of the screen and, once you accept, deletes the DbForm: one way." locale="es" localized="Formularios cambiados por filas de DbForm en la base de datos. Convertir escribe los mismos campos en el screen-extend de la pantalla en el componente de sitio y, cuando usted acepta, elimina el DbForm: solo en un sentido."/>
+    <moqui.basic.LocalizedMessage original="${formName} in ${screenLocation}" locale="es" localized="${formName} en ${screenLocation}"/>
+    <moqui.basic.LocalizedMessage original="For groups" locale="es" localized="Para los grupos"/>
+    <moqui.basic.LocalizedMessage original="Convert DbForm ${convertFormId} to a site extension" locale="es" localized="Convertir el DbForm ${convertFormId} en una extensión del sitio"/>
+    <moqui.basic.LocalizedMessage original="Writes ${conversion.path} in ${conversion.component}${conversion.exists ? '' : ' (a new file)'} and deletes the DbForm's rows: ${conversion.rows.map(row =&gt; row.entityName.split('.').pop() + ' ' + row.count).join(', ')}." locale="es" localized="Escribe ${conversion.path} en ${conversion.component}${conversion.exists ? '' : ' (a new file)'} y elimina las filas del DbForm: ${conversion.rows.map(row =&gt; row.entityName.split('.').pop() + ' ' + row.count).join(', ')}."/>
+    <moqui.basic.LocalizedMessage original="Not carried" locale="es" localized="No se traslada"/>
+    <moqui.basic.LocalizedMessage original="Accept: write the extension and delete the DbForm" locale="es" localized="Aceptar: escribir la extensión y eliminar el DbForm"/>
+    <moqui.basic.LocalizedMessage original="Write the site extension and delete DbForm ${convertFormId}? This does not run the other way." locale="es" localized="¿Escribir la extensión del sitio y eliminar el DbForm ${convertFormId}? Esto no se puede hacer en el sentido inverso."/>
+    <moqui.basic.LocalizedMessage original="The disk's text is back; the other staged files stay" locale="es" localized="El texto del disco está de vuelta; los demás archivos preparados se conservan"/>
+    <moqui.basic.LocalizedMessage original="Not available: ${readError || 'name a screen file or an app page'}" locale="es" localized="No disponible: ${readError || 'name a screen file or an app page'}"/>
+    <moqui.basic.LocalizedMessage original="Discard the unsaved changes of ${screenName}?" locale="es" localized="¿Descartar los cambios sin guardar de ${screenName}?"/>
+    <moqui.basic.LocalizedMessage original="Write your text over the disk's ${conflict.path}?" locale="es" localized="¿Escribir su texto sobre ${conflict.path} del disco?"/>
+    <moqui.basic.LocalizedMessage original="Add row action" locale="es" localized="Agregar acción de fila"/>
+    <moqui.basic.LocalizedMessage original="Add section" locale="es" localized="Agregar sección"/>
+    <moqui.basic.LocalizedMessage original="Add button" locale="es" localized="Agregar botón"/>
+    <moqui.basic.LocalizedMessage original="Remove the ${selected.name}${formName &amp;&amp; selected.name.startsWith('form-') ? ' ' + formName : ''} and what is in it?" locale="es" localized="¿Quitar ${selected.name}${formName &amp;&amp; selected.name.startsWith('form-') ? ' ' + formName : ''} y lo que contiene?"/>
+    <moqui.basic.LocalizedMessage original="Screens of ${hempHead.component}'s outlines" locale="es" localized="Pantallas de los esquemas de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="All screens" locale="es" localized="Todas las pantallas"/>
+    <moqui.basic.LocalizedMessage original="Every screen as the screen facade mounts them, under /qapps" locale="es" localized="Todas las pantallas tal como las monta la fachada de pantallas, en /qapps"/>
+    <moqui.basic.LocalizedMessage original="No outline of ${hempHead.component} has a screen yet: Create screen on a Screen Outline makes one." locale="es" localized="Ningún esquema de ${hempHead.component} tiene pantalla aún: Crear pantalla en un esquema de pantalla crea una."/>
+    <moqui.basic.LocalizedMessage original="Screen Outlines" locale="es" localized="Esquemas de pantalla"/>
+    <moqui.basic.LocalizedMessage original="Create a site component in Repositories first: a SECA rule goes in its secas file" locale="es" localized="Cree antes un componente de sitio en Repositorios: una regla SECA va en su archivo secas"/>
+    <moqui.basic.LocalizedMessage original="Not available: ${readError || 'no service named'}" locale="es" localized="No disponible: ${readError || 'no service named'}"/>
+    <moqui.basic.LocalizedMessage original="Discard the unsaved changes of ${serviceName}?" locale="es" localized="¿Descartar los cambios sin guardar de ${serviceName}?"/>
+    <moqui.basic.LocalizedMessage original="Run ${serviceName} for real? What it writes is kept." locale="es" localized="¿Ejecutar ${serviceName} de verdad? Lo que escribe se conserva."/>
+    <moqui.basic.LocalizedMessage original="Log ${(tryResult.log || []).length}${tryResult.moreLog ? ' (and ' + tryResult.moreLog + ' more)' : ''}" locale="es" localized="Registro ${(tryResult.log || []).length}${tryResult.moreLog ? ' (and ' + tryResult.moreLog + ' more)' : ''}"/>
+    <moqui.basic.LocalizedMessage original="${(snippet.result.rows || []).length} rows it would write" locale="es" localized="${(snippet.result.rows || []).length} filas que escribiría"/>
+    <moqui.basic.LocalizedMessage original="Add in-parameter" locale="es" localized="Agregar parámetro de entrada"/>
+    <moqui.basic.LocalizedMessage original="Remove the parameter ${path}${holder ? ' and the parameters in it' : ''}?" locale="es" localized="¿Quitar el parámetro ${path}${holder ? ' and the parameters in it' : ''}?"/>
+    <moqui.basic.LocalizedMessage original="Add out-parameter" locale="es" localized="Agregar parámetro de salida"/>
+    <moqui.basic.LocalizedMessage original="${definition.kind} at ${definition.location || ''}${definition.method ? ' · ' + definition.method : ''}" locale="es" localized="${definition.kind} en ${definition.location || ''}${definition.method ? ' · ' + definition.method : ''}"/>
+    <moqui.basic.LocalizedMessage original="Add a SECA rule in the site" locale="es" localized="Agregar una regla SECA en el sitio"/>
+    <moqui.basic.LocalizedMessage original="Create a site component in Repositories to add SECA rules." locale="es" localized="Cree un componente de sitio en Repositorios para agregar reglas SECA."/>
+    <moqui.basic.LocalizedMessage original="Process overview" locale="es" localized="Resumen del proceso"/>
+    <moqui.basic.LocalizedMessage original="Unpublished site changes: publishing needs the extend tier of Dev AIDE; you have view" locale="es" localized="Cambios del sitio sin publicar: publicar requiere el nivel extend de Dev AIDE; usted tiene view"/>
+    <moqui.basic.LocalizedMessage original="No unpublished site changes" locale="es" localized="No hay cambios del sitio sin publicar"/>
+    <moqui.basic.LocalizedMessage original="No site component yet:" locale="es" localized="Aún no hay ningún componente de sitio:"/>
+    <moqui.basic.LocalizedMessage original="create one in Repositories" locale="es" localized="cree uno en Repositorios"/>
+    <moqui.basic.LocalizedMessage original="A change needs a restart to apply: sessions and the sim overlay are lost." locale="es" localized="Un cambio necesita un reinicio para aplicarse: se pierden las sesiones y la capa de simulación."/>
+    <moqui.basic.LocalizedMessage original="Rebuild" locale="es" localized="Recompilar"/>
+    <moqui.basic.LocalizedMessage original="has no Process Story yet: start with a Process Story, the activities of its business process." locale="es" localized="aún no tiene ninguna historia del proceso: comience con una, las actividades de su proceso de negocio."/>
+    <moqui.basic.LocalizedMessage original="Overview views" locale="es" localized="Vistas del resumen"/>
+    <moqui.basic.LocalizedMessage original="Phases" locale="es" localized="Fases"/>
+    <moqui.basic.LocalizedMessage original="Full artifact diagram" locale="es" localized="Diagrama completo de artefactos"/>
+    <moqui.basic.LocalizedMessage original="HEMP book" locale="es" localized="Libro de HEMP"/>
+    <moqui.basic.LocalizedMessage original="Loading the Overview…" locale="es" localized="Cargando el resumen…"/>
+    <moqui.basic.LocalizedMessage original="Phase summary" locale="es" localized="Resumen de fases"/>
+    <moqui.basic.LocalizedMessage original="Activity state" locale="es" localized="Estado de las actividades"/>
+    <moqui.basic.LocalizedMessage original="Artifact relationships" locale="es" localized="Relaciones entre artefactos"/>
+    <moqui.basic.LocalizedMessage original="Focus" locale="es" localized="Enfoque"/>
+    <moqui.basic.LocalizedMessage original="None in the book diagram" locale="es" localized="Ninguno en el diagrama del libro"/>
+    <moqui.basic.LocalizedMessage original="Open artifact" locale="es" localized="Abrir artefacto"/>
+    <moqui.basic.LocalizedMessage original="No activities" locale="es" localized="Sin actividades"/>
+    <moqui.basic.LocalizedMessage original="Coverage by phase" locale="es" localized="Cobertura por fase"/>
+    <moqui.basic.LocalizedMessage original="Process phase" locale="es" localized="Fase del proceso"/>
+    <moqui.basic.LocalizedMessage original="Loading the diagram…" locale="es" localized="Cargando el diagrama…"/>
+    <moqui.basic.LocalizedMessage original="The HEMP artifacts of" locale="es" localized="Los artefactos HEMP de"/>
+    <moqui.basic.LocalizedMessage original="Primary roles" locale="es" localized="Funciones principales"/>
+    <moqui.basic.LocalizedMessage original="Counted for the site component: its stories and those they lead to in" locale="es" localized="Contado para el componente de sitio: sus historias y aquellas a las que llevan en"/>
+    <moqui.basic.LocalizedMessage original="Not loaded, so not counted:" locale="es" localized="Sin cargar, así que no se cuentan:"/>
+    <moqui.basic.LocalizedMessage original="The artifact index is being built: what is built from the designs is counted once it is." locale="es" localized="Se está creando el índice de artefactos: lo creado a partir de los diseños se cuenta cuando termine."/>
+    <moqui.basic.LocalizedMessage original="The Overview could not load:" locale="es" localized="No se pudo cargar el resumen:"/>
+    <moqui.basic.LocalizedMessage original="The diagram could not load:" locale="es" localized="No se pudo cargar el diagrama:"/>
+    <moqui.basic.LocalizedMessage original="Indexing…" locale="es" localized="Indexando…"/>
+    <moqui.basic.LocalizedMessage original="Joint input with" locale="es" localized="Entrada conjunta con"/>
+    <moqui.basic.LocalizedMessage original="Dashed arrow" locale="es" localized="Flecha discontinua"/>
+    <moqui.basic.LocalizedMessage original="made by" locale="es" localized="hecho por"/>
+    <moqui.basic.LocalizedMessage original="By component:" locale="es" localized="Por componente:"/>
+    <moqui.basic.LocalizedMessage original="Commit and push the" locale="es" localized="¿Confirmar y enviar los"/>
+    <moqui.basic.LocalizedMessage original="changed files of" locale="es" localized="archivos cambiados de"/>
+    <moqui.basic.LocalizedMessage original="'s site component?" locale="es" localized="(componente de sitio)?"/>
+    <moqui.basic.LocalizedMessage original="Publish the site's changes" locale="es" localized="Publicar los cambios del sitio"/>
+    <moqui.basic.LocalizedMessage original="Rebuild?" locale="es" localized="¿Recompilar?"/>
+    <moqui.basic.LocalizedMessage original="./moq build runs in a terminal on this machine; restart once it succeeds." locale="es" localized="./moq build se ejecuta en una terminal de esta máquina; reinicie cuando termine correctamente."/>
+    <moqui.basic.LocalizedMessage original="Building in the Terminal:" locale="es" localized="Compilando en la terminal:"/>
+    <moqui.basic.LocalizedMessage original="Sessions and the sim overlay are lost; the open tabs come back." locale="es" localized="Se pierden las sesiones y la capa de simulación; las pestañas abiertas vuelven."/>
+    <moqui.basic.LocalizedMessage original="Building in the Terminal: ${built.command}" locale="es" localized="Compilando en la terminal: ${built.command}"/>
+    <moqui.basic.LocalizedMessage original="About HEMP" locale="es" localized="Acerca de HEMP"/>
+    <moqui.basic.LocalizedMessage original="Publish ${siteRoot.siteChanges}${siteRoots.length &gt; 1 ? ' of ' + siteRoot.label : ''}" locale="es" localized="Publicar ${siteRoot.siteChanges}${siteRoots.length &gt; 1 ? ' of ' + siteRoot.label : ''}"/>
+    <moqui.basic.LocalizedMessage original="No site component yet: keep this site's extensions, seed data and rules in one." locale="es" localized="Aún no hay ningún componente de sitio: reúna en uno las extensiones, los datos semilla y las reglas de este sitio."/>
+    <moqui.basic.LocalizedMessage original="Create one in Repositories" locale="es" localized="Crear uno en Repositorios"/>
+    <moqui.basic.LocalizedMessage original="A Rust change needs a rebuild first: Rebuild runs ./moq build in a terminal on this machine." locale="es" localized="Un cambio de Rust requiere recompilar antes: Recompilar ejecuta ./moq build en una terminal de esta máquina."/>
+    <moqui.basic.LocalizedMessage original="Building in the Terminal (./moq build). This shows how it ended once it has." locale="es" localized="Compilando en la terminal (./moq build). Aquí se muestra cómo terminó cuando acabe."/>
+    <moqui.basic.LocalizedMessage original="The build succeeded: restart to run it." locale="es" localized="La compilación terminó correctamente: reinicie para ejecutarla."/>
+    <moqui.basic.LocalizedMessage original="The build failed (status ${rebuild.exitStatus}): its output is in the Terminal. Fix it and rebuild." locale="es" localized="La compilación falló (estado ${rebuild.exitStatus}): su salida está en la terminal. Corríjala y recompile."/>
+    <moqui.basic.LocalizedMessage original="Run ./moq build in a terminal on this machine?" locale="es" localized="¿Ejecutar ./moq build en una terminal de esta máquina?"/>
+    <moqui.basic.LocalizedMessage original="Restart the server now?" locale="es" localized="¿Reiniciar el servidor ahora?"/>
+    <moqui.basic.LocalizedMessage original="${componentShown} has no Process Story yet: start with a Process Story, the activities of its business process (Requirements)." locale="es" localized="${componentShown} aún no tiene ninguna historia del proceso: comience con una, las actividades de su proceso de negocio (Requisitos)."/>
+    <moqui.basic.LocalizedMessage original="Counted for the site component: its stories and those its high-level activities lead to in ${(hemp.reached || []).slice(1).join(', ')}." locale="es" localized="Contado para el componente de sitio: sus historias y aquellas a las que llevan sus actividades de alto nivel en ${(hemp.reached || []).slice(1).join(', ')}."/>
+    <moqui.basic.LocalizedMessage original="Activities by state: ${hemp.statesText}" locale="es" localized="Actividades por estado: ${hemp.statesText}"/>
+    <moqui.basic.LocalizedMessage original="By component" locale="es" localized="Por componente"/>
+    <moqui.basic.LocalizedMessage original="${name} in the HEMP book" locale="es" localized="${name} en el libro de HEMP"/>
+    <moqui.basic.LocalizedMessage original="Publishing needs the extend tier of Dev AIDE; you have view." locale="es" localized="Publicar requiere el nivel extend de Dev AIDE; usted tiene view."/>
+    <moqui.basic.LocalizedMessage original="The activities could not be offered (${offerError}): the commit names none." locale="es" localized="No se pudieron ofrecer las actividades (${offerError}): la confirmación no nombra ninguna."/>
+    <moqui.basic.LocalizedMessage original="No activity was found for the changes." locale="es" localized="No se encontró ninguna actividad para los cambios."/>
+    <moqui.basic.LocalizedMessage original="No activity for ${unmatched.length} ${unmatched.length == 1 ? 'file' : 'files'}: ${unmatchedText}." locale="es" localized="Sin actividad para ${unmatched.length} ${unmatched.length == 1 ? 'file' : 'files'}: ${unmatchedText}."/>
+    <moqui.basic.LocalizedMessage original="A large change: not every file or artifact was looked at." locale="es" localized="Un cambio grande: no se examinaron todos los archivos ni artefactos."/>
+    <moqui.basic.LocalizedMessage original="Leave it empty for one that names the files" locale="es" localized="Déjelo vacío para usar uno que nombre los archivos"/>
+    <moqui.basic.LocalizedMessage original="Activities delivered" locale="es" localized="Actividades entregadas"/>
+    <moqui.basic.LocalizedMessage original="Each checked one goes in the commit as an Activity: trailer" locale="es" localized="Cada una marcada va en la confirmación como una línea final Activity:"/>
+    <moqui.basic.LocalizedMessage original="Hosted root ${picked[0]} at ${picked[1] || 'its default branch'}: open it in the Workspace" locale="es" localized="Raíz alojada ${picked[0]} en ${picked[1] || 'its default branch'}: ábrala en el Espacio de trabajo"/>
+    <moqui.basic.LocalizedMessage original="Pull every repository, fast-forward only?" locale="es" localized="¿Obtener los cambios de todos los repositorios, solo con avance rápido?"/>
+    <moqui.basic.LocalizedMessage original="Take ${label} out of the Workspace? The repository stays as it is." locale="es" localized="¿Quitar ${label} del Espacio de trabajo? El repositorio queda como está."/>
+    <moqui.basic.LocalizedMessage original="Components that load on every instance, as the site does: not a dev-only one such as example" locale="es" localized="Componentes que se cargan en todas las instancias, como el sitio: no uno solo para desarrollo, como example"/>
+    <moqui.basic.LocalizedMessage original="Git remote (optional)" locale="es" localized="Remoto de git (opcional)"/>
+    <moqui.basic.LocalizedMessage original="The repository starts with it as origin: an https URL with no user name or token, ssh://, git:// or git@host:path" locale="es" localized="El repositorio comienza con él como origin: una URL https sin nombre de usuario ni token, ssh://, git:// o git@host:path"/>
+    <moqui.basic.LocalizedMessage original="Start an application with entities, services, screens or a REST API, security, demo data and specs; or data only, Rust, a theme, a skill pack or a dev tool." locale="es" localized="Cree una aplicación con entidades, servicios, pantallas o una API REST, seguridad, datos de demostración y especificaciones; o solo datos, Rust, un tema, un paquete de habilidades o una herramienta de desarrollo."/>
+    <moqui.basic.LocalizedMessage original="App: screens and REST API" locale="es" localized="Aplicación: pantallas y API REST"/>
+    <moqui.basic.LocalizedMessage original="App: screens only" locale="es" localized="Aplicación: solo pantallas"/>
+    <moqui.basic.LocalizedMessage original="App: REST API only" locale="es" localized="Aplicación: solo API REST"/>
+    <moqui.basic.LocalizedMessage original="Data only" locale="es" localized="Solo datos"/>
+    <moqui.basic.LocalizedMessage original="Native (Rust, built by ./moq build)" locale="es" localized="Nativo (Rust, compilado por ./moq build)"/>
+    <moqui.basic.LocalizedMessage original="Theme of the apps shell" locale="es" localized="Tema del armazón de las aplicaciones"/>
+    <moqui.basic.LocalizedMessage original="Skill pack (skills and prompts)" locale="es" localized="Paquete de habilidades (habilidades e indicaciones)"/>
+    <moqui.basic.LocalizedMessage original="Dev tool (mock services, test data; dev only)" locale="es" localized="Herramienta de desarrollo (servicios simulados, datos de prueba; solo para desarrollo)"/>
+    <moqui.basic.LocalizedMessage original="Add hosted root" locale="es" localized="Agregar raíz alojada"/>
+    <moqui.basic.LocalizedMessage original="A repository of this server's git hosting at a branch, edited in the Workspace: each Save is a commit to the branch as you, which the repository's rights and branch rules allow or refuse. It is not loaded or run." locale="es" localized="Un repositorio del alojamiento git de este servidor en una rama, editado en el Espacio de trabajo: cada Guardar es una confirmación suya en la rama, que los permisos del repositorio y las reglas de la rama permiten o rechazan. No se carga ni se ejecuta."/>
+    <moqui.basic.LocalizedMessage original="Choose a repository" locale="es" localized="Elija un repositorio"/>
+    <moqui.basic.LocalizedMessage original="No repository of this server's hosting that you may update." locale="es" localized="No hay ningún repositorio alojado en este servidor que usted pueda actualizar."/>
+    <moqui.basic.LocalizedMessage original="Repository and branch" locale="es" localized="Repositorio y rama"/>
+    <moqui.basic.LocalizedMessage original="Label (the repository and branch when empty)" locale="es" localized="Etiqueta (el repositorio y la rama si se deja vacía)"/>
+    <moqui.basic.LocalizedMessage original="A component got or cloned is offered to Load now when it needs no restart; otherwise it loads after a restart." locale="es" localized="Un componente obtenido o clonado ofrece Cargar ahora cuando no necesita reiniciar; si no, se carga después de reiniciar."/>
+    <moqui.basic.LocalizedMessage original="Business Case" locale="es" localized="Caso de negocio"/>
+    <moqui.basic.LocalizedMessage original="Process Story" locale="es" localized="Historia del proceso"/>
+    <moqui.basic.LocalizedMessage original="Actor Definition" locale="es" localized="Definición de actores"/>
+    <moqui.basic.LocalizedMessage original="Requirement Statement" locale="es" localized="Declaración de requisito"/>
+    <moqui.basic.LocalizedMessage original="Experience Story" locale="es" localized="Historia de experiencia"/>
+    <moqui.basic.LocalizedMessage original="Actor Definitions of ${hempHead.component}" locale="es" localized="Definiciones de actores de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="Read as a glossary" locale="es" localized="Leer como glosario"/>
+    <moqui.basic.LocalizedMessage original="New actor" locale="es" localized="Nuevo actor"/>
+    <moqui.basic.LocalizedMessage original="As the stories name it: Packer, Customer Service Rep" locale="es" localized="Como lo nombran las historias: Empacador, Representante de servicio al cliente"/>
+    <moqui.basic.LocalizedMessage original="Nature" locale="es" localized="Naturaleza"/>
+    <moqui.basic.LocalizedMessage original="Another system" locale="es" localized="Otro sistema"/>
+    <moqui.basic.LocalizedMessage original="Its primary roles and responsibilities" locale="es" localized="Sus funciones y responsabilidades principales"/>
+    <moqui.basic.LocalizedMessage original="Add actor" locale="es" localized="Agregar actor"/>
+    <moqui.basic.LocalizedMessage original="No Actor Definitions yet: add each actor the stories name, with its nature and its primary roles and responsibilities." locale="es" localized="Aún no hay definiciones de actores: agregue cada actor que nombran las historias, con su naturaleza y sus funciones y responsabilidades principales."/>
+    <moqui.basic.LocalizedMessage original="Rename ${name}" locale="es" localized="Cambiar el nombre de ${name}"/>
+    <moqui.basic.LocalizedMessage original="Every activity, link and tag naming the actor is rewritten, and its experience story renamed with it" locale="es" localized="Se reescribe cada actividad, enlace y etiqueta que nombra al actor, y su historia de experiencia cambia de nombre con él"/>
+    <moqui.basic.LocalizedMessage original="Delete the actor ${name}? It is refused while an activity names the actor." locale="es" localized="¿Eliminar el actor ${name}? Se rechaza mientras una actividad lo nombre."/>
+    <moqui.basic.LocalizedMessage original="Deleted actors" locale="es" localized="Actores eliminados"/>
+    <moqui.basic.LocalizedMessage original="Title and description" locale="es" localized="Título y descripción"/>
+    <moqui.basic.LocalizedMessage original="No Business Case yet: the organization's objectives, general ones with detailed ones under them, which the story's activities are reviewed against. Its first section or objective makes the file." locale="es" localized="Aún no hay caso de negocio: los objetivos de la organización, los generales con los detallados debajo, frente a los que se revisan las actividades de la historia. Su primera sección u objetivo crea el archivo."/>
+    <moqui.basic.LocalizedMessage original="Narratives" locale="es" localized="Narrativas"/>
+    <moqui.basic.LocalizedMessage original="Origin Story, Mission, Vision, or a title of your own" locale="es" localized="Historia del origen, Misión, Visión, o un título propio"/>
+    <moqui.basic.LocalizedMessage original="No sections yet: an Origin Story, the Mission and the Vision say why the organization does what its stories tell." locale="es" localized="Aún no hay secciones: la historia del origen, la misión y la visión dicen por qué la organización hace lo que cuentan sus historias."/>
+    <moqui.basic.LocalizedMessage original="Rename ${title}" locale="es" localized="Cambiar el nombre de ${title}"/>
+    <moqui.basic.LocalizedMessage original="Remove the section ${title} and its text?" locale="es" localized="¿Quitar la sección ${title} y su texto?"/>
+    <moqui.basic.LocalizedMessage original="Objectives" locale="es" localized="Objetivos"/>
+    <moqui.basic.LocalizedMessage original="Add objective" locale="es" localized="Agregar objetivo"/>
+    <moqui.basic.LocalizedMessage original="General objective" locale="es" localized="Objetivo general"/>
+    <moqui.basic.LocalizedMessage original="high, medium, low or a number: a value of its own, not the order" locale="es" localized="high, medium, low o un número: un valor propio, no el orden"/>
+    <moqui.basic.LocalizedMessage original="No objectives yet." locale="es" localized="Aún no hay objetivos."/>
+    <moqui.basic.LocalizedMessage original="Objective" locale="es" localized="Objetivo"/>
+    <moqui.basic.LocalizedMessage original="The activities that serve this objective" locale="es" localized="Las actividades que sirven a este objetivo"/>
+    <moqui.basic.LocalizedMessage original="Add a detailed objective" locale="es" localized="Agregar un objetivo detallado"/>
+    <moqui.basic.LocalizedMessage original="A detailed objective under this one" locale="es" localized="Un objetivo detallado bajo este"/>
+    <moqui.basic.LocalizedMessage original="Detailed objective" locale="es" localized="Objetivo detallado"/>
+    <moqui.basic.LocalizedMessage original="high, medium, low or a number" locale="es" localized="high, medium, low o un número"/>
+    <moqui.basic.LocalizedMessage original="Delete the objective “${briefText}”? It is kept, marked deleted, and can be restored; one with detailed objectives under it is refused." locale="es" localized="¿Eliminar el objetivo “${briefText}”? Se conserva, marcado como eliminado, y se puede restaurar; se rechaza si tiene objetivos detallados debajo."/>
+    <moqui.basic.LocalizedMessage original="Deleted objectives" locale="es" localized="Objetivos eliminados"/>
+    <moqui.basic.LocalizedMessage original="Experience Stories of ${hempHead.component}" locale="es" localized="Historias de experiencia de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="New experience story" locale="es" localized="Nueva historia de experiencia"/>
+    <moqui.basic.LocalizedMessage original="The actor whose day the story tells, from the actor's view" locale="es" localized="El actor cuya jornada cuenta la historia, desde su punto de vista"/>
+    <moqui.basic.LocalizedMessage original="No Experience Stories yet. For a critical user of the system, a narrative of the process from that actor's view, written with users who act as that actor, finds activities the process story is missing." locale="es" localized="Aún no hay historias de experiencia. Para un usuario clave del sistema, una narración del proceso desde el punto de vista de ese actor, escrita con usuarios que hacen ese papel, descubre actividades que faltan en la historia del proceso."/>
+    <moqui.basic.LocalizedMessage original="Paragraphs" locale="es" localized="Párrafos"/>
+    <moqui.basic.LocalizedMessage original="${hempHead.component} has no experience story of ${actorName}." locale="es" localized="${hempHead.component} no tiene ninguna historia de experiencia de ${actorName}."/>
+    <moqui.basic.LocalizedMessage original="Back to the experience stories" locale="es" localized="Volver a las historias de experiencia"/>
+    <moqui.basic.LocalizedMessage original="The experience of ${actorLabel}" locale="es" localized="La experiencia de ${actorLabel}"/>
+    <moqui.basic.LocalizedMessage original="All experience stories" locale="es" localized="Todas las historias de experiencia"/>
+    <moqui.basic.LocalizedMessage original="Delete the story" locale="es" localized="Eliminar la historia"/>
+    <moqui.basic.LocalizedMessage original="Delete the experience story of ${actorLabel}, with all its paragraphs? Its file is removed; git keeps its history." locale="es" localized="¿Eliminar la historia de experiencia de ${actorLabel}, con todos sus párrafos? Se quita su archivo; git conserva su historial."/>
+    <moqui.basic.LocalizedMessage original="Paragraph" locale="es" localized="Párrafo"/>
+    <moqui.basic.LocalizedMessage original="The activities this paragraph tells of" locale="es" localized="Las actividades que cuenta este párrafo"/>
+    <moqui.basic.LocalizedMessage original="Add below" locale="es" localized="Agregar debajo"/>
+    <moqui.basic.LocalizedMessage original="A paragraph below this one" locale="es" localized="Un párrafo debajo de este"/>
+    <moqui.basic.LocalizedMessage original="Delete the paragraph “${briefText}”? It is kept, marked deleted, and can be restored." locale="es" localized="¿Eliminar el párrafo “${briefText}”? Se conserva, marcado como eliminado, y se puede restaurar."/>
+    <moqui.basic.LocalizedMessage original="Deleted paragraphs" locale="es" localized="Párrafos eliminados"/>
+    <moqui.basic.LocalizedMessage original="Requirement Statements and Ideas to Incorporate of ${hempHead.component}" locale="es" localized="Declaraciones de requisitos e ideas por incorporar de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="New statement or idea" locale="es" localized="Nueva declaración o idea"/>
+    <moqui.basic.LocalizedMessage original="Requirement Statement: a rule or objective no activity carries" locale="es" localized="Declaración de requisito: una regla o un objetivo que ninguna actividad recoge"/>
+    <moqui.basic.LocalizedMessage original="Idea to Incorporate: held until the activities it concerns carry it" locale="es" localized="Idea por incorporar: se guarda hasta que la recojan las actividades a las que atañe"/>
+    <moqui.basic.LocalizedMessage original="No statements or ideas yet. A requirement that is not an activity and cannot be carried by the story's activities is a Requirement Statement; a high-level idea is held as an Idea to Incorporate until the story carries it." locale="es" localized="Aún no hay declaraciones ni ideas. Un requisito que no es una actividad ni pueden recoger las actividades de la historia es una declaración de requisito; una idea general se guarda como idea por incorporar hasta que la historia la recoja."/>
+    <moqui.basic.LocalizedMessage original="Incorporated" locale="es" localized="Incorporada"/>
+    <moqui.basic.LocalizedMessage original="The activities of this ${kindText}" locale="es" localized="Las actividades de: ${kindText}"/>
+    <moqui.basic.LocalizedMessage original="Delete the ${kindText} “${briefText}”? It is kept, marked deleted, and can be restored." locale="es" localized="¿Eliminar ${kindText} “${briefText}”? Se conserva, con la marca de eliminación, y se puede restaurar."/>
+    <moqui.basic.LocalizedMessage original="Deleted statements and ideas" locale="es" localized="Declaraciones e ideas eliminadas"/>
+    <moqui.basic.LocalizedMessage original="Pick the story to edit, or find it in the tree of stories (Find)." locale="es" localized="Elija la historia que desea editar, o búsquela en el árbol de historias (Buscar)."/>
+    <moqui.basic.LocalizedMessage original="Search the stories by title or name" locale="es" localized="Buscar en las historias por título o nombre"/>
+    <moqui.basic.LocalizedMessage original="Find a story" locale="es" localized="Buscar una historia"/>
+    <moqui.basic.LocalizedMessage original="The story ${storyName} is not available in ${hempHead.component}." locale="es" localized="La historia ${storyName} no está disponible en ${hempHead.component}."/>
+    <moqui.basic.LocalizedMessage original="Back to the stories" locale="es" localized="Volver a las historias"/>
+    <moqui.basic.LocalizedMessage original="story/(name).xml: every link and tag to the story is rewritten, and its old name kept as an alias" locale="es" localized="story/(name).xml: se reescribe cada enlace y etiqueta a la historia, y su nombre anterior se conserva como alias"/>
+    <moqui.basic.LocalizedMessage original="Rename the story's file and rewrite every link and tag to it?" locale="es" localized="¿Cambiar el nombre del archivo de la historia y reescribir todos los enlaces y etiquetas que apuntan a él?"/>
+    <moqui.basic.LocalizedMessage original="Add period" locale="es" localized="Agregar período"/>
+    <moqui.basic.LocalizedMessage original="daily, weekly, monthly, quarterly or yearly sort in that order; a name of your own (Fiscal period close) goes after the period you pick" locale="es" localized="daily, weekly, monthly, quarterly o yearly se ordenan así; un nombre propio (Cierre del período fiscal) va después del período que elija"/>
+    <moqui.basic.LocalizedMessage original="Paste at the end" locale="es" localized="Pegar al final"/>
+    <moqui.basic.LocalizedMessage original="Delete the story ${storyRead.title || storyName} with its analysis, scenario and review? It is refused while another story, a design or a board links to it; git keeps its history." locale="es" localized="¿Eliminar la historia ${storyRead.title || storyName} con su análisis, escenario y revisión? Se rechaza mientras otra historia, un diseño o una pizarra enlace a ella; git conserva su historial."/>
+    <moqui.basic.LocalizedMessage original="Show every row" locale="es" localized="Mostrar todas las filas"/>
+    <moqui.basic.LocalizedMessage original="Clipboard: ${clipboardText}" locale="es" localized="Portapapeles: ${clipboardText}"/>
+    <moqui.basic.LocalizedMessage original="No activities yet: write the first in the last row (an actor, and what the actor does)." locale="es" localized="Aún no hay actividades: escriba la primera en la última fila (un actor y lo que hace)."/>
+    <moqui.basic.LocalizedMessage original="Cut" locale="es" localized="Cortar"/>
+    <moqui.basic.LocalizedMessage original="Copy the selected activities to a story" locale="es" localized="Copiar las actividades seleccionadas a una historia"/>
+    <moqui.basic.LocalizedMessage original="Below the row" locale="es" localized="Debajo de la fila"/>
+    <moqui.basic.LocalizedMessage original="At the end when empty" locale="es" localized="Al final si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="Move the selected activities to a story" locale="es" localized="Mover las actividades seleccionadas a una historia"/>
+    <moqui.basic.LocalizedMessage original="Move the selected activities? They keep their ids, and every link and tag to them is rewritten." locale="es" localized="¿Mover las actividades seleccionadas? Conservan sus ID, y se reescriben todos los enlaces y etiquetas que apuntan a ellas."/>
+    <moqui.basic.LocalizedMessage original="Make a detailed story" locale="es" localized="Crear una historia detallada"/>
+    <moqui.basic.LocalizedMessage original="Make the selected activities a detailed story" locale="es" localized="Convertir las actividades seleccionadas en una historia detallada"/>
+    <moqui.basic.LocalizedMessage original="Made from the title when empty" locale="es" localized="Se crea a partir del título si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="Make detailed story" locale="es" localized="Crear historia detallada"/>
+    <moqui.basic.LocalizedMessage original="Delete the selected rows? A deleted activity is kept, marked deleted, and can be restored." locale="es" localized="¿Eliminar las filas seleccionadas? Una actividad eliminada se conserva, marcada como eliminada, y se puede restaurar."/>
+    <moqui.basic.LocalizedMessage original="Phase" locale="es" localized="Fase"/>
+    <moqui.basic.LocalizedMessage original="Detailed story" locale="es" localized="Historia detallada"/>
+    <moqui.basic.LocalizedMessage original="The commits that deliver this activity" locale="es" localized="Las confirmaciones que entregan esta actividad"/>
+    <moqui.basic.LocalizedMessage original="A paragraph break at the end" locale="es" localized="Un salto de párrafo al final"/>
+    <moqui.basic.LocalizedMessage original="The clipboard at the end" locale="es" localized="El portapapeles al final"/>
+    <moqui.basic.LocalizedMessage original="The Artifact Browser on the activity: what it came from and what it led to" locale="es" localized="El Explorador de artefactos en la actividad: de dónde vino y a qué dio lugar"/>
+    <moqui.basic.LocalizedMessage original="Add an activity below" locale="es" localized="Agregar una actividad debajo"/>
+    <moqui.basic.LocalizedMessage original="Paragraph below" locale="es" localized="Párrafo debajo"/>
+    <moqui.basic.LocalizedMessage original="Paste below" locale="es" localized="Pegar debajo"/>
+    <moqui.basic.LocalizedMessage original="Add an activity to the alternate flow after this one" locale="es" localized="Agregar una actividad al flujo alternativo después de esta"/>
+    <moqui.basic.LocalizedMessage original="The detailed story of this activity" locale="es" localized="La historia detallada de esta actividad"/>
+    <moqui.basic.LocalizedMessage original="The objectives this activity serves" locale="es" localized="Los objetivos a los que sirve esta actividad"/>
+    <moqui.basic.LocalizedMessage original="Remove period" locale="es" localized="Quitar período"/>
+    <moqui.basic.LocalizedMessage original="Remove the period ${period}? Only a period without activities can be removed." locale="es" localized="¿Quitar el período ${period}? Solo se puede quitar un período sin actividades."/>
+    <moqui.basic.LocalizedMessage original="Deleted activities" locale="es" localized="Actividades eliminadas"/>
+    <moqui.basic.LocalizedMessage original="When it happens, optional: When all items are picked" locale="es" localized="Cuándo ocurre, opcional: Cuando todos los artículos se han surtido"/>
+    <moqui.basic.LocalizedMessage original="What the actor does, an active verb phrase: records the packed quantities" locale="es" localized="Lo que hace el actor, una frase con verbo activo: registra las cantidades empacadas"/>
+    <moqui.basic.LocalizedMessage original="For trimming scope: now, next, later, or a name of the team's" locale="es" localized="Para recortar el alcance: now, next, later, o un nombre propio del equipo"/>
+    <moqui.basic.LocalizedMessage original="No commit names this activity in an Activity: line." locale="es" localized="Ninguna confirmación nombra esta actividad en una línea Activity:."/>
+    <moqui.basic.LocalizedMessage original="Only the latest commits of each repository were read." locale="es" localized="Solo se leyeron las confirmaciones más recientes de cada repositorio."/>
+    <moqui.basic.LocalizedMessage original="Its detailed story is ${currentDetail}." locale="es" localized="Su historia detallada es ${currentDetail}."/>
+    <moqui.basic.LocalizedMessage original="Pick a story" locale="es" localized="Elija una historia"/>
+    <moqui.basic.LocalizedMessage original="Set detailed story" locale="es" localized="Fijar historia detallada"/>
+    <moqui.basic.LocalizedMessage original="Or make a new one" locale="es" localized="O cree una nueva"/>
+    <moqui.basic.LocalizedMessage original="The activity's sentence is the usual title of its detailed story" locale="es" localized="La oración de la actividad es el título habitual de su historia detallada"/>
+    <moqui.basic.LocalizedMessage original="Make and set" locale="es" localized="Crear y fijar"/>
+    <moqui.basic.LocalizedMessage original="Clear the detailed story" locale="es" localized="Quitar la historia detallada"/>
+    <moqui.basic.LocalizedMessage original="Make this an activity with no detailed story? The story itself stays." locale="es" localized="¿Dejar esta actividad sin historia detallada? La historia en sí se conserva."/>
+    <moqui.basic.LocalizedMessage original="The business case has no objectives yet." locale="es" localized="El caso de negocio aún no tiene objetivos."/>
+    <moqui.basic.LocalizedMessage original="Open the Business Case" locale="es" localized="Abrir el caso de negocio"/>
+    <moqui.basic.LocalizedMessage original="Objectives it serves" locale="es" localized="Objetivos a los que sirve"/>
+    <moqui.basic.LocalizedMessage original="Stories of ${hempHead.component}" locale="es" localized="Historias de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="New story" locale="es" localized="Nueva historia"/>
+    <moqui.basic.LocalizedMessage original="The story's title, a high-level activity's sentence for a detailed story" locale="es" localized="El título de la historia; para una historia detallada, la oración de una actividad de alto nivel"/>
+    <moqui.basic.LocalizedMessage original="story/(name).xml; made from the title when empty" locale="es" localized="story/(name).xml; se crea a partir del título si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="Time flow: activities by period" locale="es" localized="Flujo en el tiempo: actividades por período"/>
+    <moqui.basic.LocalizedMessage original="What the story covers; not part of its sentences" locale="es" localized="Lo que abarca la historia; no es parte de sus oraciones"/>
+    <moqui.basic.LocalizedMessage original="${hempHead.component} has no Process Story yet. Start with a summary story: the high-level activities of the business, each of which may lead to a detailed story." locale="es" localized="${hempHead.component} aún no tiene ninguna historia del proceso. Comience con una historia resumida: las actividades de alto nivel del negocio, cada una de las cuales puede llevar a una historia detallada."/>
+    <moqui.basic.LocalizedMessage original="From the activity" locale="es" localized="De la actividad"/>
+    <moqui.basic.LocalizedMessage original="Open the file in the Workspace" locale="es" localized="Abrir el archivo en el Espacio de trabajo"/>
+    <moqui.basic.LocalizedMessage original="Pick the story to read, or find it in the tree of stories (Find)." locale="es" localized="Elija la historia que desea leer, o búsquela en el árbol de historias (Buscar)."/>
+    <moqui.basic.LocalizedMessage original="As prose" locale="es" localized="Como prosa"/>
+    <moqui.basic.LocalizedMessage original="As a numbered outline" locale="es" localized="Como esquema numerado"/>
+    <moqui.basic.LocalizedMessage original="Open as board" locale="es" localized="Abrir como pizarra"/>
+    <moqui.basic.LocalizedMessage original="The story's flow on a board, a lane per actor, to mark up in a review" locale="es" localized="El flujo de la historia en una pizarra, un carril por actor, para anotarlo en una revisión"/>
+    <moqui.basic.LocalizedMessage original="Implementation Review" locale="es" localized="Revisión de la implementación"/>
+    <moqui.basic.LocalizedMessage original="Test Scenario" locale="es" localized="Escenario de prueba"/>
+    <moqui.basic.LocalizedMessage original="${hempHead.component} has no Process Story yet. A review checks the implementation against a story's activities (Requirements › Process Story)." locale="es" localized="${hempHead.component} aún no tiene ninguna historia del proceso. Una revisión comprueba la implementación frente a las actividades de una historia (Requisitos › Historia del proceso)."/>
+    <moqui.basic.LocalizedMessage original="Start a round" locale="es" localized="Iniciar una ronda"/>
+    <moqui.basic.LocalizedMessage original="Start round ${(current ? current.number : 0) + 1}" locale="es" localized="Iniciar la ronda ${(current ? current.number : 0) + 1}"/>
+    <moqui.basic.LocalizedMessage original="Implementation Review of ${found.storyTitle}" locale="es" localized="Revisión de la implementación de ${found.storyTitle}"/>
+    <moqui.basic.LocalizedMessage original="No round yet. Start a round when the implementation is ready for review: the Business Analyst performs the story's activities and marks each, and the Expert User accepts what is functionally supported." locale="es" localized="Aún no hay rondas. Inicie una cuando la implementación esté lista para revisión: el analista de negocio realiza las actividades de la historia y marca cada una, y el usuario experto acepta lo que tiene soporte funcional."/>
+    <moqui.basic.LocalizedMessage original="Mark" locale="es" localized="Marca"/>
+    <moqui.basic.LocalizedMessage original="not marked" locale="es" localized="sin marcar"/>
+    <moqui.basic.LocalizedMessage original="functionally supported" locale="es" localized="con soporte funcional"/>
+    <moqui.basic.LocalizedMessage original="not supported" locale="es" localized="sin soporte"/>
+    <moqui.basic.LocalizedMessage original="not decided" locale="es" localized="sin decidir"/>
+    <moqui.basic.LocalizedMessage original="not accepted" locale="es" localized="no aceptada"/>
+    <moqui.basic.LocalizedMessage original="No item of this round passes the filters." locale="es" localized="Ningún elemento de esta ronda pasa los filtros."/>
+    <moqui.basic.LocalizedMessage original="The activity's derived state: its newest review item, else its analysis, design and implementation" locale="es" localized="El estado derivado de la actividad: su elemento de revisión más reciente; si no, su análisis, diseño e implementación"/>
+    <moqui.basic.LocalizedMessage original="Marked by" locale="es" localized="Marcado por"/>
+    <moqui.basic.LocalizedMessage original="The Expert User accepts the activity as delivered" locale="es" localized="El usuario experto acepta la actividad como entregada"/>
+    <moqui.basic.LocalizedMessage original="Not accepted" locale="es" localized="No aceptada"/>
+    <moqui.basic.LocalizedMessage original="Undecided" locale="es" localized="Sin decidir"/>
+    <moqui.basic.LocalizedMessage original="Delete the item of “${briefText}”? It is kept, marked deleted, with its marks, and can be restored." locale="es" localized="¿Eliminar el elemento de “${briefText}”? Se conserva, marcado como eliminado, con sus marcas, y se puede restaurar."/>
+    <moqui.basic.LocalizedMessage original="Deleted items" locale="es" localized="Elementos eliminados"/>
+    <moqui.basic.LocalizedMessage original="Earlier rounds" locale="es" localized="Rondas anteriores"/>
+    <moqui.basic.LocalizedMessage original="Round" locale="es" localized="Ronda"/>
+    <moqui.basic.LocalizedMessage original="High Level Test Scenarios of ${hempHead.component}: ${scenarioRows.length}" locale="es" localized="Escenarios de prueba de alto nivel de ${hempHead.component}: ${scenarioRows.length}"/>
+    <moqui.basic.LocalizedMessage original="High Level Test Scenarios of ${hempHead.component}" locale="es" localized="Escenarios de prueba de alto nivel de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="Create scenario" locale="es" localized="Crear escenario"/>
+    <moqui.basic.LocalizedMessage original="The scenario has a step for each of its activities, in order" locale="es" localized="El escenario tiene un paso para cada una de sus actividades, en orden"/>
+    <moqui.basic.LocalizedMessage original="The story's title when empty" locale="es" localized="El título de la historia si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="The scenario ${scenarioName} is not in ${hempHead.component}." locale="es" localized="El escenario ${scenarioName} no está en ${hempHead.component}."/>
+    <moqui.basic.LocalizedMessage original="No High Level Test Scenarios yet. A scenario is an end-to-end test that follows a process story through its actors and their actions; Create scenario makes one from a story, and Save as spec makes it a spec to write the tests in." locale="es" localized="Aún no hay escenarios de prueba de alto nivel. Un escenario es una prueba integral que sigue una historia del proceso a través de sus actores y acciones; Crear escenario lo crea desde una historia, y Guardar como especificación, la de sus pruebas."/>
+    <moqui.basic.LocalizedMessage original="Spec" locale="es" localized="Especificación"/>
+    <moqui.basic.LocalizedMessage original="High Level Test Scenario · ${shown.reference}" locale="es" localized="Escenario de prueba de alto nivel · ${shown.reference}"/>
+    <moqui.basic.LocalizedMessage original="Spec name" locale="es" localized="Nombre de la especificación"/>
+    <moqui.basic.LocalizedMessage original="All scenarios" locale="es" localized="Todos los escenarios"/>
+    <moqui.basic.LocalizedMessage original="Story: ${shown.storyTitle ? shown.storyTitle + ' (' + shown.story + ')' : shown.story}" locale="es" localized="Historia: ${shown.storyTitle ? shown.storyTitle + ' (' + shown.story + ')' : shown.story}"/>
+    <moqui.basic.LocalizedMessage original="Spec: ${shown.specText || 'not saved as a spec yet'}" locale="es" localized="Especificación: ${shown.specText || 'not saved as a spec yet'}"/>
+    <moqui.basic.LocalizedMessage original="In the spec" locale="es" localized="En la especificación"/>
+    <moqui.basic.LocalizedMessage original="Whether the spec has a feature tagged with this step" locale="es" localized="Si la especificación tiene una prueba etiquetada con este paso"/>
+    <moqui.basic.LocalizedMessage original="The activities this step tests" locale="es" localized="Las actividades que prueba este paso"/>
+    <moqui.basic.LocalizedMessage original="Delete the step “${briefText}”? It is kept, marked deleted, and can be restored; its feature in the spec stays." locale="es" localized="¿Eliminar el paso “${briefText}”? Se conserva, marcado como eliminado, y se puede restaurar; su prueba en la especificación permanece."/>
+    <moqui.basic.LocalizedMessage original="What the actor does, and what is checked" locale="es" localized="Lo que hace el actor, y lo que se comprueba"/>
+    <moqui.basic.LocalizedMessage original="Tests the activity" locale="es" localized="Prueba la actividad"/>
+    <moqui.basic.LocalizedMessage original="Search the sentences of the stories" locale="es" localized="Buscar en las oraciones de las historias"/>
+    <moqui.basic.LocalizedMessage original="Deleted steps" locale="es" localized="Pasos eliminados"/>
+    <moqui.basic.LocalizedMessage original="The specs of ${hempHead.component}: its Low Level (Task) Test Scenarios, and the scenarios' specs" locale="es" localized="Las especificaciones de ${hempHead.component}: sus escenarios de prueba de bajo nivel (de tarea) y las especificaciones de los escenarios"/>
+    <moqui.basic.LocalizedMessage original="${hempHead.component} has no specs in test/ yet." locale="es" localized="${hempHead.component} aún no tiene especificaciones en test/."/>
+    <moqui.basic.LocalizedMessage original="Suite" locale="es" localized="Conjunto de pruebas"/>
+    <moqui.basic.LocalizedMessage original="${path} in the Workspace" locale="es" localized="${path} en el Espacio de trabajo"/>
+    <moqui.basic.LocalizedMessage original="Set: ${(applied.done || []).join('; ') || 'nothing'}" locale="es" localized="Establecido: ${(applied.done || []).join('; ') || 'nothing'}"/>
+    <moqui.basic.LocalizedMessage original="Removed the connection${removed.removed &amp;&amp; removed.removed.length ? ' and ' + removed.removed.join(', ') : ''}" locale="es" localized="Se quitó la conexión${removed.removed &amp;&amp; removed.removed.length ? ' and ' + removed.removed.join(', ') : ''}"/>
+    <moqui.basic.LocalizedMessage original="Task app saved: Tasks › Open in offers it" locale="es" localized="Aplicación de tareas guardada: Tareas › Abrir en la ofrece"/>
+    <moqui.basic.LocalizedMessage original="Editor settings saved: the Workspace's next page load takes them" locale="es" localized="Configuración del editor guardada: se aplica la próxima vez que se cargue la página del Espacio de trabajo"/>
+    <moqui.basic.LocalizedMessage original="Keys saved" locale="es" localized="Teclas guardadas"/>
+    <moqui.basic.LocalizedMessage original="Remove the connection to ${label}, and what Connect set from it?" locale="es" localized="¿Quitar la conexión con ${label}, y lo que Conectar estableció a partir de ella?"/>
+    <moqui.basic.LocalizedMessage original="Server address (https://team.example.com)" locale="es" localized="Dirección del servidor (https://team.example.com)"/>
+    <moqui.basic.LocalizedMessage original="Paste an access token" locale="es" localized="Pegar un token de acceso"/>
+    <moqui.basic.LocalizedMessage original="Sign in to ${planServer.label}" locale="es" localized="Iniciar sesión en ${planServer.label}"/>
+    <moqui.basic.LocalizedMessage original="${planServer.label} signs you in with one of these, or with its own login." locale="es" localized="${planServer.label} inicia su sesión con uno de estos, o con su propio inicio de sesión."/>
+    <moqui.basic.LocalizedMessage original="Sign in with" locale="es" localized="Iniciar sesión con"/>
+    <moqui.basic.LocalizedMessage original="Sign in with ${description}" locale="es" localized="Iniciar sesión con ${description}"/>
+    <moqui.basic.LocalizedMessage original="Sign in with ${planServer.label}'s own login" locale="es" localized="Iniciar sesión con el inicio de sesión propio de ${planServer.label}"/>
+    <moqui.basic.LocalizedMessage original="${plan.taskSource.present ? 'Keep' : 'Add'} the server's tasks as your task source${plan.taskSource.app ? ', opening in ' + plan.taskSource.app.title : ''}" locale="es" localized="${plan.taskSource.present ? 'Keep' : 'Add'} las tareas del servidor como su origen de tareas${plan.taskSource.app ? ', opening in ' + plan.taskSource.app.title : ''}"/>
+    <moqui.basic.LocalizedMessage original="Task apps" locale="es" localized="Aplicaciones de tareas"/>
+    <moqui.basic.LocalizedMessage original="The apps a task opens in (Tasks › Open in), beside IronStone Projects and MarbleERP and those a group server offers. Each path is a page on this server, from one /, with {projectId} or {taskId} where the task's goes." locale="es" localized="Las aplicaciones en las que se abre una tarea (Tareas › Abrir en), junto a IronStone Projects, MarbleERP y las que ofrece un servidor de grupo. Cada ruta es una página de este servidor, desde una /, con {projectId} o {taskId} donde va el de la tarea."/>
+    <moqui.basic.LocalizedMessage original="A project" locale="es" localized="Un proyecto"/>
+    <moqui.basic.LocalizedMessage original="Remove the task app ${title}?" locale="es" localized="¿Quitar la aplicación de tareas ${title}?"/>
+    <moqui.basic.LocalizedMessage original="A project's path (/qapps/My/Project?id={projectId})" locale="es" localized="La ruta de un proyecto (/qapps/My/Project?id={projectId})"/>
+    <moqui.basic.LocalizedMessage original="A task's path (/qapps/My/Task?id={taskId})" locale="es" localized="La ruta de una tarea (/qapps/My/Task?id={taskId})"/>
+    <moqui.basic.LocalizedMessage original="Add task app" locale="es" localized="Agregar aplicación de tareas"/>
+    <moqui.basic.LocalizedMessage original="How the code editor shows your files in the Workspace and the guided tools, for you only." locale="es" localized="Cómo muestra sus archivos el editor de código en el Espacio de trabajo y en las herramientas guiadas, solo para usted."/>
+    <moqui.basic.LocalizedMessage original="Font size (px)" locale="es" localized="Tamaño de letra (px)"/>
+    <moqui.basic.LocalizedMessage original="Tab size (and indent)" locale="es" localized="Tamaño de tabulación (y sangría)"/>
+    <moqui.basic.LocalizedMessage original="CodeMirror's (a tab of 4, an indent of 2)" locale="es" localized="Los de CodeMirror (tabulación de 4, sangría de 2)"/>
+    <moqui.basic.LocalizedMessage original="Wrap long lines" locale="es" localized="Ajustar las líneas largas"/>
+    <moqui.basic.LocalizedMessage original="Show white space" locale="es" localized="Mostrar los espacios en blanco"/>
+    <moqui.basic.LocalizedMessage original="Check script types (TypeScript, in the browser)" locale="es" localized="Comprobar los tipos de los scripts (TypeScript, en el navegador)"/>
+    <moqui.basic.LocalizedMessage original="Editor keys" locale="es" localized="Teclas del editor"/>
+    <moqui.basic.LocalizedMessage original="Developed here" locale="es" localized="Se desarrolla aquí"/>
+    <moqui.basic.LocalizedMessage original="Initialize a git repository in ${path}?" locale="es" localized="¿Inicializar un repositorio git en ${path}?"/>
+    <moqui.basic.LocalizedMessage original="Remove this token?" locale="es" localized="¿Quitar este token?"/>
+    <moqui.basic.LocalizedMessage original="Make a branch for ${key} in ${defaultRoot} and switch to it?" locale="es" localized="¿Crear una rama para ${key} en ${defaultRoot} y cambiar a ella?"/>
+    <moqui.basic.LocalizedMessage original="Remove this source?" locale="es" localized="¿Quitar este origen?"/>
+    <moqui.basic.LocalizedMessage original="Base URL (https://…)" locale="es" localized="URL base (https://…)"/>
+    <moqui.basic.LocalizedMessage original="Data Statement" locale="es" localized="Declaración de datos"/>
+    <moqui.basic.LocalizedMessage original="Data Model" locale="es" localized="Modelo de datos"/>
+    <moqui.basic.LocalizedMessage original="Data Mapping" locale="es" localized="Asignación de datos"/>
+    <moqui.basic.LocalizedMessage original="Initial Data" locale="es" localized="Datos iniciales"/>
+    <moqui.basic.LocalizedMessage original="Process Outline" locale="es" localized="Esquema de proceso"/>
+    <moqui.basic.LocalizedMessage original="System Interface" locale="es" localized="Interfaz de sistema"/>
+    <moqui.basic.LocalizedMessage original="Data Mapping of ${hempHead.component}" locale="es" localized="Asignación de datos de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="All entities" locale="es" localized="Todas las entidades"/>
+    <moqui.basic.LocalizedMessage original="Each field of a Screen Outline or a System Interface names the entity field it shows or carries; here they are by entity. Map a field on its outline or interface." locale="es" localized="Cada campo de un esquema de pantalla o de una interfaz de sistema nombra el campo de entidad que muestra o lleva; aquí están por entidad. Asigne un campo en su esquema o interfaz."/>
+    <moqui.basic.LocalizedMessage original="Fields mapped" locale="es" localized="Campos asignados"/>
+    <moqui.basic.LocalizedMessage original="Entity field" locale="es" localized="Campo de entidad"/>
+    <moqui.basic.LocalizedMessage original="Mapped from" locale="es" localized="Asignado desde"/>
+    <moqui.basic.LocalizedMessage original="This entity is upstream and there is no site component to extend it in: create one in Repositories" locale="es" localized="Esta entidad es de origen y no hay ningún componente de sitio en el que extenderla: cree uno en Repositorios"/>
+    <moqui.basic.LocalizedMessage original="Not available: ${readError || 'no entity named'}" locale="es" localized="No disponible: ${readError || 'no entity named'}"/>
+    <moqui.basic.LocalizedMessage original="Discard the unsaved changes of ${entityName}?" locale="es" localized="¿Descartar los cambios sin guardar de ${entityName}?"/>
+    <moqui.basic.LocalizedMessage original="Add relationship" locale="es" localized="Agregar relación"/>
+    <moqui.basic.LocalizedMessage original="Remove the relationship to ${related}${title ? ' (' + title + ')' : ''}?" locale="es" localized="¿Quitar la relación con ${related}${title ? ' (' + title + ')' : ''}?"/>
+    <moqui.basic.LocalizedMessage original="Add index" locale="es" localized="Agregar índice"/>
+    <moqui.basic.LocalizedMessage original="Remove the index ${name}?" locale="es" localized="¿Quitar el índice ${name}?"/>
+    <moqui.basic.LocalizedMessage original="Copy into a field" locale="es" localized="Copiar a un campo"/>
+    <moqui.basic.LocalizedMessage original="Change a column's type" locale="es" localized="Cambiar el tipo de una columna"/>
+    <moqui.basic.LocalizedMessage original="No site seed data file: create a site component in Repositories." locale="es" localized="No hay archivo de datos semilla del sitio: cree un componente de sitio en Repositorios."/>
+    <moqui.basic.LocalizedMessage original="Load the records of ${seedFile.path} into the database?" locale="es" localized="¿Cargar los registros de ${seedFile.path} en la base de datos?"/>
+    <moqui.basic.LocalizedMessage original="Data Statements of ${hempHead.component}" locale="es" localized="Declaraciones de datos de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="By story flow" locale="es" localized="Por el flujo de las historias"/>
+    <moqui.basic.LocalizedMessage original="By data concept" locale="es" localized="Por concepto de datos"/>
+    <moqui.basic.LocalizedMessage original="New data concept" locale="es" localized="Nuevo concepto de datos"/>
+    <moqui.basic.LocalizedMessage original="Data concept" locale="es" localized="Concepto de datos"/>
+    <moqui.basic.LocalizedMessage original="What the statements are about: Party, Contact Mechanism, Shipment" locale="es" localized="De qué tratan las declaraciones: Participante, Mecanismo de contacto, Envío"/>
+    <moqui.basic.LocalizedMessage original="data-statement/(name).xml; from the title when empty" locale="es" localized="data-statement/(name).xml; a partir del título si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="Not read: ${brokenConcepts}" locale="es" localized="No se leyeron: ${brokenConcepts}"/>
+    <moqui.basic.LocalizedMessage original="The activities of ${hempHead.component}'s stories in the order they tell them, each with the data statements written for the data its actors record or review." locale="es" localized="Las actividades de las historias de ${hempHead.component} en el orden en que las cuentan, cada una con las declaraciones de datos escritas para los datos que sus actores registran o revisan."/>
+    <moqui.basic.LocalizedMessage original="No activities yet: write the process stories under Requirements first." locale="es" localized="Aún no hay actividades: escriba antes las historias del proceso en Requisitos."/>
+    <moqui.basic.LocalizedMessage original="Data statements" locale="es" localized="Declaraciones de datos"/>
+    <moqui.basic.LocalizedMessage original="Add a statement" locale="es" localized="Agregar una declaración"/>
+    <moqui.basic.LocalizedMessage original="A data statement for this activity" locale="es" localized="Una declaración de datos para esta actividad"/>
+    <moqui.basic.LocalizedMessage original="Two data concepts and a verb: Party has zero to many Contact Mechanisms." locale="es" localized="Dos conceptos de datos y un verbo: Un participante tiene de cero a muchos mecanismos de contacto."/>
+    <moqui.basic.LocalizedMessage original="Statements for no activity of these stories" locale="es" localized="Declaraciones que no son de ninguna actividad de estas historias"/>
+    <moqui.basic.LocalizedMessage original="No data concepts yet. A data concept holds the statements about one kind of thing; make one with New data concept." locale="es" localized="Aún no hay conceptos de datos. Un concepto de datos reúne las declaraciones sobre un tipo de cosa; cree uno con Nuevo concepto de datos."/>
+    <moqui.basic.LocalizedMessage original="No statements in this concept yet." locale="es" localized="Aún no hay declaraciones en este concepto."/>
+    <moqui.basic.LocalizedMessage original="Made for it" locale="es" localized="Creado para ella"/>
+    <moqui.basic.LocalizedMessage original="The activities of this statement" locale="es" localized="Las actividades de esta declaración"/>
+    <moqui.basic.LocalizedMessage original="Data model" locale="es" localized="Modelo de datos"/>
+    <moqui.basic.LocalizedMessage original="What was made for this statement in the data model" locale="es" localized="Lo que se creó en el modelo de datos para esta declaración"/>
+    <moqui.basic.LocalizedMessage original="Delete the statement “${briefText}”? It is kept, marked deleted, and can be restored." locale="es" localized="¿Eliminar la declaración “${briefText}”? Se conserva, marcada como eliminada, y se puede restaurar."/>
+    <moqui.basic.LocalizedMessage original="New statement" locale="es" localized="Nueva declaración"/>
+    <moqui.basic.LocalizedMessage original="Deleted statements" locale="es" localized="Declaraciones eliminadas"/>
+    <moqui.basic.LocalizedMessage original="Add to data model" locale="es" localized="Agregar al modelo de datos"/>
+    <moqui.basic.LocalizedMessage original="This component is read only for you: its data model is extended in the site component" locale="es" localized="Este componente es de solo lectura para usted: su modelo de datos se extiende en el componente de sitio"/>
+    <moqui.basic.LocalizedMessage original="An entity of the data model; an upstream one is extended in this component" locale="es" localized="Una entidad del modelo de datos; una de origen se extiende en este componente"/>
+    <moqui.basic.LocalizedMessage original="A new field, or one the entity has in this component; empty for the entity itself" locale="es" localized="Un campo nuevo, o uno que la entidad tiene en este componente; vacío para la propia entidad"/>
+    <moqui.basic.LocalizedMessage original="Type of a new field" locale="es" localized="Tipo de un campo nuevo"/>
+    <moqui.basic.LocalizedMessage original="date" locale="es" localized="fecha"/>
+    <moqui.basic.LocalizedMessage original="Process Outlines of ${hempHead.component}" locale="es" localized="Esquemas de proceso de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="New process outline" locale="es" localized="Nuevo esquema de proceso"/>
+    <moqui.basic.LocalizedMessage original="What the organization handles automatically: Reserve inventory for an order" locale="es" localized="Lo que la organización gestiona automáticamente: Reservar inventario para una orden"/>
+    <moqui.basic.LocalizedMessage original="A time (every night at 2am) or an action (an order is placed)" locale="es" localized="Una hora (cada noche a las 2) o una acción (se realiza una orden)"/>
+    <moqui.basic.LocalizedMessage original="process/(name).xml; from the title when empty" locale="es" localized="process/(name).xml; a partir del título si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="The outline ${outlineName} is not in ${hempHead.component}." locale="es" localized="El esquema ${outlineName} no está en ${hempHead.component}."/>
+    <moqui.basic.LocalizedMessage original="No Process Outlines yet. A process the organization handles automatically is outlined by what triggers it and its steps in pseudo code, for the developer who builds it." locale="es" localized="Aún no hay esquemas de proceso. Un proceso que la organización gestiona automáticamente se esboza con lo que lo dispara y sus pasos en pseudocódigo, para el desarrollador que lo crea."/>
+    <moqui.basic.LocalizedMessage original="Process Outline · ${shown.reference}" locale="es" localized="Esquema de proceso · ${shown.reference}"/>
+    <moqui.basic.LocalizedMessage original="The activities this process designs" locale="es" localized="Las actividades que diseña este proceso"/>
+    <moqui.basic.LocalizedMessage original="The service or ECA rule this process became" locale="es" localized="El servicio o la regla ECA en que se convirtió este proceso"/>
+    <moqui.basic.LocalizedMessage original="All process outlines" locale="es" localized="Todos los esquemas de proceso"/>
+    <moqui.basic.LocalizedMessage original="Trigger: ${shown.trigger || 'not given yet'}" locale="es" localized="Disparador: ${shown.trigger || 'not given yet'}"/>
+    <moqui.basic.LocalizedMessage original="Activities: ${shown.activitiesText || 'none yet'}" locale="es" localized="Actividades: ${shown.activitiesText || 'none yet'}"/>
+    <moqui.basic.LocalizedMessage original="Built as: ${shown.implementsText || 'not built yet'}" locale="es" localized="Creado como: ${shown.implementsText || 'not built yet'}"/>
+    <moqui.basic.LocalizedMessage original="In pseudo code: for each item of the order, reserve the quantity at the facility" locale="es" localized="En pseudocódigo: por cada artículo de la orden, reservar la cantidad en la instalación"/>
+    <moqui.basic.LocalizedMessage original="System Interfaces of ${hempHead.component}" locale="es" localized="Interfaces de sistema de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="New system interface" locale="es" localized="Nueva interfaz de sistema"/>
+    <moqui.basic.LocalizedMessage original="The interaction: Carrier's advance ship notice" locale="es" localized="La interacción: Aviso anticipado de envío del transportista"/>
+    <moqui.basic.LocalizedMessage original="A REST call, an SFTP file, a message queue, and who starts it" locale="es" localized="Una llamada REST, un archivo SFTP, una cola de mensajes, y quién la inicia"/>
+    <moqui.basic.LocalizedMessage original="interface/(name).xml; from the title when empty" locale="es" localized="interface/(name).xml; a partir del título si se deja vacío"/>
+    <moqui.basic.LocalizedMessage original="The interface ${interfaceName} is not in ${hempHead.component}." locale="es" localized="La interfaz ${interfaceName} no está en ${hempHead.component}."/>
+    <moqui.basic.LocalizedMessage original="No System Interfaces yet. Each interaction of the story with another system (a web service, a file drop, an API call) is described by its format, transport and fields, each field mapped to the data model." locale="es" localized="Aún no hay interfaces de sistema. Cada interacción de la historia con otro sistema (un servicio web, un depósito de archivos, una llamada de API) se describe por su formato, transporte y campos, cada campo asignado al modelo de datos."/>
+    <moqui.basic.LocalizedMessage original="System Interface · ${shown.reference}" locale="es" localized="Interfaz de sistema · ${shown.reference}"/>
+    <moqui.basic.LocalizedMessage original="The activities this interface designs" locale="es" localized="Las actividades que diseña esta interfaz"/>
+    <moqui.basic.LocalizedMessage original="The service or REST path this interface became" locale="es" localized="El servicio o la ruta REST en que se convirtió esta interfaz"/>
+    <moqui.basic.LocalizedMessage original="All system interfaces" locale="es" localized="Todas las interfaces de sistema"/>
+    <moqui.basic.LocalizedMessage original="Format: ${shown.format || 'not given yet'} · Transport: ${shown.transport || 'not given yet'}" locale="es" localized="Formato: ${shown.format || 'not given yet'} · Transporte: ${shown.transport || 'not given yet'}"/>
+    <moqui.basic.LocalizedMessage original="The entity fields this field carries" locale="es" localized="Los campos de entidad que lleva este campo"/>
+    <moqui.basic.LocalizedMessage original="Delete the field “${briefText}”? It is kept, marked deleted, and can be restored." locale="es" localized="¿Eliminar el campo “${briefText}”? Se conserva, marcado como eliminado, y se puede restaurar."/>
+    <moqui.basic.LocalizedMessage original="Deleted fields" locale="es" localized="Campos eliminados"/>
+    <moqui.basic.LocalizedMessage original="It maps to no entity field yet." locale="es" localized="Aún no se asigna a ningún campo de entidad."/>
+    <moqui.basic.LocalizedMessage original="An entity field, searched by its name" locale="es" localized="Un campo de entidad, buscado por su nombre"/>
+    <moqui.basic.LocalizedMessage original="Screen Outline" locale="es" localized="Esquema de pantalla"/>
+    <moqui.basic.LocalizedMessage original="Screen Flow Diagram" locale="es" localized="Diagrama de flujo de pantallas"/>
+    <moqui.basic.LocalizedMessage original="Screen Flow Diagram of ${hempHead.component}" locale="es" localized="Diagrama de flujo de pantallas de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="The diagram on a board of the component, to mark up in a design review; Regenerate draws it again from the outlines" locale="es" localized="El diagrama en una pizarra del componente, para anotarlo en una revisión de diseño; Volver a generar lo dibuja de nuevo a partir de los esquemas"/>
+    <moqui.basic.LocalizedMessage original="No screen outlines yet: the diagram is drawn from them, a node for each outline and a transition for each element whose response goes to another screen." locale="es" localized="Aún no hay esquemas de pantalla: el diagrama se dibuja a partir de ellos, un nodo por cada esquema y una transición por cada elemento cuya respuesta va a otra pantalla."/>
+    <moqui.basic.LocalizedMessage original="No transitions yet: on an element of an outline, Goes to names the outline its response goes to." locale="es" localized="Aún no hay transiciones: en un elemento de un esquema, Va a nombra el esquema al que va su respuesta."/>
+    <moqui.basic.LocalizedMessage original="Screen Outlines of ${hempHead.component}" locale="es" localized="Esquemas de pantalla de ${hempHead.component}"/>
+    <moqui.basic.LocalizedMessage original="New outline" locale="es" localized="Nuevo esquema"/>
+    <moqui.basic.LocalizedMessage original="The screen's or report's name; the file is named for it" locale="es" localized="El nombre de la pantalla o del informe; el archivo toma ese nombre"/>
+    <moqui.basic.LocalizedMessage original="No screen outlines yet. Outline a screen by its sections, then each section's labels, links, buttons, forms and tables, with what each shows, what the user does with it and what the system does then." locale="es" localized="Aún no hay esquemas de pantalla. Esboce una pantalla por sus secciones, y luego las etiquetas, enlaces, botones, formularios y tablas de cada una, con lo que muestra cada uno, lo que el usuario hace con él y lo que hace entonces el sistema."/>
+    <moqui.basic.LocalizedMessage original="The activities its elements are based on" locale="es" localized="Las actividades en las que se basan sus elementos"/>
+    <moqui.basic.LocalizedMessage original="Attached wireframes" locale="es" localized="Bocetos de pantalla adjuntos"/>
+    <moqui.basic.LocalizedMessage original="Edit the outline" locale="es" localized="Editar el esquema"/>
+    <moqui.basic.LocalizedMessage original="Screen:" locale="es" localized="Pantalla:"/>
+    <moqui.basic.LocalizedMessage original="Its screen is not there any more: Create screen makes it again, or the link is taken out in the file." locale="es" localized="Su pantalla ya no está allí: Crear pantalla la crea de nuevo, o se quita el enlace en el archivo."/>
+    <moqui.basic.LocalizedMessage original="Create screen" locale="es" localized="Crear pantalla"/>
+    <moqui.basic.LocalizedMessage original="Create the screen of ${found.title}" locale="es" localized="Crear la pantalla de ${found.title}"/>
+    <moqui.basic.LocalizedMessage original="The component the screen is made in: the site component unless another you may write is picked" locale="es" localized="El componente en el que se crea la pantalla: el componente de sitio, salvo que se elija otro en el que usted pueda escribir"/>
+    <moqui.basic.LocalizedMessage original="Screen name" locale="es" localized="Nombre de la pantalla"/>
+    <moqui.basic.LocalizedMessage original="Letters, digits and _" locale="es" localized="Letras, dígitos y _"/>
+    <moqui.basic.LocalizedMessage original="Finish the screen of ${found.title}? Its prototype becomes its implementation, and the activities it designs count as implemented once each design of them is." locale="es" localized="¿Terminar la pantalla de ${found.title}? Su prototipo pasa a ser su implementación, y las actividades que diseña cuentan como implementadas cuando lo esté cada uno de sus diseños."/>
+    <moqui.basic.LocalizedMessage original="An area of the screen: a header, a form, a column" locale="es" localized="Un área de la pantalla: un encabezado, un formulario, una columna"/>
+    <moqui.basic.LocalizedMessage original="No sections yet: the outline's first level is the screen's areas." locale="es" localized="Aún no hay secciones: el primer nivel del esquema son las áreas de la pantalla."/>
+    <moqui.basic.LocalizedMessage original="Elements" locale="es" localized="Elementos"/>
+    <moqui.basic.LocalizedMessage original="Edit the section" locale="es" localized="Editar la sección"/>
+    <moqui.basic.LocalizedMessage original="Delete the section ${title}? It is kept, marked deleted, and can be restored; delete its elements first." locale="es" localized="¿Eliminar la sección ${title}? Se conserva, marcada como eliminada, y se puede restaurar; elimine antes sus elementos."/>
+    <moqui.basic.LocalizedMessage original="Add element" locale="es" localized="Agregar elemento"/>
+    <moqui.basic.LocalizedMessage original="What is displayed" locale="es" localized="Lo que se muestra"/>
+    <moqui.basic.LocalizedMessage original="What the user does with it" locale="es" localized="Lo que el usuario hace con él"/>
+    <moqui.basic.LocalizedMessage original="What the system does then, in general terms, and the screen it goes to" locale="es" localized="Lo que hace entonces el sistema, en términos generales, y la pantalla a la que va"/>
+    <moqui.basic.LocalizedMessage original="No elements yet: each label, link, button, form, table and field of a section, with the activities it is based on." locale="es" localized="Aún no hay elementos: cada etiqueta, enlace, botón, formulario, tabla y campo de una sección, con las actividades en las que se basa."/>
+    <moqui.basic.LocalizedMessage original="Form or transition" locale="es" localized="Formulario o transición"/>
+    <moqui.basic.LocalizedMessage original="Edit the element" locale="es" localized="Editar el elemento"/>
+    <moqui.basic.LocalizedMessage original="Link an activity" locale="es" localized="Enlazar una actividad"/>
+    <moqui.basic.LocalizedMessage original="Of the outline's screen; its tag names the element" locale="es" localized="De la pantalla del esquema; su etiqueta nombra el elemento"/>
+    <moqui.basic.LocalizedMessage original="Delete the element ${label}? It is kept, marked deleted, and can be restored; delete its fields first." locale="es" localized="¿Eliminar el elemento ${label}? Se conserva, marcado como eliminado, y se puede restaurar; elimine antes sus campos."/>
+    <moqui.basic.LocalizedMessage original="The Artifact Browser on the element: what it designs and what was built from it" locale="es" localized="El Explorador de artefactos en el elemento: lo que diseña y lo que se creó a partir de él"/>
+    <moqui.basic.LocalizedMessage original="Where its value comes from, in words: the Data Mapping's detail" locale="es" localized="De dónde viene su valor, en palabras: el detalle de la asignación de datos"/>
+    <moqui.basic.LocalizedMessage original="No fields yet: a form's or table's fields, each mapped to the entity field it shows or records (the Data Mapping)." locale="es" localized="Aún no hay campos: los campos de un formulario o una tabla, cada uno asignado al campo de entidad que muestra o registra (la asignación de datos)."/>
+    <moqui.basic.LocalizedMessage original="Entity fields" locale="es" localized="Campos de entidad"/>
+    <moqui.basic.LocalizedMessage original="Edit the field" locale="es" localized="Editar el campo"/>
+    <moqui.basic.LocalizedMessage original="Search the artifact index: entity.field" locale="es" localized="Buscar en el índice de artefactos: entity.field"/>
+    <moqui.basic.LocalizedMessage original="Delete the field ${label}? It is kept, marked deleted, and can be restored." locale="es" localized="¿Eliminar el campo ${label}? Se conserva, marcado como eliminado, y se puede restaurar."/>
+    <moqui.basic.LocalizedMessage original="Attach image" locale="es" localized="Adjuntar imagen"/>
+    <moqui.basic.LocalizedMessage original="A wireframe drawn elsewhere: a PNG, JPEG, GIF, WebP or SVG image, kept beside the outline and named for it (a second one for another state of the screen)." locale="es" localized="Un boceto de pantalla dibujado en otro lugar: una imagen PNG, JPEG, GIF, WebP o SVG, guardada junto al esquema y con su nombre (una segunda para otro estado de la pantalla)."/>
+    <moqui.basic.LocalizedMessage original="No image attached. The Functional Wireframe is usually the prototype screen Create screen makes; an image is for a layout drawn elsewhere." locale="es" localized="No hay ninguna imagen adjunta. El boceto funcional suele ser la pantalla prototipo que crea Crear pantalla; una imagen es para una distribución dibujada en otro lugar."/>
+    <moqui.basic.LocalizedMessage original="Remove the image ${name}? It goes from the component; git still has it." locale="es" localized="¿Quitar la imagen ${name}? Desaparece del componente; git todavía la tiene."/>
+    <moqui.basic.LocalizedMessage original="changed on disk since it was opened: compare them below" locale="es" localized="cambió en el disco desde que se abrió: compárelos abajo"/>
+    <moqui.basic.LocalizedMessage original="DDL run" locale="es" localized="DDL ejecutado"/>
+    <moqui.basic.LocalizedMessage original="records from" locale="es" localized="registros de"/>
+    <moqui.basic.LocalizedMessage original="in conflict" locale="es" localized="en conflicto"/>
+    <moqui.basic.LocalizedMessage original="removed from the file" locale="es" localized="quitados del archivo"/>
+    <moqui.basic.LocalizedMessage original="not compared" locale="es" localized="sin comparar"/>
+    <moqui.basic.LocalizedMessage original="with no key" locale="es" localized="sin clave"/>
+    <moqui.basic.LocalizedMessage original="choose Keep database, Take file or Delete for each in the browser's data file view" locale="es" localized="elija Conservar base de datos, Tomar archivo o Eliminar para cada uno en la vista del archivo de datos en el navegador"/>
+    <moqui.basic.LocalizedMessage original="Loaded the changed records" locale="es" localized="Se cargaron los registros cambiados"/>
+    <moqui.basic.LocalizedMessage original="written" locale="es" localized="escritos"/>
+    <moqui.basic.LocalizedMessage original="problems" locale="es" localized="problemas"/>
+    <moqui.basic.LocalizedMessage original="No problems" locale="es" localized="Sin problemas"/>
+    <moqui.basic.LocalizedMessage original="Pushed" locale="es" localized="Enviado"/>
+    <moqui.basic.LocalizedMessage original="Unknown git command" locale="es" localized="Comando git desconocido"/>
+    <moqui.basic.LocalizedMessage original="site extensions are affected: see Implementation › Customization" locale="es" localized="extensiones del sitio se ven afectadas: vea Implementación › Personalización"/>
+    <moqui.basic.LocalizedMessage original="HEMP links broken" locale="es" localized="Enlaces HEMP rotos"/>
+    <moqui.basic.LocalizedMessage original="the first five below" locale="es" localized="los cinco primeros abajo"/>
+    <moqui.basic.LocalizedMessage original="Cherry-picked" locale="es" localized="Se aplicó la confirmación"/>
+    <moqui.basic.LocalizedMessage original="changed" locale="es" localized="cambiados"/>
+    <moqui.basic.LocalizedMessage original="The texts are the same" locale="es" localized="Los textos son iguales"/>
+    <moqui.basic.LocalizedMessage original="conflicted" locale="es" localized="en conflicto"/>
+    <moqui.basic.LocalizedMessage original="staged, changed since" locale="es" localized="preparado, con cambios posteriores"/>
+    <moqui.basic.LocalizedMessage original="staged" locale="es" localized="preparado"/>
+    <moqui.basic.LocalizedMessage original="Switch branch…" locale="es" localized="Cambiar de rama…"/>
+    <moqui.basic.LocalizedMessage original="New branch…" locale="es" localized="Nueva rama…"/>
+    <moqui.basic.LocalizedMessage original="Restart the server? Sessions and the sim overlay are lost." locale="es" localized="¿Reiniciar el servidor? Se pierden las sesiones y la capa de simulación."/>
+    <moqui.basic.LocalizedMessage original="New file…" locale="es" localized="Nuevo archivo…"/>
+    <moqui.basic.LocalizedMessage original="New folder…" locale="es" localized="Nueva carpeta…"/>
+    <moqui.basic.LocalizedMessage original="Rename or move…" locale="es" localized="Cambiar nombre o mover…"/>
+    <moqui.basic.LocalizedMessage original="Load the records of ${path} into the database?" locale="es" localized="¿Cargar los registros de ${path} en la base de datos?"/>
+    <moqui.basic.LocalizedMessage original="Load the changed records" locale="es" localized="Cargar los registros cambiados"/>
+    <moqui.basic.LocalizedMessage original="References…" locale="es" localized="Referencias…"/>
+    <moqui.basic.LocalizedMessage original="Throw away the changes of ${path}? A new file is deleted." locale="es" localized="¿Desechar los cambios de ${path}? Un archivo nuevo se elimina."/>
+    <moqui.basic.LocalizedMessage original="Delete ${path}?" locale="es" localized="¿Eliminar ${path}?"/>
+    <moqui.basic.LocalizedMessage original="Write your text over the disk's?" locale="es" localized="¿Escribir su texto sobre el del disco?"/>
+    <moqui.basic.LocalizedMessage original="Throw away the changes of the selected files?" locale="es" localized="¿Desechar los cambios de los archivos seleccionados?"/>
+    <moqui.basic.LocalizedMessage original="Contributor agreement" locale="es" localized="Acuerdo de colaboradores"/>
+    <moqui.basic.LocalizedMessage original="${agreement.authorEmail || 'The commit\'s author'} has not signed the hosted repository's contributor agreement: the server may not take these commits. ${agreement.message || ''}" locale="es" localized="${agreement.authorEmail || 'The commit\'s author'} no ha firmado el acuerdo de colaboradores del repositorio alojado: es posible que el servidor no acepte estas confirmaciones. ${agreement.message || ''}"/>
+    <moqui.basic.LocalizedMessage original="Your line goes under both lists of AUTHORS.md, as &quot;${agreement.line || '- Written in [year] by [legal name] - [account]'}&quot;, and is committed alone." locale="es" localized="Su línea va bajo ambas listas de AUTHORS.md, como &quot;${agreement.line || '- Written in [year] by [legal name] - [account]'}&quot;, y se confirma por separado."/>
+    <moqui.basic.LocalizedMessage original="Apply ${commitTitle} on the current branch?" locale="es" localized="¿Aplicar ${commitTitle} en la rama actual?"/>
+    <moqui.basic.LocalizedMessage original="Make a commit that undoes ${commitTitle}?" locale="es" localized="¿Crear una confirmación que deshaga ${commitTitle}?"/>
+    <moqui.basic.LocalizedMessage original="Nothing chosen to replace" locale="es" localized="No se eligió nada para reemplazar"/>
+    <moqui.basic.LocalizedMessage original="Each file is saved, reloaded and checked as Save does." locale="es" localized="Cada archivo se guarda, se vuelve a cargar y se comprueba como lo hace Guardar."/>
+    <moqui.basic.LocalizedMessage original="No site component to write the seed data in: create one in Repositories" locale="es" localized="No hay ningún componente de sitio en el que escribir los datos semilla: cree uno en Repositorios"/>
+    <moqui.basic.LocalizedMessage original="Create a site component in Repositories first" locale="es" localized="Cree antes un componente de sitio en Repositorios"/>
+    <moqui.basic.LocalizedMessage original="There is no file to make this edit in: create a site component in Repositories first" locale="es" localized="No hay ningún archivo en el que hacer esta edición: cree antes un componente de sitio en Repositorios"/>
+    <moqui.basic.LocalizedMessage original="This screen is upstream and there is no site component to extend it in: create one in Repositories" locale="es" localized="Esta pantalla es de origen y no hay ningún componente de sitio en el que extenderla: cree uno en Repositorios"/>
+    <moqui.basic.LocalizedMessage original="The Story of HEMP, the book's chapter 2" locale="es" localized="La historia de HEMP, el capítulo 2 del libro"/>
+    <moqui.basic.LocalizedMessage original="Who: ${phase.who}" locale="es" localized="Quién: ${phase.who}"/>
+    <moqui.basic.LocalizedMessage original="Artifacts${phaseComponent ? ' of ' + phaseComponent : ''}" locale="es" localized="Artefactos${phaseComponent ? ' of ' + phaseComponent : ''}"/>
+    <moqui.basic.LocalizedMessage original="About ${phase.title}" locale="es" localized="Acerca de ${phase.title}"/>
+    <moqui.basic.LocalizedMessage original="Open in Book" locale="es" localized="Abrir en el libro"/>
+    <moqui.basic.LocalizedMessage original="Read only: ${hempHead.readOnlyReason}" locale="es" localized="Solo lectura: ${hempHead.readOnlyReason}"/>
+    <moqui.basic.LocalizedMessage original="Designed by" locale="es" localized="Diseñado por"/>
+    <moqui.basic.LocalizedMessage original="Design item" locale="es" localized="Elemento de diseño"/>
+    <moqui.basic.LocalizedMessage original="Names it by" locale="es" localized="Lo nombra mediante"/>
+    <moqui.basic.LocalizedMessage original="Its link to it, or the tag in it" locale="es" localized="Su enlace a él, o la etiqueta que contiene"/>
+    <moqui.basic.LocalizedMessage original="The Artifact Browser on the design item" locale="es" localized="El Explorador de artefactos en el elemento de diseño"/>
+    <moqui.basic.LocalizedMessage original="The first 50 are shown." locale="es" localized="Se muestran los primeros 50."/>
+    <moqui.basic.LocalizedMessage original="It links to no activity yet." locale="es" localized="Aún no enlaza a ninguna actividad."/>
+    <moqui.basic.LocalizedMessage original="Nothing is linked as built for it yet." locale="es" localized="Aún no hay nada enlazado como creado para él."/>
+    <moqui.basic.LocalizedMessage original="Take out the link to ${target}, and its tag there?" locale="es" localized="¿Quitar el enlace a ${target}, y su etiqueta allí?"/>
+    <moqui.basic.LocalizedMessage original="Link what was built" locale="es" localized="Enlazar lo que se creó"/>
+    <moqui.basic.LocalizedMessage original="Above line" locale="es" localized="Encima de la línea"/>
+    <moqui.basic.LocalizedMessage original="The line of the function it is for; after the file's head when empty" locale="es" localized="La línea de la función a la que corresponde; después del encabezado del archivo si se deja vacía"/>
+    <moqui.basic.LocalizedMessage original="Open the widget gallery" locale="es" localized="Abrir la galería de widgets"/>
+    <moqui.basic.LocalizedMessage original="Go to the widgets" locale="es" localized="Ir a los widgets"/>
+    <moqui.basic.LocalizedMessage original="Put ${enumeration.description} on hold?" locale="es" localized="¿Poner ${enumeration.description} en espera?"/>
+    <moqui.basic.LocalizedMessage original="Retire ${enumeration.description}? This cannot be undone." locale="es" localized="¿Retirar ${enumeration.description}? Esto no se puede deshacer."/>
+    <moqui.basic.LocalizedMessage original="Create this enumeration?" locale="es" localized="¿Crear esta enumeración?"/>
+    <moqui.basic.LocalizedMessage original="No change since the last version" locale="es" localized="Sin cambios desde la última versión"/>
+    <moqui.basic.LocalizedMessage original="Create the EXGIT space in the git repository example-wiki?" locale="es" localized="¿Crear el espacio EXGIT en el repositorio git example-wiki?"/>
+    <moqui.basic.LocalizedMessage original="Restore version ${shortName} as the newest version?" locale="es" localized="¿Restaurar la versión ${shortName} como la más reciente?"/>
+    <moqui.basic.LocalizedMessage original="Publish version ${shortName} of ${pagePath || 'Home'} in ${wikiSpaceId}?" locale="es" localized="¿Publicar la versión ${shortName} de ${pagePath || 'Home'} en ${wikiSpaceId}?"/>
+    <moqui.basic.LocalizedMessage original="Restore version ${viewShort} as the newest version?" locale="es" localized="¿Restaurar la versión ${viewShort} como la más reciente?"/>
+    <moqui.basic.LocalizedMessage original="Group Tasks by Milestone" locale="es" localized="Agrupar tareas por hito"/>
+    <moqui.basic.LocalizedMessage original="Website relaunch" locale="es" localized="Relanzamiento del sitio web"/>
+    <moqui.basic.LocalizedMessage original="Warehouse move" locale="es" localized="Mudanza del almacén"/>
+    <moqui.basic.LocalizedMessage original="December release" locale="es" localized="Lanzamiento de diciembre"/>
+    <moqui.basic.LocalizedMessage original="January release" locale="es" localized="Lanzamiento de enero"/>
+    <moqui.basic.LocalizedMessage original="Web team" locale="es" localized="Equipo web"/>
+    <moqui.basic.LocalizedMessage original="Task name" locale="es" localized="Nombre de la tarea"/>
+    <moqui.basic.LocalizedMessage original="Task type" locale="es" localized="Tipo de tarea"/>
+    <moqui.basic.LocalizedMessage original="Send a password reset to ${displayName}?" locale="es" localized="¿Enviar un restablecimiento de contraseña a ${displayName}?"/>
+    <moqui.basic.LocalizedMessage original="Disable ${displayName}? They will not be able to sign in." locale="es" localized="¿Desactivar a ${displayName}? No podrá iniciar sesión."/>
+    <moqui.basic.LocalizedMessage original="Reset every general setting of Acme Demo Co. to its default? This cannot be undone." locale="es" localized="¿Restablecer todos los ajustes generales de Acme Demo Co. a sus valores predeterminados? Esto no se puede deshacer."/>
+    <moqui.basic.LocalizedMessage original="Line confirmed; the step reloaded (gallery demo: nothing is written)" locale="es" localized="Línea confirmada; el paso se volvió a cargar (demostración de la galería: no se escribe nada)"/>
+    <moqui.basic.LocalizedMessage original="Delete the example record?" locale="es" localized="¿Eliminar el registro de ejemplo?"/>
+    <moqui.basic.LocalizedMessage original="Cancel the example record?" locale="es" localized="¿Cancelar el registro de ejemplo?"/>
+    <moqui.basic.LocalizedMessage original="Map (map-view, m-map): the outline profile, places, pick" locale="es" localized="Mapa (map-view, m-map): el perfil de contorno, lugares, elegir"/>
+    <moqui.basic.LocalizedMessage original="Chicago office" locale="es" localized="Oficina de Chicago"/>
 </entity-facade-xml>

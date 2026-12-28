@@ -415,7 +415,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Remaining or missed" locale="zh" localized="剩余或已错过"/>
     <moqui.basic.LocalizedMessage original="Remove a step not started" locale="zh" localized="移除尚未开始的步骤"/>
     <moqui.basic.LocalizedMessage original="Reopened: ${invalid.name}, ${invalid.why}" locale="zh" localized="已重新打开：${invalid.name}，${invalid.why}"/>
-    <moqui.basic.LocalizedMessage original="Report a problem:" locale="zh" localized="报告问题："/>
     <moqui.basic.LocalizedMessage original="Request approval of ${procedure.workEffortName}" locale="zh" localized="请求审批 ${procedure.workEffortName}"/>
     <moqui.basic.LocalizedMessage original="Request parts or outside service for ${workEffortId}" locale="zh" localized="为 ${workEffortId} 请求零件或外部服务"/>
     <moqui.basic.LocalizedMessage original="Requests waiting for approval need another approver, or the reason they are left." locale="zh" localized="等待审批的请求需要另一名批准人，或留下它们的原因。"/>
@@ -554,4 +553,350 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Skip the due date ${nextText}: the plan goes on to the one after it, and the reason is kept." locale="zh" localized="跳过到期日 ${nextText}：计划转到其后的到期日，原因会保留。"/>
     <moqui.basic.LocalizedMessage original="Work order ${openWorkEffortId} is open for ${nextText}: finish or cancel it first." locale="zh" localized="工单 ${openWorkEffortId} 正为 ${nextText} 开放：请先完成或取消它。"/>
     <moqui.basic.LocalizedMessage original="Skip the due date missed: the plan goes on to the one after it, and the reason is kept." locale="zh" localized="跳过已错过的到期日：计划转到其后的到期日，原因会保留。"/>
+    <moqui.basic.LocalizedMessage original="Map of facilities and equipment" locale="zh" localized="设施和设备地图"/>
+    <moqui.basic.LocalizedMessage original="Name or site" locale="zh" localized="名称或地点"/>
+    <moqui.basic.LocalizedMessage original="Preventive work made from a plan" locale="zh" localized="根据计划生成的预防性工作"/>
+    <moqui.basic.LocalizedMessage original="Maintenance work assigned to you" locale="zh" localized="分配给您的维护工作"/>
+    <moqui.basic.LocalizedMessage original="Room or equipment booking to approve" locale="zh" localized="待批准的房间或设备预订"/>
+    <moqui.basic.LocalizedMessage original="Room or equipment booking update" locale="zh" localized="房间或设备预订更新"/>
+    <moqui.basic.LocalizedMessage original="Maintenance procedure to approve" locale="zh" localized="待批准的维护规程"/>
+    <moqui.basic.LocalizedMessage original="Report a problem: " locale="zh" localized="报告问题： "/>
+    <moqui.basic.LocalizedMessage original="By ${(groupOptions.find(row =&gt; row.value === (groupBy || 'team'))?.label || '').toLowerCase()}" locale="zh" localized="按${(groupOptions.find(row =&gt; row.value === (groupBy || 'team'))?.label || '').toLowerCase()}"/>
+    <moqui.basic.LocalizedMessage original="Summarize history" locale="zh" localized="总结历史"/>
+    <moqui.basic.LocalizedMessage original="What blocks completion?" locale="zh" localized="什么阻碍了完成？"/>
+    <moqui.basic.LocalizedMessage original="Send as message" locale="zh" localized="作为消息发送"/>
+    <moqui.basic.LocalizedMessage original="Maintenance home" locale="zh" localized="维护主页"/>
+    <moqui.basic.LocalizedMessage original="Preventive plans" locale="zh" localized="预防性计划"/>
+    <moqui.basic.LocalizedMessage original="Record outage" locale="zh" localized="登记停运"/>
+    <moqui.basic.LocalizedMessage original="New equipment" locale="zh" localized="新建设备"/>
+    <moqui.basic.LocalizedMessage original="Supplier warranty through" locale="zh" localized="供应商质保截止"/>
+    <moqui.basic.LocalizedMessage original="Warrantor" locale="zh" localized="质保方"/>
+    <moqui.basic.LocalizedMessage original="Scan or type a tag" locale="zh" localized="扫描或输入标签"/>
+    <moqui.basic.LocalizedMessage original="Supplier warranty" locale="zh" localized="供应商质保"/>
+    <moqui.basic.LocalizedMessage original="This organization is not available to you." locale="zh" localized="此组织对您不可用。"/>
+    <moqui.basic.LocalizedMessage original="Equipment or facility" locale="zh" localized="设备或设施"/>
+    <moqui.basic.LocalizedMessage original="A note on the record, seen by those who may see the record" locale="zh" localized="记录上的备注，可查看该记录的人均可看到"/>
+    <moqui.basic.LocalizedMessage original="Generate due work" locale="zh" localized="生成到期工作"/>
+    <moqui.basic.LocalizedMessage original="Make the work of ${readyRows.length} plan(s)? Work over the approval threshold waits for a supervisor." locale="zh" localized="为 ${readyRows.length} 个计划创建工作？超过审批阈值的工作需等待主管。"/>
+    <moqui.basic.LocalizedMessage original="Make the work of the selected plans that are ready? The others are named with why not." locale="zh" localized="为所选计划中已就绪的计划创建工作？其余计划会列出并说明原因。"/>
+    <moqui.basic.LocalizedMessage original="Maintenance Schedule ID" locale="zh" localized="维护计划 ID"/>
+    <moqui.basic.LocalizedMessage original="Next due" locale="zh" localized="下次到期"/>
+    <moqui.basic.LocalizedMessage original="Next Text" locale="zh" localized="下次到期"/>
+    <moqui.basic.LocalizedMessage original="Planned Text" locale="zh" localized="计划时间"/>
+    <moqui.basic.LocalizedMessage original="Reading Text" locale="zh" localized="读数"/>
+    <moqui.basic.LocalizedMessage original="Remaining Text" locale="zh" localized="剩余"/>
+    <moqui.basic.LocalizedMessage original="Due State Text" locale="zh" localized="到期状态"/>
+    <moqui.basic.LocalizedMessage original="Generation Text" locale="zh" localized="生成"/>
+    <moqui.basic.LocalizedMessage original="Make the work of ${scheduleName}?" locale="zh" localized="为 ${scheduleName} 创建工作？"/>
+    <moqui.basic.LocalizedMessage original="Read at" locale="zh" localized="读取时间"/>
+    <moqui.basic.LocalizedMessage original="Procedure Name" locale="zh" localized="规程名称"/>
+    <moqui.basic.LocalizedMessage original="Interval Text" locale="zh" localized="间隔"/>
+    <moqui.basic.LocalizedMessage original="Default Text" locale="zh" localized="默认"/>
+    <moqui.basic.LocalizedMessage original="Next Due Text" locale="zh" localized="下次到期"/>
+    <moqui.basic.LocalizedMessage original="Data Age Text" locale="zh" localized="数据时效"/>
+    <moqui.basic.LocalizedMessage original="Plan ${maintenanceScheduleId} · ${plan.scheduleName || ''}" locale="zh" localized="计划 ${maintenanceScheduleId} · ${plan.scheduleName || ''}"/>
+    <moqui.basic.LocalizedMessage original="Activate ${plan.scheduleName}? Its due dates count from now on." locale="zh" localized="启用 ${plan.scheduleName}？其到期日期从现在开始计算。"/>
+    <moqui.basic.LocalizedMessage original="End this plan?" locale="zh" localized="结束此计划？"/>
+    <moqui.basic.LocalizedMessage original="Edit terms" locale="zh" localized="编辑条件"/>
+    <moqui.basic.LocalizedMessage original="Holiday calendar" locale="zh" localized="节假日日历"/>
+    <moqui.basic.LocalizedMessage original="Applicability Text" locale="zh" localized="适用范围"/>
+    <moqui.basic.LocalizedMessage original="Required Count" locale="zh" localized="必需数量"/>
+    <moqui.basic.LocalizedMessage original="Effective Text" locale="zh" localized="生效时间"/>
+    <moqui.basic.LocalizedMessage original="Approval Text" locale="zh" localized="审批"/>
+    <moqui.basic.LocalizedMessage original="Use Procedure" locale="zh" localized="使用规程"/>
+    <moqui.basic.LocalizedMessage original="Procedure ${workEffortId} · ${procedure.workEffortName || ''}" locale="zh" localized="规程 ${workEffortId} · ${procedure.workEffortName || ''}"/>
+    <moqui.basic.LocalizedMessage original="Request approval" locale="zh" localized="请求审批"/>
+    <moqui.basic.LocalizedMessage original="Retire this procedure? No new work is made of it; its work and history stay." locale="zh" localized="停用此规程？不再据此创建新工作；其工作和历史会保留。"/>
+    <moqui.basic.LocalizedMessage original="Requested Text" locale="zh" localized="请求时间"/>
+    <moqui.basic.LocalizedMessage original="Decided Text" locale="zh" localized="决定时间"/>
+    <moqui.basic.LocalizedMessage original="Remove this instruction from the next approval on?" locale="zh" localized="从下次审批起移除此说明？"/>
+    <moqui.basic.LocalizedMessage original="At least" locale="zh" localized="至少"/>
+    <moqui.basic.LocalizedMessage original="Proved by" locale="zh" localized="证明依据"/>
+    <moqui.basic.LocalizedMessage original="Step Name" locale="zh" localized="步骤名称"/>
+    <moqui.basic.LocalizedMessage original="Terms Text" locale="zh" localized="条件"/>
+    <moqui.basic.LocalizedMessage original="Quantity Text" locale="zh" localized="数量"/>
+    <moqui.basic.LocalizedMessage original="Duration Text" locale="zh" localized="时长"/>
+    <moqui.basic.LocalizedMessage original="Evidence required" locale="zh" localized="需要的证据"/>
+    <moqui.basic.LocalizedMessage original="Remove this step and the steps under it from new work? Work made earlier keeps it." locale="zh" localized="从新工作中移除此步骤及其下级步骤？之前创建的工作仍保留它。"/>
+    <moqui.basic.LocalizedMessage original="Created Text" locale="zh" localized="创建时间"/>
+    <moqui.basic.LocalizedMessage original="Outcome Text" locale="zh" localized="结果"/>
+    <moqui.basic.LocalizedMessage original="Every currency, each apart, when empty" locale="zh" localized="为空时包括所有货币，并分别列出"/>
+    <moqui.basic.LocalizedMessage original="What it answers" locale="zh" localized="所回答的问题"/>
+    <moqui.basic.LocalizedMessage original="Obligations" locale="zh" localized="义务"/>
+    <moqui.basic.LocalizedMessage original="Reporter Name" locale="zh" localized="报告人姓名"/>
+    <moqui.basic.LocalizedMessage original="Request Date Text" locale="zh" localized="请求日期"/>
+    <moqui.basic.LocalizedMessage original="Maintenance Date Text" locale="zh" localized="维护日期"/>
+    <moqui.basic.LocalizedMessage original="Adopt" locale="zh" localized="归入"/>
+    <moqui.basic.LocalizedMessage original="Make a work order of request ${requestId}?" locale="zh" localized="根据请求 ${requestId} 创建工单？"/>
+    <moqui.basic.LocalizedMessage original="Make a work order of this maintenance record?" locale="zh" localized="根据此维护记录创建工单？"/>
+    <moqui.basic.LocalizedMessage original="Blackouts" locale="zh" localized="不可预约时段"/>
+    <moqui.basic.LocalizedMessage original="Plan blackout" locale="zh" localized="计划不可预约时段"/>
+    <moqui.basic.LocalizedMessage original="${decided.decidedCount} decided${decided.failedCount ? '; ' + decided.failedCount + ' not: ' + decided.resultList.filter(row =&gt; !row.ok).map(row =&gt; row.message).join('; ') : ''}" locale="zh" localized="已决定 ${decided.decidedCount} 项${decided.failedCount ? '; ' + decided.failedCount + ' not: ' + decided.resultList.filter(row =&gt; !row.ok).map(row =&gt; row.message).join('; ') : ''}"/>
+    <moqui.basic.LocalizedMessage original="This resource is not on your calendar" locale="zh" localized="此资源不在您的日历上"/>
+    <moqui.basic.LocalizedMessage original="Booking policy" locale="zh" localized="预订策略"/>
+    <moqui.basic.LocalizedMessage original="Bookable" locale="zh" localized="可预订"/>
+    <moqui.basic.LocalizedMessage original="Not bookable" locale="zh" localized="不可预订"/>
+    <moqui.basic.LocalizedMessage original="Bookability" locale="zh" localized="可预订性"/>
+    <moqui.basic.LocalizedMessage original="Choose who to send it to" locale="zh" localized="请选择收件人"/>
+    <moqui.basic.LocalizedMessage original="Write the message" locale="zh" localized="请输入消息"/>
+    <moqui.basic.LocalizedMessage original="From Assist" locale="zh" localized="来自助手"/>
+    <moqui.basic.LocalizedMessage original="Message sent" locale="zh" localized="消息已发送"/>
+    <moqui.basic.LocalizedMessage original="A person or a mailbox you may message" locale="zh" localized="您可以向其发送消息的人或邮箱"/>
+    <moqui.basic.LocalizedMessage original="Sent as you, as an internal message" locale="zh" localized="以您的名义作为内部消息发送"/>
+    <moqui.basic.LocalizedMessage original="Lookups" locale="zh" localized="查找项"/>
+    <moqui.basic.LocalizedMessage original="Add value" locale="zh" localized="添加值"/>
+    <moqui.basic.LocalizedMessage original="Add a value to ${family.title || ''}" locale="zh" localized="向 ${family.title || ''} 添加值"/>
+    <moqui.basic.LocalizedMessage original="Include ended values" locale="zh" localized="包含已结束的值"/>
+    <moqui.basic.LocalizedMessage original="Records using it" locale="zh" localized="使用它的记录"/>
+    <moqui.basic.LocalizedMessage original="Edit ${description}" locale="zh" localized="编辑 ${description}"/>
+    <moqui.basic.LocalizedMessage original="End ${description}" locale="zh" localized="结束 ${description}"/>
+    <moqui.basic.LocalizedMessage original="End value" locale="zh" localized="结束值"/>
+    <moqui.basic.LocalizedMessage original="End ${description}?" locale="zh" localized="结束 ${description}？"/>
+    <moqui.basic.LocalizedMessage original="Setup readiness" locale="zh" localized="设置就绪情况"/>
+    <moqui.basic.LocalizedMessage original="This organization is not available to you, or readiness cannot be checked just now." locale="zh" localized="此组织对您不可用，或此刻无法检查就绪情况。"/>
+    <moqui.basic.LocalizedMessage original="Team Name" locale="zh" localized="团队名称"/>
+    <moqui.basic.LocalizedMessage original="Lead Name" locale="zh" localized="负责人姓名"/>
+    <moqui.basic.LocalizedMessage original="Member Count" locale="zh" localized="成员数"/>
+    <moqui.basic.LocalizedMessage original="Defaults Text" locale="zh" localized="默认值"/>
+    <moqui.basic.LocalizedMessage original="From Date Text" locale="zh" localized="开始日期"/>
+    <moqui.basic.LocalizedMessage original="Thru Date Text" locale="zh" localized="结束日期"/>
+    <moqui.basic.LocalizedMessage original="Save these defaults? The ones in effect end now." locale="zh" localized="保存这些默认值？当前生效的默认值立即结束。"/>
+    <moqui.basic.LocalizedMessage original="Default team" locale="zh" localized="默认团队"/>
+    <moqui.basic.LocalizedMessage original="Save this work policy? The one in effect ends when it starts." locale="zh" localized="保存此工作策略？它开始时，当前生效的策略随即结束。"/>
+    <moqui.basic.LocalizedMessage original="Approve the selected work orders? Planned work over the threshold needs a supervisor." locale="zh" localized="批准所选工单？超过阈值的计划工作需要主管批准。"/>
+    <moqui.basic.LocalizedMessage original="Assign each selected work order? Each is assigned on its own; a missing or expired qualification is named, or refused under the work policy." locale="zh" localized="分派每个所选工单？每个工单单独分派；缺少或过期的资质会列出，或按工作策略予以拒绝。"/>
+    <moqui.basic.LocalizedMessage original="Give each selected work order this window?" locale="zh" localized="为每个所选工单设置此时间窗口？"/>
+    <moqui.basic.LocalizedMessage original="Cancel the selected work orders? Their time and files are kept." locale="zh" localized="取消所选工单？其工时和文件会保留。"/>
+    <moqui.basic.LocalizedMessage original="Priority Text" locale="zh" localized="优先级"/>
+    <moqui.basic.LocalizedMessage original="Assigned Text" locale="zh" localized="分派给"/>
+    <moqui.basic.LocalizedMessage original="Blocking Text" locale="zh" localized="阻碍原因"/>
+    <moqui.basic.LocalizedMessage original="Store for the customer" locale="zh" localized="为客户保存"/>
+    <moqui.basic.LocalizedMessage original="Store this report on work order ${workEffortId}? Customer Service sends the stored one." locale="zh" localized="将此报告保存到工单 ${workEffortId}？客户服务会发送已保存的报告。"/>
+    <moqui.basic.LocalizedMessage original="The organization's default when empty" locale="zh" localized="为空时使用组织的默认值"/>
+    <moqui.basic.LocalizedMessage original="Take it out of service" locale="zh" localized="使其停用"/>
+    <moqui.basic.LocalizedMessage original="Create work order" locale="zh" localized="创建工单"/>
+    <moqui.basic.LocalizedMessage original="Share my location with the customer" locale="zh" localized="与客户共享我的位置"/>
+    <moqui.basic.LocalizedMessage original="Only a customer repair's work order has a customer to share your location with." locale="zh" localized="只有客户维修的工单才有可与之共享您位置的客户。"/>
+    <moqui.basic.LocalizedMessage original="The work order is past its planned end: schedule it again to share your location." locale="zh" localized="工单已超过计划结束时间：请重新安排后再共享您的位置。"/>
+    <moqui.basic.LocalizedMessage original="The customer gets a link by email that shows where you are until the time you choose, no later than the work order's planned end. Completing or cancelling the work order ends it." locale="zh" localized="客户会通过电子邮件收到一个链接，显示您的位置，直到您所选的时间，且不晚于工单的计划结束时间。完成或取消工单会结束共享。"/>
+    <moqui.basic.LocalizedMessage original="Approximate (about 1 km)" locale="zh" localized="大致位置（约 1 公里）"/>
+    <moqui.basic.LocalizedMessage original="A note for the customer, such as an arrival time" locale="zh" localized="给客户的备注，例如到达时间"/>
+    <moqui.basic.LocalizedMessage original="Until the planned end" locale="zh" localized="直到计划结束时间"/>
+    <moqui.basic.LocalizedMessage original="Sent from this phone, also with the app in the background, until" locale="zh" localized="从此手机发送（应用在后台时也会发送），直到"/>
+    <moqui.basic.LocalizedMessage original="Sent from this page while it is open, until" locale="zh" localized="在此页面打开期间从此页面发送，直到"/>
+    <moqui.basic.LocalizedMessage original="The link went to the customer by email." locale="zh" localized="链接已通过电子邮件发送给客户。"/>
+    <moqui.basic.LocalizedMessage original="The link waits in the mail queue: this server sends no mail now." locale="zh" localized="链接正在邮件队列中等待：此服务器目前不发送邮件。"/>
+    <moqui.basic.LocalizedMessage original="The link could not be mailed to the customer: stop the share if they will not get it." locale="zh" localized="无法将链接通过邮件发送给客户：如果客户收不到，请停止共享。"/>
+    <moqui.basic.LocalizedMessage original="The page was left before the customer was told: the share was stopped" locale="zh" localized="在通知客户之前已离开页面：共享已停止"/>
+    <moqui.basic.LocalizedMessage original="Allow the app to use this phone's location to share it, then try again" locale="zh" localized="请允许应用使用此手机的位置以进行共享，然后重试"/>
+    <moqui.basic.LocalizedMessage original="Your location was not shared" locale="zh" localized="您的位置未共享"/>
+    <moqui.basic.LocalizedMessage original="The link was not mailed" locale="zh" localized="链接未通过邮件发送"/>
+    <moqui.basic.LocalizedMessage original="This browser cannot tell where you are: your location was not shared" locale="zh" localized="此浏览器无法确定您的位置：您的位置未共享"/>
+    <moqui.basic.LocalizedMessage original="Your location is not allowed: allow it for this site in the browser, then share again" locale="zh" localized="未允许使用您的位置：请在浏览器中允许此站点使用，然后再次共享"/>
+    <moqui.basic.LocalizedMessage original="No position came in time: still trying" locale="zh" localized="未及时获得位置：仍在尝试"/>
+    <moqui.basic.LocalizedMessage original="Your location is not available now: still trying" locale="zh" localized="您的位置目前不可用：仍在尝试"/>
+    <moqui.basic.LocalizedMessage original="Your location is not available: your location was not shared" locale="zh" localized="您的位置不可用：您的位置未共享"/>
+    <moqui.basic.LocalizedMessage original="The share has ended" locale="zh" localized="共享已结束"/>
+    <moqui.basic.LocalizedMessage original="Sharing stopped" locale="zh" localized="已停止共享"/>
+    <moqui.basic.LocalizedMessage original="That did not change the share" locale="zh" localized="该操作未更改共享"/>
+    <moqui.basic.LocalizedMessage original="Work order ${workEffortId} is not available: it does not exist, it is not one of your organizations', or it is another technician's." locale="zh" localized="工单 ${workEffortId} 不可用：它不存在、不属于您的组织，或属于另一位技术员。"/>
+    <moqui.basic.LocalizedMessage original="Work order ${workEffortId} · ${workOrder.workEffortName || ''}" locale="zh" localized="工单 ${workEffortId} · ${workOrder.workEffortName || ''}"/>
+    <moqui.basic.LocalizedMessage original="Add video call" locale="zh" localized="添加视频通话"/>
+    <moqui.basic.LocalizedMessage original="Note to the attendees" locale="zh" localized="给出席者的备注"/>
+    <moqui.basic.LocalizedMessage original="Work order ${workEffortId}: ${printOrder.workEffortName || ''}" locale="zh" localized="工单 ${workEffortId}：${printOrder.workEffortName || ''}"/>
+    <moqui.basic.LocalizedMessage original="Team ${printOrder.teamName || 'none'} · technicians ${printOrder.assigneeNames || 'not assigned'}" locale="zh" localized="团队 ${printOrder.teamName || 'none'} · 技术员 ${printOrder.assigneeNames || 'not assigned'}"/>
+    <moqui.basic.LocalizedMessage original="Status ${printOrder.statusText || ''} · printed ${printedText}" locale="zh" localized="状态 ${printOrder.statusText || ''} · 打印于 ${printedText}"/>
+    <moqui.basic.LocalizedMessage original="Failure mode" locale="zh" localized="故障模式"/>
+    <moqui.basic.LocalizedMessage original="Open the claim" locale="zh" localized="打开索赔"/>
+    <moqui.basic.LocalizedMessage original="Assign and schedule" locale="zh" localized="分派并安排"/>
+    <moqui.basic.LocalizedMessage original="Add part" locale="zh" localized="添加零件"/>
+    <moqui.basic.LocalizedMessage original="Plan the equipment model's spare parts: ${suggestedText}?" locale="zh" localized="计划该设备型号的备件：${suggestedText}？"/>
+    <moqui.basic.LocalizedMessage original="Remove ${productName} from the planned parts?" locale="zh" localized="从计划零件中移除 ${productName}？"/>
+    <moqui.basic.LocalizedMessage original="Request a purchase" locale="zh" localized="请求采购"/>
+    <moqui.basic.LocalizedMessage original="Accept outside service" locale="zh" localized="接受外部服务"/>
+    <moqui.basic.LocalizedMessage original="Quantity accepted" locale="zh" localized="接受数量"/>
+    <moqui.basic.LocalizedMessage original="A file of the work, such as the technician's photo" locale="zh" localized="该工作的文件，例如技术员的照片"/>
+    <moqui.basic.LocalizedMessage original="Record time" locale="zh" localized="记录工时"/>
+    <moqui.basic.LocalizedMessage original="Make this maintenance record a work order?" locale="zh" localized="将此维护记录转为工单？"/>
+    <moqui.basic.LocalizedMessage original="Equipment under repair" locale="zh" localized="维修中的设备"/>
+    <moqui.basic.LocalizedMessage original="Qualification warning: ${personName}: ${explanation}" locale="zh" localized="资质警告：${personName}：${explanation}"/>
+    <moqui.basic.LocalizedMessage original="Work order ${workEffortId} is yours" locale="zh" localized="工单 ${workEffortId} 归您处理"/>
+    <moqui.basic.LocalizedMessage original="Step started" locale="zh" localized="步骤已开始"/>
+    <moqui.basic.LocalizedMessage original="Step skipped" locale="zh" localized="步骤已跳过"/>
+    <moqui.basic.LocalizedMessage original="Step waived" locale="zh" localized="步骤已豁免"/>
+    <moqui.basic.LocalizedMessage original="This step needs ${needsText}." locale="zh" localized="此步骤需要${needsText}。"/>
+    <moqui.basic.LocalizedMessage original="Photo or file" locale="zh" localized="照片或文件"/>
+    <moqui.basic.LocalizedMessage original="Stored with the work order's files as this step's evidence" locale="zh" localized="与工单的文件一起保存，作为此步骤的证据"/>
+    <moqui.basic.LocalizedMessage original="A recording from the phone; its transcript is added to the notes" locale="zh" localized="手机录音；其转写会添加到备注中"/>
+    <moqui.basic.LocalizedMessage original="Restored: outage ${resourceUnavailabilityId} ended${restored.openWorkList?.length ? '; still open: ' + Array.from(restored.openWorkList).map(work =&gt; work.workEffortId).join(', ') : ''}" locale="zh" localized="已恢复：停运 ${resourceUnavailabilityId} 已结束${restored.openWorkList?.length ? '; still open: ' + Array.from(restored.openWorkList).map(work =&gt; work.workEffortId).join(', ') : ''}"/>
+    <moqui.basic.LocalizedMessage original="Outage corrected: ${corrected.resourceUnavailabilityId} is in force, ${corrected.correctedUnavailabilityId} kept" locale="zh" localized="停运已更正：${corrected.resourceUnavailabilityId} 现行生效，${corrected.correctedUnavailabilityId} 已保留"/>
+    <moqui.basic.LocalizedMessage original="A real fault is recorded even when the resource is booked: the bookings are kept for their owners. A resource already out of service gets no second outage; this is linked to the open one." locale="zh" localized="即使资源已被预订，也会登记真实故障：预订会为其所有者保留。已停运的资源不会再增加一条停运；此项会关联到未结的停运。"/>
+    <moqui.basic.LocalizedMessage original="Or a facility" locale="zh" localized="或设施"/>
+    <moqui.basic.LocalizedMessage original="A room or building out of service" locale="zh" localized="停运的房间或建筑物"/>
+    <moqui.basic.LocalizedMessage original="Out of service since" locale="zh" localized="停运开始时间"/>
+    <moqui.basic.LocalizedMessage original="Back in service at" locale="zh" localized="恢复服务时间"/>
+    <moqui.basic.LocalizedMessage original="Only for an outage already over; leave empty while it is down" locale="zh" localized="仅用于已结束的停运；仍在停运时请留空"/>
+    <moqui.basic.LocalizedMessage original="What happened and its impact" locale="zh" localized="发生了什么及其影响"/>
+    <moqui.basic.LocalizedMessage original="Recorded by ${createdByName} ${createdText}" locale="zh" localized="由 ${createdByName} 登记于 ${createdText}"/>
+    <moqui.basic.LocalizedMessage original="Corrected by ${correctedByName}: ${changeReason}" locale="zh" localized="由 ${correctedByName} 更正：${changeReason}"/>
+    <moqui.basic.LocalizedMessage original="${affectedBookingCount} booking(s) over it are kept for their owners" locale="zh" localized="该时段内有 ${affectedBookingCount} 个预订，已为其所有者保留"/>
+    <moqui.basic.LocalizedMessage original="Open work on it: ${openWorkText}" locale="zh" localized="其未完成的工作：${openWorkText}"/>
+    <moqui.basic.LocalizedMessage original="Restored with work open: ${openWorkReason}" locale="zh" localized="在工作未完成时恢复：${openWorkReason}"/>
+    <moqui.basic.LocalizedMessage original="Restore ${resourceName}" locale="zh" localized="恢复 ${resourceName}"/>
+    <moqui.basic.LocalizedMessage original="Out of service since ${fromText} (${reasonText}). Restoring it makes it available to production, booking and work again." locale="zh" localized="自 ${fromText} 起停运（${reasonText}）。恢复后即可再次用于生产、预订和工作。"/>
+    <moqui.basic.LocalizedMessage original="Work orders on this outage still open, which stay open: ${openWorkText}" locale="zh" localized="此停运仍未完成的工单（将保持打开）：${openWorkText}"/>
+    <moqui.basic.LocalizedMessage original="Its state now" locale="zh" localized="当前状态"/>
+    <moqui.basic.LocalizedMessage original="Available since" locale="zh" localized="可用起始时间"/>
+    <moqui.basic.LocalizedMessage original="Readiness checked" locale="zh" localized="已检查就绪情况"/>
+    <moqui.basic.LocalizedMessage original="Why restore it while that work is open" locale="zh" localized="为何在该工作未完成时恢复"/>
+    <moqui.basic.LocalizedMessage original="Correct outage ${resourceUnavailabilityId}" locale="zh" localized="更正停运 ${resourceUnavailabilityId}"/>
+    <moqui.basic.LocalizedMessage original="The outage as recorded is kept, with who recorded it; the correction becomes the outage in force." locale="zh" localized="原登记的停运及登记人会保留；更正后的停运成为现行停运。"/>
+    <moqui.basic.LocalizedMessage original="Print tag" locale="zh" localized="打印标签"/>
+    <moqui.basic.LocalizedMessage original="Custody changed" locale="zh" localized="保管已变更"/>
+    <moqui.basic.LocalizedMessage original="Reading recorded" locale="zh" localized="读数已记录"/>
+    <moqui.basic.LocalizedMessage original="Registration saved" locale="zh" localized="登记已保存"/>
+    <moqui.basic.LocalizedMessage original="The site, building or floor it is part of" locale="zh" localized="它所属的场地、建筑物或楼层"/>
+    <moqui.basic.LocalizedMessage original="Needed for a facility at the top; one inside takes its parent's" locale="zh" localized="顶层设施必填；位于其他设施内的设施取其父级的值"/>
+    <moqui.basic.LocalizedMessage original="Can be booked on a calendar" locale="zh" localized="可在日历上预订"/>
+    <moqui.basic.LocalizedMessage original="Choose the plans to generate" locale="zh" localized="请选择要生成的计划"/>
+    <moqui.basic.LocalizedMessage original="Instruction saved as a draft; the next approval publishes it" locale="zh" localized="说明已保存为草稿；下次审批时发布"/>
+    <moqui.basic.LocalizedMessage original="Procedure approved; ${approved.publishedCount} instruction(s) published" locale="zh" localized="规程已批准；已发布 ${approved.publishedCount} 条说明"/>
+    <moqui.basic.LocalizedMessage original="Approval refused; the procedure stays a draft" locale="zh" localized="审批被拒绝；规程仍为草稿"/>
+    <moqui.basic.LocalizedMessage original="Procedure retired: no new work is made of it" locale="zh" localized="规程已停用：不再据此创建新工作"/>
+    <moqui.basic.LocalizedMessage original="Lines for maintenance work · ${mntItems.length}" locale="zh" localized="维护工作的行 · ${mntItems.length}"/>
+    <moqui.basic.LocalizedMessage original="Sourcing, placing, receiving and paying for the order are Purchasing's; outside service is accepted on the work order." locale="zh" localized="该订单的寻源、下单、收货和付款由采购负责；外部服务在工单上接受。"/>
+    <moqui.basic.LocalizedMessage original="Order ${orderId} is not available: it does not exist or it is linked to none of the work orders you read." locale="zh" localized="订单 ${orderId} 不可用：它不存在，或未关联到您可查看的任何工单。"/>
+    <moqui.basic.LocalizedMessage original="Create a work order for ${fault.requestName}" locale="zh" localized="为 ${fault.requestName} 创建工单"/>
+    <moqui.basic.LocalizedMessage original="The problem names none: choose the equipment or the facility" locale="zh" localized="该问题未指明：请选择设备或设施"/>
+    <moqui.basic.LocalizedMessage original="Or the facility" locale="zh" localized="或设施"/>
+    <moqui.basic.LocalizedMessage original="1 (most urgent)" locale="zh" localized="1（最紧急）"/>
+    <moqui.basic.LocalizedMessage original="9 (least)" locale="zh" localized="9（最不紧急）"/>
+    <moqui.basic.LocalizedMessage original="Add to a work order" locale="zh" localized="添加到工单"/>
+    <moqui.basic.LocalizedMessage original="Add ${fault.requestName} to a work order" locale="zh" localized="将 ${fault.requestName} 添加到工单"/>
+    <moqui.basic.LocalizedMessage original="An open work order of the request's organization" locale="zh" localized="该请求所属组织的一个未完成工单"/>
+    <moqui.basic.LocalizedMessage original="Add to the work order" locale="zh" localized="添加到该工单"/>
+    <moqui.basic.LocalizedMessage original="Assign ${fault.requestName}" locale="zh" localized="分派 ${fault.requestName}"/>
+    <moqui.basic.LocalizedMessage original="Who handles it" locale="zh" localized="由谁处理"/>
+    <moqui.basic.LocalizedMessage original="Reject ${fault.requestName}" locale="zh" localized="驳回 ${fault.requestName}"/>
+    <moqui.basic.LocalizedMessage original="Note to the reporter" locale="zh" localized="给报告人的备注"/>
+    <moqui.basic.LocalizedMessage original="Reject request" locale="zh" localized="驳回请求"/>
+    <moqui.basic.LocalizedMessage original="Reject request ${fault.requestId}? It is kept with the reason." locale="zh" localized="驳回请求 ${fault.requestId}？它会连同原因一起保留。"/>
+    <moqui.basic.LocalizedMessage original="None named yet: choose it when you create the work order" locale="zh" localized="尚未指明：请在创建工单时选择"/>
+    <moqui.basic.LocalizedMessage original="Blackout ${recorded.resourceUnavailabilityId} planned${recorded.affectedBookingCount ? '; ' + recorded.affectedBookingCount + ' booking(s) over it are kept and flagged for review' : ''}" locale="zh" localized="不可预约时段 ${recorded.resourceUnavailabilityId} 已计划${recorded.affectedBookingCount ? '; ' + recorded.affectedBookingCount + ' booking(s) over it are kept and flagged for review' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Blackout corrected: ${corrected.resourceUnavailabilityId} is in force, ${corrected.correctedUnavailabilityId} kept" locale="zh" localized="不可预约时段已更正：${corrected.resourceUnavailabilityId} 现行生效，${corrected.correctedUnavailabilityId} 已保留"/>
+    <moqui.basic.LocalizedMessage original="Availability in the next two weeks" locale="zh" localized="未来两周的可用情况"/>
+    <moqui.basic.LocalizedMessage original="Nothing books or blocks it in the next two weeks." locale="zh" localized="未来两周内没有预订或不可预约时段。"/>
+    <moqui.basic.LocalizedMessage original="A blackout makes the resource unavailable from its start to its end: new bookings over it are refused, and the bookings already made are kept and flagged for their owners. A building's blackout covers its rooms. An outage is recorded in Downtime." locale="zh" localized="不可预约时段使资源从开始到结束均不可用：该时段内的新预订会被拒绝，已有的预订会保留并提示其所有者。建筑物的不可预约时段涵盖其所有房间。停运在“停机时间”中登记。"/>
+    <moqui.basic.LocalizedMessage original="A room, or a building with the rooms in it" locale="zh" localized="一个房间，或一栋建筑物及其中的房间"/>
+    <moqui.basic.LocalizedMessage original="Why, for the people it affects" locale="zh" localized="原因（供受影响的人了解）"/>
+    <moqui.basic.LocalizedMessage original="Planned by ${createdByName} ${createdText}" locale="zh" localized="由 ${createdByName} 计划于 ${createdText}"/>
+    <moqui.basic.LocalizedMessage original="${affectedBookingCount} booking(s) over it, kept for review" locale="zh" localized="该时段内有 ${affectedBookingCount} 个预订，已保留待复核"/>
+    <moqui.basic.LocalizedMessage original="Correct blackout ${resourceUnavailabilityId}" locale="zh" localized="更正不可预约时段 ${resourceUnavailabilityId}"/>
+    <moqui.basic.LocalizedMessage original="The blackout as planned is kept; the correction is the one in force. Bookings are kept either way." locale="zh" localized="原计划的不可预约时段会保留；更正后的时段现行生效。无论如何预订都会保留。"/>
+    <moqui.basic.LocalizedMessage original="End blackout ${resourceUnavailabilityId}" locale="zh" localized="结束不可预约时段 ${resourceUnavailabilityId}"/>
+    <moqui.basic.LocalizedMessage original="A blackout not begun is withdrawn; one in effect ends now. The ${affectedBookingCount} booking(s) over it stay as they are." locale="zh" localized="尚未开始的不可预约时段会撤回；正在生效的立即结束。该时段内的 ${affectedBookingCount} 个预订保持不变。"/>
+    <moqui.basic.LocalizedMessage original="End blackout" locale="zh" localized="结束不可预约时段"/>
+    <moqui.basic.LocalizedMessage original="Work order ${workEffortId} assigned and scheduled" locale="zh" localized="工单 ${workEffortId} 已分派并安排"/>
+    <moqui.basic.LocalizedMessage original="Qualification warning: ${warning.personName}: ${warning.explanation}" locale="zh" localized="资质警告：${warning.personName}：${warning.explanation}"/>
+    <moqui.basic.LocalizedMessage original="Timer started" locale="zh" localized="计时器已启动"/>
+    <moqui.basic.LocalizedMessage original="Time recorded" locale="zh" localized="工时已记录"/>
+    <moqui.basic.LocalizedMessage original="Why it is held" locale="zh" localized="暂挂原因"/>
+    <moqui.basic.LocalizedMessage original="Why it is cancelled" locale="zh" localized="取消原因"/>
+    <moqui.basic.LocalizedMessage original="Equipment after the work" locale="zh" localized="工作完成后的设备"/>
+    <moqui.basic.LocalizedMessage original="While the work is done" locale="zh" localized="工作进行期间"/>
+    <moqui.basic.LocalizedMessage original="Leave it in service" locale="zh" localized="保持在用"/>
+    <moqui.basic.LocalizedMessage original="Follow-up work" locale="zh" localized="后续工作"/>
+    <moqui.basic.LocalizedMessage original="A new work order on the same target for what is left, linked to its outage" locale="zh" localized="针对同一对象剩余工作的新工单，并关联到其停运"/>
+    <moqui.basic.LocalizedMessage original="Purchasing's acceptance of a service line of this work" locale="zh" localized="采购对此工作的服务行的验收"/>
+    <moqui.basic.LocalizedMessage original="${actionRow.readingMeterName || 'Meter'} reading" locale="zh" localized="${actionRow.readingMeterName || 'Meter'} 读数"/>
+    <moqui.basic.LocalizedMessage original="Taken in this work; the plan's next threshold counts from it" locale="zh" localized="在此工作中读取；计划的下一阈值从该读数开始计算"/>
+    <moqui.basic.LocalizedMessage original="The next threshold counts from the readings." locale="zh" localized="下一个阈值根据读数计算。"/>
+    <moqui.basic.LocalizedMessage original="Not approved yet" locale="zh" localized="尚未批准"/>
+    <moqui.basic.LocalizedMessage original="; only the first 2000 are counted: narrow the options" locale="zh" localized="；仅统计前 2000 张：请缩小选项范围"/>
+    <moqui.basic.LocalizedMessage original=" (the first 5000)" locale="zh" localized=" （前 5000 个）"/>
+    <moqui.basic.LocalizedMessage original="No Maintenance report is open to you." locale="zh" localized="没有对您开放的维护报表。"/>
+    <moqui.basic.LocalizedMessage original="Not named" locale="zh" localized="未命名"/>
+    <moqui.basic.LocalizedMessage original="booking approved" locale="zh" localized="预订已批准"/>
+    <moqui.basic.LocalizedMessage original="booking denied" locale="zh" localized="预订已拒绝"/>
+    <moqui.basic.LocalizedMessage original=" not: " locale="zh" localized=" 项未决定： "/>
+    <moqui.basic.LocalizedMessage original=" (repeats)" locale="zh" localized=" （重复）"/>
+    <moqui.basic.LocalizedMessage original="Nothing is waiting for your decision." locale="zh" localized="没有等待您决定的事项。"/>
+    <moqui.basic.LocalizedMessage original="No booking matches." locale="zh" localized="没有匹配的预订。"/>
+    <moqui.basic.LocalizedMessage original="Value ended" locale="zh" localized="值已结束"/>
+    <moqui.basic.LocalizedMessage original="Value saved" locale="zh" localized="值已保存"/>
+    <moqui.basic.LocalizedMessage original=" to look at" locale="zh" localized=" 项需查看"/>
+    <moqui.basic.LocalizedMessage original="Everything checked is ready" locale="zh" localized="所有检查项均已就绪"/>
+    <moqui.basic.LocalizedMessage original="In effect since " locale="zh" localized="生效自 "/>
+    <moqui.basic.LocalizedMessage original="No defaults have been saved." locale="zh" localized="尚未保存默认值。"/>
+    <moqui.basic.LocalizedMessage original="Not read" locale="zh" localized="未读取"/>
+    <moqui.basic.LocalizedMessage original="; last run: " locale="zh" localized="；上次运行： "/>
+    <moqui.basic.LocalizedMessage original="The intervention report of work order " locale="zh" localized="工单的干预报告 "/>
+    <moqui.basic.LocalizedMessage original=" is not available to you" locale="zh" localized=" 对您不可用"/>
+    <moqui.basic.LocalizedMessage original="Work order " locale="zh" localized="工单 "/>
+    <moqui.basic.LocalizedMessage original=" is not available" locale="zh" localized=" 不可用"/>
+    <moqui.basic.LocalizedMessage original="The work order is past its planned end: schedule it again to share your location" locale="zh" localized="工单已超过计划结束时间：请重新排程以共享您的位置"/>
+    <moqui.basic.LocalizedMessage original="Only the technician assigned to this work order shares their location with its customer" locale="zh" localized="只有分配到此工单的技术员会与其客户共享位置"/>
+    <moqui.basic.LocalizedMessage original=" has no outage recorded with this work." locale="zh" localized=" 没有随此工作登记的停运。"/>
+    <moqui.basic.LocalizedMessage original="not assigned" locale="zh" localized="未分配"/>
+    <moqui.basic.LocalizedMessage original="Added: " locale="zh" localized="已添加： "/>
+    <moqui.basic.LocalizedMessage original="Removed: " locale="zh" localized="已移除： "/>
+    <moqui.basic.LocalizedMessage original="no requirement change" locale="zh" localized="要求无变化"/>
+    <moqui.basic.LocalizedMessage original="; waits for " locale="zh" localized="；等待 "/>
+    <moqui.basic.LocalizedMessage original=" step(s)" locale="zh" localized=" 个步骤"/>
+    <moqui.basic.LocalizedMessage original="its failed check stays on the record" locale="zh" localized="其未通过的检查保留在记录中"/>
+    <moqui.basic.LocalizedMessage original="nothing was recorded on it" locale="zh" localized="其上未做任何记录"/>
+    <moqui.basic.LocalizedMessage original=" (invalidated)" locale="zh" localized=" （已作废）"/>
+    <moqui.basic.LocalizedMessage original="The amendment was made already" locale="zh" localized="该修订已做过"/>
+    <moqui.basic.LocalizedMessage original="Execution amended" locale="zh" localized="执行记录已修订"/>
+    <moqui.basic.LocalizedMessage original="; reopened: " locale="zh" localized="；已重新打开： "/>
+    <moqui.basic.LocalizedMessage original="Record correction" locale="zh" localized="登记更正"/>
+    <moqui.basic.LocalizedMessage original="Linked to outage " locale="zh" localized="已关联到停运 "/>
+    <moqui.basic.LocalizedMessage original=", already open" locale="zh" localized="，该停运已在进行中"/>
+    <moqui.basic.LocalizedMessage original="Outage " locale="zh" localized="停运 "/>
+    <moqui.basic.LocalizedMessage original=" recorded" locale="zh" localized=" 已登记"/>
+    <moqui.basic.LocalizedMessage original=" booking(s) of it are kept for their owners to resolve" locale="zh" localized=" 个相关预订已保留，由其所有者处理"/>
+    <moqui.basic.LocalizedMessage original="; still open: " locale="zh" localized="；仍未结： "/>
+    <moqui.basic.LocalizedMessage original="Feature ended" locale="zh" localized="特性已结束"/>
+    <moqui.basic.LocalizedMessage original="Feature added" locale="zh" localized="特性已添加"/>
+    <moqui.basic.LocalizedMessage original="New facility" locale="zh" localized="新建设施"/>
+    <moqui.basic.LocalizedMessage original="Plan " locale="zh" localized="计划 "/>
+    <moqui.basic.LocalizedMessage original=" created as a draft" locale="zh" localized=" 已创建为草稿"/>
+    <moqui.basic.LocalizedMessage original="Plan saved" locale="zh" localized="计划已保存"/>
+    <moqui.basic.LocalizedMessage original="Plan activated" locale="zh" localized="计划已启用"/>
+    <moqui.basic.LocalizedMessage original="Plan ended" locale="zh" localized="计划已结束"/>
+    <moqui.basic.LocalizedMessage original="Procedure " locale="zh" localized="规程 "/>
+    <moqui.basic.LocalizedMessage original="Procedure saved" locale="zh" localized="规程已保存"/>
+    <moqui.basic.LocalizedMessage original="Step removed from new work" locale="zh" localized="步骤已从新工作中移除"/>
+    <moqui.basic.LocalizedMessage original="Requirement removed" locale="zh" localized="要求已移除"/>
+    <moqui.basic.LocalizedMessage original="Requirement saved" locale="zh" localized="要求已保存"/>
+    <moqui.basic.LocalizedMessage original="Approval was requested already" locale="zh" localized="已请求过批准"/>
+    <moqui.basic.LocalizedMessage original="Approval requested from " locale="zh" localized="已请求批准，审批人数： "/>
+    <moqui.basic.LocalizedMessage original=" approver(s)" locale="zh" localized=" 位"/>
+    <moqui.basic.LocalizedMessage original="Purchase request " locale="zh" localized="采购请求 "/>
+    <moqui.basic.LocalizedMessage original=" was made already" locale="zh" localized=" 先前已创建"/>
+    <moqui.basic.LocalizedMessage original=" sent to Purchasing" locale="zh" localized=" 已发送至采购"/>
+    <moqui.basic.LocalizedMessage original="Order line " locale="zh" localized="订单行 "/>
+    <moqui.basic.LocalizedMessage original=" linked" locale="zh" localized=" 已关联"/>
+    <moqui.basic.LocalizedMessage original=" was linked already" locale="zh" localized=" 先前已关联"/>
+    <moqui.basic.LocalizedMessage original="The acceptance was recorded already" locale="zh" localized="该验收已登记过"/>
+    <moqui.basic.LocalizedMessage original="Outside service accepted (" locale="zh" localized="外部服务已验收（"/>
+    <moqui.basic.LocalizedMessage original=" accepted in all)" locale="zh" localized=" 为累计验收量）"/>
+    <moqui.basic.LocalizedMessage original="No longer managed" locale="zh" localized="不再管理"/>
+    <moqui.basic.LocalizedMessage original=" booking(s) it no longer allows are kept, for review" locale="zh" localized=" 个不再允许的预订已保留，待审核"/>
+    <moqui.basic.LocalizedMessage original="Approver ended" locale="zh" localized="审批人已结束"/>
+    <moqui.basic.LocalizedMessage original="Approver added" locale="zh" localized="审批人已添加"/>
+    <moqui.basic.LocalizedMessage original="Already an approver" locale="zh" localized="已是审批人"/>
+    <moqui.basic.LocalizedMessage original=" booking(s) over it are kept and flagged for review" locale="zh" localized=" 个与之重叠的预订已保留并标记待审核"/>
+    <moqui.basic.LocalizedMessage original="Blackout withdrawn" locale="zh" localized="不可预约时段已撤回"/>
+    <moqui.basic.LocalizedMessage original="Blackout ended now" locale="zh" localized="不可预约时段已立即结束"/>
+    <moqui.basic.LocalizedMessage original=" was created already" locale="zh" localized=" 先前已创建"/>
+    <moqui.basic.LocalizedMessage original=" created and approved" locale="zh" localized=" 已创建并批准"/>
+    <moqui.basic.LocalizedMessage original=" created; it waits for a supervisor's approval" locale="zh" localized=" 已创建；等待主管批准"/>
+    <moqui.basic.LocalizedMessage original="The record is work order " locale="zh" localized="该记录已是工单 "/>
+    <moqui.basic.LocalizedMessage original=" already" locale="zh" localized=" （先前已存在）"/>
+    <moqui.basic.LocalizedMessage original=" made from the record" locale="zh" localized=" 已由该记录创建"/>
+    <moqui.basic.LocalizedMessage original="Timer stopped within a minute; nothing recorded" locale="zh" localized="计时器在一分钟内停止；未做记录"/>
+    <moqui.basic.LocalizedMessage original="Cancel work order " locale="zh" localized="取消工单 "/>
+    <moqui.basic.LocalizedMessage original="? Its time and files are kept." locale="zh" localized="？其工时和文件会保留。"/>
+    <moqui.basic.LocalizedMessage original="Complete work order " locale="zh" localized="完成工单 "/>
 </entity-facade-xml>

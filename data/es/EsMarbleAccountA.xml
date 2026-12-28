@@ -24,13 +24,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="% of Revenue" locale="es" localized="% de ingresos"/>
     <moqui.basic.LocalizedMessage original="% of Sales" locale="es" localized="% de ventas"/>
     <moqui.basic.LocalizedMessage original="0 - ${periodDays} days" locale="es" localized="0 - ${periodDays} días"/>
-    <moqui.basic.LocalizedMessage original="&gt; ${periodDays*3} days" locale="es" localized="&gt; ${periodDays*3} días"/>
     <moqui.basic.LocalizedMessage original="&gt; ${periodDays*4} days" locale="es" localized="&gt; ${periodDays*4} días"/>
     <moqui.basic.LocalizedMessage original="A Customer Credit Memo is a Payable Invoice that may be applied to one or more Receivable Invoices" locale="es" localized="Una nota de crédito del cliente es una factura por pagar que puede aplicarse a una o más facturas por cobrar"/>
     <moqui.basic.LocalizedMessage original="A Supplier Credit Memo is a Receivable Invoice that may be applied to one or more Payable Invoices" locale="es" localized="Una nota de crédito del proveedor es una factura por cobrar que puede aplicarse a una o más facturas por pagar"/>
     <moqui.basic.LocalizedMessage original="AR Aging Summary" locale="es" localized="Resumen de antigüedad por cobrar"/>
     <moqui.basic.LocalizedMessage original="AR/AP" locale="es" localized="Por cobrar/por pagar"/>
-    <moqui.basic.LocalizedMessage original="AR/AP Transactions with no Invoice" locale="es" localized="Transacciones por cobrar/por pagar sin factura"/>
     <moqui.basic.LocalizedMessage original="Account #" locale="es" localized="Cuenta #"/>
     <moqui.basic.LocalizedMessage original="Account Class" locale="es" localized="Clase de cuenta"/>
     <moqui.basic.LocalizedMessage original="Account Code" locale="es" localized="Código de cuenta"/>
@@ -75,7 +73,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Aging" locale="es" localized="Antigüedad"/>
     <moqui.basic.LocalizedMessage original="Aging - GL Difference" locale="es" localized="Antigüedad - diferencia GL"/>
     <moqui.basic.LocalizedMessage original="Aging Detail" locale="es" localized="Detalle de antigüedad"/>
-    <moqui.basic.LocalizedMessage original="Aging Summary (displayed records only)" locale="es" localized="Resumen de antigüedad (solo registros mostrados)"/>
     <moqui.basic.LocalizedMessage original="All Issuances" locale="es" localized="Todas las salidas"/>
     <moqui.basic.LocalizedMessage original="All Periods" locale="es" localized="Todos los periodos"/>
     <moqui.basic.LocalizedMessage original="All Periods Posted" locale="es" localized="Todos los periodos contabilizados"/>
@@ -85,7 +82,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Appl" locale="es" localized="Apl."/>
     <moqui.basic.LocalizedMessage original="Applicable Payments" locale="es" localized="Pagos aplicables"/>
     <moqui.basic.LocalizedMessage original="Applicable Unpaid Invoices" locale="es" localized="Facturas no pagadas aplicables"/>
-    <moqui.basic.LocalizedMessage original="Application ID" locale="es" localized="ID de aplicación"/>
     <moqui.basic.LocalizedMessage original="Applied ${ec.l10n.formatCurrency(appliedTotal, payment.amountUomId)}, Unapplied ${ec.l10n.formatCurrency(unappliedTotal, payment.amountUomId)}" locale="es" localized="Aplicado ${ec.l10n.formatCurrency(appliedTotal, payment.amountUomId)}, no aplicado ${ec.l10n.formatCurrency(unappliedTotal, payment.amountUomId)}"/>
     <moqui.basic.LocalizedMessage original="Applied Date" locale="es" localized="Fecha de aplicación"/>
     <moqui.basic.LocalizedMessage original="Applied Payments ${ec.l10n.formatCurrency(appliedPaymentsTotal, invoice.currencyUomId)}, Unpaid ${ec.l10n.formatCurrency(unpaidTotal, invoice.currencyUomId)}" locale="es" localized="Pagos aplicados ${ec.l10n.formatCurrency(appliedPaymentsTotal, invoice.currencyUomId)}, no pagado ${ec.l10n.formatCurrency(unpaidTotal, invoice.currencyUomId)}"/>
@@ -96,7 +92,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="April" locale="es" localized="Abril"/>
     <moqui.basic.LocalizedMessage original="Are you sure? This will enable GL posting for this organization." locale="es" localized="¿Está seguro? Esto habilitará la contabilización GL para esta organización."/>
     <moqui.basic.LocalizedMessage original="As of Date" locale="es" localized="Fecha de corte"/>
-    <moqui.basic.LocalizedMessage original="As of Date ${ec.l10n.format(asOfDate, '')} Look Back Date ${ec.l10n.format(lookBackDate, '')}" locale="es" localized="Fecha de corte ${ec.l10n.format(asOfDate, '')} fecha de retroceso ${ec.l10n.format(lookBackDate, '')}"/>
+    <moqui.basic.LocalizedMessage original="As of ${report.out.asOf}; open amounts and ledger balances through ${report.out.period?.thruDay ?? ''}, in ${currencyUomId ?? ''}." locale="es" localized="Al ${report.out.asOf}; importes abiertos y saldos contables hasta el ${report.out.period?.thruDay ?? ''}, en ${currencyUomId ?? ''}."/>
     <moqui.basic.LocalizedMessage original="Asset Account" locale="es" localized="Cuenta contable del activo"/>
     <moqui.basic.LocalizedMessage original="Asset On Hand" locale="es" localized="Activo en existencia"/>
     <moqui.basic.LocalizedMessage original="Asset On Hand Summary" locale="es" localized="Resumen de activo en existencia"/>
@@ -176,7 +172,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Create Reverse Transaction (don't post)" locale="es" localized="Crear transacción inversa (no contabilizar)"/>
     <moqui.basic.LocalizedMessage original="Create and Post Reverse Transaction" locale="es" localized="Crear y contabilizar transacción inversa"/>
     <moqui.basic.LocalizedMessage original="Create and post a new transaction that reverses this?" locale="es" localized="¿Crear y contabilizar una transacción nueva que revierta esta?"/>
-    <moqui.basic.LocalizedMessage original="Create parent periods (years, quarters, etc) then create child periods from parent period screen." locale="es" localized="Crear periodos padre (años, trimestres, etc) y luego crear periodos hijo desde la pantalla del periodo padre."/>
     <moqui.basic.LocalizedMessage original="Creates a transaction for each income statement account class (Revenue, Cost of Sales, Expense, Non-Operating Income, Non-Operating Expense)" locale="es" localized="Crea una transacción por cada clase de cuenta del estado de resultados (ingresos, costo de ventas, gasto, ingresos no operativos, gasto no operativo)"/>
     <moqui.basic.LocalizedMessage original="Cred - Close" locale="es" localized="Créd. sin cierre"/>
     <moqui.basic.LocalizedMessage original="Credit Amount" locale="es" localized="Importe de crédito"/>
@@ -258,7 +253,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="From or To Party" locale="es" localized="Participante de origen o de destino"/>
     <moqui.basic.LocalizedMessage original="Full History PDF" locale="es" localized="PDF de historial completo"/>
     <moqui.basic.LocalizedMessage original="GL Accounts" locale="es" localized="Cuentas contables"/>
-    <moqui.basic.LocalizedMessage original="GL Accounts for ${organization.organizationName}" locale="es" localized="Cuentas contables de ${organization.organizationName}"/>
     <moqui.basic.LocalizedMessage original="GL Code" locale="es" localized="Código GL"/>
     <moqui.basic.LocalizedMessage original="GL Journals" locale="es" localized="Diarios GL"/>
     <moqui.basic.LocalizedMessage original="GL Net" locale="es" localized="Neto GL"/>
@@ -312,4 +306,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Issuance Account" locale="es" localized="Cuenta contable de salida"/>
     <moqui.basic.LocalizedMessage original="Issuance TX Type" locale="es" localized="Tipo de transacción de salida"/>
     <moqui.basic.LocalizedMessage original="Issued Qty" locale="es" localized="Cant. de salida"/>
+    <moqui.basic.LocalizedMessage original="${invoiceType == 'Payable' ? 'AP' : 'AR'} aging · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDateText ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDateText : ''}" locale="es" localized="Antigüedad ${invoiceType == 'Payable' ? 'AP' : 'AR'} · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDateText ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDateText : ''}"/>
+    <moqui.basic.LocalizedMessage original="${invoiceType == 'Payable' ? 'AP' : 'AR'} aging detail · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDateText ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDateText : ''}" locale="es" localized="Detalle antigüedad ${invoiceType == 'Payable' ? 'AP' : 'AR'} · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDateText ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDateText : ''}"/>
+    <moqui.basic.LocalizedMessage original="as of" locale="es" localized="al"/>
+    <moqui.basic.LocalizedMessage original="An export holds the first 500 of these ${detailRowsCount} invoices; choose a party or currency for the rest." locale="es" localized="Una exportación contiene las primeras 500 de estas ${detailRowsCount} facturas; elija un participante o una moneda para el resto."/>
+    <moqui.basic.LocalizedMessage original="Inventory valuation · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDay ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDay : ''}" locale="es" localized="Valoración de inventario · ${organizationDetail ? ec.resource.expand('PartyNameTemplate', '', organizationDetail) : ''}${report.out.asOfDay ? ' · ' + ec.l10n.localize('as of') + ' ' + report.out.asOfDay : ''}"/>
+    <moqui.basic.LocalizedMessage original="An export holds the first 1,000 of these ${valuationRowsCount} products; choose a facility or product for the rest." locale="es" localized="Una exportación contiene los primeros 1,000 de estos ${valuationRowsCount} productos; elija una instalación o un producto para el resto."/>
+    <moqui.basic.LocalizedMessage original="Create parent periods (years, quarters, etc) then create child periods from parent period screen. " locale="es" localized="Crear periodos padre (años, trimestres, etc) y luego crear periodos hijo desde la pantalla del periodo padre. "/>
 </entity-facade-xml>

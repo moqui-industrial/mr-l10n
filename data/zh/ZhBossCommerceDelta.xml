@@ -708,4 +708,127 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Retry preview" locale="zh" localized="重试预览"/>
     <moqui.basic.LocalizedMessage original="The preview did not load: its host refused the connection or did not answer. Retry once the shop preview is running again." locale="zh" localized="预览未加载：其主机拒绝了连接或未响应。请在商店预览重新运行后重试。"/>
     <moqui.basic.LocalizedMessage original="Importing a theme needs the theme designer's permission (COMMERCE_THEME_EDIT)" locale="zh" localized="导入主题需要主题设计者的权限（COMMERCE_THEME_EDIT）"/>
+    <moqui.basic.LocalizedMessage original="Sent, not acknowledged · ${overdueDocuments.length}" locale="zh" localized="已发送，未回执 · ${overdueDocuments.length}"/>
+    <moqui.basic.LocalizedMessage original="Every document sent past the partner's time was acknowledged." locale="zh" localized="所有超过伙伴时限的已发送文档均已收到回执。"/>
+    <moqui.basic.LocalizedMessage original="Stuck in sending" locale="zh" localized="发送受阻"/>
+    <moqui.basic.LocalizedMessage original="Customer Service reads it on the case; Commerce shows no internal notes." locale="zh" localized="客户服务可在案例中阅读；商务不显示内部备注。"/>
+    <moqui.basic.LocalizedMessage original="Commerce stores" locale="zh" localized="商务商店"/>
+    <moqui.basic.LocalizedMessage original="Why no order?" locale="zh" localized="为什么没有订单？"/>
+    <moqui.basic.LocalizedMessage original="Payment and fulfillment" locale="zh" localized="付款与履行"/>
+    <moqui.basic.LocalizedMessage original="Failures by cause" locale="zh" localized="按原因统计的失败"/>
+    <moqui.basic.LocalizedMessage original="Recent reviews" locale="zh" localized="近期评价"/>
+    <moqui.basic.LocalizedMessage original="Commerce home" locale="zh" localized="商务首页"/>
+    <moqui.basic.LocalizedMessage original="Store customers" locale="zh" localized="商店客户"/>
+    <moqui.basic.LocalizedMessage original="Case or subject" locale="zh" localized="案例或主题"/>
+    <moqui.basic.LocalizedMessage original="Next charge" locale="zh" localized="下次扣款"/>
+    <moqui.basic.LocalizedMessage original="Period from" locale="zh" localized="期间自"/>
+    <moqui.basic.LocalizedMessage original="To fulfill" locale="zh" localized="待履行"/>
+    <moqui.basic.LocalizedMessage original="New import" locale="zh" localized="新建导入"/>
+    <moqui.basic.LocalizedMessage original="Batch ${batch.systemMessageId}: ${batch.fileName || 'import'}" locale="zh" localized="批次 ${batch.systemMessageId}：${batch.fileName || 'import'}"/>
+    <moqui.basic.LocalizedMessage original="Commit the batch? Each order is received as the API receives it: duplicates answer their original, conflicts are quarantined, the rest are made." locale="zh" localized="提交该批次吗？每个订单都按 API 接收的方式接收：重复项返回其原订单，冲突项被隔离，其余的将被创建。"/>
+    <moqui.basic.LocalizedMessage original="Publish this build" locale="zh" localized="发布此构建"/>
+    <moqui.basic.LocalizedMessage original="New feed" locale="zh" localized="新建馈送"/>
+    <moqui.basic.LocalizedMessage original="EDI profile: ${integration.ediProfileId || 'none'}" locale="zh" localized="EDI 配置文件：${integration.ediProfileId || 'none'}"/>
+    <moqui.basic.LocalizedMessage original="Retry the selected EDI documents with their identity?" locale="zh" localized="使用原有标识重试所选的 EDI 文档吗？"/>
+    <moqui.basic.LocalizedMessage original="No messages${state || term ? ' match' : ' yet'}." locale="zh" localized="没有消息${state || term ? ' match' : ' yet'}。"/>
+    <moqui.basic.LocalizedMessage original="Retry the selected messages? Each keeps its identity; an order already made is not made again." locale="zh" localized="重试所选的消息吗？每条消息都保留其标识；已创建的订单不会再次创建。"/>
+    <moqui.basic.LocalizedMessage original="Publish or withdraw" locale="zh" localized="发布或撤回"/>
+    <moqui.basic.LocalizedMessage original="Storefront details" locale="zh" localized="店面详情"/>
+    <moqui.basic.LocalizedMessage original="${actionText} ${allowedCount} products in ${storeRecord?.label || productStoreId}?" locale="zh" localized="在 ${storeRecord?.label || productStoreId} 中${actionText} ${allowedCount} 个产品吗？"/>
+    <moqui.basic.LocalizedMessage original="Approve or delete" locale="zh" localized="批准或删除"/>
+    <moqui.basic.LocalizedMessage original="Decide the selected reviews? Each is decided at the version shown here." locale="zh" localized="对所选评价作出决定吗？每条评价均按此处显示的版本处理。"/>
+    <moqui.basic.LocalizedMessage original="Withdraw the store's reply to review ${productReviewId}?" locale="zh" localized="撤回商店对评价 ${productReviewId} 的回复吗？"/>
+    <moqui.basic.LocalizedMessage original="Not saved: ${(saved.results || []).filter((row) =&gt; !row.ok).map((row) =&gt; row.productId + ' (' + row.message + ')').join('; ')}" locale="zh" localized="未保存：${(saved.results || []).filter((row) =&gt; !row.ok).map((row) =&gt; row.productId + ' (' + row.message + ')').join('; ')}"/>
+    <moqui.basic.LocalizedMessage original="End the ${typeText} role of ${categoryName}?" locale="zh" localized="结束“${categoryName}”的“${typeText}”角色吗？"/>
+    <moqui.basic.LocalizedMessage original="Remove ${productName} from ${chosen.categoryName}?" locale="zh" localized="从“${chosen.categoryName}”中移除“${productName}”吗？"/>
+    <moqui.basic.LocalizedMessage original="The shopper paid (${checkout.paymentText || 'payment kept'}, due ${checkout.dueText}) but the order was not placed: ${checkout.failureText || 'placement failed ' + checkout.tries + ' times'}." locale="zh" localized="购物者已付款（${checkout.paymentText || 'payment kept'}，应付 ${checkout.dueText}），但订单未能提交：${checkout.failureText || 'placement failed ' + checkout.tries + ' times'}。"/>
+    <moqui.basic.LocalizedMessage original="Today when empty; the last 30 days end with it" locale="zh" localized="留空则为今天；最近 30 天以该日期结束"/>
+    <moqui.basic.LocalizedMessage original="Set gateway" locale="zh" localized="设置网关"/>
+    <moqui.basic.LocalizedMessage original="Change tax" locale="zh" localized="更改税务"/>
+    <moqui.basic.LocalizedMessage original="Change recovery" locale="zh" localized="更改挽回"/>
+    <moqui.basic.LocalizedMessage original="New offer" locale="zh" localized="新建优惠"/>
+    <moqui.basic.LocalizedMessage original="End ${offerName}? No one can subscribe to it; current subscriptions keep renewing on their accepted terms." locale="zh" localized="结束“${offerName}”吗？之后无法再订阅；现有订阅会继续按其已接受的条款续订。"/>
+    <moqui.basic.LocalizedMessage original="Clone store" locale="zh" localized="克隆商店"/>
+    <moqui.basic.LocalizedMessage original="Clone ${store.storeName}?" locale="zh" localized="克隆“${store.storeName}”吗？"/>
+    <moqui.basic.LocalizedMessage original="Stop sending ${emailTypeText} with ${templateText}?" locale="zh" localized="停止使用“${templateText}”发送“${emailTypeText}”吗？"/>
+    <moqui.basic.LocalizedMessage original="End ${facilityName} for this store?" locale="zh" localized="对此商店结束“${facilityName}”吗？"/>
+    <moqui.basic.LocalizedMessage original="End the check ${checkText}?" locale="zh" localized="结束检查“${checkText}”吗？"/>
+    <moqui.basic.LocalizedMessage original="Set search document" locale="zh" localized="设置搜索文档"/>
+    <moqui.basic.LocalizedMessage original="Remove the ${typeText} document?" locale="zh" localized="移除“${typeText}”文档吗？"/>
+    <moqui.basic.LocalizedMessage original="Wiki space" locale="zh" localized="维基空间"/>
+    <moqui.basic.LocalizedMessage original="End ${spaceText} as this store's ${spaceTypeText}?" locale="zh" localized="结束“${spaceText}”作为此商店的“${spaceTypeText}”吗？"/>
+    <moqui.basic.LocalizedMessage original="Set a setting" locale="zh" localized="设置一项配置"/>
+    <moqui.basic.LocalizedMessage original="End the setting ${settingTypeText}?" locale="zh" localized="结束设置“${settingTypeText}”吗？"/>
+    <moqui.basic.LocalizedMessage original="End ${partyName} as staff of this store?" locale="zh" localized="结束“${partyName}”作为此商店工作人员的身份吗？"/>
+    <moqui.basic.LocalizedMessage original="Select the assignment to end" locale="zh" localized="请选择要结束的分配"/>
+    <moqui.basic.LocalizedMessage original="Empty runs on" locale="zh" localized="留空则持续有效"/>
+    <moqui.basic.LocalizedMessage original="Take ${storeName} out of ${group.description}?" locale="zh" localized="将“${storeName}”移出“${group.description}”吗？"/>
+    <moqui.basic.LocalizedMessage original="End ${partyName} in ${group.description}?" locale="zh" localized="结束“${partyName}”在“${group.description}”中的分配吗？"/>
+    <moqui.basic.LocalizedMessage original="Publish ${menu.name}?" locale="zh" localized="发布“${menu.name}”吗？"/>
+    <moqui.basic.LocalizedMessage original="Withdraw ${menu.name} from the site now?" locale="zh" localized="现在从站点撤回“${menu.name}”吗？"/>
+    <moqui.basic.LocalizedMessage original="Remove ${label} and the items under it from the draft?" locale="zh" localized="从草稿中移除“${label}”及其下的条目吗？"/>
+    <moqui.basic.LocalizedMessage original="Add redirect" locale="zh" localized="添加重定向"/>
+    <moqui.basic.LocalizedMessage original="Empty: until withdrawn" locale="zh" localized="留空：直至撤回"/>
+    <moqui.basic.LocalizedMessage original="Publish the redirect of ${oldPath}?" locale="zh" localized="发布 ${oldPath} 的重定向吗？"/>
+    <moqui.basic.LocalizedMessage original="Withdraw the redirect of ${oldPath}?" locale="zh" localized="撤回 ${oldPath} 的重定向吗？"/>
+    <moqui.basic.LocalizedMessage original="Remove the draft redirect of ${oldPath}?" locale="zh" localized="移除 ${oldPath} 的重定向草稿吗？"/>
+    <moqui.basic.LocalizedMessage original="No redirects yet." locale="zh" localized="还没有重定向。"/>
+    <moqui.basic.LocalizedMessage original="Change the draft's files?" locale="zh" localized="更改草稿的文件吗？"/>
+    <moqui.basic.LocalizedMessage original="Publish ${theme.name} to ${publishSite?.siteName} now?" locale="zh" localized="现在将“${theme.name}”发布到“${publishSite?.siteName}”吗？"/>
+    <moqui.basic.LocalizedMessage original="Publish here" locale="zh" localized="在此发布"/>
+    <moqui.basic.LocalizedMessage original="Publish ${theme.name} to ${siteName} now?" locale="zh" localized="现在将“${theme.name}”发布到“${siteName}”吗？"/>
+    <moqui.basic.LocalizedMessage original="Restore release ${releaseSeq} on ${publishSite?.siteName}?" locale="zh" localized="在“${publishSite?.siteName}”上恢复版本 ${releaseSeq} 吗？"/>
+    <moqui.basic.LocalizedMessage original="Import theme" locale="zh" localized="导入主题"/>
+    <moqui.basic.LocalizedMessage original="Latest release" locale="zh" localized="最新版本"/>
+    <moqui.basic.LocalizedMessage original="As of ${answer.asOfText} · ${answer.periodText} (${answer.timeZoneText}) · ${answer.filtersText}" locale="zh" localized="截至 ${answer.asOfText} · ${answer.periodText}（${answer.timeZoneText}）· ${answer.filtersText}"/>
+    <moqui.basic.LocalizedMessage original="Amounts are per currency, never added across currencies." locale="zh" localized="金额按币种分列，从不跨币种相加。"/>
+    <moqui.basic.LocalizedMessage original="This report is not available for these choices: ${reportError || 'choose one of your stores and a period.'}" locale="zh" localized="此报表不适用于这些选择：${reportError || 'choose one of your stores and a period.'}"/>
+    <moqui.basic.LocalizedMessage original="Back to reports" locale="zh" localized="返回报表"/>
+    <moqui.basic.LocalizedMessage original="The note is on case ${requestId}" locale="zh" localized="备注已添加到案例 ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="import" locale="zh" localized="导入"/>
+    <moqui.basic.LocalizedMessage original=" · committed " locale="zh" localized=" · 提交于 "/>
+    <moqui.basic.LocalizedMessage original="2. Preview" locale="zh" localized="2. 预览"/>
+    <moqui.basic.LocalizedMessage original="Saved; the published build is down until you publish a new one" locale="zh" localized="已保存；在您发布新构建之前，已发布的构建停止提供"/>
+    <moqui.basic.LocalizedMessage original="Already retried: " locale="zh" localized="已重试过： "/>
+    <moqui.basic.LocalizedMessage original=", order " locale="zh" localized="，订单 "/>
+    <moqui.basic.LocalizedMessage original="not retried" locale="zh" localized="未重试"/>
+    <moqui.basic.LocalizedMessage original="stopped" locale="zh" localized="已停止"/>
+    <moqui.basic.LocalizedMessage original=" · Authentication: " locale="zh" localized=" · 身份验证： "/>
+    <moqui.basic.LocalizedMessage original=" EDI exceptions" locale="zh" localized=" 个 EDI 异常"/>
+    <moqui.basic.LocalizedMessage original=" match" locale="zh" localized=" 符合条件"/>
+    <moqui.basic.LocalizedMessage original=" yet" locale="zh" localized=" （目前）"/>
+    <moqui.basic.LocalizedMessage original=" · processed " locale="zh" localized=" · 已处理 "/>
+    <moqui.basic.LocalizedMessage original=", placed " locale="zh" localized="，下单于 "/>
+    <moqui.basic.LocalizedMessage original=" · shipping " locale="zh" localized=" · 运费 "/>
+    <moqui.basic.LocalizedMessage original=" · tax " locale="zh" localized=" · 税费 "/>
+    <moqui.basic.LocalizedMessage original="Priced" locale="zh" localized="已定价"/>
+    <moqui.basic.LocalizedMessage original="Withdrew the reply to" locale="zh" localized="已撤回回复，评价"/>
+    <moqui.basic.LocalizedMessage original="Published the reply to" locale="zh" localized="已发布回复，评价"/>
+    <moqui.basic.LocalizedMessage original=" · Verified purchase, order " locale="zh" localized=" · 已验证购买，订单 "/>
+    <moqui.basic.LocalizedMessage original="Change reply" locale="zh" localized="更改回复"/>
+    <moqui.basic.LocalizedMessage original="Another store" locale="zh" localized="其他商店"/>
+    <moqui.basic.LocalizedMessage original="payment kept" locale="zh" localized="付款已保留"/>
+    <moqui.basic.LocalizedMessage original="placement failed " locale="zh" localized="提交失败 "/>
+    <moqui.basic.LocalizedMessage original=" times" locale="zh" localized=" 次"/>
+    <moqui.basic.LocalizedMessage original=", totals frozen " locale="zh" localized="，总额锁定于 "/>
+    <moqui.basic.LocalizedMessage original=", payment " locale="zh" localized="，付款 "/>
+    <moqui.basic.LocalizedMessage original="; closed " locale="zh" localized="；关闭于 "/>
+    <moqui.basic.LocalizedMessage original=" · to " locale="zh" localized=" · 发送至 "/>
+    <moqui.basic.LocalizedMessage original=" Link used " locale="zh" localized=" 链接使用于 "/>
+    <moqui.basic.LocalizedMessage original=" · link used" locale="zh" localized=" · 链接已使用"/>
+    <moqui.basic.LocalizedMessage original="Store " locale="zh" localized="商店 "/>
+    <moqui.basic.LocalizedMessage original=" is not available: it does not exist, or it is not one of your stores." locale="zh" localized=" 不可用：它不存在，或不是您的商店之一。"/>
+    <moqui.basic.LocalizedMessage original="No store of yours to set up." locale="zh" localized="您没有可设置的商店。"/>
+    <moqui.basic.LocalizedMessage original="It waits for its date; it is checked again then." locale="zh" localized="等待其日期；届时会再次检查。"/>
+    <moqui.basic.LocalizedMessage original="Withdrawn from the site." locale="zh" localized="已从网站撤下。"/>
+    <moqui.basic.LocalizedMessage original="Published: the site shows it now." locale="zh" localized="已发布：网站现已显示。"/>
+    <moqui.basic.LocalizedMessage original="The draft validates: ready to publish" locale="zh" localized="草稿验证通过：可以发布"/>
+    <moqui.basic.LocalizedMessage original="Fix these before publishing" locale="zh" localized="发布前请修正以下问题"/>
+    <moqui.basic.LocalizedMessage original="No: the default shows" locale="zh" localized="否：显示默认内容"/>
+    <moqui.basic.LocalizedMessage original="Sees its own orders, invoices and cases on the site." locale="zh" localized="可在网站上查看自己的订单、发票和案例。"/>
+    <moqui.basic.LocalizedMessage original="No self access: the account is staff or disabled." locale="zh" localized="无自助访问：该账号属于内部人员或已停用。"/>
+    <moqui.basic.LocalizedMessage original="No self access until its email is verified." locale="zh" localized="在其电子邮件通过验证之前无自助访问。"/>
+    <moqui.basic.LocalizedMessage original="choose one of your stores and a period." locale="zh" localized="请选择您的一个商店和一个期间。"/>
+    <moqui.basic.LocalizedMessage original="No description." locale="zh" localized="无说明。"/>
+    <moqui.basic.LocalizedMessage original=", due ##Amount" locale="zh" localized="，应付 "/>
 </entity-facade-xml>

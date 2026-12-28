@@ -1,0 +1,30 @@
+${ageBy == 'invoiceDate' ? 'Days old' : 'Days past due'}
+${invoiceType == 'Payable' ? 'Supplier' : 'Customer'}
+Marble ERP
+ABC
+BOM
+BOM ${productBomId}: ${bom.bomName || bom.productId}
+ATP
+ATP/QOH
+RMA
+ID
+&nbsp;
+BAI2
+EBIT
+UPC
+Cron
+QOH
+PO ${asset.acquireOrderId}
+PO #${assetReceipt.orderId}
+PO ${acquireOrderId}
+ATP ${ec.l10n.format(assetProduct.availableToPromiseTotal, null)} QOH ${ec.l10n.format(assetProduct.quantityOnHandTotal, null)}
+UOM
+<br>
+CdV
+AVS
+CV
+${description||''} ${areaId||' '}:${aisleId||' '}:${sectionId||' '}:${levelId||' '}:${positionId||' '} - QOH ${ec.l10n.format(quantityOnHandTotal, '#,##0.##')}
+${locationSeqId||'N/A'} - ${description||''} ${areaId||' '}:${aisleId||' '}:${sectionId||' '}:${levelId||' '}:${positionId||' '} - QOH ${ec.l10n.format(quantityOnHandTotal, '#,##0.##')}
+REFUSED
+SUPPLIER_RETURN_AUTHORIZE
+LABEL_FAILED

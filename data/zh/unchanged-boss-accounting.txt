@@ -20,3 +20,7 @@ ${selectedRun.kindText} · ${selectedRun.periodText} · ${selectedRun.statusText
 ${statementRow.customerName} · ${statementRow.currencyUomId}
 1099-MISC
 ${ec.l10n.localize(budget.approveRefusal)}
+${record.disallowPosting === 'Y' ? 'No posting' : 'Posting allowed'}
+${disallowPosting === 'Y' ? 'No posting' : 'Posting'}
+${bankAccount.openCount ? bankAccount.openCount + ' open lines' : 'No open lines'}
+${success ? 'Posted' : valid ? 'Ready' : 'Not ready'}

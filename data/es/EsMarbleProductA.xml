@@ -13,10 +13,9 @@ along with this software (see the LICENSE.md file). If not, see
 <http://creativecommons.org/publicdomain/zero/1.0/>.
 -->
 <entity-facade-xml type="es">
-    <moqui.basic.LocalizedMessage original="${ec.l10n.format(toDecimal(bomDetail.quantityRemaining ?? 0).negate(), null)} too many of" locale="es" localized="${ec.l10n.format(toDecimal(bomDetail.quantityRemaining ?? 0).negate(), null)} de más de"/>
     <moqui.basic.LocalizedMessage original="${ec.resource.expand('ProductNameTemplate', null, qtyAsset)} - Qty ${ec.l10n.format(qtyAsset.quantityOnHandTotal, null)}" locale="es" localized="${ec.resource.expand('ProductNameTemplate', null, qtyAsset)} - Cant. ${ec.l10n.format(qtyAsset.quantityOnHandTotal, null)}"/>
     <moqui.basic.LocalizedMessage original="${productIds?.length || '0'} Products" locale="es" localized="${productIds?.length || '0'} productos"/>
-    <moqui.basic.LocalizedMessage original="(reservation removed)" locale="es" localized="(reserva eliminada)"/>
+    <moqui.basic.LocalizedMessage original=" (reservation removed)" locale="es" localized=" (reserva eliminada)"/>
     <moqui.basic.LocalizedMessage original="A. Class" locale="es" localized="Clase de activo"/>
     <moqui.basic.LocalizedMessage original="ATP ${ec.l10n.format(assetProduct.availableToPromiseDiff, null)} QOH ${ec.l10n.format(assetProduct.quantityOnHandDiff, null)} at ${ec.l10n.format(assetProduct.effectiveDate, null)}" locale="es" localized="ATP ${ec.l10n.format(assetProduct.availableToPromiseDiff, null)} QOH ${ec.l10n.format(assetProduct.quantityOnHandDiff, null)} el ${ec.l10n.format(assetProduct.effectiveDate, null)}"/>
     <moqui.basic.LocalizedMessage original="ATP Diff" locale="es" localized="Dif. ATP"/>
@@ -244,4 +243,5 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Maintenance History" locale="es" localized="Historial de mantenimiento"/>
     <moqui.basic.LocalizedMessage original="Manufactured" locale="es" localized="Fabricado"/>
     <moqui.basic.LocalizedMessage original="Manufactured Date" locale="es" localized="Fecha de fabricación"/>
+    <moqui.basic.LocalizedMessage original="${ec.l10n.format(toDecimal(bomDetail.quantityRemaining ?? 0).negate(), null)} too many of " locale="es" localized="${ec.l10n.format(toDecimal(bomDetail.quantityRemaining ?? 0).negate(), null)} de más de "/>
 </entity-facade-xml>

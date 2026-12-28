@@ -21,7 +21,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${row.poll.voterCount} ${row.poll.voterCount == 1 ? 'voter' : 'voters'}  · closed" locale="es" localized="${row.poll.voterCount} ${row.poll.voterCount == 1 ? 'voter' : 'voters'}  · cerrado"/>
     <moqui.basic.LocalizedMessage original="${row.unreadCount} unread" locale="es" localized="${row.unreadCount} no leídos"/>
     <moqui.basic.LocalizedMessage original="${row.visiblePostCount} ${Number(row.visiblePostCount) == 1 ? 'post' : 'posts'}  · solved" locale="es" localized="${row.visiblePostCount} ${Number(row.visiblePostCount) == 1 ? 'post' : 'posts'}  · resuelto"/>
-    <moqui.basic.LocalizedMessage original="${timer.action} at ${timer.dueAt}" locale="es" localized="${timer.action} a las ${timer.dueAt}"/>
     <moqui.basic.LocalizedMessage original="Accept answer" locale="es" localized="Aceptar la respuesta"/>
     <moqui.basic.LocalizedMessage original="Accepted answer" locale="es" localized="Respuesta aceptada"/>
     <moqui.basic.LocalizedMessage original="Access and subscriptions" locale="es" localized="Acceso y suscripciones"/>
@@ -200,7 +199,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Slow mode: one reply every ${view.topic.slowIntervalSeconds} seconds per member." locale="es" localized="Modo lento: una respuesta cada ${view.topic.slowIntervalSeconds} segundos por miembro."/>
     <moqui.basic.LocalizedMessage original="Something changed. Review the details and try again." locale="es" localized="Algo cambió. Revise los detalles e inténtelo de nuevo."/>
     <moqui.basic.LocalizedMessage original="Staff actions" locale="es" localized="Acciones del personal"/>
-    <moqui.basic.LocalizedMessage original="Staff note · ${note.createdAt}" locale="es" localized="Nota del personal · ${note.createdAt}"/>
     <moqui.basic.LocalizedMessage original="Staged rows" locale="es" localized="Filas preparadas"/>
     <moqui.basic.LocalizedMessage original="Stop forum email" locale="es" localized="Detener el correo del foro"/>
     <moqui.basic.LocalizedMessage original="subscription" locale="es" localized="suscripción"/>
@@ -259,7 +257,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Your payment of ${attempt.amountText} is not confirmed yet." locale="es" localized="Su pago de ${attempt.amountText} aún no está confirmado."/>
     <moqui.basic.LocalizedMessage original="Your purchases" locale="es" localized="Sus compras"/>
     <moqui.basic.LocalizedMessage original="Your sites" locale="es" localized="Sus sitios"/>
-    <moqui.basic.LocalizedMessage original="· ${file.kind} · until ${file.expiresAt} · SHA-256 ${file.checksum}" locale="es" localized="· ${file.kind} · hasta ${file.expiresAt} · SHA-256 ${file.checksum}"/>
     <moqui.basic.LocalizedMessage original="· by a member" locale="es" localized="· por un miembro"/>
     <moqui.basic.LocalizedMessage original="· closed" locale="es" localized="· cerrado"/>
     <moqui.basic.LocalizedMessage original="· not public" locale="es" localized="· no público"/>
@@ -274,4 +271,137 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Continue with" locale="es" localized="Continuar con"/>
     <moqui.basic.LocalizedMessage original="Go on to the payment provider's page" locale="es" localized="Continuar a la página del proveedor de pagos"/>
     <moqui.basic.LocalizedMessage original="The code was not accepted. Check it and try again, or sign in again." locale="es" localized="No se aceptó el código. Revíselo e inténtelo de nuevo, o vuelva a iniciar sesión."/>
+    <moqui.basic.LocalizedMessage original="Too many tries. Wait some minutes before the next." locale="es" localized="Demasiados intentos. Espere unos minutos antes del siguiente."/>
+    <moqui.basic.LocalizedMessage original="That code is not valid." locale="es" localized="Ese código no es válido."/>
+    <moqui.basic.LocalizedMessage original="Your present second factor stays as it is, and the code to replace it does not work." locale="es" localized="Si lo cancela, su segundo factor actual queda como está, y el código para reemplazarlo deja de funcionar."/>
+    <moqui.basic.LocalizedMessage original="Cancel the replacement" locale="es" localized="Cancelar el reemplazo"/>
+    <moqui.basic.LocalizedMessage original="Go on only if you lost your second factor. We tell every address of your account, and then send a code to replace it after some days. A sign-in with your present second factor cancels this." locale="es" localized="Continúe solo si perdió su segundo factor. Avisamos a todas las direcciones de su cuenta y, pasados unos días, enviamos un código para reemplazarlo. Un inicio de sesión con su segundo factor actual lo cancela."/>
+    <moqui.basic.LocalizedMessage original="Ask for the replacement" locale="es" localized="Solicitar el reemplazo"/>
+    <moqui.basic.LocalizedMessage original="Your request was taken. The code comes by email when the wait is over. Then sign in with your password, choose that you lost your second factor, and enter it." locale="es" localized="Se recibió su solicitud. El código llega por correo electrónico cuando termine la espera. Entonces inicie sesión con su contraseña, elija que perdió su segundo factor e introdúzcalo."/>
+    <moqui.basic.LocalizedMessage original="The replacement is cancelled. If you did not ask for it, someone knows your password: change it now." locale="es" localized="Se canceló el reemplazo. Si no lo pidió usted, alguien conoce su contraseña: cámbiela ahora."/>
+    <moqui.basic.LocalizedMessage original="That link no longer works: it was used, cancelled or has ended." locale="es" localized="Ese enlace ya no funciona: se usó, se canceló o caducó."/>
+    <moqui.basic.LocalizedMessage original="Your new authenticator app is your second factor now. Sign in with your password and its code." locale="es" localized="Su nueva aplicación de autenticación es ahora su segundo factor. Inicie sesión con su contraseña y el código de la aplicación."/>
+    <moqui.basic.LocalizedMessage original="Scan this with an authenticator app, or enter the key by hand. Then enter the code that the app shows." locale="es" localized="Escanee esto con una aplicación de autenticación, o introduzca la clave a mano. Luego introduzca el código que muestra la aplicación."/>
+    <moqui.basic.LocalizedMessage original="The earlier second factors and printed codes of your account end now, and its other sessions are signed out." locale="es" localized="Cuando se acepte el código, los segundos factores y códigos impresos anteriores de su cuenta terminan, y se cierran sus otras sesiones."/>
+    <moqui.basic.LocalizedMessage original="If this account can replace its second factor here, a link is on its way to the email address of the account." locale="es" localized="Si esta cuenta puede reemplazar aquí su segundo factor, hay un enlace en camino a la dirección de correo electrónico de la cuenta."/>
+    <moqui.basic.LocalizedMessage original="Ask for a replacement" locale="es" localized="Solicitar un reemplazo"/>
+    <moqui.basic.LocalizedMessage original="We send a link to the email address of your account. Follow it, and a code comes after some days. If you also work here, ask an administrator instead: they can help you sooner." locale="es" localized="Enviamos un enlace a la dirección de correo electrónico de su cuenta. Sígalo y, pasados unos días, llega un código. Si además trabaja aquí, pídalo mejor a un administrador: puede ayudarle antes."/>
+    <moqui.basic.LocalizedMessage original="Send me the link" locale="es" localized="Enviarme el enlace"/>
+    <moqui.basic.LocalizedMessage original="This site does not replace a second factor by email. Ask the people who run it: once they verified you, they give you a recovery code to enter here." locale="es" localized="Este sitio no reemplaza un segundo factor por correo electrónico. Pídalo a quienes lo administran: tras verificar su identidad, le dan un código de recuperación para introducir aquí."/>
+    <moqui.basic.LocalizedMessage original="Enter the code" locale="es" localized="Introducir el código"/>
+    <moqui.basic.LocalizedMessage original="Set up a new authenticator app" locale="es" localized="Configurar una nueva aplicación de autenticación"/>
+    <moqui.basic.LocalizedMessage original="Sign in with your password first. Where the code is asked for, choose that you lost your second factor." locale="es" localized="Inicie sesión primero con su contraseña. Donde se pide el código, elija que perdió su segundo factor."/>
+    <moqui.basic.LocalizedMessage original="If you were setting up a new authenticator app here, its thirty minutes are over: enter the same recovery code again." locale="es" localized="Si estaba configurando aquí una nueva aplicación de autenticación, sus treinta minutos terminaron: introduzca de nuevo el mismo código de recuperación."/>
+    <moqui.basic.LocalizedMessage original="Unknown browser" locale="es" localized="Navegador desconocido"/>
+    <moqui.basic.LocalizedMessage original="Signed in ${when}" locale="es" localized="Inició sesión: ${when}"/>
+    <moqui.basic.LocalizedMessage original="last seen ${when}" locale="es" localized="visto por última vez: ${when}"/>
+    <moqui.basic.LocalizedMessage original="And ${count} more, which “Sign out everywhere else” ends too." locale="es" localized="Y ${count} más, que “Cerrar sesión en los demás lugares” también termina."/>
+    <moqui.basic.LocalizedMessage original="Sign out everywhere else" locale="es" localized="Cerrar sesión en los demás lugares"/>
+    <moqui.basic.LocalizedMessage original="Signed out there." locale="es" localized="Se cerró la sesión allí."/>
+    <moqui.basic.LocalizedMessage original="A code was asked for. It is good for a few minutes: enter it in the form, with your password." locale="es" localized="Se pidió un código. Es válido unos minutos: introdúzcalo en el formulario, con su contraseña."/>
+    <moqui.basic.LocalizedMessage original="If a sign-in waits for a code, it was sent. It is good for a few minutes, in this sign-in only." locale="es" localized="Si un inicio de sesión espera un código, se envió. Es válido unos minutos, solo en este inicio de sesión."/>
+    <moqui.basic.LocalizedMessage original="No code was sent: too many were asked for. Wait half a minute, or up to an hour after several, before asking for another." locale="es" localized="No se envió ningún código: se pidieron demasiados. Espere medio minuto, o hasta una hora después de varios, antes de pedir otro."/>
+    <moqui.basic.LocalizedMessage original="No code at hand? Have one sent." locale="es" localized="¿No tiene un código a mano? Pida que se le envíe uno."/>
+    <moqui.basic.LocalizedMessage original="Send me a code" locale="es" localized="Enviarme un código"/>
+    <moqui.basic.LocalizedMessage original="Sign-in failed. Check your email or username and password." locale="es" localized="No se pudo iniciar sesión. Compruebe su correo electrónico o nombre de usuario y la contraseña."/>
+    <moqui.basic.LocalizedMessage original="I lost my second factor" locale="es" localized="Perdí mi segundo factor"/>
+    <moqui.basic.LocalizedMessage original="Staff note · ${note.createdDate}" locale="es" localized="Nota del personal · ${note.createdDate}"/>
+    <moqui.basic.LocalizedMessage original="· ${file.kind} · until ${file.expireDate} · SHA-256 ${file.checksum}" locale="es" localized="· ${file.kind} · hasta ${file.expireDate} · SHA-256 ${file.checksum}"/>
+    <moqui.basic.LocalizedMessage original="${timer.action} at ${timer.dueDate}" locale="es" localized="${timer.action} el ${timer.dueDate}"/>
+    <moqui.basic.LocalizedMessage original="Also end my login keys, app passwords, connected AI clients and mesh radios. My SSH keys and desk phones stay." locale="es" localized="Terminar también mis claves de inicio de sesión, contraseñas de aplicación, clientes de IA conectados y radios de malla. Mis claves SSH y teléfonos de escritorio se conservan."/>
+    <moqui.basic.LocalizedMessage original="Replace a lost second factor" locale="es" localized="Reemplazar un segundo factor perdido"/>
+    <moqui.basic.LocalizedMessage original="Back to sign in" locale="es" localized="Volver al inicio de sesión"/>
+    <moqui.basic.LocalizedMessage original="FactorRecovery" locale="es" localized="Recuperación del segundo factor"/>
+    <moqui.basic.LocalizedMessage original="Accept invitation" locale="es" localized="Aceptar la invitación"/>
+    <moqui.basic.LocalizedMessage original="hidden" locale="es" localized="oculto"/>
+    <moqui.basic.LocalizedMessage original="daily" locale="es" localized="diario"/>
+    <moqui.basic.LocalizedMessage original="weekly" locale="es" localized="semanal"/>
+    <moqui.basic.LocalizedMessage original="export" locale="es" localized="exportación"/>
+    <moqui.basic.LocalizedMessage original="erasure" locale="es" localized="borrado"/>
+    <moqui.basic.LocalizedMessage original="Back to repositories" locale="es" localized="Volver a los repositorios"/>
+    <moqui.basic.LocalizedMessage original="Reset your password" locale="es" localized="Restablecer su contraseña"/>
+    <moqui.basic.LocalizedMessage original="Enter the email address you use to sign in." locale="es" localized="Escriba la dirección de correo electrónico con la que inicia sesión."/>
+    <moqui.basic.LocalizedMessage original="Sign in to" locale="es" localized="Iniciar sesión en"/>
+    <moqui.basic.LocalizedMessage original="If the address matches an account, check your email for recovery instructions." locale="es" localized="Si la dirección coincide con una cuenta, revise su correo electrónico para ver las instrucciones de recuperación."/>
+    <moqui.basic.LocalizedMessage original="Forgot password?" locale="es" localized="¿Olvidó su contraseña?"/>
+    <moqui.basic.LocalizedMessage original="New here?" locale="es" localized="¿Es nuevo aquí?"/>
+    <moqui.basic.LocalizedMessage original="Create an account" locale="es" localized="Crear una cuenta"/>
+    <moqui.basic.LocalizedMessage original="Verify your email" locale="es" localized="Verificar su correo electrónico"/>
+    <moqui.basic.LocalizedMessage original="Enter the code from your email and choose a password." locale="es" localized="Escriba el código de su correo electrónico y elija una contraseña."/>
+    <moqui.basic.LocalizedMessage original="Request another code" locale="es" localized="Pedir otro código"/>
+    <moqui.basic.LocalizedMessage original="Create your account" locale="es" localized="Crear su cuenta"/>
+    <moqui.basic.LocalizedMessage original="Send verification code" locale="es" localized="Enviar código de verificación"/>
+    <moqui.basic.LocalizedMessage original="I already have a code" locale="es" localized="Ya tengo un código"/>
+    <moqui.basic.LocalizedMessage original="Already have an account?" locale="es" localized="¿Ya tiene una cuenta?"/>
+    <moqui.basic.LocalizedMessage original="archive" locale="es" localized="archivar"/>
+    <moqui.basic.LocalizedMessage original="unarchive" locale="es" localized="desarchivar"/>
+    <moqui.basic.LocalizedMessage original="silence" locale="es" localized="silenciar"/>
+    <moqui.basic.LocalizedMessage original="suspend" locale="es" localized="suspender"/>
+    <moqui.basic.LocalizedMessage original="dismissed" locale="es" localized="descartado"/>
+    <moqui.basic.LocalizedMessage original="activity" locale="es" localized="actividad"/>
+    <moqui.basic.LocalizedMessage original="moderation" locale="es" localized="moderación"/>
+    <moqui.basic.LocalizedMessage original="deliveries" locale="es" localized="entregas"/>
+    <moqui.basic.LocalizedMessage original="public" locale="es" localized="público"/>
+    <moqui.basic.LocalizedMessage original="help" locale="es" localized="ayuda"/>
+    <moqui.basic.LocalizedMessage original="identity" locale="es" localized="identidad"/>
+    <moqui.basic.LocalizedMessage original="staff" locale="es" localized="personal"/>
+    <moqui.basic.LocalizedMessage original="feature" locale="es" localized="función"/>
+    <moqui.basic.LocalizedMessage original="change" locale="es" localized="cambio"/>
+    <moqui.basic.LocalizedMessage original="map" locale="es" localized="asignar"/>
+    <moqui.basic.LocalizedMessage original="create" locale="es" localized="crear"/>
+    <moqui.basic.LocalizedMessage original="inactive" locale="es" localized="inactivo"/>
+    <moqui.basic.LocalizedMessage original="grant" locale="es" localized="conceder"/>
+    <moqui.basic.LocalizedMessage original="snapshot" locale="es" localized="instantánea"/>
+    <moqui.basic.LocalizedMessage original="deny" locale="es" localized="denegar"/>
+    <moqui.basic.LocalizedMessage original="preserve" locale="es" localized="preservar"/>
+    <moqui.basic.LocalizedMessage original="defer" locale="es" localized="aplazar"/>
+    <moqui.basic.LocalizedMessage original="keep" locale="es" localized="conservar"/>
+    <moqui.basic.LocalizedMessage original="apply" locale="es" localized="aplicar"/>
+    <moqui.basic.LocalizedMessage original="operator" locale="es" localized="operador"/>
+    <moqui.basic.LocalizedMessage original="retry" locale="es" localized="reintentar"/>
+    <moqui.basic.LocalizedMessage original="confirmed-sent" locale="es" localized="confirmado como enviado"/>
+    <moqui.basic.LocalizedMessage original="confirmed-not-sent" locale="es" localized="confirmado como no enviado"/>
+    <moqui.basic.LocalizedMessage original="pending" locale="es" localized="pendiente"/>
+    <moqui.basic.LocalizedMessage original="suspended" locale="es" localized="suspendido"/>
+    <moqui.basic.LocalizedMessage original="cancel" locale="es" localized="cancelar"/>
+    <moqui.basic.LocalizedMessage original="resume" locale="es" localized="reanudar"/>
+    <moqui.basic.LocalizedMessage original="rebuild-counters" locale="es" localized="recalcular contadores"/>
+    <moqui.basic.LocalizedMessage original="retry-deliveries" locale="es" localized="reintentar entregas"/>
+    <moqui.basic.LocalizedMessage original="retention" locale="es" localized="retención"/>
+    <moqui.basic.LocalizedMessage original="export-site" locale="es" localized="exportar el sitio"/>
+    <moqui.basic.LocalizedMessage original="true" locale="es" localized="verdadero"/>
+    <moqui.basic.LocalizedMessage original="false" locale="es" localized="falso"/>
+    <moqui.basic.LocalizedMessage original="basic" locale="es" localized="básico"/>
+    <moqui.basic.LocalizedMessage original="regular" locale="es" localized="habitual"/>
+    <moqui.basic.LocalizedMessage original="word" locale="es" localized="palabra"/>
+    <moqui.basic.LocalizedMessage original="regex" locale="es" localized="expresión regular"/>
+    <moqui.basic.LocalizedMessage original="approve" locale="es" localized="aprobar"/>
+    <moqui.basic.LocalizedMessage original="flag" locale="es" localized="marcar"/>
+    <moqui.basic.LocalizedMessage original="censor" locale="es" localized="censurar"/>
+    <moqui.basic.LocalizedMessage original="move-posts" locale="es" localized="mover publicaciones"/>
+    <moqui.basic.LocalizedMessage original="split" locale="es" localized="dividir"/>
+    <moqui.basic.LocalizedMessage original="merge" locale="es" localized="fusionar"/>
+    <moqui.basic.LocalizedMessage original="close" locale="es" localized="cerrar"/>
+    <moqui.basic.LocalizedMessage original="reopen" locale="es" localized="reabrir"/>
+    <moqui.basic.LocalizedMessage original="title" locale="es" localized="título"/>
+    <moqui.basic.LocalizedMessage original="pin" locale="es" localized="fijar"/>
+    <moqui.basic.LocalizedMessage original="unpin" locale="es" localized="desfijar"/>
+    <moqui.basic.LocalizedMessage original="unlist" locale="es" localized="quitar de la lista"/>
+    <moqui.basic.LocalizedMessage original="slow" locale="es" localized="modo lento"/>
+    <moqui.basic.LocalizedMessage original="timer" locale="es" localized="temporizador"/>
+    <moqui.basic.LocalizedMessage original="delete" locale="es" localized="eliminar"/>
+    <moqui.basic.LocalizedMessage original="restore" locale="es" localized="restaurar"/>
+    <moqui.basic.LocalizedMessage original="product" locale="es" localized="producto"/>
+    <moqui.basic.LocalizedMessage original="article" locale="es" localized="artículo"/>
+    <moqui.basic.LocalizedMessage original="narrow" locale="es" localized="restringido"/>
+    <moqui.basic.LocalizedMessage original="mute" locale="es" localized="silenciar avisos"/>
+    <moqui.basic.LocalizedMessage original="block" locale="es" localized="bloquear"/>
+    <moqui.basic.LocalizedMessage original="Search Smithy" locale="es" localized="Buscar en Smithy"/>
+    <moqui.basic.LocalizedMessage original="Edit membership" locale="es" localized="Editar la membresía"/>
+    <moqui.basic.LocalizedMessage original="moderator" locale="es" localized="moderador"/>
+    <moqui.basic.LocalizedMessage original="owner" locale="es" localized="propietario"/>
+    <moqui.basic.LocalizedMessage original="guidelines" locale="es" localized="normas"/>
+    <moqui.basic.LocalizedMessage original="invitation" locale="es" localized="invitación"/>
+    <moqui.basic.LocalizedMessage original="site" locale="es" localized="sitio"/>
+    <moqui.basic.LocalizedMessage original="category" locale="es" localized="categoría"/>
 </entity-facade-xml>

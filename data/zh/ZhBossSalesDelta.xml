@@ -43,7 +43,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A placed, approved or held order of your organization" locale="zh" localized="您组织的已下达、已批准或已暂挂订单"/>
     <moqui.basic.LocalizedMessage original="A product, or a category below, not both" locale="zh" localized="一个产品，或下方的一个类别，不能两者都填"/>
     <moqui.basic.LocalizedMessage original="A published template is not changed: start its successor, change that and publish it to replace this one." locale="zh" localized="已发布的模板不可更改：开始其后继，修改并发布它以替换这一份。"/>
-    <moqui.basic.LocalizedMessage original="A quote from ${rq.repair ? &apos;repair&apos; : &apos;request&apos;} ${requestId}" locale="zh" localized="来自${rq.repair ? &apos;维修&apos; : &apos;请求&apos;} ${requestId} 的报价"/>
+    <moqui.basic.LocalizedMessage original="A quote from ${rq.repair ? &apos;repair&apos; : &apos;request&apos;} ${requestId}" locale="zh" localized="来自${rq.repair ? 'repair' : 'request'} ${requestId} 的报价"/>
     <moqui.basic.LocalizedMessage original="A representative, a sales team or the organization itself" locale="zh" localized="一名代表、一个销售团队或组织本身"/>
     <moqui.basic.LocalizedMessage original="A sales approver" locale="zh" localized="销售审批人"/>
     <moqui.basic.LocalizedMessage original="A sales approver decides the change; then the change operator                                 applies it to the order as it is then. Customer Service cancels a remainder or substitutes a short pick." locale="zh" localized="销售审批人决定变更；然后由变更操作员按订单当时的状态应用。客户服务取消剩余部分或替代短拣商品。"/>
@@ -116,7 +116,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Create quote" locale="zh" localized="创建报价"/>
     <moqui.basic.LocalizedMessage original="Customer Service asks for the quote of a repair it will charge for. Its claim stays with Customer Service; the quote carries its products and your prices only." locale="zh" localized="客户服务请求为其将收费的维修报价。其索赔保留在客户服务；报价只包含其产品和您的单价。"/>
     <moqui.basic.LocalizedMessage original="Customer and terms" locale="zh" localized="客户和条款"/>
-    <moqui.basic.LocalizedMessage original="Customer&apos;s purchase order${qi.poRequired ? &apos; (required)&apos; : &apos;&apos;}" locale="zh" localized="客户的采购订单${qi.poRequired ? &apos;（必填）&apos; : &apos;&apos;}"/>
+    <moqui.basic.LocalizedMessage original="Customer&apos;s purchase order${qi.poRequired ? &apos; (required)&apos; : &apos;&apos;}" locale="zh" localized="客户的采购订单${qi.poRequired ? ' (required)' : ''}"/>
     <moqui.basic.LocalizedMessage original="Decline recorded · quote cancelled" locale="zh" localized="已记录拒绝 · 报价已取消"/>
     <moqui.basic.LocalizedMessage original="Decline request" locale="zh" localized="拒绝请求"/>
     <moqui.basic.LocalizedMessage original="Decline request ${requestId}" locale="zh" localized="拒绝请求 ${requestId}"/>
@@ -451,7 +451,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Propose quote ${orderId} as it is now (revision ${sq.orderRevision})? Its lines are then fixed until you revise it." locale="zh" localized="提出报价 ${orderId} 的当前内容（修订版 ${sq.orderRevision}）？在您修订之前，其行保持固定。"/>
     <moqui.basic.LocalizedMessage original="Publish new Sales defaults" locale="zh" localized="发布新的销售默认值"/>
     <moqui.basic.LocalizedMessage original="Publish template ${orderId}" locale="zh" localized="发布模板 ${orderId}"/>
-    <moqui.basic.LocalizedMessage original="Publish template ${orderId}? It is then fixed${tp.predecessorOrderId ? &apos; and replaces &apos; + tp.predecessorName + &apos; from its start&apos; : &apos;&apos;}; change it later through its successor." locale="zh" localized="发布模板 ${orderId}？发布后即固定${tp.predecessorOrderId ? &apos;，并取代 &apos; + tp.predecessorName + &apos;（自其开始日期起）&apos; : &apos;&apos;}；以后通过后续模板更改。"/>
+    <moqui.basic.LocalizedMessage original="Publish template ${orderId}? It is then fixed${tp.predecessorOrderId ? &apos; and replaces &apos; + tp.predecessorName + &apos; from its start&apos; : &apos;&apos;}; change it later through its successor." locale="zh" localized="发布模板 ${orderId}？发布后即固定${tp.predecessorOrderId ? ' and replaces ' + tp.predecessorName + ' from its start' : ''}；以后通过后续模板更改。"/>
     <moqui.basic.LocalizedMessage original="Published from" locale="zh" localized="发布起始"/>
     <moqui.basic.LocalizedMessage original="Published through" locale="zh" localized="发布至"/>
     <moqui.basic.LocalizedMessage original="Qualified ${deal.convertedText}" locale="zh" localized="已认定 ${deal.convertedText}"/>
@@ -675,4 +675,257 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="under the calculated" locale="zh" localized="低于计算的单价"/>
     <moqui.basic.LocalizedMessage original="File a subscription request for each contact of the selected accounts? Where the list has each person confirm, its confirmation message goes to them." locale="zh" localized="为所选客户账户的每个联系人提交订阅请求？如果列表要求每个人自行确认，则会向他们发送确认消息。"/>
     <moqui.basic.LocalizedMessage original="File a subscription request for each contact of the selected leads? Where the list has each person confirm, its confirmation message goes to them." locale="zh" localized="为所选线索的每个联系人提交订阅请求？如果列表要求每个人自行确认，则会向他们发送确认消息。"/>
+    <moqui.basic.LocalizedMessage original="${organizationLabel} has no base currency in its accounting preferences: amounts are in ${currencyUomId}, the currency of most of its orders (or, with none, of its invoices)." locale="zh" localized="${organizationLabel} 的会计首选项中没有本位币：金额以 ${currencyUomId} 计，即其大多数订单（没有订单时为发票）的货币。"/>
+    <moqui.basic.LocalizedMessage original="A summary of the transcript, by this organization's own model" locale="zh" localized="由本组织自己的模型生成的转写摘要"/>
+    <moqui.basic.LocalizedMessage original="A summary of the transcript, made by ${provider} outside this organization's own servers" locale="zh" localized="由 ${provider} 在本组织自有服务器之外生成的转写摘要"/>
+    <moqui.basic.LocalizedMessage original="a model" locale="zh" localized="某个模型"/>
+    <moqui.basic.LocalizedMessage original="From the call with ${fromCall.number}" locale="zh" localized="来自与 ${fromCall.number} 的通话"/>
+    <moqui.basic.LocalizedMessage original="With it" locale="zh" localized="附带"/>
+    <moqui.basic.LocalizedMessage original="Nothing more" locale="zh" localized="不附带内容"/>
+    <moqui.basic.LocalizedMessage original="The call's transcript" locale="zh" localized="通话的转写"/>
+    <moqui.basic.LocalizedMessage original="The call's transcript cannot be filed" locale="zh" localized="无法归档通话的转写"/>
+    <moqui.basic.LocalizedMessage original="Approve an order" locale="zh" localized="批准订单"/>
+    <moqui.basic.LocalizedMessage original="Release an order hold" locale="zh" localized="解除订单暂挂"/>
+    <moqui.basic.LocalizedMessage original="Store a party's contact information" locale="zh" localized="存储参与方的联系信息"/>
+    <moqui.basic.LocalizedMessage original="Order - High Priority" locale="zh" localized="订单 - 高优先级"/>
+    <moqui.basic.LocalizedMessage original="Quote to approve" locale="zh" localized="待批准的报价"/>
+    <moqui.basic.LocalizedMessage original="Quote approval decided" locale="zh" localized="报价审批已有决定"/>
+    <moqui.basic.LocalizedMessage original="Repair to quote" locale="zh" localized="待报价的维修"/>
+    <moqui.basic.LocalizedMessage original="Interest##Lead" locale="zh" localized="意向"/>
+    <moqui.basic.LocalizedMessage original="Orders by placed date (placed, approved, shipped and completed; no draft, quote, template or recurring base); invoices by invoice date (issued or written off, not cash collected). Amounts in ${currencyUomId || 'one currency'} only." locale="zh" localized="订单按下达日期（已下达、已批准、已发货和已完成；不含草稿、报价、模板或周期性订单的基础单）；发票按发票日期（已开具或已核销，而非已收现金）。金额仅限 ${currencyUomId || 'one currency'}。"/>
+    <moqui.basic.LocalizedMessage original="Agreement ${agreementId} ${ended.statusId === 'AgmStActive' ? 'ends on its new date' : 'ended'}" locale="zh" localized="协议 ${agreementId} ${ended.statusId === 'AgmStActive' ? 'ends on its new date' : 'ended'}"/>
+    <moqui.basic.LocalizedMessage original="${typeEnumId === 'SotLead' ? 'Lead' : 'Opportunity'} ${created.salesOpportunityId} created" locale="zh" localized="${typeEnumId === 'SotLead' ? 'Lead' : 'Opportunity'} ${created.salesOpportunityId} 已创建"/>
+    <moqui.basic.LocalizedMessage original="Line ${cancel === 'Y' ? 'removed' : 'saved'}" locale="zh" localized="行 ${cancel === 'Y' ? 'removed' : 'saved'}"/>
+    <moqui.basic.LocalizedMessage original="Template ${orderId} ${published.state === 'current' ? 'published' : 'scheduled'}${published.predecessorOrderId ? ' · it replaces ' + published.predecessorOrderId : ''}" locale="zh" localized="模板 ${orderId} ${published.state === 'current' ? 'published' : 'scheduled'}${published.predecessorOrderId ? ' · it replaces ' + published.predecessorOrderId : ''}"/>
+    <moqui.basic.LocalizedMessage original="${created.warnings.length} line(s) of the template need your attention: ${created.warnings.map(row =&gt; row.productId + (row.reasonCode === 'PRICE_UNAVAILABLE' ? ' has no price for this customer' : ' is not sold to this customer')).join('; ')}" locale="zh" localized="模板中有 ${created.warnings.length} 行需要您处理：${created.warnings.map(row =&gt; row.productId + (row.reasonCode === 'PRICE_UNAVAILABLE' ? ' has no price for this customer' : ' is not sold to this customer')).join('; ')}"/>
+    <moqui.basic.LocalizedMessage original="Sales records" locale="zh" localized="销售记录"/>
+    <moqui.basic.LocalizedMessage original="Contact of an account" locale="zh" localized="客户账户的联系人"/>
+    <moqui.basic.LocalizedMessage original="Activity on a deal" locale="zh" localized="交易的活动"/>
+    <moqui.basic.LocalizedMessage original="Summarize this deal" locale="zh" localized="总结此交易"/>
+    <moqui.basic.LocalizedMessage original="Draft a follow-up" locale="zh" localized="起草跟进消息"/>
+    <moqui.basic.LocalizedMessage original="What changed?" locale="zh" localized="有哪些变化？"/>
+    <moqui.basic.LocalizedMessage original="Open work for this account" locale="zh" localized="此客户账户的未完成工作"/>
+    <moqui.basic.LocalizedMessage original="Check this quote before I send it" locale="zh" localized="在我发送前检查此报价"/>
+    <moqui.basic.LocalizedMessage original="Draft the cover note" locale="zh" localized="起草附言"/>
+    <moqui.basic.LocalizedMessage original="Sales home" locale="zh" localized="销售首页"/>
+    <moqui.basic.LocalizedMessage original="New person" locale="zh" localized="新建人员"/>
+    <moqui.basic.LocalizedMessage original="Add to an account" locale="zh" localized="添加到客户账户"/>
+    <moqui.basic.LocalizedMessage original="End the contact with ${accountName}? The person is kept." locale="zh" localized="结束与 ${accountName} 的联系人关系？此人会保留。"/>
+    <moqui.basic.LocalizedMessage original="End ${name}'s contact with ${accountName}? The person is kept." locale="zh" localized="结束 ${name} 与 ${accountName} 的联系人关系？此人会保留。"/>
+    <moqui.basic.LocalizedMessage original="Marked as not duplicates" locale="zh" localized="已标记为非重复"/>
+    <moqui.basic.LocalizedMessage original="Back to accounts" locale="zh" localized="返回客户账户"/>
+    <moqui.basic.LocalizedMessage original="Mark ${name} and ${otherName} as not duplicates?" locale="zh" localized="将 ${name} 和 ${otherName} 标记为非重复？"/>
+    <moqui.basic.LocalizedMessage original="Merge ${left.name} and ${right.name} into one? This cannot be undone." locale="zh" localized="将 ${left.name} 和 ${right.name} 合并为一个？此操作无法撤销。"/>
+    <moqui.basic.LocalizedMessage original="expiring" locale="zh" localized="即将到期"/>
+    <moqui.basic.LocalizedMessage original="New recurring order" locale="zh" localized="新建定期订单"/>
+    <moqui.basic.LocalizedMessage original="Make the due order now" locale="zh" localized="立即生成到期订单"/>
+    <moqui.basic.LocalizedMessage original="Make the due order of ${baseOrderId} now? It is made once for its date." locale="zh" localized="立即生成 ${baseOrderId} 的到期订单？每个日期只生成一次。"/>
+    <moqui.basic.LocalizedMessage original="Resume recurring order ${baseOrderId}? The orders due while it was paused are not made." locale="zh" localized="恢复定期订单 ${baseOrderId}？暂停期间到期的订单不会生成。"/>
+    <moqui.basic.LocalizedMessage original="End recurring order ${baseOrderId}? No order is made after it ends." locale="zh" localized="结束定期订单 ${baseOrderId}？结束后不再生成订单。"/>
+    <moqui.basic.LocalizedMessage original="Remove the allocation to ${dimensionText}?" locale="zh" localized="移除对 ${dimensionText} 的分配？"/>
+    <moqui.basic.LocalizedMessage original="Assign the selected leads? Each is assigned on its own." locale="zh" localized="分配所选线索？每条线索单独分配。"/>
+    <moqui.basic.LocalizedMessage original="Disqualify the selected leads? Each is closed as lost with the reason, on its own." locale="zh" localized="取消所选线索的资格？每条线索会单独以丢单关闭并附上原因。"/>
+    <moqui.basic.LocalizedMessage original="Add to list (evidenced)" locale="zh" localized="添加到列表（有证据）"/>
+    <moqui.basic.LocalizedMessage original="Qualify" locale="zh" localized="认定"/>
+    <moqui.basic.LocalizedMessage original="Move the selected opportunities? Each is moved on its own." locale="zh" localized="移动所选商机？每个商机单独移动。"/>
+    <moqui.basic.LocalizedMessage original="Assign the selected opportunities? Each is assigned on its own." locale="zh" localized="分配所选商机？每个商机单独分配。"/>
+    <moqui.basic.LocalizedMessage original="Close the selected opportunities as lost? Each is closed on its own." locale="zh" localized="将所选商机以丢单关闭？每个商机单独关闭。"/>
+    <moqui.basic.LocalizedMessage original="Back to opportunities" locale="zh" localized="返回商机"/>
+    <moqui.basic.LocalizedMessage original="Close ${deal.opportunityName} with this outcome?" locale="zh" localized="以此结果关闭 ${deal.opportunityName}？"/>
+    <moqui.basic.LocalizedMessage original="Reopen ${deal.opportunityName}? Its close stays in the history." locale="zh" localized="重新打开 ${deal.opportunityName}？其关闭记录仍留在历史中。"/>
+    <moqui.basic.LocalizedMessage original="You when empty" locale="zh" localized="留空则为您自己"/>
+    <moqui.basic.LocalizedMessage original="Disqualify ${deal.opportunityName}?" locale="zh" localized="取消 ${deal.opportunityName} 的资格？"/>
+    <moqui.basic.LocalizedMessage original="Campaign: ${deal.campaignText || deal.marketingCampaignId}${deal.trackingText ? ' · tracking code ' + deal.trackingText : ''}" locale="zh" localized="营销活动：${deal.campaignText || deal.marketingCampaignId}${deal.trackingText ? ' · tracking code ' + deal.trackingText : ''}"/>
+    <moqui.basic.LocalizedMessage original="The account's contacts first" locale="zh" localized="客户账户的联系人排在前面"/>
+    <moqui.basic.LocalizedMessage original="End ${name} on the deal? The history is kept." locale="zh" localized="结束 ${name} 在此交易中的参与？历史会保留。"/>
+    <moqui.basic.LocalizedMessage original="Remove ${name} from the deal?" locale="zh" localized="从交易中移除 ${name}？"/>
+    <moqui.basic.LocalizedMessage original="Sales Summary for ${intervalCount||13} ${{d:'Days', w:'Weeks', M:'Months', q:'Quarters', y:'Years'}[interval||'w']}${thruDate ? ' thru ' + ec.l10n.format(thruDate, 'dd MMM yyyy') : ''}${maPeriods ? ' with ' + maPeriods + ' Period MA' : ''}" locale="zh" localized="销售汇总 ${intervalCount||13} ${{d:'Days', w:'Weeks', M:'Months', q:'Quarters', y:'Years'}[interval||'w']}${thruDate ? ' thru ' + ec.l10n.format(thruDate, 'dd MMM yyyy') : ''}${maPeriods ? ' with ' + maPeriods + ' Period MA' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Stores: ${selectedProductStoreList.map((it) =&gt; it.productStoreId + ': ' + it.storeName).join(', ')}" locale="zh" localized="商店：${selectedProductStoreList.map((it) =&gt; it.productStoreId + ': ' + it.storeName).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Customer Classes: ${selectedClassificationList.map((it) =&gt; it.description).join(', ')}" locale="zh" localized="客户类别：${selectedClassificationList.map((it) =&gt; it.description).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Customers: ${selectedCustomerPartyList.map((it) =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}" locale="zh" localized="客户：${selectedCustomerPartyList.map((it) =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Products: ${selectedProductList.map((it) =&gt; ec.resource.expand('ProductNameTemplate', '', it)).join(', ')}" locale="zh" localized="产品：${selectedProductList.map((it) =&gt; ec.resource.expand('ProductNameTemplate', '', it)).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Won ${report.wonCount} · Lost ${report.lostCount} · Win rate ${report.winRateText || '–'} (won over won and lost opportunities) · Disqualified leads ${report.disqualifiedCount} · Reopenings ${report.reopenCount}" locale="zh" localized="已赢 ${report.wonCount} · 丢单 ${report.lostCount} · 赢单率 ${report.winRateText || '–'}（已赢商机占已赢和丢单商机之比）· 取消资格的线索 ${report.disqualifiedCount} · 重开 ${report.reopenCount}"/>
+    <moqui.basic.LocalizedMessage original="Average time to win ${report.averageWonCycleText || '–'}; to lose ${report.averageLostCycleText || '–'}." locale="zh" localized="平均赢单用时 ${report.averageWonCycleText || '–'}；丢单用时 ${report.averageLostCycleText || '–'}。"/>
+    <moqui.basic.LocalizedMessage original="Quote exception (before it is proposed)" locale="zh" localized="报价例外（提出之前）"/>
+    <moqui.basic.LocalizedMessage original="Discount at or beyond a percent" locale="zh" localized="折扣达到或超过某百分比"/>
+    <moqui.basic.LocalizedMessage original="Total at or above an amount" locale="zh" localized="总额达到或超过某金额"/>
+    <moqui.basic.LocalizedMessage original="Price under its floor (cost and margin)" locale="zh" localized="单价低于底价（成本与毛利）"/>
+    <moqui.basic.LocalizedMessage original="End ${ruleText}? Decisions made under it keep it." locale="zh" localized="结束 ${ruleText}？依据它作出的决定会保留它。"/>
+    <moqui.basic.LocalizedMessage original="New source" locale="zh" localized="新建来源"/>
+    <moqui.basic.LocalizedMessage original="Stop offering ${description} here? Leads that name it keep it." locale="zh" localized="不再在此处提供 ${description}？已注明该来源的线索会保留它。"/>
+    <moqui.basic.LocalizedMessage original="Map a source" locale="zh" localized="映射来源"/>
+    <moqui.basic.LocalizedMessage original="End the mapping of ${utmSource}? Leads that took its source keep it." locale="zh" localized="结束 ${utmSource} 的映射？已采用其来源的线索会保留该来源。"/>
+    <moqui.basic.LocalizedMessage original="Publish new defaults" locale="zh" localized="发布新默认值"/>
+    <moqui.basic.LocalizedMessage original="End ${pipelineName}?" locale="zh" localized="结束 ${pipelineName}？"/>
+    <moqui.basic.LocalizedMessage original="Retire ${description}?" locale="zh" localized="停用 ${description}？"/>
+    <moqui.basic.LocalizedMessage original="Add sales periods" locale="zh" localized="添加销售期间"/>
+    <moqui.basic.LocalizedMessage original="Add this year's sales periods?" locale="zh" localized="添加今年的销售期间？"/>
+    <moqui.basic.LocalizedMessage original="The organization's when empty" locale="zh" localized="留空则采用组织的货币"/>
+    <moqui.basic.LocalizedMessage original="New team" locale="zh" localized="新建团队"/>
+    <moqui.basic.LocalizedMessage original="Create team" locale="zh" localized="创建团队"/>
+    <moqui.basic.LocalizedMessage original="End ${teamName}?" locale="zh" localized="结束 ${teamName}？"/>
+    <moqui.basic.LocalizedMessage original="End this membership?" locale="zh" localized="结束此成员关系？"/>
+    <moqui.basic.LocalizedMessage original="End ${description}? Deals lost for it keep it." locale="zh" localized="结束 ${description}？因此原因丢单的交易会保留它。"/>
+    <moqui.basic.LocalizedMessage original="Lead" locale="zh" localized="线索"/>
+    <moqui.basic.LocalizedMessage original="Already request for quote ${id}" locale="zh" localized="已是询价 ${id}"/>
+    <moqui.basic.LocalizedMessage original="Request for quote ${id} made from the message" locale="zh" localized="已根据消息创建询价 ${id}"/>
+    <moqui.basic.LocalizedMessage original="The organization the account belongs to" locale="zh" localized="该客户账户所属的组织"/>
+    <moqui.basic.LocalizedMessage original="You, when left empty and you work for the organization" locale="zh" localized="留空且您为该组织工作时，即为您自己"/>
+    <moqui.basic.LocalizedMessage original="The organization the customer belongs to" locale="zh" localized="该客户所属的组织"/>
+    <moqui.basic.LocalizedMessage original="Create customer" locale="zh" localized="创建客户"/>
+    <moqui.basic.LocalizedMessage original="Contact added" locale="zh" localized="已添加联系人"/>
+    <moqui.basic.LocalizedMessage original="Contact added to the account" locale="zh" localized="已将联系人添加到客户账户"/>
+    <moqui.basic.LocalizedMessage original="The contact no longer belongs to the account" locale="zh" localized="该联系人不再属于此客户账户"/>
+    <moqui.basic.LocalizedMessage original="Account manager changed" locale="zh" localized="客户经理已更改"/>
+    <moqui.basic.LocalizedMessage original="The lines priced from an agreement keep their prices when it ends." locale="zh" localized="按协议定价的行在协议结束后保留其价格。"/>
+    <moqui.basic.LocalizedMessage original="Agreement ${created.agreementId} started · add its items and parties" locale="zh" localized="协议 ${created.agreementId} 已开始 · 请添加其条目和参与方"/>
+    <moqui.basic.LocalizedMessage original="Agreement saved" locale="zh" localized="协议已保存"/>
+    <moqui.basic.LocalizedMessage original="Agreement ${agreementId} active${activated.predecessorEnded ? ' · it ends ' + activated.predecessorEnded : ''}" locale="zh" localized="协议 ${agreementId} 已生效${activated.predecessorEnded ? ' · it ends ' + activated.predecessorEnded : ''}"/>
+    <moqui.basic.LocalizedMessage original="Renewal ${renewed.agreementId} started · check it, then activate it" locale="zh" localized="续订 ${renewed.agreementId} 已开始 · 请检查后激活"/>
+    <moqui.basic.LocalizedMessage original="Document added" locale="zh" localized="已添加文档"/>
+    <moqui.basic.LocalizedMessage original="Account not available" locale="zh" localized="客户账户不可用"/>
+    <moqui.basic.LocalizedMessage original="The account does not exist, or it is not an account of your organizations." locale="zh" localized="该客户账户不存在，或不属于您的组织。"/>
+    <moqui.basic.LocalizedMessage original="A shared account: only your organizations' documents show." locale="zh" localized="共享的客户账户：仅显示您组织的单据。"/>
+    <moqui.basic.LocalizedMessage original="Find contacts" locale="zh" localized="查找联系人"/>
+    <moqui.basic.LocalizedMessage original="Shipment ${shipmentId} is not available: it does not exist, or it carries no order you see in Sales." locale="zh" localized="发货单 ${shipmentId} 不可用：它不存在，或不含您在销售中可见的订单。"/>
+    <moqui.basic.LocalizedMessage original="Shipment ${shipmentId} · ${ssh.customerName}" locale="zh" localized="发货单 ${shipmentId} · ${ssh.customerName}"/>
+    <moqui.basic.LocalizedMessage original="This shipment also carries lines of orders you do not see in Sales; they are left out." locale="zh" localized="此发货单还含有您在销售中看不到的订单行；这些行未列出。"/>
+    <moqui.basic.LocalizedMessage original="On shipment" locale="zh" localized="本发货单数量"/>
+    <moqui.basic.LocalizedMessage original="Not packed yet." locale="zh" localized="尚未装箱。"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${invoiceId} is not available: it does not exist, it bills no order you see in                                         Sales, or you do not read receivables." locale="zh" localized="发票 ${invoiceId} 不可用：它不存在、未对您在销售中可见的订单开票，或您无权查看应收账款。"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${invoiceId} · ${si.toName}" locale="zh" localized="发票 ${invoiceId} · ${si.toName}"/>
+    <moqui.basic.LocalizedMessage original="Send with pay link" locale="zh" localized="连同付款链接发送"/>
+    <moqui.basic.LocalizedMessage original="Send invoice ${invoiceId} with its pay link?" locale="zh" localized="发送发票 ${invoiceId} 及其付款链接？"/>
+    <moqui.basic.LocalizedMessage original="The email carries the pay link of your organization's Billing site when it has one." locale="zh" localized="如果您的组织有开票站点，电子邮件会附上该站点的付款链接。"/>
+    <moqui.basic.LocalizedMessage original="Payments and settlement" locale="zh" localized="付款与结算"/>
+    <moqui.basic.LocalizedMessage original="No payment applied yet." locale="zh" localized="尚未核销任何付款。"/>
+    <moqui.basic.LocalizedMessage original="Invitation for ${chosen[2]} made; send them this link, which works until ${ec.l10n.format(invited.expiresAt, 'yyyy-MM-dd')}: ${invited.invitationUrl}" locale="zh" localized="已为 ${chosen[2]} 创建邀请；请将此链接发送给对方，有效期至 ${ec.l10n.format(invited.expiresAt, 'yyyy-MM-dd')}：${invited.invitationUrl}"/>
+    <moqui.basic.LocalizedMessage original="Invite to Sales" locale="zh" localized="邀请加入销售"/>
+    <moqui.basic.LocalizedMessage original="Invite a contact to your customer quote pages" locale="zh" localized="邀请联系人访问您的客户报价页面"/>
+    <moqui.basic.LocalizedMessage original="The contact signs in to see the quotes you issue to their company and to accept them online, and nothing else." locale="zh" localized="联系人登录后可查看您向其公司出具的报价并在线接受，除此之外别无其他权限。"/>
+    <moqui.basic.LocalizedMessage original="Contact and email" locale="zh" localized="联系人与电子邮件"/>
+    <moqui.basic.LocalizedMessage original="Invite to Sales: ${salesInvite?.reason || 'not available for this contact'}" locale="zh" localized="邀请加入销售：${salesInvite?.reason || 'not available for this contact'}"/>
+    <moqui.basic.LocalizedMessage original="Stage changed" locale="zh" localized="阶段已更改"/>
+    <moqui.basic.LocalizedMessage original="Lead ${salesOpportunityId} qualified" locale="zh" localized="线索 ${salesOpportunityId} 已认定"/>
+    <moqui.basic.LocalizedMessage original="Refresh the people on this deal" locale="zh" localized="请刷新此交易的人员"/>
+    <moqui.basic.LocalizedMessage original="Activity scheduled" locale="zh" localized="活动已安排"/>
+    <moqui.basic.LocalizedMessage original="The selling organization" locale="zh" localized="销售方组织"/>
+    <moqui.basic.LocalizedMessage original="The pipeline's first stage when empty" locale="zh" localized="留空则为管道的第一阶段"/>
+    <moqui.basic.LocalizedMessage original="The owner's team when empty and they have one" locale="zh" localized="留空则为所有者的团队（如有）"/>
+    <moqui.basic.LocalizedMessage original="The organization's base currency when empty" locale="zh" localized="留空则为组织的本位币"/>
+    <moqui.basic.LocalizedMessage original="Create opportunity" locale="zh" localized="创建商机"/>
+    <moqui.basic.LocalizedMessage original="What they asked about" locale="zh" localized="对方询问的内容"/>
+    <moqui.basic.LocalizedMessage original="Existing account" locale="zh" localized="现有客户账户"/>
+    <moqui.basic.LocalizedMessage original="Leave empty for a lead with no account yet" locale="zh" localized="线索尚无客户账户时请留空"/>
+    <moqui.basic.LocalizedMessage original="Existing contact" locale="zh" localized="现有联系人"/>
+    <moqui.basic.LocalizedMessage original="A team's queue" locale="zh" localized="团队的队列"/>
+    <moqui.basic.LocalizedMessage original="The lead becomes an opportunity, the same record with its activities and files. Choose an existing account and contact, or name new ones." locale="zh" localized="线索会成为商机，仍是同一条记录，保留其活动和文件。请选择现有的客户账户和联系人，或填写新的名称。"/>
+    <moqui.basic.LocalizedMessage original="Or a new prospect" locale="zh" localized="或新的潜在客户"/>
+    <moqui.basic.LocalizedMessage original="Or a new contact: first name" locale="zh" localized="或新联系人：名字"/>
+    <moqui.basic.LocalizedMessage original="Kept when empty" locale="zh" localized="留空则保持不变"/>
+    <moqui.basic.LocalizedMessage original="Qualify this lead as an opportunity?" locale="zh" localized="将此线索认定为商机？"/>
+    <moqui.basic.LocalizedMessage original="Order ${created.orderId} created" locale="zh" localized="订单 ${created.orderId} 已创建"/>
+    <moqui.basic.LocalizedMessage original="Request for quote ${created.requestId} made" locale="zh" localized="询价 ${created.requestId} 已创建"/>
+    <moqui.basic.LocalizedMessage original="Request ${requestId} saved" locale="zh" localized="请求 ${requestId} 已保存"/>
+    <moqui.basic.LocalizedMessage original="Quote ${created.orderId} made from request ${requestId}" locale="zh" localized="已根据请求 ${requestId} 创建报价 ${created.orderId}"/>
+    <moqui.basic.LocalizedMessage original="Request ${requestId} declined; the requester is told" locale="zh" localized="请求 ${requestId} 已拒绝；已告知请求人"/>
+    <moqui.basic.LocalizedMessage original="Request ${requestId} declined" locale="zh" localized="请求 ${requestId} 已拒绝"/>
+    <moqui.basic.LocalizedMessage original="Template ${created.orderId} started · add its lines" locale="zh" localized="模板 ${created.orderId} 已开始 · 请添加其行"/>
+    <moqui.basic.LocalizedMessage original="Successor ${started.orderId} started · change it, then publish it to replace ${orderId}" locale="zh" localized="后继 ${started.orderId} 已开始 · 请修改后发布以替换 ${orderId}"/>
+    <moqui.basic.LocalizedMessage original="Template ${orderId} ended" locale="zh" localized="模板 ${orderId} 已结束"/>
+    <moqui.basic.LocalizedMessage original="Quote ${created.orderId} created" locale="zh" localized="报价 ${created.orderId} 已创建"/>
+    <moqui.basic.LocalizedMessage original="Quote saved" locale="zh" localized="报价已保存"/>
+    <moqui.basic.LocalizedMessage original="Approval asked of ${asked.notifiedCount || 0} approver(s)" locale="zh" localized="已向 ${asked.notifiedCount || 0} 位审批人请求审批"/>
+    <moqui.basic.LocalizedMessage original="Quote proposed · send it to the customer" locale="zh" localized="报价已提出 · 请发送给客户"/>
+    <moqui.basic.LocalizedMessage original="Quote withdrawn" locale="zh" localized="报价已撤回"/>
+    <moqui.basic.LocalizedMessage original="Quote reopened for changes · propose and send it again" locale="zh" localized="报价已重新打开以便修改 · 请重新提出并发送"/>
+    <moqui.basic.LocalizedMessage original="Quote ${cloned.orderId} copied from ${orderId}" locale="zh" localized="报价 ${cloned.orderId} 已从 ${orderId} 复制"/>
+    <moqui.basic.LocalizedMessage original="Not made: ${changed.failure}" locale="zh" localized="未生成：${changed.failure}"/>
+    <moqui.basic.LocalizedMessage original="Follow-up scheduled · it is in Today" locale="zh" localized="跟进已安排 · 可在“今天”中查看"/>
+    <moqui.basic.LocalizedMessage original="No accounts match" locale="zh" localized="没有匹配的客户账户"/>
+    <moqui.basic.LocalizedMessage original="No accounts yet" locale="zh" localized="还没有客户账户"/>
+    <moqui.basic.LocalizedMessage original=" · Create one with New account" locale="zh" localized=" · 用“新建账户”创建一个"/>
+    <moqui.basic.LocalizedMessage original=" · Add one with New contact" locale="zh" localized=" · 用“新建联系人”添加一个"/>
+    <moqui.basic.LocalizedMessage original="No pairs match" locale="zh" localized="没有匹配的重复对"/>
+    <moqui.basic.LocalizedMessage original="No duplicate accounts found" locale="zh" localized="未发现重复的客户账户"/>
+    <moqui.basic.LocalizedMessage original="No agreements match" locale="zh" localized="没有匹配的协议"/>
+    <moqui.basic.LocalizedMessage original="No agreements yet · Start one with New agreement" locale="zh" localized="还没有协议 · 用“新建协议”创建一个"/>
+    <moqui.basic.LocalizedMessage original="No agreements yet" locale="zh" localized="还没有协议"/>
+    <moqui.basic.LocalizedMessage original="No recurring orders match" locale="zh" localized="没有匹配的定期订单"/>
+    <moqui.basic.LocalizedMessage original="No recurring orders yet · Start one with New recurring order" locale="zh" localized="还没有定期订单 · 用“新建定期订单”创建一个"/>
+    <moqui.basic.LocalizedMessage original="No recurring orders yet" locale="zh" localized="还没有定期订单"/>
+    <moqui.basic.LocalizedMessage original=" · Create one with New order" locale="zh" localized=" · 用“新建订单”创建一个"/>
+    <moqui.basic.LocalizedMessage original=": it must be proposed, valid, and yours to send." locale="zh" localized="：它必须是已提出且有效的报价，并由您负责发送。"/>
+    <moqui.basic.LocalizedMessage original="Sending issues revision " locale="zh" localized="发送将签发该报价的修订 "/>
+    <moqui.basic.LocalizedMessage original=" of the quote and stores its PDF, " locale="zh" localized=" ，并保存其 PDF： "/>
+    <moqui.basic.LocalizedMessage original="Revision " locale="zh" localized="修订 "/>
+    <moqui.basic.LocalizedMessage original=" was issued already; this sends its stored PDF, " locale="zh" localized=" 已签发；此操作发送其已保存的 PDF： "/>
+    <moqui.basic.LocalizedMessage original=", again." locale="zh" localized="（再次发送）。"/>
+    <moqui.basic.LocalizedMessage original=", filed on the quote." locale="zh" localized="，并归档到该报价。"/>
+    <moqui.basic.LocalizedMessage original="From the organization, with its template " locale="zh" localized="由组织发出，使用其模板 "/>
+    <moqui.basic.LocalizedMessage original="; each delivery is tracked and a failed one can be sent again." locale="zh" localized="；每次投递都会被跟踪，失败的可以重新发送。"/>
+    <moqui.basic.LocalizedMessage original="Allocation removed" locale="zh" localized="分配已移除"/>
+    <moqui.basic.LocalizedMessage original="Allocation saved" locale="zh" localized="分配已保存"/>
+    <moqui.basic.LocalizedMessage original="This forecast is not available to you." locale="zh" localized="您无法查看此预测。"/>
+    <moqui.basic.LocalizedMessage original=" · rolls up to " locale="zh" localized=" · 汇总至 "/>
+    <moqui.basic.LocalizedMessage original=" · team " locale="zh" localized=" · 团队 "/>
+    <moqui.basic.LocalizedMessage original=" · tracking code " locale="zh" localized=" · 跟踪代码 "/>
+    <moqui.basic.LocalizedMessage original=" · Schedule one." locale="zh" localized=" · 请安排一项。"/>
+    <moqui.basic.LocalizedMessage original=" quotes" locale="zh" localized=" 份报价"/>
+    <moqui.basic.LocalizedMessage original=" · Make one with New request, or Create RFQ on a message in Comms" locale="zh" localized=" · 用“新建请求”创建一个，或在通信的消息上使用“创建 RFQ”"/>
+    <moqui.basic.LocalizedMessage original=" and replaces " locale="zh" localized=" ，并取代 "/>
+    <moqui.basic.LocalizedMessage original=" from its start" locale="zh" localized=" （自其开始日期起）"/>
+    <moqui.basic.LocalizedMessage original="Set aside the draft template " locale="zh" localized="搁置草稿模板 "/>
+    <moqui.basic.LocalizedMessage original="? It is never published." locale="zh" localized="？它将永不发布。"/>
+    <moqui.basic.LocalizedMessage original="End template " locale="zh" localized="结束模板 "/>
+    <moqui.basic.LocalizedMessage original="? No quote starts from it after that; quotes made from it keep their terms." locale="zh" localized="？此后不能再由其创建报价；已由其创建的报价保留原有条款。"/>
+    <moqui.basic.LocalizedMessage original=" · Create one with New quote" locale="zh" localized=" · 用“新建报价”创建一个"/>
+    <moqui.basic.LocalizedMessage original="Source offered" locale="zh" localized="来源已提供"/>
+    <moqui.basic.LocalizedMessage original="Source no longer offered" locale="zh" localized="来源不再提供"/>
+    <moqui.basic.LocalizedMessage original="Source saved" locale="zh" localized="来源已保存"/>
+    <moqui.basic.LocalizedMessage original="Mapping ended" locale="zh" localized="映射已结束"/>
+    <moqui.basic.LocalizedMessage original="Mapping added" locale="zh" localized="映射已添加"/>
+    <moqui.basic.LocalizedMessage original="Publishing would change " locale="zh" localized="发布将更改 "/>
+    <moqui.basic.LocalizedMessage original="Publishing would change nothing" locale="zh" localized="发布不会更改任何内容"/>
+    <moqui.basic.LocalizedMessage original="Pipeline ended" locale="zh" localized="管道已结束"/>
+    <moqui.basic.LocalizedMessage original="Pipeline saved" locale="zh" localized="管道已保存"/>
+    <moqui.basic.LocalizedMessage original="Stage retired" locale="zh" localized="阶段已停用"/>
+    <moqui.basic.LocalizedMessage original=" open deals moved" locale="zh" localized=" 笔未结交易已移动"/>
+    <moqui.basic.LocalizedMessage original="Stage moved" locale="zh" localized="阶段已移动"/>
+    <moqui.basic.LocalizedMessage original="Stage saved" locale="zh" localized="阶段已保存"/>
+    <moqui.basic.LocalizedMessage original=" holds " locale="zh" localized=" 包含 "/>
+    <moqui.basic.LocalizedMessage original=" open deals: choose the stage they move to. Closed deals keep it." locale="zh" localized=" 笔未结交易：请选择它们转入的阶段。已关闭的交易保留此阶段。"/>
+    <moqui.basic.LocalizedMessage original="No open deal is on " locale="zh" localized="没有未结交易处于阶段 "/>
+    <moqui.basic.LocalizedMessage original=". Closed deals keep it." locale="zh" localized="。已关闭的交易保留此阶段。"/>
+    <moqui.basic.LocalizedMessage original="Team ended" locale="zh" localized="团队已结束"/>
+    <moqui.basic.LocalizedMessage original="Team saved" locale="zh" localized="团队已保存"/>
+    <moqui.basic.LocalizedMessage original="Reason ended" locale="zh" localized="原因已结束"/>
+    <moqui.basic.LocalizedMessage original="Reason saved" locale="zh" localized="原因已保存"/>
+    <moqui.basic.LocalizedMessage original="No lost reason yet: add the first." locale="zh" localized="还没有丢单原因：请添加第一个。"/>
+    <moqui.basic.LocalizedMessage original="No lost reason yet." locale="zh" localized="还没有丢单原因。"/>
+    <moqui.basic.LocalizedMessage original="Party removed" locale="zh" localized="参与方已移除"/>
+    <moqui.basic.LocalizedMessage original="Party added" locale="zh" localized="参与方已添加"/>
+    <moqui.basic.LocalizedMessage original="Term removed" locale="zh" localized="条款已移除"/>
+    <moqui.basic.LocalizedMessage original="Item removed" locale="zh" localized="条目已移除"/>
+    <moqui.basic.LocalizedMessage original=" · it ends " locale="zh" localized=" · 并结束 "/>
+    <moqui.basic.LocalizedMessage original="ends on its new date" locale="zh" localized="将在新日期结束"/>
+    <moqui.basic.LocalizedMessage original="Closed as won" locale="zh" localized="已关闭为赢单"/>
+    <moqui.basic.LocalizedMessage original="Closed as lost" locale="zh" localized="已关闭为丢单"/>
+    <moqui.basic.LocalizedMessage original="Competitor removed" locale="zh" localized="竞争对手已移除"/>
+    <moqui.basic.LocalizedMessage original="Competitor saved" locale="zh" localized="竞争对手已保存"/>
+    <moqui.basic.LocalizedMessage original=" (required)" locale="zh" localized=" （必填）"/>
+    <moqui.basic.LocalizedMessage original="repair" locale="zh" localized="维修"/>
+    <moqui.basic.LocalizedMessage original="request" locale="zh" localized="请求"/>
+    <moqui.basic.LocalizedMessage original="saved" locale="zh" localized="已保存"/>
+    <moqui.basic.LocalizedMessage original="scheduled" locale="zh" localized="已排期"/>
+    <moqui.basic.LocalizedMessage original=" · it replaces " locale="zh" localized=" · 取代 "/>
+    <moqui.basic.LocalizedMessage original="Acceptance recorded · order " locale="zh" localized="已登记接受 · 订单 "/>
+    <moqui.basic.LocalizedMessage original="Recurring order " locale="zh" localized="定期订单 "/>
+    <moqui.basic.LocalizedMessage original=" started" locale="zh" localized=" 已开始"/>
+    <moqui.basic.LocalizedMessage original="Recurrence saved" locale="zh" localized="重复设置已保存"/>
+    <moqui.basic.LocalizedMessage original=" · next order " locale="zh" localized=" · 下一订单 "/>
+    <moqui.basic.LocalizedMessage original=" made" locale="zh" localized=" 已创建"/>
+    <moqui.basic.LocalizedMessage original="Recurrence paused" locale="zh" localized="重复已暂停"/>
+    <moqui.basic.LocalizedMessage original="Recurrence resumed" locale="zh" localized="重复已恢复"/>
+    <moqui.basic.LocalizedMessage original="Recurrence ended" locale="zh" localized="重复已结束"/>
 </entity-facade-xml>

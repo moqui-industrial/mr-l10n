@@ -167,7 +167,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Please select a Date Range" locale="zh" localized="请选择日期范围"/>
     <moqui.basic.LocalizedMessage original="Please select a Facility" locale="zh" localized="请选择设施"/>
     <moqui.basic.LocalizedMessage original="Pmnt Appl" locale="zh" localized="付款核销"/>
-    <moqui.basic.LocalizedMessage original="Pmt Applied" locale="zh" localized="已核销付款"/>
     <moqui.basic.LocalizedMessage original="Pmt Ref" locale="zh" localized="付款参考"/>
     <moqui.basic.LocalizedMessage original="Post Depreciation" locale="zh" localized="过账折旧"/>
     <moqui.basic.LocalizedMessage original="Post Invoice" locale="zh" localized="过账发票"/>
@@ -354,4 +353,365 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Apply to an invoice" locale="zh" localized="应用到发票"/>
     <moqui.basic.LocalizedMessage original="Apply credit ${creditId} to invoice ${invoiceId}?" locale="zh" localized="将贷项 ${creditId} 应用到发票 ${invoiceId}？"/>
     <moqui.basic.LocalizedMessage original="Apply credit ${creditId} to the invoice chosen?" locale="zh" localized="将贷项 ${creditId} 应用到所选发票？"/>
+    <moqui.basic.LocalizedMessage original="Overdue could not check every open invoice for an instalment or its invoice day; narrow the find to see the rest." locale="zh" localized="“已逾期”未能检查每张未结发票的分期或发票日；请缩小查找范围以查看其余。"/>
+    <moqui.basic.LocalizedMessage original="Not every asset was read: the stock has more than the report values, so its totals are a part of it." locale="zh" localized="并未读取每项资产：库存多于报表计价的数量，因此其合计只是一部分。"/>
+    <moqui.basic.LocalizedMessage original="Stock value ${ec.l10n.formatCurrency(summary.stockValue, summary.currency)}" locale="zh" localized="库存价值 ${ec.l10n.formatCurrency(summary.stockValue, summary.currency)}"/>
+    <moqui.basic.LocalizedMessage original="Inventory accounts ${ec.l10n.formatCurrency(summary.inventoryBalance, summary.currency)}" locale="zh" localized="库存账户 ${ec.l10n.formatCurrency(summary.inventoryBalance, summary.currency)}"/>
+    <moqui.basic.LocalizedMessage original="Difference ${summary.difference == null ? '' : ec.l10n.formatCurrency(summary.difference, summary.currency)}" locale="zh" localized="差额 ${summary.difference == null ? '' : ec.l10n.formatCurrency(summary.difference, summary.currency)}"/>
+    <moqui.basic.LocalizedMessage original="Stock costed in another currency than ${summary.currency} is counted in its quantity, not its value." locale="zh" localized="以 ${summary.currency} 之外的货币计成本的库存只计数量，不计价值。"/>
+    <moqui.basic.LocalizedMessage original="${summary.unpricedCount} assets hold stock with no cost, valued at none." locale="zh" localized="${summary.unpricedCount} 项资产的库存没有成本，按零计价。"/>
+    <moqui.basic.LocalizedMessage original="No stock was held on that day." locale="zh" localized="当日没有库存。"/>
+    <moqui.basic.LocalizedMessage original="Choose a fiscal period, and run the report." locale="zh" localized="选择一个会计期间，然后运行报表。"/>
+    <moqui.basic.LocalizedMessage original="Not every record was checked for ${incompleteText}: the period has more than the report reads, so the lists below are a part of them." locale="zh" localized="并未检查每条记录的 ${incompleteText}：该期间的记录多于报表读取的数量，因此下面的列表只是一部分。"/>
+    <moqui.basic.LocalizedMessage original="${invoiceType} Ledger Balance" locale="zh" localized="${invoiceType} 账面余额"/>
+    <moqui.basic.LocalizedMessage original="None." locale="zh" localized="无。"/>
+    <moqui.basic.LocalizedMessage original="Empty: every currency, each on lines of its own" locale="zh" localized="留空：所有货币，各自单独成行"/>
+    <moqui.basic.LocalizedMessage original="Account, name or owner" locale="zh" localized="账户、名称或所有者"/>
+    <moqui.basic.LocalizedMessage original="Payment approval above" locale="zh" localized="付款超出则审批"/>
+    <moqui.basic.LocalizedMessage original="The accounting settings of ${partyId} are not available" locale="zh" localized="${partyId} 的会计设置不可用"/>
+    <moqui.basic.LocalizedMessage original="GL Accounts for ${partyRole.organizationName}" locale="zh" localized="${partyRole.organizationName} 的总账账户"/>
+    <moqui.basic.LocalizedMessage original="Payment ${paymentId} is no longer tied to invoice ${takenInvoiceId}. Deliver it, then apply it to the invoice." locale="zh" localized="付款 ${paymentId} 已不再与发票 ${takenInvoiceId} 关联。请先交付，再应用到该发票。"/>
+    <moqui.basic.LocalizedMessage original="Approve ${paymentTitle}?" locale="zh" localized="批准 ${paymentTitle}？"/>
+    <moqui.basic.LocalizedMessage original="Deliver refund" locale="zh" localized="交付退款"/>
+    <moqui.basic.LocalizedMessage original="Record ${paymentTitle} as delivered today?" locale="zh" localized="将 ${paymentTitle} 记录为今天已交付？"/>
+    <moqui.basic.LocalizedMessage original="Take off invoice" locale="zh" localized="从发票中移除"/>
+    <moqui.basic.LocalizedMessage original="This payment is made for invoice ${payment.forInvoiceId}, so it is not delivered here as it is. Take it off the invoice, deliver it, then apply it to the invoice. A bill that needs an approval must have it first." locale="zh" localized="此付款针对发票 ${payment.forInvoiceId}，因此不能在此按现状交付。请将它从发票中移除，交付后再应用到该发票。需要批准的账单必须先获批准。"/>
+    <moqui.basic.LocalizedMessage original="Take off invoice ${payment.forInvoiceId}" locale="zh" localized="从发票 ${payment.forInvoiceId} 中移除"/>
+    <moqui.basic.LocalizedMessage original="Whose time a rate of no project applies to" locale="zh" localized="未指定项目的费率适用于谁的工时"/>
+    <moqui.basic.LocalizedMessage original="Budget ${budgetId}" locale="zh" localized="预算 ${budgetId}"/>
+    <moqui.basic.LocalizedMessage original="An approved budget changes by a revision with a reason: Revise on the Budget tab." locale="zh" localized="已批准的预算须通过填写原因的修订来更改：在“预算”选项卡上点击“修订”。"/>
+    <moqui.basic.LocalizedMessage original="draft amounts" locale="zh" localized="草稿金额"/>
+    <moqui.basic.LocalizedMessage original="Budget ${budgetId} variance" locale="zh" localized="预算 ${budgetId} 的差异"/>
+    <moqui.basic.LocalizedMessage original="remaining" locale="zh" localized="剩余"/>
+    <moqui.basic.LocalizedMessage original="Empty for the budget's whole period" locale="zh" localized="留空表示预算的整个期间"/>
+    <moqui.basic.LocalizedMessage original="Empty for the last" locale="zh" localized="留空表示最近一次修订"/>
+    <moqui.basic.LocalizedMessage original="No accounts in this budget." locale="zh" localized="此预算中没有账户。"/>
+    <moqui.basic.LocalizedMessage original="Revision ${revised?.revisionSeqId ?? ''}: ${revised?.changedCount ?? 0} amounts changed" locale="zh" localized="修订 ${revised?.revisionSeqId ?? ''}：已更改 ${revised?.changedCount ?? 0} 个金额"/>
+    <moqui.basic.LocalizedMessage original="Budget ${budgetId} not found" locale="zh" localized="未找到预算 ${budgetId}"/>
+    <moqui.basic.LocalizedMessage original="Budget ${budgetId}${budget?.description ? ': ' + budget.description : ''}" locale="zh" localized="预算 ${budgetId}${budget?.description ? ': ' + budget.description : ''}"/>
+    <moqui.basic.LocalizedMessage original="Approve ${budgetTitle} for ${ec.l10n.formatCurrency(budgetTotal, budget.currencyUomId)}?" locale="zh" localized="批准 ${budgetTitle}，金额 ${ec.l10n.formatCurrency(budgetTotal, budget.currencyUomId)}？"/>
+    <moqui.basic.LocalizedMessage original="An account's total and its periods' amounts; an empty amount is left as it is, and the periods add up to the total." locale="zh" localized="账户的总额及其各期间金额；留空的金额保持不变，各期间之和等于总额。"/>
+    <moqui.basic.LocalizedMessage original="Periods of" locale="zh" localized="期间划分"/>
+    <moqui.basic.LocalizedMessage original="Revisions ${revisionList.length}" locale="zh" localized="修订 ${revisionList.length}"/>
+    <moqui.basic.LocalizedMessage original="New Budget" locale="zh" localized="新建预算"/>
+    <moqui.basic.LocalizedMessage original="Budget Type Enum ID" locale="zh" localized="预算类型"/>
+    <moqui.basic.LocalizedMessage original="Financial account ${finAccountId} not found" locale="zh" localized="未找到金融账户 ${finAccountId}"/>
+    <moqui.basic.LocalizedMessage original="Financial account ${financialAccount?.finAccountName || finAccountId}" locale="zh" localized="金融账户 ${financialAccount?.finAccountName || finAccountId}"/>
+    <moqui.basic.LocalizedMessage original="financial account ${finAccountId}" locale="zh" localized="金融账户 ${finAccountId}"/>
+    <moqui.basic.LocalizedMessage original="Full history PDF" locale="zh" localized="完整历史 PDF"/>
+    <moqui.basic.LocalizedMessage original="Status history ${statusHistoryList.length}" locale="zh" localized="状态历史 ${statusHistoryList.length}"/>
+    <moqui.basic.LocalizedMessage original="Financial account ${finAccountId}" locale="zh" localized="金融账户 ${finAccountId}"/>
+    <moqui.basic.LocalizedMessage original="Add Adjustment" locale="zh" localized="添加调整"/>
+    <moqui.basic.LocalizedMessage original="Performed By User ID" locale="zh" localized="执行人"/>
+    <moqui.basic.LocalizedMessage original="New Financial Account" locale="zh" localized="新建金融账户"/>
+    <moqui.basic.LocalizedMessage original="Freeze" locale="zh" localized="冻结"/>
+    <moqui.basic.LocalizedMessage original="Fin Account Code" locale="zh" localized="账户代码"/>
+    <moqui.basic.LocalizedMessage original="Fin Account Name" locale="zh" localized="账户名称"/>
+    <moqui.basic.LocalizedMessage original="Actual Balance" locale="zh" localized="实际余额"/>
+    <moqui.basic.LocalizedMessage original="Journal ${reviewGlJournalId} reviewed: post its entries that passed" locale="zh" localized="日记账 ${reviewGlJournalId} 已复核：请将通过的分录过账"/>
+    <moqui.basic.LocalizedMessage original="New Journal" locale="zh" localized="新建日记账"/>
+    <moqui.basic.LocalizedMessage original="Gl Journal Name" locale="zh" localized="日记账名称"/>
+    <moqui.basic.LocalizedMessage original="Gl Journal Type Enum ID" locale="zh" localized="日记账类型"/>
+    <moqui.basic.LocalizedMessage original="Find Transaction Link" locale="zh" localized="查找交易"/>
+    <moqui.basic.LocalizedMessage original="GL account ${glAccountId} not found" locale="zh" localized="未找到总账账户 ${glAccountId}"/>
+    <moqui.basic.LocalizedMessage original="GL account ${glAccount?.accountCode || glAccountId}${glAccount?.accountName ? ': ' + glAccount.accountName : ''}" locale="zh" localized="总账账户 ${glAccount?.accountCode || glAccountId}${glAccount?.accountName ? ': ' + glAccount.accountName : ''}"/>
+    <moqui.basic.LocalizedMessage original="no posting" locale="zh" localized="不可过账"/>
+    <moqui.basic.LocalizedMessage original="posting" locale="zh" localized="可过账"/>
+    <moqui.basic.LocalizedMessage original="organizations" locale="zh" localized="个组织"/>
+    <moqui.basic.LocalizedMessage original="This account is not assigned to an organization you work in: it is changed where it is assigned." locale="zh" localized="此账户未分配给您工作的组织：请在其分配到的组织中更改。"/>
+    <moqui.basic.LocalizedMessage original="Assign to organization" locale="zh" localized="分配给组织"/>
+    <moqui.basic.LocalizedMessage original="Lines need a facility" locale="zh" localized="行须填写设施"/>
+    <moqui.basic.LocalizedMessage original="Lines need a cost centre" locale="zh" localized="行须填写成本中心"/>
+    <moqui.basic.LocalizedMessage original="Organizations ${assignmentList.length}" locale="zh" localized="组织 ${assignmentList.length}"/>
+    <moqui.basic.LocalizedMessage original="Empty for no end" locale="zh" localized="留空表示无结束日期"/>
+    <moqui.basic.LocalizedMessage original="Account code or name" locale="zh" localized="账户代码或名称"/>
+    <moqui.basic.LocalizedMessage original="New GL Account" locale="zh" localized="新建总账账户"/>
+    <moqui.basic.LocalizedMessage original="Current Due" locale="zh" localized="未到期"/>
+    <moqui.basic.LocalizedMessage original="Period1" locale="zh" localized="期间 1"/>
+    <moqui.basic.LocalizedMessage original="Period2" locale="zh" localized="期间 2"/>
+    <moqui.basic.LocalizedMessage original="Period3" locale="zh" localized="期间 3"/>
+    <moqui.basic.LocalizedMessage original="Period4" locale="zh" localized="期间 4"/>
+    <moqui.basic.LocalizedMessage original="Period Remaining" locale="zh" localized="其余期间"/>
+    <moqui.basic.LocalizedMessage original="Total Due" locale="zh" localized="欠款总额"/>
+    <moqui.basic.LocalizedMessage original="Applied ${ec.l10n.formatCurrency(creditApplied.amountApplied, null)} of credit ${invoiceId} to invoice ${toInvoiceId}" locale="zh" localized="已将贷项 ${invoiceId} 中的 ${ec.l10n.formatCurrency(creditApplied.amountApplied, null)} 核销到发票 ${toInvoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Email message ${emailMessageId ?? ''} not found for this invoice" locale="zh" localized="未找到此发票的电子邮件消息 ${emailMessageId ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${invoiceId} not found" locale="zh" localized="未找到发票 ${invoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${invoiceId}${otherPartyDetail ? ' · ' + otherPartyName : ''}" locale="zh" localized="发票 ${invoiceId}${otherPartyDetail ? ' · ' + otherPartyName : ''}"/>
+    <moqui.basic.LocalizedMessage original="Holds (${openInvoiceHolds.length})" locale="zh" localized="暂挂（${openInvoiceHolds.length}）"/>
+    <moqui.basic.LocalizedMessage original="Back to draft" locale="zh" localized="退回草稿"/>
+    <moqui.basic.LocalizedMessage original="Cancel with payments" locale="zh" localized="连同付款一起取消"/>
+    <moqui.basic.LocalizedMessage original="Cancel ${invoiceTitle} and cancel or void its payments, reversing their postings?" locale="zh" localized="取消 ${invoiceTitle}，取消或作废其付款，并冲销相应过账？"/>
+    <moqui.basic.LocalizedMessage original="Reinstate" locale="zh" localized="恢复"/>
+    <moqui.basic.LocalizedMessage original="Hold bill" locale="zh" localized="暂挂账单"/>
+    <moqui.basic.LocalizedMessage original="What was resolved, for the releaser" locale="zh" localized="已解决的问题，供解除暂挂的人参考"/>
+    <moqui.basic.LocalizedMessage original="Comma separated; the customer's billing addresses when empty" locale="zh" localized="以逗号分隔；留空则使用客户的账单电子邮件地址"/>
+    <moqui.basic.LocalizedMessage original="Past due email" locale="zh" localized="逾期催款邮件"/>
+    <moqui.basic.LocalizedMessage original="Days Since Last Past Due Email" locale="zh" localized="距上次逾期催款邮件的天数"/>
+    <moqui.basic.LocalizedMessage original="Message history" locale="zh" localized="消息历史"/>
+    <moqui.basic.LocalizedMessage original="Split over the lines (each on its account)" locale="zh" localized="分摊到各行（每行记入其账户）"/>
+    <moqui.basic.LocalizedMessage original="At most what the earlier credits leave of the total" locale="zh" localized="最多为总额减去先前贷项后的余额"/>
+    <moqui.basic.LocalizedMessage original="Record payment" locale="zh" localized="登记付款"/>
+    <moqui.basic.LocalizedMessage original="Reverse invoice" locale="zh" localized="冲销发票"/>
+    <moqui.basic.LocalizedMessage original="Found invoice(s) with same Reference Number: ${dupInvoiceList.map((dup) =&gt; dup.invoiceId).join(', ')}" locale="zh" localized="找到参考号相同的发票：${dupInvoiceList.map((dup) =&gt; dup.invoiceId).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Payments ${paymentApplicationList?.length ?? 0} · applied ${ec.l10n.formatCurrency(appliedPaymentsTotal, invoice.currencyUomId)} · unpaid ${ec.l10n.formatCurrency(unpaidTotal, invoice.currencyUomId)}" locale="zh" localized="付款 ${paymentApplicationList?.length ?? 0} · 已核销 ${ec.l10n.formatCurrency(appliedPaymentsTotal, invoice.currencyUomId)} · 未付 ${ec.l10n.formatCurrency(unpaidTotal, invoice.currencyUomId)}"/>
+    <moqui.basic.LocalizedMessage original="Promised order payments ${orderPromisedPaymentList.length}" locale="zh" localized="订单已承诺付款 ${orderPromisedPaymentList.length}"/>
+    <moqui.basic.LocalizedMessage original="Applicable payments ${unappliedPaymentInfoList.length}" locale="zh" localized="可核销付款 ${unappliedPaymentInfoList.length}"/>
+    <moqui.basic.LocalizedMessage original="Applicable unpaid invoices ${unpaidInvoiceInfoList.length}" locale="zh" localized="可核销的未付发票 ${unpaidInvoiceInfoList.length}"/>
+    <moqui.basic.LocalizedMessage original="Files ${contentList.length}" locale="zh" localized="文件 ${contentList.length}"/>
+    <moqui.basic.LocalizedMessage original="Deliveries ${deliveryList.length}" locale="zh" localized="投递 ${deliveryList.length}"/>
+    <moqui.basic.LocalizedMessage original="Emails ${emailMessageList.length}" locale="zh" localized="电子邮件 ${emailMessageList.length}"/>
+    <moqui.basic.LocalizedMessage original="GL transactions ${acctgTransList.length}" locale="zh" localized="总账交易 ${acctgTransList.length}"/>
+    <moqui.basic.LocalizedMessage original="Apply Invoice to Order" locale="zh" localized="将发票关联到订单"/>
+    <moqui.basic.LocalizedMessage original="Apply Item to Order" locale="zh" localized="将明细关联到订单"/>
+    <moqui.basic.LocalizedMessage original="Apply Invoice to Shipment" locale="zh" localized="将发票关联到发货单"/>
+    <moqui.basic.LocalizedMessage original="Apply Item to Shipment" locale="zh" localized="将明细关联到发货单"/>
+    <moqui.basic.LocalizedMessage original="The PDF of invoice ${invoiceId} is not in this print batch" locale="zh" localized="发票 ${invoiceId} 的 PDF 不在此打印批次中"/>
+    <moqui.basic.LocalizedMessage original="Id, ref or party" locale="zh" localized="ID、参考号或参与方"/>
+    <moqui.basic.LocalizedMessage original="Invoice, their ref or party" locale="zh" localized="发票、对方参考号或参与方"/>
+    <moqui.basic.LocalizedMessage original="Bill a receipt" locale="zh" localized="为收货录入账单"/>
+    <moqui.basic.LocalizedMessage original="A delivered receipt of a supplier with stock not yet billed" locale="zh" localized="供应商已交付的收货，其中仍有未开账单的库存"/>
+    <moqui.basic.LocalizedMessage original="New Payable" locale="zh" localized="新建应付发票"/>
+    <moqui.basic.LocalizedMessage original="New Receivable" locale="zh" localized="新建应收发票"/>
+    <moqui.basic.LocalizedMessage original="Project Client Invoice" locale="zh" localized="项目客户发票"/>
+    <moqui.basic.LocalizedMessage original="Project Worker Invoice" locale="zh" localized="项目作业人员发票"/>
+    <moqui.basic.LocalizedMessage original="Printed (${printedRows.length})" locale="zh" localized="已打印（${printedRows.length}）"/>
+    <moqui.basic.LocalizedMessage original="Invoice ${printedRow.invoiceId} PDF" locale="zh" localized="发票 ${printedRow.invoiceId} 的 PDF"/>
+    <moqui.basic.LocalizedMessage original="Send for Approval" locale="zh" localized="送审"/>
+    <moqui.basic.LocalizedMessage original="In each invoice's email, above the invoice" locale="zh" localized="显示在每张发票邮件中发票的上方"/>
+    <moqui.basic.LocalizedMessage original="Send the selected customer invoices to their billing addresses?" locale="zh" localized="将所选客户发票发送到其账单电子邮件地址？"/>
+    <moqui.basic.LocalizedMessage original="Hold the Selected Bills" locale="zh" localized="暂挂所选账单"/>
+    <moqui.basic.LocalizedMessage original="Hold Bills" locale="zh" localized="暂挂账单"/>
+    <moqui.basic.LocalizedMessage original="Cancel the Selected Invoices" locale="zh" localized="取消所选发票"/>
+    <moqui.basic.LocalizedMessage original="Cancel Invoices" locale="zh" localized="取消发票"/>
+    <moqui.basic.LocalizedMessage original="Only with something to pay" locale="zh" localized="仅显示有待付金额的"/>
+    <moqui.basic.LocalizedMessage original="Unpaid and past its due date" locale="zh" localized="未付且已过到期日"/>
+    <moqui.basic.LocalizedMessage original="Unpaid and due within a week" locale="zh" localized="未付且一周内到期"/>
+    <moqui.basic.LocalizedMessage original="Bills with an open hold" locale="zh" localized="有未解除暂挂的账单"/>
+    <moqui.basic.LocalizedMessage original="Applied Payments Total" locale="zh" localized="已核销付款合计"/>
+    <moqui.basic.LocalizedMessage original="Receipt ${shipmentId ?? ''} is not a delivered receipt with stock to bill" locale="zh" localized="收货 ${shipmentId ?? ''} 不是有待开账单库存的已交付收货"/>
+    <moqui.basic.LocalizedMessage original="Draft bill ${invoiceId} from the accepted quantity of receipt ${shipmentId}" locale="zh" localized="已按收货 ${shipmentId} 的接收数量生成账单草稿 ${invoiceId}"/>
+    <moqui.basic.LocalizedMessage original="Receipts received, not billed" locale="zh" localized="已收货、未开账单的收货"/>
+    <moqui.basic.LocalizedMessage original="Receipt, order or supplier" locale="zh" localized="收货、订单或供应商"/>
+    <moqui.basic.LocalizedMessage original="Receipt id, order id or supplier" locale="zh" localized="收货 ID、订单 ID 或供应商"/>
+    <moqui.basic.LocalizedMessage original="These statements were sent before; nothing was sent again" locale="zh" localized="这些对账单先前已发送；未重复发送"/>
+    <moqui.basic.LocalizedMessage original="No statement to send for this selection" locale="zh" localized="此选择没有可发送的对账单"/>
+    <moqui.basic.LocalizedMessage original="no organization" locale="zh" localized="无组织"/>
+    <moqui.basic.LocalizedMessage original="every customer with an open balance" locale="zh" localized="所有有未结余额的客户"/>
+    <moqui.basic.LocalizedMessage original="statements" locale="zh" localized="份对账单"/>
+    <moqui.basic.LocalizedMessage original="Empty for every customer with an open balance" locale="zh" localized="留空表示所有有未结余额的客户"/>
+    <moqui.basic.LocalizedMessage original="The aging is as of this day; the balances are today's" locale="zh" localized="账龄截至此日；余额为今日余额"/>
+    <moqui.basic.LocalizedMessage original="Zero balances" locale="zh" localized="零余额"/>
+    <moqui.basic.LocalizedMessage original="Empty for each customer's billing addresses" locale="zh" localized="留空则使用各客户的账单电子邮件地址"/>
+    <moqui.basic.LocalizedMessage original="Send ${statementRows.length} statements" locale="zh" localized="发送 ${statementRows.length} 份对账单"/>
+    <moqui.basic.LocalizedMessage original="Email these statements now?" locale="zh" localized="现在通过电子邮件发送这些对账单？"/>
+    <moqui.basic.LocalizedMessage original="no billing address" locale="zh" localized="无账单地址"/>
+    <moqui.basic.LocalizedMessage original="The accounting settings of ${partyId} are not available: not an organization you work in" locale="zh" localized="${partyId} 的会计设置不可用：不是您工作的组织"/>
+    <moqui.basic.LocalizedMessage original="The accounting settings of ${organizationPartyId} are not available here: these are ${partyId}'s" locale="zh" localized="${organizationPartyId} 的会计设置在此不可用：此处为 ${partyId} 的设置"/>
+    <moqui.basic.LocalizedMessage original="Accounting settings of ${partyId}" locale="zh" localized="${partyId} 的会计设置"/>
+    <moqui.basic.LocalizedMessage original="${uomId} - ${description} - Local Currency Amounts are calculated for each GL Transaction IF a current exchange rate is set in a UomConversion record between Base Currency and Local Currency" locale="zh" localized="${uomId} - ${description} - 仅当 UomConversion 记录中设有基础货币与本地货币之间的当前汇率时，才会为每笔总账交易计算本地货币金额"/>
+    <moqui.basic.LocalizedMessage original="Each entry is checked before it posts (open period, posting accounts, balance); one that fails waits in the error journal" locale="zh" localized="每笔分录过账前都会检查（期间已打开、账户可过账、借贷平衡）；未通过的留在错误日记账中"/>
+    <moqui.basic.LocalizedMessage original="A line needs the facility and cost centre its account's assignment requires" locale="zh" localized="行须填写其账户分配所要求的设施和成本中心"/>
+    <moqui.basic.LocalizedMessage original="A customer invoice is approved before it is finalized (a bill always is)" locale="zh" localized="客户发票须先批准才能定稿（账单始终如此）"/>
+    <moqui.basic.LocalizedMessage original="The largest write-off or linked credit, in the base currency, made without an approver; empty or 0 for none" locale="zh" localized="无需审批人即可进行的最大核销或关联贷项金额，以基础货币计；留空或 0 表示不允许"/>
+    <moqui.basic.LocalizedMessage original="This mapping exists already: change it in its row" locale="zh" localized="此映射已存在：请在其所在行更改"/>
+    <moqui.basic.LocalizedMessage original="Add Asset Type Mapping" locale="zh" localized="添加资产类型映射"/>
+    <moqui.basic.LocalizedMessage original="Add GL Account" locale="zh" localized="添加总账账户"/>
+    <moqui.basic.LocalizedMessage original="Empty for now, or the date the account had" locale="zh" localized="留空表示现在，或采用该账户原有的日期"/>
+    <moqui.basic.LocalizedMessage original="Needs facility" locale="zh" localized="需要设施"/>
+    <moqui.basic.LocalizedMessage original="Empty: as the account had it, else No" locale="zh" localized="留空：沿用该账户原有的设置，否则为“否”"/>
+    <moqui.basic.LocalizedMessage original="Needs cost centre" locale="zh" localized="需要成本中心"/>
+    <moqui.basic.LocalizedMessage original="Gl Account Class Enum ID" locale="zh" localized="总账账户分类"/>
+    <moqui.basic.LocalizedMessage original="End the assignment today" locale="zh" localized="今天结束此分配"/>
+    <moqui.basic.LocalizedMessage original="Add Invoice Type Mapping" locale="zh" localized="添加发票类型映射"/>
+    <moqui.basic.LocalizedMessage original="Add From Missing Invoice Types" locale="zh" localized="从缺少的发票类型中添加"/>
+    <moqui.basic.LocalizedMessage original="Add Item Type Account" locale="zh" localized="添加明细类型账户"/>
+    <moqui.basic.LocalizedMessage original="Add From Missing Item Types" locale="zh" localized="从缺少的明细类型中添加"/>
+    <moqui.basic.LocalizedMessage original="Add Payment Type Account" locale="zh" localized="添加付款类型账户"/>
+    <moqui.basic.LocalizedMessage original="Add From Missing Payment Types" locale="zh" localized="从缺少的付款类型中添加"/>
+    <moqui.basic.LocalizedMessage original="Missing Mappings" locale="zh" localized="缺少的映射"/>
+    <moqui.basic.LocalizedMessage original="Choose an account type or an item type to map" locale="zh" localized="请选择要映射的账户类型或明细类型"/>
+    <moqui.basic.LocalizedMessage original="Posting: ${missingList.length} missing mappings · ${errorList.length} entries in the error journal" locale="zh" localized="过账：缺少 ${missingList.length} 个映射 · 错误日记账中有 ${errorList.length} 笔分录"/>
+    <moqui.basic.LocalizedMessage original="Missing mappings ${missingList.length}" locale="zh" localized="缺少的映射 ${missingList.length}"/>
+    <moqui.basic.LocalizedMessage original="Map ${description}" locale="zh" localized="映射 ${description}"/>
+    <moqui.basic.LocalizedMessage original="GL account" locale="zh" localized="总账账户"/>
+    <moqui.basic.LocalizedMessage original="Error journal ${errorList.length}" locale="zh" localized="错误日记账 ${errorList.length}"/>
+    <moqui.basic.LocalizedMessage original="Bank Files" locale="zh" localized="银行文件"/>
+    <moqui.basic.LocalizedMessage original="Bank files ${paymentMethod?.description || paymentMethodId}" locale="zh" localized="银行文件 ${paymentMethod?.description || paymentMethodId}"/>
+    <moqui.basic.LocalizedMessage original="Bank files · ${paymentMethod?.description || paymentMethodId}${ownerDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', ownerDetail) : ''}" locale="zh" localized="银行文件 · ${paymentMethod?.description || paymentMethodId}${ownerDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', ownerDetail) : ''}"/>
+    <moqui.basic.LocalizedMessage original="Other bank accounts" locale="zh" localized="其他银行账户"/>
+    <moqui.basic.LocalizedMessage original="Bank Lines" locale="zh" localized="银行行"/>
+    <moqui.basic.LocalizedMessage original="Bank lines ${paymentMethod?.description || paymentMethodId}" locale="zh" localized="银行行 ${paymentMethod?.description || paymentMethodId}"/>
+    <moqui.basic.LocalizedMessage original="Bank lines · ${paymentMethod?.description || paymentMethodId}${ownerDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', ownerDetail) : ''}" locale="zh" localized="银行行 · ${paymentMethod?.description || paymentMethodId}${ownerDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', ownerDetail) : ''}"/>
+    <moqui.basic.LocalizedMessage original="Checks Pdf" locale="zh" localized="支票 PDF"/>
+    <moqui.basic.LocalizedMessage original="Details Pdf" locale="zh" localized="明细 PDF"/>
+    <moqui.basic.LocalizedMessage original="Why the checks are delivered; Check sent when empty" locale="zh" localized="支票交付的原因；留空则为“支票已寄出”"/>
+    <moqui.basic.LocalizedMessage original="Payment ${paymentId}${otherPartyDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', otherPartyDetail) : ''}" locale="zh" localized="付款 ${paymentId}${otherPartyDetail ? ' · ' + ec.resource.expand('PartyNameTemplate', '', otherPartyDetail) : ''}"/>
+    <moqui.basic.LocalizedMessage original="The bank's or the counterparty's reference" locale="zh" localized="银行或交易对手的参考号"/>
+    <moqui.basic.LocalizedMessage original="Deliver ${paymentTitle}" locale="zh" localized="交付 ${paymentTitle}"/>
+    <moqui.basic.LocalizedMessage original="Cleared on" locale="zh" localized="清算日期"/>
+    <moqui.basic.LocalizedMessage original="The bank's reference for the cleared payment" locale="zh" localized="银行对已清算付款的参考号"/>
+    <moqui.basic.LocalizedMessage original="Confirm ${paymentTitle}" locale="zh" localized="确认 ${paymentTitle}"/>
+    <moqui.basic.LocalizedMessage original="Cancel ${paymentTitle}" locale="zh" localized="取消 ${paymentTitle}"/>
+    <moqui.basic.LocalizedMessage original="Void ${paymentTitle}" locale="zh" localized="作废 ${paymentTitle}"/>
+    <moqui.basic.LocalizedMessage original="Void ${paymentTitle}, unapplying it and reversing its postings?" locale="zh" localized="作废 ${paymentTitle}，撤销其核销并冲销相应过账？"/>
+    <moqui.basic.LocalizedMessage original="Cancel with invoices" locale="zh" localized="连同发票一起取消"/>
+    <moqui.basic.LocalizedMessage original="Cancel the payment and its invoices" locale="zh" localized="取消付款及其发票"/>
+    <moqui.basic.LocalizedMessage original="${['PmntAuthorized', 'PmntDelivered'].includes(statusId) ? 'Void' : 'Cancel'} ${paymentTitle} and cancel invoice ${Array.from(invoiceIdSet ?? []).join(', ')} with their payments, reversing their postings?" locale="zh" localized="${['PmntAuthorized', 'PmntDelivered'].includes(statusId) ? 'Void' : 'Cancel'} ${paymentTitle}，取消发票 ${Array.from(invoiceIdSet ?? []).join(', ')} 及其付款，并冲销相应过账？"/>
+    <moqui.basic.LocalizedMessage original="Gateway Capture" locale="zh" localized="网关请款"/>
+    <moqui.basic.LocalizedMessage original="Gateway Refund" locale="zh" localized="网关退款"/>
+    <moqui.basic.LocalizedMessage original="Set Refund For Payment" locale="zh" localized="设置付款的退款"/>
+    <moqui.basic.LocalizedMessage original="Process Gateway Refund" locale="zh" localized="处理网关退款"/>
+    <moqui.basic.LocalizedMessage original="Original amount" locale="zh" localized="原始金额"/>
+    <moqui.basic.LocalizedMessage original="Refund payments ${refundPaymentList.length}" locale="zh" localized="退款付款 ${refundPaymentList.length}"/>
+    <moqui.basic.LocalizedMessage original="Applications ${paymentApplicationList?.length ?? 0} · applied ${ec.l10n.formatCurrency(appliedTotal, payment.amountUomId)} · unapplied ${ec.l10n.formatCurrency(unappliedTotal, payment.amountUomId)}" locale="zh" localized="核销 ${paymentApplicationList?.length ?? 0} · 已核销 ${ec.l10n.formatCurrency(appliedTotal, payment.amountUomId)} · 未核销 ${ec.l10n.formatCurrency(unappliedTotal, payment.amountUomId)}"/>
+    <moqui.basic.LocalizedMessage original="Gateway responses ${gatewayResponseList.length}" locale="zh" localized="网关响应 ${gatewayResponseList.length}"/>
+    <moqui.basic.LocalizedMessage original="${transferred.alreadyApplied ? 'Already transferred' : 'Transferred'} ${ec.l10n.formatCurrency(transferred.totalAmount, transferred.currencyUomId)}: payment ${paymentId}" locale="zh" localized="${transferred.alreadyApplied ? 'Already transferred' : 'Transferred'} ${ec.l10n.formatCurrency(transferred.totalAmount, transferred.currencyUomId)}：付款 ${paymentId}"/>
+    <moqui.basic.LocalizedMessage original="Payment, its reference or party" locale="zh" localized="付款、其参考号或参与方"/>
+    <moqui.basic.LocalizedMessage original="New Incoming Payment" locale="zh" localized="新建收款"/>
+    <moqui.basic.LocalizedMessage original="New Outgoing Payment" locale="zh" localized="新建付款"/>
+    <moqui.basic.LocalizedMessage original="Transfer between accounts" locale="zh" localized="账户间转账"/>
+    <moqui.basic.LocalizedMessage original="From account" locale="zh" localized="转出账户"/>
+    <moqui.basic.LocalizedMessage original="To account" locale="zh" localized="转入账户"/>
+    <moqui.basic.LocalizedMessage original="The bank's reference of the transfer, at most 60 characters" locale="zh" localized="银行的转账参考号，最多 60 个字符"/>
+    <moqui.basic.LocalizedMessage original="The transfer review is no longer open (confirmed, expired or not yours): enter the transfer again." locale="zh" localized="该转账复核已关闭（已确认、已过期或不属于您）：请重新输入转账。"/>
+    <moqui.basic.LocalizedMessage original="${transferReview.maskedMethods?.from?.label ?? ''} → ${transferReview.maskedMethods?.to?.label ?? ''}: ${ec.l10n.formatCurrency(transferReview.principalAmount, transferReview.currencyUomId)} on ${transferReview.accountingDateText ?? ''}" locale="zh" localized="${transferReview.maskedMethods?.from?.label ?? ''} → ${transferReview.maskedMethods?.to?.label ?? ''}：${ec.l10n.formatCurrency(transferReview.principalAmount, transferReview.currencyUomId)}，日期 ${transferReview.accountingDateText ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="Reference ${transferReview.referenceNumber ?? ''}: ${transferReview.reason ?? ''}" locale="zh" localized="参考号 ${transferReview.referenceNumber ?? ''}：${transferReview.reason ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="Checks &amp; files" locale="zh" localized="支票与文件"/>
+    <moqui.basic.LocalizedMessage original="Cancel the Selected Payments" locale="zh" localized="取消所选付款"/>
+    <moqui.basic.LocalizedMessage original="Cancel Payments" locale="zh" localized="取消付款"/>
+    <moqui.basic.LocalizedMessage original="Only not all applied" locale="zh" localized="仅未全部核销的"/>
+    <moqui.basic.LocalizedMessage original="Only refunds" locale="zh" localized="仅退款"/>
+    <moqui.basic.LocalizedMessage original="Our Payment Method" locale="zh" localized="我方付款方式"/>
+    <moqui.basic.LocalizedMessage original="Our payment method" locale="zh" localized="我方付款方式"/>
+    <moqui.basic.LocalizedMessage original="Unapplied Total" locale="zh" localized="未核销合计"/>
+    <moqui.basic.LocalizedMessage original="Field Descriptions" locale="zh" localized="字段说明"/>
+    <moqui.basic.LocalizedMessage original="Asset Issuance ID" locale="zh" localized="资产发出"/>
+    <moqui.basic.LocalizedMessage original="Acctg Trans Type Enum ID" locale="zh" localized="会计交易类型"/>
+    <moqui.basic.LocalizedMessage original="Debit Credit Flag" locale="zh" localized="借方或贷方"/>
+    <moqui.basic.LocalizedMessage original="Partner Ledger" locale="zh" localized="对方总账"/>
+    <moqui.basic.LocalizedMessage original="parties" locale="zh" localized="个参与方"/>
+    <moqui.basic.LocalizedMessage original="Customers (receivable)" locale="zh" localized="客户（应收）"/>
+    <moqui.basic.LocalizedMessage original="Suppliers (payable)" locale="zh" localized="供应商（应付）"/>
+    <moqui.basic.LocalizedMessage original="Empty for every party" locale="zh" localized="留空表示所有参与方"/>
+    <moqui.basic.LocalizedMessage original="A fiscal period, or the days below" locale="zh" localized="会计期间，或下方的日期"/>
+    <moqui.basic.LocalizedMessage original="Over 5,000 lines: the balances are left out. ${report.out.incompleteReason ?? ''}" locale="zh" localized="超过 5,000 行：不显示余额。${report.out.incompleteReason ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="No movements for this selection." locale="zh" localized="此选择没有发生额。"/>
+    <moqui.basic.LocalizedMessage original="Cash Flow" locale="zh" localized="现金流量"/>
+    <moqui.basic.LocalizedMessage original="Account Ledger" locale="zh" localized="账户明细账"/>
+    <moqui.basic.LocalizedMessage original="Account Balance History" locale="zh" localized="账户余额历史"/>
+    <moqui.basic.LocalizedMessage original="Trial Balance" locale="zh" localized="试算平衡表"/>
+    <moqui.basic.LocalizedMessage original="Posted Amount Summary" locale="zh" localized="已过账金额汇总"/>
+    <moqui.basic.LocalizedMessage original="Posted Balance Summary" locale="zh" localized="已过账余额汇总"/>
+    <moqui.basic.LocalizedMessage original="ElasticSearch not available" locale="zh" localized="ElasticSearch 不可用"/>
+    <moqui.basic.LocalizedMessage original="Summary Options" locale="zh" localized="汇总选项"/>
+    <moqui.basic.LocalizedMessage original="Vendors: ${selectedVendorPartyList.map(it =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}" locale="zh" localized="供应商：${selectedVendorPartyList.map(it =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Stores: ${selectedProductStoreList.map(it =&gt; it.productStoreId + ': ' + it.storeName).join(', ')}" locale="zh" localized="商店：${selectedProductStoreList.map(it =&gt; it.productStoreId + ': ' + it.storeName).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Customer Classes: ${selectedClassificationList.map(it =&gt; it.description).join(', ')}" locale="zh" localized="客户分类：${selectedClassificationList.map(it =&gt; it.description).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Customers: ${selectedCustomerPartyList.map(it =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}" locale="zh" localized="客户：${selectedCustomerPartyList.map(it =&gt; ec.resource.expand('PartyNameTemplate', '', it)).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Products: ${selectedProductList.map(it =&gt; ec.resource.expand('ProductNameTemplate', '', it)).join(', ')}" locale="zh" localized="产品：${selectedProductList.map(it =&gt; ec.resource.expand('ProductNameTemplate', '', it)).join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Return Display ID" locale="zh" localized="退货"/>
+    <moqui.basic.LocalizedMessage original="Return Tracking Status Enum ID" locale="zh" localized="退货跟踪状态"/>
+    <moqui.basic.LocalizedMessage original="compared with" locale="zh" localized="对比"/>
+    <moqui.basic.LocalizedMessage original="accounts" locale="zh" localized="个账户"/>
+    <moqui.basic.LocalizedMessage original="Compare before" locale="zh" localized="对比截止（不含当日）"/>
+    <moqui.basic.LocalizedMessage original="No posted entries for this selection." locale="zh" localized="此选择没有已过账的分录。"/>
+    <moqui.basic.LocalizedMessage original="Compared ending" locale="zh" localized="对比期末余额"/>
+    <moqui.basic.LocalizedMessage original="Could not find Period with ID ${timePeriodId}" locale="zh" localized="找不到 ID 为 ${timePeriodId} 的期间"/>
+    <moqui.basic.LocalizedMessage original="Period ${timePeriodId}${timePeriod?.periodName ? ': ' + timePeriod.periodName : ''}" locale="zh" localized="期间 ${timePeriodId}${timePeriod?.periodName ? ': ' + timePeriod.periodName : ''}"/>
+    <moqui.basic.LocalizedMessage original="Period ${timePeriod.periodName ?? timePeriodId} · ${timePeriodType?.description ?? timePeriod.timePeriodTypeId} · ${periodClosed ? ec.l10n.localize('Closed') : ec.l10n.localize('Open')} · ${orgName} · ${fromDayText} to ${thruDayText}" locale="zh" localized="期间 ${timePeriod.periodName ?? timePeriodId} · ${timePeriodType?.description ?? timePeriod.timePeriodTypeId} · ${periodClosed ? ec.l10n.localize('Closed') : ec.l10n.localize('Open')} · ${orgName} · ${fromDayText} 至 ${thruDayText}"/>
+    <moqui.basic.LocalizedMessage original="Closes the year's open periods in order, each month before its quarter and the year last, each after its own checklist. It stops at the first period that cannot close." locale="zh" localized="按顺序关闭该年度的未关闭期间：先月后季，年度最后，每个期间都先通过自己的检查清单。遇到第一个无法关闭的期间即停止。"/>
+    <moqui.basic.LocalizedMessage original="Net income account" locale="zh" localized="净利润账户"/>
+    <moqui.basic.LocalizedMessage original="Empty for the organization's own" locale="zh" localized="留空则采用组织自己的账户"/>
+    <moqui.basic.LocalizedMessage original="Reopen ${timePeriod.periodName ?? ''}" locale="zh" localized="重新打开 ${timePeriod.periodName ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="Create next period" locale="zh" localized="创建下一期间"/>
+    <moqui.basic.LocalizedMessage original="Create previous period" locale="zh" localized="创建上一期间"/>
+    <moqui.basic.LocalizedMessage original="Create first period within" locale="zh" localized="创建其中的第一个期间"/>
+    <moqui.basic.LocalizedMessage original="Delete period ${periodTitle}?" locale="zh" localized="删除期间 ${periodTitle}？"/>
+    <moqui.basic.LocalizedMessage original="Within" locale="zh" localized="所属期间"/>
+    <moqui.basic.LocalizedMessage original="Periods within ${childTimePeriodList.length}" locale="zh" localized="${childTimePeriodList.length} 内的期间"/>
+    <moqui.basic.LocalizedMessage original="Close history ${closeRunList.length}" locale="zh" localized="关闭历史 ${closeRunList.length}"/>
+    <moqui.basic.LocalizedMessage original="Reopen reason" locale="zh" localized="重新打开的原因"/>
+    <moqui.basic.LocalizedMessage original="Checks that block the close" locale="zh" localized="阻止关闭的检查项"/>
+    <moqui.basic.LocalizedMessage original="Nothing blocks the close" locale="zh" localized="没有阻止关闭的项目"/>
+    <moqui.basic.LocalizedMessage original="Close ${timePeriod.periodName ?? timePeriodId}" locale="zh" localized="关闭 ${timePeriod.periodName ?? timePeriodId}"/>
+    <moqui.basic.LocalizedMessage original="Made ${ensured.createdCount} fiscal period${ensured.createdCount == 1 ? '' : 's'}" locale="zh" localized="已创建 ${ensured.createdCount} 个会计期间"/>
+    <moqui.basic.LocalizedMessage original="No period made: ${ensured.noneReason}" locale="zh" localized="未创建期间：${ensured.noneReason}"/>
+    <moqui.basic.LocalizedMessage original="Makes the organization's fiscal years, quarters and months that are missing, through the year after the date. Periods are made forward from the earliest the organization has, and for the period just before it: not for an earlier date." locale="zh" localized="创建组织缺少的会计年度、季度和月份，直至所给日期的次年。期间从组织现有的最早期间起向后创建，也可创建紧邻其前的一个期间：不适用于更早的日期。"/>
+    <moqui.basic.LocalizedMessage original="Create First Period" locale="zh" localized="创建第一个期间"/>
+    <moqui.basic.LocalizedMessage original="Time Period Type ID" locale="zh" localized="期间类型"/>
+    <moqui.basic.LocalizedMessage original="This screen is for Fiscal periods only" locale="zh" localized="此屏幕仅适用于会计期间"/>
+    <moqui.basic.LocalizedMessage original="Reopen on the period" locale="zh" localized="在期间中重新打开"/>
+    <moqui.basic.LocalizedMessage original="Close on the period" locale="zh" localized="在期间中关闭"/>
+    <moqui.basic.LocalizedMessage original="Net Income Closing Transactions" locale="zh" localized="净利润结转交易"/>
+    <moqui.basic.LocalizedMessage original="Transaction not found with ID ${acctgTransId}" locale="zh" localized="未找到 ID 为 ${acctgTransId} 的交易"/>
+    <moqui.basic.LocalizedMessage original="Transaction ${acctgTransId}${acctgTrans?.description ? ': ' + acctgTrans.description : ''}" locale="zh" localized="交易 ${acctgTransId}${acctgTrans?.description ? ': ' + acctgTrans.description : ''}"/>
+    <moqui.basic.LocalizedMessage original="Out of balance by ${ec.l10n.formatCurrency(debitTotal.subtract(creditTotal).abs(), acctgTrans.amountUomId)}" locale="zh" localized="借贷不平，相差 ${ec.l10n.formatCurrency(debitTotal.subtract(creditTotal).abs(), acctgTrans.amountUomId)}"/>
+    <moqui.basic.LocalizedMessage original="Not posted: ${acctgTrans.postingFailureCode}: ${acctgTrans.postingFailureMessage ?? ''}" locale="zh" localized="未过账：${acctgTrans.postingFailureCode}：${acctgTrans.postingFailureMessage ?? ''}"/>
+    <moqui.basic.LocalizedMessage original="ready to post" locale="zh" localized="可以过账"/>
+    <moqui.basic.LocalizedMessage original="not ready to post" locale="zh" localized="未准备好过账"/>
+    <moqui.basic.LocalizedMessage original="Correct what is found, then review again." locale="zh" localized="请更正发现的问题，然后重新复核。"/>
+    <moqui.basic.LocalizedMessage original="Posting checks the balance, the accounts and their dimensions, the period and the locks, and shows what it finds before anything is posted." locale="zh" localized="过账会检查借贷平衡、账户及其维度、期间和锁定，并在过账之前显示发现的问题。"/>
+    <moqui.basic.LocalizedMessage original="Post the reversal" locale="zh" localized="过账冲销"/>
+    <moqui.basic.LocalizedMessage original="Delete draft ${transTitle} and its lines?" locale="zh" localized="删除草稿 ${transTitle} 及其各行？"/>
+    <moqui.basic.LocalizedMessage original="Force post" locale="zh" localized="强制过账"/>
+    <moqui.basic.LocalizedMessage original="Force post ${transTitle}, ignoring closed periods?" locale="zh" localized="强制将 ${transTitle} 过账，忽略已关闭的期间？"/>
+    <moqui.basic.LocalizedMessage original="Un-post" locale="zh" localized="取消过账"/>
+    <moqui.basic.LocalizedMessage original="Un-post ${transTitle}?" locale="zh" localized="取消 ${transTitle} 的过账？"/>
+    <moqui.basic.LocalizedMessage original="Edit references" locale="zh" localized="编辑参考信息"/>
+    <moqui.basic.LocalizedMessage original="Debit or credit" locale="zh" localized="借方或贷方"/>
+    <moqui.basic.LocalizedMessage original="Other party" locale="zh" localized="另一参与方"/>
+    <moqui.basic.LocalizedMessage original="Voucher" locale="zh" localized="凭证"/>
+    <moqui.basic.LocalizedMessage original="Reverse of" locale="zh" localized="冲销来源"/>
+    <moqui.basic.LocalizedMessage original="Orig. amount" locale="zh" localized="原始金额"/>
+    <moqui.basic.LocalizedMessage original="Invoice item" locale="zh" localized="发票明细"/>
+    <moqui.basic.LocalizedMessage original="Remove line ${acctgTransEntrySeqId}?" locale="zh" localized="移除第 ${acctgTransEntrySeqId} 行？"/>
+    <moqui.basic.LocalizedMessage original="The review expired or the entry changed since: review it again" locale="zh" localized="复核已过期，或分录此后有更改：请重新复核"/>
+    <moqui.basic.LocalizedMessage original="Post 1 entry" locale="zh" localized="过账 1 笔分录"/>
+    <moqui.basic.LocalizedMessage original="TX, invoice, payment or party" locale="zh" localized="交易、发票、付款或参与方"/>
+    <moqui.basic.LocalizedMessage original="New Transaction" locale="zh" localized="新建交易"/>
+    <moqui.basic.LocalizedMessage original="The organization's base currency when left empty" locale="zh" localized="留空则采用组织的基础货币"/>
+    <moqui.basic.LocalizedMessage original="Posting review · ${postReviews.length} ${ec.l10n.localize('entries')} · ${readyCount} ${ec.l10n.localize('ready to post')}" locale="zh" localized="过账复核 · ${postReviews.length} ${ec.l10n.localize('entries')} · ${readyCount} ${ec.l10n.localize('ready to post')}"/>
+    <moqui.basic.LocalizedMessage original="None is ready to post: correct what is found, then review again." locale="zh" localized="没有可以过账的分录：请更正发现的问题，然后重新复核。"/>
+    <moqui.basic.LocalizedMessage original="Review to post" locale="zh" localized="复核以过账"/>
+    <moqui.basic.LocalizedMessage original="Reversed By Acctg Trans ID" locale="zh" localized="冲销交易"/>
+    <moqui.basic.LocalizedMessage original="Reverse Of Acctg Trans ID" locale="zh" localized="冲销来源"/>
+    <moqui.basic.LocalizedMessage original="Payment gateway ${paymentGatewayConfigId} not found" locale="zh" localized="未找到支付网关 ${paymentGatewayConfigId}"/>
+    <moqui.basic.LocalizedMessage original="Payment gateway ${paymentGatewayConfig?.description || paymentGatewayConfigId}" locale="zh" localized="支付网关 ${paymentGatewayConfig?.description || paymentGatewayConfigId}"/>
+    <moqui.basic.LocalizedMessage original="New Payment Gateway" locale="zh" localized="新建支付网关"/>
+    <moqui.basic.LocalizedMessage original="Payment Gateway Type Enum ID" locale="zh" localized="支付网关类型"/>
+    <moqui.basic.LocalizedMessage original="Expense Claim" locale="zh" localized="费用报销"/>
+    <moqui.basic.LocalizedMessage original="Claim ${invoiceId}: ${decided.statusText}" locale="zh" localized="报销 ${invoiceId}：${decided.statusText}"/>
+    <moqui.basic.LocalizedMessage original="Expense claim ${invoiceId}: ${claim.personName}" locale="zh" localized="费用报销 ${invoiceId}：${claim.personName}"/>
+    <moqui.basic.LocalizedMessage original="Expense claim ${invoiceId} is not available" locale="zh" localized="费用报销 ${invoiceId} 不可用"/>
+    <moqui.basic.LocalizedMessage original="Expense Claims" locale="zh" localized="费用报销"/>
+    <moqui.basic.LocalizedMessage original="Choose a task available in the selected project" locale="zh" localized="请选择所选项目中可用的任务"/>
+    <moqui.basic.LocalizedMessage original="Rate ${rateAmountId} not found" locale="zh" localized="未找到费率 ${rateAmountId}"/>
+    <moqui.basic.LocalizedMessage original="Add Rate Amount" locale="zh" localized="添加费率金额"/>
+    <moqui.basic.LocalizedMessage original="A task's id, for its own rates" locale="zh" localized="任务 ID，用于该任务自己的费率"/>
+    <moqui.basic.LocalizedMessage original="Find the rate" locale="zh" localized="查找费率"/>
+    <moqui.basic.LocalizedMessage original="Client rate: ${whichAnswer.client.text}${whichAnswer.client.why ? ' · ' + whichAnswer.client.why : ''}" locale="zh" localized="客户费率：${whichAnswer.client.text}${whichAnswer.client.why ? ' · ' + whichAnswer.client.why : ''}"/>
+    <moqui.basic.LocalizedMessage original="Worker rate: ${whichAnswer.worker.text}${whichAnswer.worker.why ? ' · ' + whichAnswer.worker.why : ''}" locale="zh" localized="作业人员费率：${whichAnswer.worker.text}${whichAnswer.worker.why ? ' · ' + whichAnswer.worker.why : ''}"/>
+    <moqui.basic.LocalizedMessage original="Rate Currency Uom ID" locale="zh" localized="费率币种"/>
+    <moqui.basic.LocalizedMessage original=" · rev " locale="zh" localized=" · 修订 "/>
+    <moqui.basic.LocalizedMessage original="No Class" locale="zh" localized="无类别"/>
+    <moqui.basic.LocalizedMessage original=" invoice" locale="zh" localized=" 张发票"/>
+    <moqui.basic.LocalizedMessage original="queued for delivery" locale="zh" localized="已排队等待投递"/>
+    <moqui.basic.LocalizedMessage original=" · review " locale="zh" localized=" · 审核 "/>
+    <moqui.basic.LocalizedMessage original=" · release asked by " locale="zh" localized=" · 解除请求人 "/>
+    <moqui.basic.LocalizedMessage original="Receipt " locale="zh" localized="收货 "/>
+    <moqui.basic.LocalizedMessage original="Issuance " locale="zh" localized="发放 "/>
+    <moqui.basic.LocalizedMessage original="Assigned on delivery: the next check number of the bank account" locale="zh" localized="交付时分配：该银行账户的下一个支票号"/>
+    <moqui.basic.LocalizedMessage original="Already transferred" locale="zh" localized="先前已转账"/>
+    <moqui.basic.LocalizedMessage original="No Period Selected" locale="zh" localized="未选择期间"/>
+    <moqui.basic.LocalizedMessage original="(from " locale="zh" localized="(自 "/>
+    <moqui.basic.LocalizedMessage original=" thru " locale="zh" localized=" 至 "/>
+    <moqui.basic.LocalizedMessage original="AP" locale="zh" localized="应付"/>
+    <moqui.basic.LocalizedMessage original="AR" locale="zh" localized="应收"/>
+    <moqui.basic.LocalizedMessage original="Days old" locale="zh" localized="账龄天数"/>
+    <moqui.basic.LocalizedMessage original="Days past due" locale="zh" localized="逾期天数"/>
+    <moqui.basic.LocalizedMessage original=" with " locale="zh" localized=" 含 "/>
+    <moqui.basic.LocalizedMessage original=" Period MA" locale="zh" localized=" 期移动平均"/>
+    <moqui.basic.LocalizedMessage original="each currency apart" locale="zh" localized="各币种分列"/>
+    <moqui.basic.LocalizedMessage original="one currency" locale="zh" localized="单一币种"/>
+    <moqui.basic.LocalizedMessage original="; statistics and charts in " locale="zh" localized="；统计和图表币种： "/>
 </entity-facade-xml>

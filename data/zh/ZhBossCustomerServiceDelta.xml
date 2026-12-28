@@ -396,7 +396,6 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No feedback here. Agents give it from a case's Knowledge tab; customers from the help pages." locale="zh" localized="此处没有反馈。客服从案例的知识页签给出；客户从帮助页面给出。"/>
     <moqui.basic.LocalizedMessage original="No field yet. Add the first with Add field: it stays a draft until you publish." locale="zh" localized="还没有字段。请用“添加字段”添加第一个：在您发布之前它一直是草稿。"/>
     <moqui.basic.LocalizedMessage original="No knowledge source yet: agents are offered no articles. Add the space of your help center first." locale="zh" localized="还没有知识来源：不会向客服提供文章。请先添加帮助中心的空间。"/>
-    <moqui.basic.LocalizedMessage original="No mail rule files into these queues yet." locale="zh" localized="还没有邮件规则归入这些队列。"/>
     <moqui.basic.LocalizedMessage original="No member yet." locale="zh" localized="还没有成员。"/>
     <moqui.basic.LocalizedMessage original="No message is chosen: its clock starts when it is made, or at the start you give below with its reason." locale="zh" localized="未选择消息：其计时在创建时开始，或按您在下方给出的起点及其原因开始。"/>
     <moqui.basic.LocalizedMessage original="No message is chosen: its clock starts when it is made." locale="zh" localized="未选择消息：其计时在创建时开始。"/>
@@ -554,10 +553,10 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Saved the template" locale="zh" localized="已保存模板"/>
     <moqui.basic.LocalizedMessage original="Send ${bulk.readyCount} replies" locale="zh" localized="发送 ${bulk.readyCount} 条回复"/>
     <moqui.basic.LocalizedMessage original="Send after resolving (minutes)" locale="zh" localized="解决后发送（分钟）"/>
-    <moqui.basic.LocalizedMessage original="Send the intervention report of repair ${repair.assetMaintenanceId}" locale="zh" localized="发送维修 ${repair.assetMaintenanceId} 的干预报告"/>
+    <moqui.basic.LocalizedMessage original="Send the intervention report of repair ${repair.assetMaintenanceId}" locale="zh" localized="发送维修 ${repair.assetMaintenanceId} 的维修报告"/>
     <moqui.basic.LocalizedMessage original="Send the summary of case ${requestId}" locale="zh" localized="发送案例 ${requestId} 的摘要"/>
     <moqui.basic.LocalizedMessage original="Sent the case summary to ${sent.recipient} (${sent.status})" locale="zh" localized="案例摘要已发送给 ${sent.recipient}（${sent.status}）"/>
-    <moqui.basic.LocalizedMessage original="Sent the intervention report to ${sent.recipient} (${sent.status})" locale="zh" localized="干预报告已发送给 ${sent.recipient}（${sent.status}）"/>
+    <moqui.basic.LocalizedMessage original="Sent the intervention report to ${sent.recipient} (${sent.status})" locale="zh" localized="维修报告已发送给 ${sent.recipient}（${sent.status}）"/>
     <moqui.basic.LocalizedMessage original="Sent to the return exception approvers" locale="zh" localized="发送给退货例外审批人"/>
     <moqui.basic.LocalizedMessage original="Serial: ${serial}" locale="zh" localized="序列号：${serial}"/>
     <moqui.basic.LocalizedMessage original="Service agreement" locale="zh" localized="服务协议"/>
@@ -739,4 +738,189 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Ended the queue ${description || requestCategoryId}" locale="zh" localized="已结束队列 ${description || requestCategoryId}"/>
     <moqui.basic.LocalizedMessage original="Saved the queue ${description || requestCategoryId}" locale="zh" localized="已保存队列 ${description || requestCategoryId}"/>
     <moqui.basic.LocalizedMessage original="No new case goes to this queue now. Saving it starts it from now." locale="zh" localized="目前没有新案例进入此队列。保存后即从现在起启用。"/>
+    <moqui.basic.LocalizedMessage original="Summarize this case" locale="zh" localized="总结此案例"/>
+    <moqui.basic.LocalizedMessage original="Summarize this case: the customer's problem, what was done and said, where it stands and the next step" locale="zh" localized="总结此案例：客户的问题、已做和已说的内容、目前进展以及下一步"/>
+    <moqui.basic.LocalizedMessage original="Draft a reply" locale="zh" localized="起草回复"/>
+    <moqui.basic.LocalizedMessage original="Draft a reply to the customer on this case, in our saved replies' tone, for me to read and send" locale="zh" localized="以我们已保存回复的语气，就此案例起草一份给客户的回复，供我阅读并发送"/>
+    <moqui.basic.LocalizedMessage original="Log as note" locale="zh" localized="记为备注"/>
+    <moqui.basic.LocalizedMessage original="Use as reply" locale="zh" localized="用作回复"/>
+    <moqui.basic.LocalizedMessage original="Open a case to log a note on it" locale="zh" localized="请打开一个案例以在其上记录备注"/>
+    <moqui.basic.LocalizedMessage original="Open a case to log a note on it." locale="zh" localized="请打开一个案例以在其上记录备注。"/>
+    <moqui.basic.LocalizedMessage original="An internal note on the case, seen by those who may see the case, never by the customer" locale="zh" localized="案例上的内部备注，可查看该案例的人都能看到，客户绝不会看到"/>
+    <moqui.basic.LocalizedMessage original="Log the note" locale="zh" localized="记录备注"/>
+    <moqui.basic.LocalizedMessage original="Open a case to draft a reply on it" locale="zh" localized="请打开一个案例以在其上起草回复"/>
+    <moqui.basic.LocalizedMessage original="Open a case to draft a reply on it." locale="zh" localized="请打开一个案例以在其上起草回复。"/>
+    <moqui.basic.LocalizedMessage original="The reply is a draft in your Drafts. Open it to check it, change it and send it; it is filed on case ${replyRecord} once sent." locale="zh" localized="该回复是您草稿箱中的草稿。请打开它进行检查、修改并发送；发送后会归档到案例 ${replyRecord}。"/>
+    <moqui.basic.LocalizedMessage original="Open the draft" locale="zh" localized="打开草稿"/>
+    <moqui.basic.LocalizedMessage original="A draft to the case's customer, in your Drafts: you read it, change it and send it in Compose" locale="zh" localized="给案例客户的草稿，位于您的草稿箱：您在“撰写”中阅读、修改并发送"/>
+    <moqui.basic.LocalizedMessage original="Save as draft" locale="zh" localized="保存为草稿"/>
+    <moqui.basic.LocalizedMessage original="Reply draft saved in your Drafts; nothing is sent until you send it" locale="zh" localized="回复草稿已保存到您的草稿箱；在您发送之前不会发出任何内容"/>
+    <moqui.basic.LocalizedMessage original="A People holiday calendar the team's case clocks stop on, beside the organization's holidays; empty: the organization's only" locale="zh" localized="除组织的节假日外，团队的案例计时还在其节假日停止的 People 节假日日历；留空：仅组织的节假日"/>
+    <moqui.basic.LocalizedMessage original="Holidays of ${team.teamName}" locale="zh" localized="${team.teamName} 的节假日"/>
+    <moqui.basic.LocalizedMessage original="Saved the team's holidays" locale="zh" localized="已保存团队的节假日"/>
+    <moqui.basic.LocalizedMessage original="Case tags" locale="zh" localized="案例标签"/>
+    <moqui.basic.LocalizedMessage original="Add tag" locale="zh" localized="添加标签"/>
+    <moqui.basic.LocalizedMessage original="Add a case tag" locale="zh" localized="添加案例标签"/>
+    <moqui.basic.LocalizedMessage original="Case tags are kept by a service administrator." locale="zh" localized="案例标签由服务管理员维护。"/>
+    <moqui.basic.LocalizedMessage original="A short code that never changes, for rules and exports; the name when left empty" locale="zh" localized="永不更改的短代码，用于规则和导出；留空则使用名称"/>
+    <moqui.basic.LocalizedMessage original="Rename the tag ${description}" locale="zh" localized="重命名标签 ${description}"/>
+    <moqui.basic.LocalizedMessage original="Retire the tag ${description}? It is offered no more; the cases that have it keep it." locale="zh" localized="停用标签 ${description}？它不再可选；已有该标签的案例予以保留。"/>
+    <moqui.basic.LocalizedMessage original="A retired tag is offered for no new case, rule or saved reply. The cases that have it keep it, so their history reads the same." locale="zh" localized="已停用的标签不再用于新的案例、规则或已保存的回复。已有该标签的案例予以保留，因此其历史记录不变。"/>
+    <moqui.basic.LocalizedMessage original="Saved the tag ${description}" locale="zh" localized="已保存标签 ${description}"/>
+    <moqui.basic.LocalizedMessage original="A case's link lasts 1 to ${max} days" locale="zh" localized="案例的链接有效期为 1 到 ${max} 天"/>
+    <moqui.basic.LocalizedMessage original="Customer link" locale="zh" localized="客户链接"/>
+    <moqui.basic.LocalizedMessage original="A link to case ${requestId} for its customer" locale="zh" localized="供客户使用的案例 ${requestId} 链接"/>
+    <moqui.basic.LocalizedMessage original="Anyone who has this link sees the case as its customer does, with its messages to the customer and the files shared with them, and may reply on it, ask to reopen it or cancel it, without signing in. Send it only to the customer." locale="zh" localized="持有此链接的任何人无需登录即可像客户一样查看该案例，包括发给客户的消息和与其共享的文件，并可回复、请求重新打开或取消。请只发送给客户。"/>
+    <moqui.basic.LocalizedMessage original="It works until the day you choose. End it sooner in Commons › Settings › Outside links." locale="zh" localized="它在您选择的日期之前有效。如需提前终止，请前往共享 › 设置 › 外部链接。"/>
+    <moqui.basic.LocalizedMessage original="1 day" locale="zh" localized="1 天"/>
+    <moqui.basic.LocalizedMessage original="The customer's link to case ${requestId}" locale="zh" localized="客户的案例 ${requestId} 链接"/>
+    <moqui.basic.LocalizedMessage original="Copy it now: it is shown once. Anyone who has it sees the case as its customer does and may reply, reopen or cancel it, until ${csLinkShown.thruText}. End it in Commons › Settings › Outside links." locale="zh" localized="请立即复制：它只显示一次。在 ${csLinkShown.thruText} 之前，持有者可像客户一样查看该案例，并可回复、重新打开或取消。请在共享 › 设置 › 外部链接中终止它。"/>
+    <moqui.basic.LocalizedMessage original="Suggest a type" locale="zh" localized="建议类型"/>
+    <moqui.basic.LocalizedMessage original="A model reads what the customer wrote and suggests a type; you set it or not" locale="zh" localized="模型读取客户所写内容并建议一个类型；是否设置由您决定"/>
+    <moqui.basic.LocalizedMessage original="Suggested type: ${csSuggestedType.label}" locale="zh" localized="建议的类型：${csSuggestedType.label}"/>
+    <moqui.basic.LocalizedMessage original="A model read what the customer wrote and suggests this type in place of ${sc.typeText || 'none'}. It may be wrong: set it only if it fits." locale="zh" localized="模型读取了客户所写内容，建议用此类型替代 ${sc.typeText || 'none'}。它可能有误：仅在合适时设置。"/>
+    <moqui.basic.LocalizedMessage original="Set the type ${csSuggestedType.label}" locale="zh" localized="设置类型 ${csSuggestedType.label}"/>
+    <moqui.basic.LocalizedMessage original="Low Feedback Score to Follow Up" locale="zh" localized="待跟进的低反馈评分"/>
+    <moqui.basic.LocalizedMessage original="Order change to approve" locale="zh" localized="待批准的订单更改"/>
+    <moqui.basic.LocalizedMessage original="Return decided" locale="zh" localized="退货已有决定"/>
+    <moqui.basic.LocalizedMessage original="Return exception to approve" locale="zh" localized="待批准的退货例外"/>
+    <moqui.basic.LocalizedMessage original="Repair estimate made" locale="zh" localized="维修估价已完成"/>
+    <moqui.basic.LocalizedMessage original="Case Assigned to You" locale="zh" localized="分配给您的案例"/>
+    <moqui.basic.LocalizedMessage original="Customer Replied on a Case" locale="zh" localized="客户回复了案例"/>
+    <moqui.basic.LocalizedMessage original="Case Due Soon" locale="zh" localized="案例即将到期"/>
+    <moqui.basic.LocalizedMessage original="Case Left Unassigned" locale="zh" localized="案例仍未分配"/>
+    <moqui.basic.LocalizedMessage original="Warranty exception to approve" locale="zh" localized="待批准的质保例外"/>
+    <moqui.basic.LocalizedMessage original="Warranty repair finished" locale="zh" localized="质保维修已完成"/>
+    <moqui.basic.LocalizedMessage original="No mail rule files into these queues yet. " locale="zh" localized="还没有邮件规则归入这些队列。 "/>
+    <moqui.basic.LocalizedMessage original="Case ${made.requestId} went to the queue ${made.queueName}. Its team works it, and you do not see it." locale="zh" localized="案例 ${made.requestId} 已转入队列 ${made.queueName}。由该队列的团队处理，您看不到它。"/>
+    <moqui.basic.LocalizedMessage original="The team of another queue may not be able to open the files you choose: put what it needs in the description." locale="zh" localized="其他队列的团队可能无法打开您选择的文件：请把所需内容写在描述中。"/>
+    <moqui.basic.LocalizedMessage original="Any queue of the organization, another team's too" locale="zh" localized="组织的任何队列，包括其他团队的队列"/>
+    <moqui.basic.LocalizedMessage original="Case ${followed.requestId} went to the queue ${followed.queueName}. Its team works it, and you do not see it." locale="zh" localized="案例 ${followed.requestId} 已转入队列 ${followed.queueName}。由该队列的团队处理，您看不到它。"/>
+    <moqui.basic.LocalizedMessage original="This case's history stays here; it is no longer worked, and the customer's replies to it go to case ${cd.lineage.mergedIntoRequestId}${cd.lineage.mergedIntoName ? ' · ' + cd.lineage.mergedIntoName : ''}." locale="zh" localized="此案例的历史留在此处；不再处理，客户的回复转到案例 ${cd.lineage.mergedIntoRequestId}${cd.lineage.mergedIntoName ? ' · ' + cd.lineage.mergedIntoName : ''}。"/>
+    <moqui.basic.LocalizedMessage original="Empty: this case's queue. Any queue of the organization, another team's too" locale="zh" localized="留空：此案例的队列。可选组织的任何队列，包括其他团队的队列"/>
+    <moqui.basic.LocalizedMessage original="Empty: this case's type. Choose one when the queue does not take it" locale="zh" localized="留空：此案例的类型。当该队列不接收此类型时请另选"/>
+    <moqui.basic.LocalizedMessage original="In the queue ${otherQueueName}" locale="zh" localized="在队列 ${otherQueueName} 中"/>
+    <moqui.basic.LocalizedMessage original="Exception ${decided.decision === 'approve' ? 'approved' : 'refused'} for return ${returnId}" locale="zh" localized="例外 ${decided.decision === 'approve' ? 'approved' : 'refused'}，退货 ${returnId}"/>
+    <moqui.basic.LocalizedMessage original="CustomerService" locale="zh" localized="客户服务"/>
+    <moqui.basic.LocalizedMessage original="Customer Service records" locale="zh" localized="客户服务记录"/>
+    <moqui.basic.LocalizedMessage original="Customer Service home" locale="zh" localized="客户服务主页"/>
+    <moqui.basic.LocalizedMessage original="Reply to ${bulkCases.length} cases with ${bulk?.title || 'a saved reply'}" locale="zh" localized="用 ${bulk?.title || 'a saved reply'} 回复 ${bulkCases.length} 个案例"/>
+    <moqui.basic.LocalizedMessage original="Send this saved reply on ${bulk.readyCount} cases?" locale="zh" localized="在 ${bulk.readyCount} 个案例中发送此已保存回复？"/>
+    <moqui.basic.LocalizedMessage original="Send the ${bulk.failedCount} replies that were not delivered again?" locale="zh" localized="再次发送未送达的 ${bulk.failedCount} 条回复？"/>
+    <moqui.basic.LocalizedMessage original="Send to the customer" locale="zh" localized="发送给客户"/>
+    <moqui.basic.LocalizedMessage original="Send the customer copy? It is kept with the case's files." locale="zh" localized="发送客户副本？它会与案例的文件一起保留。"/>
+    <moqui.basic.LocalizedMessage original="Assign the selected cases?" locale="zh" localized="分派所选案例？"/>
+    <moqui.basic.LocalizedMessage original="Set the status of the selected cases?" locale="zh" localized="设置所选案例的状态？"/>
+    <moqui.basic.LocalizedMessage original="Change the status of case ${requestId}?" locale="zh" localized="更改案例 ${requestId} 的状态？"/>
+    <moqui.basic.LocalizedMessage original="Merge ${mergeSourceList.join(', ')} into case ${mergeTarget}? They are closed, and their replies come to case ${mergeTarget}." locale="zh" localized="将 ${mergeSourceList.join(', ')} 合并到案例 ${mergeTarget}？它们会关闭，其回复将转到案例 ${mergeTarget}。"/>
+    <moqui.basic.LocalizedMessage original="Make a new case from case ${requestId}? Case ${requestId} stays open." locale="zh" localized="从案例 ${requestId} 新建案例？案例 ${requestId} 保持打开。"/>
+    <moqui.basic.LocalizedMessage original="CSAT" locale="zh" localized="客户满意度"/>
+    <moqui.basic.LocalizedMessage original="Review the selected feedback?" locale="zh" localized="将所选反馈标为已审阅？"/>
+    <moqui.basic.LocalizedMessage original="Save the draft? It is not published; Knowledge's review publishes it." locale="zh" localized="保存草稿？它不会发布；由知识库审核后发布。"/>
+    <moqui.basic.LocalizedMessage original="Actions on order ${orderId}" locale="zh" localized="订单 ${orderId} 的操作"/>
+    <moqui.basic.LocalizedMessage original="Case ${requestId || ''} is not available: it does not exist or it is not a case of your queues." locale="zh" localized="案例 ${requestId || ''} 不可用：它不存在，或不是您队列中的案例。"/>
+    <moqui.basic.LocalizedMessage original="Authorize the selected returns? Each makes its return shipment;                                                 nothing is credited yet." locale="zh" localized="授权所选退货？每个退货会创建其退货发货单；目前尚不贷记任何金额。"/>
+    <moqui.basic.LocalizedMessage original="Cancel the selected returns? One with goods received or a credit is                                                 left as it is." locale="zh" localized="取消所选退货？已收到货物或已有贷项的退货保持不变。"/>
+    <moqui.basic.LocalizedMessage original="A chargeable repair (partly covered or rejected)" locale="zh" localized="收费维修（部分覆盖或已拒绝）"/>
+    <moqui.basic.LocalizedMessage original="Charge currency" locale="zh" localized="收费货币"/>
+    <moqui.basic.LocalizedMessage original="Leave empty to use the organization's accounting currency" locale="zh" localized="留空则使用组织的会计货币"/>
+    <moqui.basic.LocalizedMessage original="Decide claim ${requestId} at its revision ${claim.claimRevision}?" locale="zh" localized="对索赔 ${requestId} 的修订 ${claim.claimRevision} 作出决定？"/>
+    <moqui.basic.LocalizedMessage original="Add a repair of ${claim.assetText} to claim ${requestId}?" locale="zh" localized="为索赔 ${requestId} 添加 ${claim.assetText} 的维修？"/>
+    <moqui.basic.LocalizedMessage original="Prior claims on this serial: ${claim.priorClaims.map(row =&gt; row.requestId + ' (' + row.statusText + ', ' + row.claimDateText + ')').join(', ')}" locale="zh" localized="此序列号的以往索赔：${claim.priorClaims.map(row =&gt; row.requestId + ' (' + row.statusText + ', ' + row.claimDateText + ')').join(', ')}"/>
+    <moqui.basic.LocalizedMessage original="Open work order" locale="zh" localized="打开工单"/>
+    <moqui.basic.LocalizedMessage original="Send intervention report" locale="zh" localized="发送维修报告"/>
+    <moqui.basic.LocalizedMessage original="Send the stored intervention report to the customer? It is filed on the case." locale="zh" localized="将已保存的维修报告发送给客户？它会归入该案例。"/>
+    <moqui.basic.LocalizedMessage original="Update repair" locale="zh" localized="更新维修"/>
+    <moqui.basic.LocalizedMessage original="Update repair ${repair.assetMaintenanceId}?" locale="zh" localized="更新维修 ${repair.assetMaintenanceId}？"/>
+    <moqui.basic.LocalizedMessage original="Saved how ${partyName || 'the member'} takes cases" locale="zh" localized="已保存 ${partyName || 'the member'} 的案例受理方式"/>
+    <moqui.basic.LocalizedMessage original="Participation" locale="zh" localized="参与方式"/>
+    <moqui.basic.LocalizedMessage original="Remove ${name} from the team? Their cases stay assigned to them." locale="zh" localized="将 ${name} 从团队中移除？其案例仍分派给此人。"/>
+    <moqui.basic.LocalizedMessage original="End the rule ${rule.ruleName}? Its queue's cases go to its other rules or stay unassigned." locale="zh" localized="结束规则 ${rule.ruleName}？其队列的案例将转到其他规则，或保持未分派。"/>
+    <moqui.basic.LocalizedMessage original="Published ${published.publishedFieldNames?.length || 0} new field(s) and the template's other changes" locale="zh" localized="已发布 ${published.publishedFieldNames?.length || 0} 个新字段和模板的其他更改"/>
+    <moqui.basic.LocalizedMessage original="Publish the drafts of ${tpl.description}?" locale="zh" localized="发布 ${tpl.description} 的草稿？"/>
+    <moqui.basic.LocalizedMessage original="Use for a queue" locale="zh" localized="用于队列"/>
+    <moqui.basic.LocalizedMessage original="End the condition: ${conditionText}?" locale="zh" localized="结束条件：${conditionText}？"/>
+    <moqui.basic.LocalizedMessage original="Add route" locale="zh" localized="添加路由"/>
+    <moqui.basic.LocalizedMessage original="End the ${channelText} route of ${queueText}? Its channel then files with the queue's defaults." locale="zh" localized="结束 ${queueText} 的 ${channelText} 路由？其渠道此后按队列的默认值提交案例。"/>
+    <moqui.basic.LocalizedMessage original="Add source" locale="zh" localized="添加来源"/>
+    <moqui.basic.LocalizedMessage original="End the knowledge source ${spaceName}? Its articles are no longer suggested." locale="zh" localized="结束知识来源 ${spaceName}？其文章不再被推荐。"/>
+    <moqui.basic.LocalizedMessage original="End the queue ${description}? Its cases stay where they are." locale="zh" localized="结束队列 ${description}？其案例保持原处。"/>
+    <moqui.basic.LocalizedMessage original="Change from a date" locale="zh" localized="自某日期起更改"/>
+    <moqui.basic.LocalizedMessage original="Set a reason" locale="zh" localized="设置原因"/>
+    <moqui.basic.LocalizedMessage original="New reply" locale="zh" localized="新建回复"/>
+    <moqui.basic.LocalizedMessage original="Remove the action ${text}?" locale="zh" localized="移除操作 ${text}？"/>
+    <moqui.basic.LocalizedMessage original="Stop asking" locale="zh" localized="停止征求"/>
+    <moqui.basic.LocalizedMessage original="End the policy ${policy.policyName} now? Open cases keep their clocks." locale="zh" localized="现在结束策略 ${policy.policyName}？未结案例保留其计时。"/>
+    <moqui.basic.LocalizedMessage original="Add move" locale="zh" localized="添加流转"/>
+    <moqui.basic.LocalizedMessage original="${done} done, ${failed} not: ${list}" locale="zh" localized="已完成 ${done} 个，未完成 ${failed} 个：${list}"/>
+    <moqui.basic.LocalizedMessage original="${done} done" locale="zh" localized="已完成 ${done} 个"/>
+    <moqui.basic.LocalizedMessage original="clocks" locale="zh" localized="项计时"/>
+    <moqui.basic.LocalizedMessage original="points" locale="zh" localized="点"/>
+    <moqui.basic.LocalizedMessage original="answers" locale="zh" localized="份回答"/>
+    <moqui.basic.LocalizedMessage original="tracking" locale="zh" localized="运单号"/>
+    <moqui.basic.LocalizedMessage original="open-ended" locale="zh" localized="无固定期限"/>
+    <moqui.basic.LocalizedMessage original="queues" locale="zh" localized="个队列"/>
+    <moqui.basic.LocalizedMessage original="label" locale="zh" localized="标签"/>
+    <moqui.basic.LocalizedMessage original="customer-visible" locale="zh" localized="个客户可见"/>
+    <moqui.basic.LocalizedMessage original="Logged the call on case ${requestId}" locale="zh" localized="已在案例 ${requestId} 中记录通话"/>
+    <moqui.basic.LocalizedMessage original="Saved case ${requestId}" locale="zh" localized="案例 ${requestId} 已保存"/>
+    <moqui.basic.LocalizedMessage original="Saved the tags of case ${requestId}" locale="zh" localized="案例 ${requestId} 的标签已保存"/>
+    <moqui.basic.LocalizedMessage original="Corrected the clock of case ${requestId}" locale="zh" localized="案例 ${requestId} 的计时已更正"/>
+    <moqui.basic.LocalizedMessage original="Replied publicly in the forum topic of case ${requestId}" locale="zh" localized="已在案例 ${requestId} 的论坛话题中公开回复"/>
+    <moqui.basic.LocalizedMessage original="Needs case editing access, which an administrator can grant." locale="zh" localized="需要案例编辑权限，管理员可以授予。"/>
+    <moqui.basic.LocalizedMessage original="Linked the article to case ${requestId}" locale="zh" localized="文章已关联到案例 ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="Unlinked the article from case ${requestId}" locale="zh" localized="已取消文章与案例 ${requestId} 的关联"/>
+    <moqui.basic.LocalizedMessage original="Thank you: the feedback goes to the article's authors" locale="zh" localized="谢谢：反馈将转给文章作者"/>
+    <moqui.basic.LocalizedMessage original="Helpful?" locale="zh" localized="有帮助吗？"/>
+    <moqui.basic.LocalizedMessage original="Opened case ${requestId}, a follow-up of case ${closedRequestId}" locale="zh" localized="已打开案例 ${requestId}，作为案例 ${closedRequestId} 的跟进"/>
+    <moqui.basic.LocalizedMessage original="Order ${orderId} is on case ${requestId}" locale="zh" localized="订单 ${orderId} 已加入案例 ${requestId}"/>
+    <moqui.basic.LocalizedMessage original="This report is not available for these choices: ${reportError || 'choose your organization, a queue or team you report on, and a period that ends after it starts.'}" locale="zh" localized="此报表对这些选项不可用：${reportError || 'choose your organization, a queue or team you report on, and a period that ends after it starts.'}"/>
+    <moqui.basic.LocalizedMessage original="Exception asked of ${asked.notifiedCount} approver(s): ${asked.exceptionText}" locale="zh" localized="已向 ${asked.notifiedCount} 名审批人申请例外：${asked.exceptionText}"/>
+    <moqui.basic.LocalizedMessage original="Assigned return ${returnId}" locale="zh" localized="退货 ${returnId} 已分派"/>
+    <moqui.basic.LocalizedMessage original="Closed what will not come back of return ${returnId}" locale="zh" localized="已关闭退货 ${returnId} 中不会退回的部分"/>
+    <moqui.basic.LocalizedMessage original="Cancelled return ${returnId}" locale="zh" localized="退货 ${returnId} 已取消"/>
+    <moqui.basic.LocalizedMessage original="Received on return ${returnId}" locale="zh" localized="已在退货 ${returnId} 上登记收货"/>
+    <moqui.basic.LocalizedMessage original="Invitation for ${emailAddress} made; send them this link, which works until ${ec.l10n.format(invited.expiresAt, 'yyyy-MM-dd')}: ${invited.invitationUrl}" locale="zh" localized="已为 ${emailAddress} 创建邀请；请将此链接发给对方，有效期至 ${ec.l10n.format(invited.expiresAt, 'yyyy-MM-dd')}：${invited.invitationUrl}"/>
+    <moqui.basic.LocalizedMessage original="Invite to support" locale="zh" localized="邀请使用支持应用"/>
+    <moqui.basic.LocalizedMessage original="Invite this contact of ${supportInvite.customerName} to the Support app" locale="zh" localized="邀请 ${supportInvite.customerName} 的此联系人使用支持应用"/>
+    <moqui.basic.LocalizedMessage original="The contact signs in to see and file their own cases and returns with you, and nothing else; a customer administrator sees all of the customer's cases." locale="zh" localized="联系人登录后只能查看和提交自己与您之间的案例和退货，看不到其他内容；客户管理员可以查看该客户的所有案例。"/>
+    <moqui.basic.LocalizedMessage original="Sees every case of the customer, not only their own" locale="zh" localized="可查看该客户的所有案例，而不只是自己的"/>
+    <moqui.basic.LocalizedMessage original="Invite to support: ${supportInvite?.reason || 'not available for this contact'}" locale="zh" localized="邀请使用支持应用：${supportInvite?.reason || 'not available for this contact'}"/>
+    <moqui.basic.LocalizedMessage original="a saved reply" locale="zh" localized="一条已保存回复"/>
+    <moqui.basic.LocalizedMessage original=" · credit amounts withheld" locale="zh" localized=" · 贷项金额已隐藏"/>
+    <moqui.basic.LocalizedMessage original=" · expired" locale="zh" localized=" · 已过期"/>
+    <moqui.basic.LocalizedMessage original="Exception asked" locale="zh" localized="已申请例外"/>
+    <moqui.basic.LocalizedMessage original="Manual review" locale="zh" localized="人工审核"/>
+    <moqui.basic.LocalizedMessage original="Not a claim yet" locale="zh" localized="尚不是索赔"/>
+    <moqui.basic.LocalizedMessage original="No fault described." locale="zh" localized="未描述故障。"/>
+    <moqui.basic.LocalizedMessage original="covered" locale="zh" localized="在保"/>
+    <moqui.basic.LocalizedMessage original="not covered" locale="zh" localized="不在保"/>
+    <moqui.basic.LocalizedMessage original=" (approved by " locale="zh" localized=" (批准人： "/>
+    <moqui.basic.LocalizedMessage original="agreed: " locale="zh" localized="已同意： "/>
+    <moqui.basic.LocalizedMessage original="not agreed yet" locale="zh" localized="尚未同意"/>
+    <moqui.basic.LocalizedMessage original="the member" locale="zh" localized="该成员"/>
+    <moqui.basic.LocalizedMessage original="Restored the tag" locale="zh" localized="标签已恢复"/>
+    <moqui.basic.LocalizedMessage original="Retired the tag" locale="zh" localized="标签已停用"/>
+    <moqui.basic.LocalizedMessage original="The queue no longer uses the template" locale="zh" localized="该队列不再使用此模板"/>
+    <moqui.basic.LocalizedMessage original="New cases of the queue use the template from now" locale="zh" localized="该队列的新案例从现在起使用此模板"/>
+    <moqui.basic.LocalizedMessage original="Saved as a new field that replaces the old one when it starts; publish it if it has no date" locale="zh" localized="已保存为新字段，生效时替换旧字段；如果没有日期，请将其发布"/>
+    <moqui.basic.LocalizedMessage original="Saved the field" locale="zh" localized="字段已保存"/>
+    <moqui.basic.LocalizedMessage original="No customer-visible field: customers see only the subject and description. " locale="zh" localized="没有客户可见的字段：客户只能看到主题和说明。 "/>
+    <moqui.basic.LocalizedMessage original="No type was suggested for this case" locale="zh" localized="没有为此案例建议类型"/>
+    <moqui.basic.LocalizedMessage original="No model is set up to suggest a type" locale="zh" localized="未设置可建议类型的模型"/>
+    <moqui.basic.LocalizedMessage original="Note on the conversation" locale="zh" localized="对话备注"/>
+    <moqui.basic.LocalizedMessage original="Done " locale="zh" localized="完成于 "/>
+    <moqui.basic.LocalizedMessage original="Due was " locale="zh" localized="原到期时间 "/>
+    <moqui.basic.LocalizedMessage original="No service level applies to this case" locale="zh" localized="没有适用于此案例的服务级别"/>
+    <moqui.basic.LocalizedMessage original=" first)" locale="zh" localized=" 优先)"/>
+    <moqui.basic.LocalizedMessage original="no one" locale="zh" localized="无人"/>
+    <moqui.basic.LocalizedMessage original="no mailbox" locale="zh" localized="无邮箱"/>
+    <moqui.basic.LocalizedMessage original="Not allowed: " locale="zh" localized="不允许： "/>
+    <moqui.basic.LocalizedMessage original="choose your organization, a queue or team you report on, and a period that ends after it starts." locale="zh" localized="请选择您的组织、您负责报告的队列或团队，以及结束时间晚于开始时间的期间。"/>
+    <moqui.basic.LocalizedMessage original="; its return shipment waits for the goods" locale="zh" localized="；其退货发货单正在等待货物"/>
+    <moqui.basic.LocalizedMessage original="Removed the line" locale="zh" localized="行已移除"/>
+    <moqui.basic.LocalizedMessage original="Saved the line" locale="zh" localized="行已保存"/>
+    <moqui.basic.LocalizedMessage original=" rejected)" locale="zh" localized=" 件拒收)"/>
+    <moqui.basic.LocalizedMessage original="not available for this contact" locale="zh" localized="对此联系人不可用"/>
+    <moqui.basic.LocalizedMessage original=" · from ##Owner" locale="zh" localized=" · 来自 "/>
 </entity-facade-xml>

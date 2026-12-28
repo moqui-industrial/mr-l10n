@@ -71,7 +71,7 @@ ${pendingInvites ? pendingInvites + ' of the attendees have not had the latest: 
 ${previewError || 'Start with the file.'}
 ${ready ? planText : 'Choose the options first.'}
 ${rowCount} ${rowCount === 1 ? 'contact' : 'contacts'}
-${shortVersionName}${baseVersionName ? ' (published ' + (String(baseVersionName).length > 12 ? String(baseVersionName).substring(0, 10) : baseVersionName) + ')' : ''}
+${shortVersionName}${publishedVersionName ? ' (published ' + (String(publishedVersionName).length > 12 ? String(publishedVersionName).substring(0, 10) : publishedVersionName) + ')' : ''}
 ${status === 'any' ? 'Only open ones' : 'Decided ones too'}
 ${topicFilter ? 'Approve here' : 'Approvals waiting'}
 ${filtered ? 'No contacts match' : 'No consent recorded yet · Record consent, or subscribe contacts to a list'}

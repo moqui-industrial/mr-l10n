@@ -76,7 +76,8 @@ large:
 
 The wording rules and glossaries for each language are in [docs/Voice.md](docs/Voice.md). In short: a row is stored
 only when the text differs from the English original (the omitted originals are listed in `data/<lang>/unchanged-*.txt`,
-which the loader ignores); placeholders (`${...}`, `{0}`, `{n,choice,...}`) and number patterns are copied unchanged;
+which the loader ignores); placeholders (`${...}`, `{0}`, `{n,choice,...}`) and number patterns are copied unchanged, in the order the language
+puts them, but an expression that only adds an English plural ending (`${n === 1 ? '' : 's'}`) may be left out;
 and the localized value is at most 255 characters (`LocalizedMessage.original` holds at most 255 too). Longer texts
 stay in English; they are listed in [docs/Strings-Left-In-English.md](docs/Strings-Left-In-English.md).
 

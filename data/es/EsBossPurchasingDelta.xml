@@ -249,4 +249,106 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="This is the last approval: only people who may also approve purchase orders can give it" locale="es" localized="Esta es la última aprobación: solo puede darla quien también puede aprobar órdenes de compra"/>
     <moqui.basic.LocalizedMessage original="My open requests" locale="es" localized="Mis solicitudes abiertas"/>
     <moqui.basic.LocalizedMessage original="Awaiting sourcing" locale="es" localized="En espera de abastecimiento"/>
+    <moqui.basic.LocalizedMessage original="Available to promise of the facility's owner: below the minimum is below it" locale="es" localized="Disponible para prometer del propietario de la instalación: por debajo del mínimo significa por debajo de esta cantidad"/>
+    <moqui.basic.LocalizedMessage original="The facility owner's stock on hand, held stock included" locale="es" localized="Las existencias en mano del propietario de la instalación, incluidas las retenidas"/>
+    <moqui.basic.LocalizedMessage original="Check this order" locale="es" localized="Revisar esta orden"/>
+    <moqui.basic.LocalizedMessage original="Check this purchase order before it is placed, and say where its approval stands" locale="es" localized="Revise esta orden de compra antes de realizarla e indique en qué punto está su aprobación"/>
+    <moqui.basic.LocalizedMessage original="due ${day}" locale="es" localized="vence el ${day}"/>
+    <moqui.basic.LocalizedMessage original="Award of supplier quotes to approve" locale="es" localized="Adjudicación de cotizaciones de proveedor por aprobar"/>
+    <moqui.basic.LocalizedMessage original="Late purchase receipt" locale="es" localized="Recepción de compra atrasada"/>
+    <moqui.basic.LocalizedMessage original="Supplier bill held on its match" locale="es" localized="Factura de proveedor retenida por su coincidencia"/>
+    <moqui.basic.LocalizedMessage original="Purchase order to approve" locale="es" localized="Orden de compra por aprobar"/>
+    <moqui.basic.LocalizedMessage original="Purchase request to approve" locale="es" localized="Solicitud de compra por aprobar"/>
+    <moqui.basic.LocalizedMessage original="Supplier to approve" locale="es" localized="Proveedor por aprobar"/>
+    <moqui.basic.LocalizedMessage original="Supplier response to review" locale="es" localized="Respuesta de proveedor por revisar"/>
+    <moqui.basic.LocalizedMessage original="Placed; it is ${placed.statusId === 'OrderApproved' ? 'approved' : 'waiting for approval'}" locale="es" localized="Realizada; estado: ${placed.statusId === 'OrderApproved' ? 'approved' : 'waiting for approval'}"/>
+    <moqui.basic.LocalizedMessage original="${ensured.result.resultCode === 'EXISTING' ? 'Opened the expected receipt'                     : 'Expected receipt created:'} ${shipmentId} for order ${partKey[0]}" locale="es" localized="${ensured.result.resultCode === 'EXISTING' ? 'Opened the expected receipt'                     : 'Expected receipt created:'} ${shipmentId} de la orden ${partKey[0]}"/>
+    <moqui.basic.LocalizedMessage original="Buying policy of ${policy.organizationName}: a new period ends the one before it and a correction keeps the selected period; a document keeps the policy it was checked against." locale="es" localized="Política de compras de ${policy.organizationName}: un periodo nuevo finaliza el anterior y una corrección conserva el periodo seleccionado; un documento conserva la política con la que se comprobó."/>
+    <moqui.basic.LocalizedMessage original="The bill is not available" locale="es" localized="La factura recibida no está disponible"/>
+    <moqui.basic.LocalizedMessage original="Released to draft purchase order ${orderId}${released.overCap ? ', within the tolerance over the cap' : ''}; place it when ready" locale="es" localized="Liberado en el borrador de orden de compra ${orderId}${released.overCap ? ', within the tolerance over the cap' : ''}; realice la orden cuando esté lista"/>
+    <moqui.basic.LocalizedMessage original="Release of the hold asked for; finance decides it" locale="es" localized="Se pidió liberar la retención; finanzas lo decide"/>
+    <moqui.basic.LocalizedMessage original="Refused; the purchase order is rejected" locale="es" localized="Aprobación rechazada; la orden de compra queda rechazada"/>
+    <moqui.basic.LocalizedMessage original="Draft bill ${sourced.invoiceId} created" locale="es" localized="Borrador de factura recibida ${sourced.invoiceId} creado"/>
+    <moqui.basic.LocalizedMessage original="Supplier prepayment ${requested.paymentId} asked for; finance pays it" locale="es" localized="Anticipo al proveedor ${requested.paymentId} solicitado; finanzas lo paga"/>
+    <moqui.basic.LocalizedMessage original="A new draft from the order" locale="es" localized="Un nuevo borrador a partir de la orden"/>
+    <moqui.basic.LocalizedMessage original="Acceptance recorded" locale="es" localized="Aceptación registrada"/>
+    <moqui.basic.LocalizedMessage original="The order is held while it changes" locale="es" localized="La orden queda retenida mientras se modifica"/>
+    <moqui.basic.LocalizedMessage original="Acknowledgement of revision ${recorded.acknowledgedRevision} recorded" locale="es" localized="Acuse de la revisión ${recorded.acknowledgedRevision} registrado"/>
+    <moqui.basic.LocalizedMessage original="Promise of line ${orderItemSeqId} recorded" locale="es" localized="Promesa de la línea ${orderItemSeqId} registrada"/>
+    <moqui.basic.LocalizedMessage original="Received ${received.result.quantityAccepted} accepted and ${                     received.result.quantityRejected} rejected of ${productId}${inspectionText}" locale="es" localized="Recepción de ${productId}: ${received.result.quantityAccepted} aceptados y ${                     received.result.quantityRejected} rechazados${inspectionText}"/>
+    <moqui.basic.LocalizedMessage original="Received ${receivedAll.result.lines.length} lines as expected; receipt ${shipmentId}                 is delivered" locale="es" localized="Se recibieron ${receivedAll.result.lines.length} líneas según lo previsto; la recepción ${shipmentId} está entregada"/>
+    <moqui.basic.LocalizedMessage original="Draft bill ${sourced.invoiceId} created from the accepted quantity of receipt                 ${shipmentId}" locale="es" localized="Borrador de factura recibida ${sourced.invoiceId} creado con la cantidad aceptada de la recepción ${shipmentId}"/>
+    <moqui.basic.LocalizedMessage original="Needs purchasing or receiving access, which an administrator can grant." locale="es" localized="Se necesita acceso de compras o de recepción, que un administrador puede conceder."/>
+    <moqui.basic.LocalizedMessage original="Reorder rule of ${productId} at ${facilityId} saved" locale="es" localized="Regla de reorden de ${productId} en ${facilityId} guardada"/>
+    <moqui.basic.LocalizedMessage original="Saved the line of request ${requestId}" locale="es" localized="Línea de la solicitud ${requestId} guardada"/>
+    <moqui.basic.LocalizedMessage original="Submitted request ${requestId} for approval" locale="es" localized="Solicitud ${requestId} enviada para aprobación"/>
+    <moqui.basic.LocalizedMessage original="From work order" locale="es" localized="De la orden de trabajo"/>
+    <moqui.basic.LocalizedMessage original="Added item ${added.returnItemSeqId} to return ${returnId}" locale="es" localized="Se añadió el elemento ${added.returnItemSeqId} a la devolución ${returnId}"/>
+    <moqui.basic.LocalizedMessage original="Replacement order ${orderId} is approved with its expected receipt" locale="es" localized="La orden de reemplazo ${orderId} está aprobada, con su recepción prevista"/>
+    <moqui.basic.LocalizedMessage original="Submitted for approval to ${submitted.notifiedCount} approvers" locale="es" localized="Enviado para aprobación a ${submitted.notifiedCount} aprobadores"/>
+    <moqui.basic.LocalizedMessage original="Saved as revision " locale="es" localized="Guardado como revisión "/>
+    <moqui.basic.LocalizedMessage original="Item saved; the agreement is at revision " locale="es" localized="Artículo guardado; el acuerdo está en la revisión "/>
+    <moqui.basic.LocalizedMessage original="Item saved" locale="es" localized="Artículo guardado"/>
+    <moqui.basic.LocalizedMessage original="Approved; waiting for " locale="es" localized="Aprobado; en espera de "/>
+    <moqui.basic.LocalizedMessage original="Approved; the agreement is active at revision " locale="es" localized="Aprobado; el acuerdo está activo en la revisión "/>
+    <moqui.basic.LocalizedMessage original="A template has no balance: start an agreement from it" locale="es" localized="Una plantilla no tiene saldo: inicie un acuerdo a partir de ella"/>
+    <moqui.basic.LocalizedMessage original="No items yet. Add the products the agreement covers with Add item." locale="es" localized="Aún no hay artículos. Añada los productos que cubre el acuerdo con Añadir artículo."/>
+    <moqui.basic.LocalizedMessage original="This agreement has no items." locale="es" localized="Este acuerdo no tiene artículos."/>
+    <moqui.basic.LocalizedMessage original="No bill of your organizations is held." locale="es" localized="No hay ninguna factura recibida retenida de sus organizaciones."/>
+    <moqui.basic.LocalizedMessage original="No match has a variance to resolve." locale="es" localized="Ninguna conciliación tiene una variación por resolver."/>
+    <moqui.basic.LocalizedMessage original="Every accepted receipt of your approved orders is billed." locale="es" localized="Todas las recepciones aceptadas de sus órdenes aprobadas están facturadas."/>
+    <moqui.basic.LocalizedMessage original="No bill covers more than was accepted." locale="es" localized="Ninguna factura recibida cubre más de lo que se aceptó."/>
+    <moqui.basic.LocalizedMessage original=", changing to revision " locale="es" localized=", cambiando a la revisión "/>
+    <moqui.basic.LocalizedMessage original="arrives " locale="es" localized="llega el "/>
+    <moqui.basic.LocalizedMessage original="Until " locale="es" localized="Hasta el "/>
+    <moqui.basic.LocalizedMessage original="No levels" locale="es" localized="Sin niveles"/>
+    <moqui.basic.LocalizedMessage original="No supplier" locale="es" localized="Sin proveedor"/>
+    <moqui.basic.LocalizedMessage original="one purchase approver decides (no policy)" locale="es" localized="decide un aprobador de compras (sin política)"/>
+    <moqui.basic.LocalizedMessage original=" steps" locale="es" localized=" pasos"/>
+    <moqui.basic.LocalizedMessage original="quotes" locale="es" localized="cotizaciones"/>
+    <moqui.basic.LocalizedMessage original="usable" locale="es" localized="utilizable"/>
+    <moqui.basic.LocalizedMessage original="not controlled" locale="es" localized="no controlado"/>
+    <moqui.basic.LocalizedMessage original="decided at the order approval" locale="es" localized="se decide al aprobar la orden"/>
+    <moqui.basic.LocalizedMessage original="within" locale="es" localized="dentro del límite"/>
+    <moqui.basic.LocalizedMessage original="warns" locale="es" localized="advierte"/>
+    <moqui.basic.LocalizedMessage original="stops" locale="es" localized="bloquea"/>
+    <moqui.basic.LocalizedMessage original="Fails: " locale="es" localized="No cumple: "/>
+    <moqui.basic.LocalizedMessage original="Over the demand" locale="es" localized="Por encima de la demanda"/>
+    <moqui.basic.LocalizedMessage original="Failed: " locale="es" localized="Error: "/>
+    <moqui.basic.LocalizedMessage original="Waiting for the award approval" locale="es" localized="En espera de la aprobación de la adjudicación"/>
+    <moqui.basic.LocalizedMessage original="Not sent: " locale="es" localized="No enviado: "/>
+    <moqui.basic.LocalizedMessage original=" will be cancelled as not awarded." locale="es" localized=" se cancelarán por no haber sido adjudicadas."/>
+    <moqui.basic.LocalizedMessage original="No quote is left to cancel." locale="es" localized="No queda ninguna cotización por cancelar."/>
+    <moqui.basic.LocalizedMessage original="Awarded: " locale="es" localized="Adjudicadas: "/>
+    <moqui.basic.LocalizedMessage original="No address: not sent" locale="es" localized="Sin dirección: no se envía"/>
+    <moqui.basic.LocalizedMessage original="Invalid address: not sent" locale="es" localized="Dirección no válida: no se envía"/>
+    <moqui.basic.LocalizedMessage original="No address to send from: not sent" locale="es" localized="Sin dirección de remitente: no se envía"/>
+    <moqui.basic.LocalizedMessage original="no item" locale="es" localized="ningún elemento"/>
+    <moqui.basic.LocalizedMessage original="Not comparable" locale="es" localized="No comparable"/>
+    <moqui.basic.LocalizedMessage original="Record the answer" locale="es" localized="Registrar la respuesta"/>
+    <moqui.basic.LocalizedMessage original="not given" locale="es" localized="sin indicar"/>
+    <moqui.basic.LocalizedMessage original="No items yet. Add what you want quoted with Add item, then invite suppliers." locale="es" localized="Aún no hay artículos. Añada lo que desea cotizar con Añadir artículo y luego invite a proveedores."/>
+    <moqui.basic.LocalizedMessage original="This RFQ has no items." locale="es" localized="Esta RFQ no tiene artículos."/>
+    <moqui.basic.LocalizedMessage original="Drop-ship facility added" locale="es" localized="Instalación de envío directo añadida"/>
+    <moqui.basic.LocalizedMessage original="Drop-ship facility saved" locale="es" localized="Instalación de envío directo guardada"/>
+    <moqui.basic.LocalizedMessage original=", within the tolerance over the cap" locale="es" localized=", dentro de la tolerancia por encima del tope"/>
+    <moqui.basic.LocalizedMessage original="Not matched yet: a match operator matches it to its order lines and receipts." locale="es" localized="Aún sin conciliar: un operador de conciliación la concilia con sus líneas de orden y recepciones."/>
+    <moqui.basic.LocalizedMessage original=" (waiting for re-evaluation)" locale="es" localized=" (en espera de reevaluación)"/>
+    <moqui.basic.LocalizedMessage original="Line " locale="es" localized="La línea "/>
+    <moqui.basic.LocalizedMessage original=" is on drop-ship purchase order " locale="es" localized=" está en la orden de compra de envío directo "/>
+    <moqui.basic.LocalizedMessage original=" drops from the supplier when the order is approved" locale="es" localized=" sale directamente del proveedor cuando se apruebe la orden"/>
+    <moqui.basic.LocalizedMessage original=" of " locale="es" localized=" de "/>
+    <moqui.basic.LocalizedMessage original="Opened the expected receipt" locale="es" localized="Se abrió la recepción prevista"/>
+    <moqui.basic.LocalizedMessage original="Expected receipt created:" locale="es" localized="Recepción prevista creada:"/>
+    <moqui.basic.LocalizedMessage original="Order " locale="es" localized="Orden "/>
+    <moqui.basic.LocalizedMessage original=" is already reserved" locale="es" localized=" ya está reservada"/>
+    <moqui.basic.LocalizedMessage original="Reserved " locale="es" localized="Se reservaron "/>
+    <moqui.basic.LocalizedMessage original=" of the received stock for order " locale="es" localized=" de las existencias recibidas para la orden "/>
+    <moqui.basic.LocalizedMessage original="No lines yet. Add what is needed with Add line, then submit the request." locale="es" localized="Aún no hay líneas. Añada lo que se necesita con Añadir línea y luego envíe la solicitud."/>
+    <moqui.basic.LocalizedMessage original="This request has no lines." locale="es" localized="Esta solicitud no tiene líneas."/>
+    <moqui.basic.LocalizedMessage original=" (earlier)" locale="es" localized=" (anterior)"/>
+    <moqui.basic.LocalizedMessage original="Authorizing the return makes its shipment; the warehouse then sends it back." locale="es" localized="Autorizar la devolución crea su envío; luego el almacén la envía de vuelta."/>
+    <moqui.basic.LocalizedMessage original="No shipment." locale="es" localized="Sin envío."/>
+    <moqui.basic.LocalizedMessage original="Nothing credited yet." locale="es" localized="Aún no se ha acreditado nada."/>
+    <moqui.basic.LocalizedMessage original="Approved; waiting for the next step" locale="es" localized="Aprobado; en espera del paso siguiente"/>
 </entity-facade-xml>

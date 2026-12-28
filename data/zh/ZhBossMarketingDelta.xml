@@ -274,7 +274,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Edit ${segment.segmentName}" locale="zh" localized="编辑 ${segment.segmentName}"/>
     <moqui.basic.LocalizedMessage original="Edit ${send.sendName}" locale="zh" localized="编辑 ${send.sendName}"/>
     <moqui.basic.LocalizedMessage original="Edit ${ticketName}" locale="zh" localized="编辑 ${ticketName}"/>
-    <moqui.basic.LocalizedMessage original="Edit the registration offer" locale="zh" localized="编辑登记方案"/>
+    <moqui.basic.LocalizedMessage original="Edit the registration offer" locale="zh" localized="编辑报名方案"/>
     <moqui.basic.LocalizedMessage original="Edit tracking link ${link.label}" locale="zh" localized="编辑跟踪链接 ${link.label}"/>
     <moqui.basic.LocalizedMessage original="Email from" locale="zh" localized="电子邮件取自"/>
     <moqui.basic.LocalizedMessage original="Empty: 30 days ago" locale="zh" localized="空：30 天前"/>
@@ -521,7 +521,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No one here. A segment finds people; it never subscribes them." locale="zh" localized="此处没有人。细分查找人员；从不订阅他们。"/>
     <moqui.basic.LocalizedMessage original="No order was placed in this period." locale="zh" localized="此期间没有下达订单。"/>
     <moqui.basic.LocalizedMessage original="No promotion linked yet." locale="zh" localized="尚无已链接的促销活动。"/>
-    <moqui.basic.LocalizedMessage original="No registration offer yet.${canAddOffer ? ' Add one with New offer: its seats, then its tickets, questions and notices.' : ''}" locale="zh" localized="尚无登记方案。${canAddOffer ? ' Add one with New offer: its seats, then its tickets, questions and notices.' : ''}"/>
+    <moqui.basic.LocalizedMessage original="No registration offer yet.${canAddOffer ? ' Add one with New offer: its seats, then its tickets, questions and notices.' : ''}" locale="zh" localized="尚无报名方案。${canAddOffer ? ' Add one with New offer: its seats, then its tickets, questions and notices.' : ''}"/>
     <moqui.basic.LocalizedMessage original="No rows to show." locale="zh" localized="没有可显示的行。"/>
     <moqui.basic.LocalizedMessage original="No rules: the segment matches its filter and its included members." locale="zh" localized="无规则：细分匹配其筛选和已包含的成员。"/>
     <moqui.basic.LocalizedMessage original="No send carries it yet." locale="zh" localized="尚无发送承载它。"/>
@@ -1026,4 +1026,417 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The list was not offered any more" locale="zh" localized="该列表已不再提供"/>
     <moqui.basic.LocalizedMessage original="Failed: retry it" locale="zh" localized="失败：请重试"/>
     <moqui.basic.LocalizedMessage original="No longer an occurrence of the event" locale="zh" localized="已不是该活动的场次"/>
+    <moqui.basic.LocalizedMessage original="Campaigns" locale="zh" localized="营销活动"/>
+    <moqui.basic.LocalizedMessage original="Marketing automation to approve" locale="zh" localized="待批准的营销自动化"/>
+    <moqui.basic.LocalizedMessage original="Marketing campaign to approve" locale="zh" localized="待批准的营销活动"/>
+    <moqui.basic.LocalizedMessage original="Marketing landing page to review" locale="zh" localized="待审核的营销着陆页"/>
+    <moqui.basic.LocalizedMessage original="Marketing send to approve" locale="zh" localized="待批准的营销发送"/>
+    <moqui.basic.LocalizedMessage original="Participant: ${enrollment.participant}${enrollment.address &amp;&amp; enrollment.address !== enrollment.participant ? ' · ' + enrollment.address : ''}" locale="zh" localized="参与者：${enrollment.participant}${enrollment.address &amp;&amp; enrollment.address !== enrollment.participant ? ' · ' + enrollment.address : ''}"/>
+    <moqui.basic.LocalizedMessage original="Registration: ${offer.windowText} · seats ${offer.seatsText || 'not set'} · ${offer.waitlistedCount} waitlisted · hold ${offer.holdMinutes} minutes · waitlist ${offer.waitlistEnabled === 'Y' ? 'on' : 'off'}" locale="zh" localized="报名：${offer.windowText} · 名额 ${offer.seatsText || 'not set'} · ${offer.waitlistedCount} 人候补 · 保留 ${offer.holdMinutes} 分钟 · 候补名单 ${offer.waitlistEnabled === 'Y' ? 'on' : 'off'}"/>
+    <moqui.basic.LocalizedMessage original="${changed.changed} changed${changed.failed ? ', ' + changed.failed + ' failed: ' + Array.from(changed.results).filter(r =&gt; r.outcome === 'failed').map(r =&gt; r.registrationId + ' ' + r.message).join('; ') : ''}" locale="zh" localized="${changed.changed} 项已更改${changed.failed ? ', ' + changed.failed + ' failed: ' + Array.from(changed.results).filter(r =&gt; r.outcome === 'failed').map(r =&gt; r.registrationId + ' ' + r.message).join('; ') : ''}"/>
+    <moqui.basic.LocalizedMessage original="${released.resumed ? 'Resumed' : released.alreadyReleased ? 'Released already' : released.statusId === 'CsScheduled' ? 'Released for its schedule' : 'Released'}: ${released.recipientCount} recipients${released.selfDispatch ? ' (one-person team)' : ''}" locale="zh" localized="${released.resumed ? 'Resumed' : released.alreadyReleased ? 'Released already' : released.statusId === 'CsScheduled' ? 'Released for its schedule' : 'Released'}：${released.recipientCount} 位收件人${released.selfDispatch ? ' (one-person team)' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Recorded: ${outcome === 'sent' ? 'sent' : outcome === 'failed' ? 'failed' : 'to be tried again'}" locale="zh" localized="已记录：${outcome === 'sent' ? 'sent' : outcome === 'failed' ? 'failed' : 'to be tried again'}"/>
+    <moqui.basic.LocalizedMessage original="Marketing records" locale="zh" localized="营销记录"/>
+    <moqui.basic.LocalizedMessage original="Distribution list" locale="zh" localized="分发列表"/>
+    <moqui.basic.LocalizedMessage original="Marketing event" locale="zh" localized="市场活动"/>
+    <moqui.basic.LocalizedMessage original="Explain this segment" locale="zh" localized="说明此细分"/>
+    <moqui.basic.LocalizedMessage original="Why were recipients excluded?" locale="zh" localized="为什么排除了某些收件人？"/>
+    <moqui.basic.LocalizedMessage original="Summarize this campaign's results" locale="zh" localized="总结此营销活动的结果"/>
+    <moqui.basic.LocalizedMessage original="Marketing home" locale="zh" localized="营销主页"/>
+    <moqui.basic.LocalizedMessage original="Apply ${(proposed.add || 0) + (proposed.match || 0)} rows" locale="zh" localized="应用 ${(proposed.add || 0) + (proposed.match || 0)} 行"/>
+    <moqui.basic.LocalizedMessage original="Leave blank for now. Past previews use current party status, roles and suppressions. Consent is checked again at dispatch." locale="zh" localized="暂时留空。过去日期的预览使用参与方当前的状态、角色和抑制记录。发送时会再次检查同意情况。"/>
+    <moqui.basic.LocalizedMessage original="Needs evidence" locale="zh" localized="需要证据"/>
+    <moqui.basic.LocalizedMessage original="People · ${bucketLabel} · ${recipientListCount || 0}" locale="zh" localized="人员 · ${bucketLabel} · ${recipientListCount || 0}"/>
+    <moqui.basic.LocalizedMessage original="Add members" locale="zh" localized="添加成员"/>
+    <moqui.basic.LocalizedMessage original="File a subscription request for each chosen contact?" locale="zh" localized="为每个所选联系人提交订阅请求？"/>
+    <moqui.basic.LocalizedMessage original="Edit list" locale="zh" localized="编辑列表"/>
+    <moqui.basic.LocalizedMessage original="Single use" locale="zh" localized="一次性使用"/>
+    <moqui.basic.LocalizedMessage original="Contact its members once" locale="zh" localized="只联系其成员一次"/>
+    <moqui.basic.LocalizedMessage original="Archive ${list.contactListName}? It takes no new members or sends; its history and unsubscribe links stay." locale="zh" localized="归档 ${list.contactListName}？它不再接受新成员或发送；其历史和退订链接会保留。"/>
+    <moqui.basic.LocalizedMessage original="Ask for confirmation" locale="zh" localized="请其确认"/>
+    <moqui.basic.LocalizedMessage original="Unsubscribe immediately" locale="zh" localized="立即退订"/>
+    <moqui.basic.LocalizedMessage original="Newsletter category ID" locale="zh" localized="简报类别 ID"/>
+    <moqui.basic.LocalizedMessage original="Save a new policy? The one in effect ends now and stays in the history." locale="zh" localized="保存新政策？当前生效的政策立即结束，并保留在历史中。"/>
+    <moqui.basic.LocalizedMessage original="Members · ${memberListCount || 0}" locale="zh" localized="成员 · ${memberListCount || 0}"/>
+    <moqui.basic.LocalizedMessage original="Bind a template" locale="zh" localized="绑定模板"/>
+    <moqui.basic.LocalizedMessage original="Bind this template? The one of this kind in effect ends now." locale="zh" localized="绑定此模板？当前生效的同类模板立即结束。"/>
+    <moqui.basic.LocalizedMessage original="End the ${emailTypeText} binding of ${list.contactListName}?" locale="zh" localized="结束 ${list.contactListName} 的“${emailTypeText}”绑定？"/>
+    <moqui.basic.LocalizedMessage original="Confirm with evidence" locale="zh" localized="凭证据确认"/>
+    <moqui.basic.LocalizedMessage original="Accept ${member.partyName} on ${list.contactListName} with this evidence?" locale="zh" localized="凭此证据接受 ${member.partyName} 加入 ${list.contactListName}？"/>
+    <moqui.basic.LocalizedMessage original="Withdraw ${member.partyName} from ${list.contactListName}? It takes effect at once." locale="zh" localized="将 ${member.partyName} 从 ${list.contactListName} 中退出？立即生效。"/>
+    <moqui.basic.LocalizedMessage original="Consent history" locale="zh" localized="同意历史"/>
+    <moqui.basic.LocalizedMessage original="Edit segment" locale="zh" localized="编辑细分"/>
+    <moqui.basic.LocalizedMessage original="Defined by" locale="zh" localized="定义方式"/>
+    <moqui.basic.LocalizedMessage original="Rules and a filter" locale="zh" localized="规则和筛选条件"/>
+    <moqui.basic.LocalizedMessage original="The people I choose" locale="zh" localized="我选择的人员"/>
+    <moqui.basic.LocalizedMessage original="Only people of this segment can match" locale="zh" localized="只有此细分中的人员才能匹配"/>
+    <moqui.basic.LocalizedMessage original="Copy ${segment.segmentName} with its rules, filter and members?" locale="zh" localized="复制 ${segment.segmentName} 及其规则、筛选条件和成员？"/>
+    <moqui.basic.LocalizedMessage original="Archive ${segment.segmentName}? It can no longer be used; its definition stays." locale="zh" localized="归档 ${segment.segmentName}？它将不能再使用；其定义会保留。"/>
+    <moqui.basic.LocalizedMessage original="Dimension bounds" locale="zh" localized="维度界限"/>
+    <moqui.basic.LocalizedMessage original="Remove the classification ${label} from ${segment.segmentName}?" locale="zh" localized="从 ${segment.segmentName} 中移除分类 ${label}？"/>
+    <moqui.basic.LocalizedMessage original="Remove the geography ${label} from ${segment.segmentName}?" locale="zh" localized="从 ${segment.segmentName} 中移除地理范围 ${label}？"/>
+    <moqui.basic.LocalizedMessage original="Remove the bounds of ${label} from ${segment.segmentName}?" locale="zh" localized="从 ${segment.segmentName} 中移除 ${label} 的界限？"/>
+    <moqui.basic.LocalizedMessage original="includes" locale="zh" localized="包含"/>
+    <moqui.basic.LocalizedMessage original="excludes" locale="zh" localized="不包含"/>
+    <moqui.basic.LocalizedMessage original="Remove the condition ${text}?" locale="zh" localized="移除条件 ${text}？"/>
+    <moqui.basic.LocalizedMessage original="End ${partyName}'s membership of ${segment.segmentName}? The row stays in its history." locale="zh" localized="结束 ${partyName} 在 ${segment.segmentName} 中的成员资格？该行会保留在其历史中。"/>
+    <moqui.basic.LocalizedMessage original="Leave blank for now. Past previews use historical memberships and rules where available, with current party status and roles." locale="zh" localized="暂时留空。过去日期的预览在有历史记录时使用当时的成员资格和规则，参与方状态和角色则取当前值。"/>
+    <moqui.basic.LocalizedMessage original="Decide on ${automation.automationName} at revision ${automation.automationRevision}?" locale="zh" localized="对 ${automation.automationName} 的修订 ${automation.automationRevision} 作出决定？"/>
+    <moqui.basic.LocalizedMessage original="Edit enrollment rule" locale="zh" localized="编辑加入规则"/>
+    <moqui.basic.LocalizedMessage original="Form publication" locale="zh" localized="表单发布"/>
+    <moqui.basic.LocalizedMessage original="For a form trigger, choose the publication whose identified respondents are enrolled" locale="zh" localized="对于表单触发器，请选择其已识别答题人将被加入的发布"/>
+    <moqui.basic.LocalizedMessage original="Enroll a person" locale="zh" localized="加入一个人"/>
+    <moqui.basic.LocalizedMessage original="Enroll" locale="zh" localized="加入"/>
+    <moqui.basic.LocalizedMessage original="Pause ${automation.automationName}?" locale="zh" localized="暂停 ${automation.automationName}？"/>
+    <moqui.basic.LocalizedMessage original="End ${automation.automationName}? This cannot be undone." locale="zh" localized="结束 ${automation.automationName}？此操作无法撤销。"/>
+    <moqui.basic.LocalizedMessage original="Topic: ${automation.topicName} · from ${automation.profileName || 'no sending profile yet'} · re-entry: ${automation.reentryText} · goal: ${automation.goalSegmentName || 'none'}" locale="zh" localized="话题：${automation.topicName} · 发件人：${automation.profileName || 'no sending profile yet'} · 再次加入：${automation.reentryText} · 目标：${automation.goalSegmentName || 'none'}"/>
+    <moqui.basic.LocalizedMessage original="Change step ${position}? Its approval ends." locale="zh" localized="更改步骤 ${position}？其审批将结束。"/>
+    <moqui.basic.LocalizedMessage original="A dry run from ${simulateValues.simulateFrom}: nothing is sent or stored. Due times are in ${simulation?.timeZone || 'the user\'s zone'}, with their offset. ${simulation?.sampleText || ''}." locale="zh" localized="从 ${simulateValues.simulateFrom} 开始的试运行：不发送也不存储任何内容。到期时间按 ${simulation?.timeZone || 'the user\'s zone'} 显示，并带时差。${simulation?.sampleText || ''}。"/>
+    <moqui.basic.LocalizedMessage original="Stop enrollment ${automationEnrollmentId} of ${enrollment.participant}? This cannot be undone." locale="zh" localized="停止 ${enrollment.participant} 的加入记录 ${automationEnrollmentId}？此操作无法撤销。"/>
+    <moqui.basic.LocalizedMessage original="Decide on ${campaign.campaignName} at revision ${campaign.campaignRevision}?" locale="zh" localized="对 ${campaign.campaignName} 的修订 ${campaign.campaignRevision} 作出决定？"/>
+    <moqui.basic.LocalizedMessage original="Start ${campaign.campaignName}?" locale="zh" localized="开始 ${campaign.campaignName}？"/>
+    <moqui.basic.LocalizedMessage original="Cancel ${campaign.campaignName}? What was sent or registered stays." locale="zh" localized="取消 ${campaign.campaignName}？已发送或已登记的内容会保留。"/>
+    <moqui.basic.LocalizedMessage original="Save the plan? A change of its parent or dates returns an approved plan to review." locale="zh" localized="保存计划？更改其父级或日期会使已批准的计划退回审核。"/>
+    <moqui.basic.LocalizedMessage original="Move ${campaign.campaignName}? Its people of the old organization end, and an approved plan returns to review." locale="zh" localized="移动 ${campaign.campaignName}？原组织的人员将结束参与，已批准的计划退回审核。"/>
+    <moqui.basic.LocalizedMessage original="End ${partyName} as ${roleText} on this campaign?" locale="zh" localized="结束 ${partyName} 在此营销活动中的“${roleText}”角色？"/>
+    <moqui.basic.LocalizedMessage original="Edit budget" locale="zh" localized="编辑预算"/>
+    <moqui.basic.LocalizedMessage original="Save the budget? A budget change returns an approved plan to review." locale="zh" localized="保存预算？更改预算会使已批准的计划退回审核。"/>
+    <moqui.basic.LocalizedMessage original="Record a cost" locale="zh" localized="记录成本"/>
+    <moqui.basic.LocalizedMessage original="Amount (${campaign.costUomId || ''})" locale="zh" localized="金额（${campaign.costUomId || ''}）"/>
+    <moqui.basic.LocalizedMessage original="Budget ${costSummary.budgetText || 'not set'} · actual ${costSummary.actualText || '0'}${costSummary.remainingText ? ' · left ' + costSummary.remainingText : ''}" locale="zh" localized="预算 ${costSummary.budgetText || 'not set'} · 实际 ${costSummary.actualText || '0'}${costSummary.remainingText ? ' · left ' + costSummary.remainingText : ''}"/>
+    <moqui.basic.LocalizedMessage original="Reverse cost ${campaignCostId} (${amountText})?" locale="zh" localized="冲销成本 ${campaignCostId}（${amountText}）？"/>
+    <moqui.basic.LocalizedMessage original="Link a list or segment" locale="zh" localized="关联列表或细分"/>
+    <moqui.basic.LocalizedMessage original="End the link to ${label}?" locale="zh" localized="结束与 ${label} 的关联？"/>
+    <moqui.basic.LocalizedMessage original="Link a promotion" locale="zh" localized="关联促销活动"/>
+    <moqui.basic.LocalizedMessage original="Link an event" locale="zh" localized="关联活动"/>
+    <moqui.basic.LocalizedMessage original="Budget ${costSummary.budgetText || 'not set'} · expected spend ${campaign.estimatedText || 'not set'} · actual ${costSummary.actualText || '0'}" locale="zh" localized="预算 ${costSummary.budgetText || 'not set'} · 预计支出 ${campaign.estimatedText || 'not set'} · 实际 ${costSummary.actualText || '0'}"/>
+    <moqui.basic.LocalizedMessage original="Contact not available" locale="zh" localized="联系人不可用"/>
+    <moqui.basic.LocalizedMessage original="This contact is not available: it does not exist, or it is not a contact of your organizations' audiences." locale="zh" localized="此联系人不可用：它不存在，或不是您组织受众中的联系人。"/>
+    <moqui.basic.LocalizedMessage original="Add to list" locale="zh" localized="添加到列表"/>
+    <moqui.basic.LocalizedMessage original="Evidence source" locale="zh" localized="证据来源"/>
+    <moqui.basic.LocalizedMessage original="Link to campaign" locale="zh" localized="关联到营销活动"/>
+    <moqui.basic.LocalizedMessage original="Take ${post.title} out of ${categoryName}?" locale="zh" localized="将 ${post.title} 从 ${categoryName} 中移出？"/>
+    <moqui.basic.LocalizedMessage original="New from page" locale="zh" localized="从页面新建"/>
+    <moqui.basic.LocalizedMessage original="Link content" locale="zh" localized="关联内容"/>
+    <moqui.basic.LocalizedMessage original="Create draft send" locale="zh" localized="创建发送草稿"/>
+    <moqui.basic.LocalizedMessage original="End link" locale="zh" localized="结束关联"/>
+    <moqui.basic.LocalizedMessage original="End the link of ${content.title} to ${content.campaignName}? The content itself is unchanged." locale="zh" localized="结束 ${content.title} 与 ${content.campaignName} 的关联？内容本身不变。"/>
+    <moqui.basic.LocalizedMessage original="Intended date" locale="zh" localized="预定日期"/>
+    <moqui.basic.LocalizedMessage original="Blog category" locale="zh" localized="博客类别"/>
+    <moqui.basic.LocalizedMessage original="Edit link" locale="zh" localized="编辑链接"/>
+    <moqui.basic.LocalizedMessage original="Goes to: ${link.destinationNow || 'the page saying the link is not available'}" locale="zh" localized="前往：${link.destinationNow || 'the page saying the link is not available'}"/>
+    <moqui.basic.LocalizedMessage original="When ended: ${link.safeUrl || 'a page saying the link is not available'}" locale="zh" localized="结束后：${link.safeUrl || 'a page saying the link is not available'}"/>
+    <moqui.basic.LocalizedMessage original="Source, medium and content: ${link.utmText || 'none'}" locale="zh" localized="来源、媒介和内容：${link.utmText || 'none'}"/>
+    <moqui.basic.LocalizedMessage original="Clicks" locale="zh" localized="点击次数"/>
+    <moqui.basic.LocalizedMessage original="Include ended" locale="zh" localized="包含已结束的"/>
+    <moqui.basic.LocalizedMessage original="already checked in at" locale="zh" localized="此前已签到，时间"/>
+    <moqui.basic.LocalizedMessage original="checked in" locale="zh" localized="已签到"/>
+    <moqui.basic.LocalizedMessage original="Event check-in" locale="zh" localized="活动签到"/>
+    <moqui.basic.LocalizedMessage original="Check in ${attendeeText}?" locale="zh" localized="为 ${attendeeText} 签到？"/>
+    <moqui.basic.LocalizedMessage original="Seats" locale="zh" localized="名额"/>
+    <moqui.basic.LocalizedMessage original="Confirm the registration of ${reg.attendeeName}?" locale="zh" localized="确认 ${reg.attendeeName} 的报名？"/>
+    <moqui.basic.LocalizedMessage original="Correct or substitute" locale="zh" localized="更正或替换"/>
+    <moqui.basic.LocalizedMessage original="Change the attendee of this registration?" locale="zh" localized="更改此报名的出席者？"/>
+    <moqui.basic.LocalizedMessage original="Send it again? A ticket carries the same entry code." locale="zh" localized="再次发送？门票带有相同的入场码。"/>
+    <moqui.basic.LocalizedMessage original="New entry code" locale="zh" localized="新入场码"/>
+    <moqui.basic.LocalizedMessage original="Replace the entry code of ${reg.attendeeName}?" locale="zh" localized="更换 ${reg.attendeeName} 的入场码？"/>
+    <moqui.basic.LocalizedMessage original="Cancel the registration of ${reg.attendeeName}?" locale="zh" localized="取消 ${reg.attendeeName} 的报名？"/>
+    <moqui.basic.LocalizedMessage original="Answers" locale="zh" localized="回答"/>
+    <moqui.basic.LocalizedMessage original="Publish the registration offer for ${offer.occurrenceText}?" locale="zh" localized="发布 ${offer.occurrenceText} 的报名方案？"/>
+    <moqui.basic.LocalizedMessage original="Edit offer" locale="zh" localized="编辑方案"/>
+    <moqui.basic.LocalizedMessage original="Add a video call to ${event.eventName}?" locale="zh" localized="为 ${event.eventName} 添加视频通话？"/>
+    <moqui.basic.LocalizedMessage original="Close the registration for ${offer.occurrenceText}? Its page closes; the places taken stay." locale="zh" localized="关闭 ${offer.occurrenceText} 的报名？其页面将关闭；已占用的名额会保留。"/>
+    <moqui.basic.LocalizedMessage original="Site: ${offer.siteName || 'none'} · ${offer.storeName ? 'store ' + offer.storeName : 'storeless orders'} · terms revision ${offer.termsRevision}" locale="zh" localized="站点：${offer.siteName || 'none'} · ${offer.storeName ? 'store ' + offer.storeName : 'storeless orders'} · 条款修订 ${offer.termsRevision}"/>
+    <moqui.basic.LocalizedMessage original="Taken" locale="zh" localized="已用"/>
+    <moqui.basic.LocalizedMessage original="End ticket type ${ticketName}? Its places taken stay; it takes no new ones." locale="zh" localized="结束门票类型 ${ticketName}？其已占用的名额会保留；不再接受新的。"/>
+    <moqui.basic.LocalizedMessage original="Choose questions" locale="zh" localized="选择问题"/>
+    <moqui.basic.LocalizedMessage original="Questions" locale="zh" localized="问题"/>
+    <moqui.basic.LocalizedMessage original="End this notice? It is sent no more." locale="zh" localized="结束此通知？它将不再发送。"/>
+    <moqui.basic.LocalizedMessage original="Send the selected registrations their ticket or status again?" locale="zh" localized="向所选报名再次发送其门票或状态？"/>
+    <moqui.basic.LocalizedMessage original="${registeredCount} of ${capacity}" locale="zh" localized="${registeredCount} / ${capacity} 名"/>
+    <moqui.basic.LocalizedMessage original="Nothing needs attention." locale="zh" localized="没有需要关注的内容。"/>
+    <moqui.basic.LocalizedMessage original="End the lead rule of ${publication.publicationText}?" locale="zh" localized="结束 ${publication.publicationText} 的线索规则？"/>
+    <moqui.basic.LocalizedMessage original="Save the changed rule? It applies to answers from now on." locale="zh" localized="保存更改后的规则？它适用于此后的回答。"/>
+    <moqui.basic.LocalizedMessage original="Team: ${rule?.teamName} · source: ${rule?.sourceText || 'the UTM map, else none'}" locale="zh" localized="团队：${rule?.teamName} · 来源：${rule?.sourceText || 'the UTM map, else none'}"/>
+    <moqui.basic.LocalizedMessage original="${handoffs.handedOff || 0} handed to Sales (${handoffs.newLeads || 0} new leads, ${handoffs.joined || 0} joined open leads) · ${handoffs.failed || 0} failed · ${handoffs.pending || 0} waiting · ${handoffs.skipped || 0} not handed off" locale="zh" localized="${handoffs.handedOff || 0} 个已移交销售（${handoffs.newLeads || 0} 个新线索，${handoffs.joined || 0} 个并入未结线索）· ${handoffs.failed || 0} 个失败 · ${handoffs.pending || 0} 个等待中 · ${handoffs.skipped || 0} 个未移交"/>
+    <moqui.basic.LocalizedMessage original="Hand the chosen answers to Sales again? Each keeps its own key, so an answer Sales already took makes no second lead." locale="zh" localized="将所选回答再次移交销售？每个回答保留自己的键，因此销售已接收的回答不会产生第二个线索。"/>
+    <moqui.basic.LocalizedMessage original="Children" locale="zh" localized="子项"/>
+    <moqui.basic.LocalizedMessage original="ROI" locale="zh" localized="投资回报率"/>
+    <moqui.basic.LocalizedMessage original="Back to sends" locale="zh" localized="返回发送列表"/>
+    <moqui.basic.LocalizedMessage original="Send a test" locale="zh" localized="发送测试"/>
+    <moqui.basic.LocalizedMessage original="Variables" locale="zh" localized="变量"/>
+    <moqui.basic.LocalizedMessage original="One a line: name | label | fallback | required" locale="zh" localized="每行一个，各部分以竖线分隔：名称、标签、备用值、必填"/>
+    <moqui.basic.LocalizedMessage original="Preheader" locale="zh" localized="预览文本"/>
+    <moqui.basic.LocalizedMessage original="Text alternative" locale="zh" localized="纯文本替代内容"/>
+    <moqui.basic.LocalizedMessage original="Remove ${assetLabel} from the message?" locale="zh" localized="从消息中移除 ${assetLabel}？"/>
+    <moqui.basic.LocalizedMessage original="Subject: ${preview?.renderedSubject}" locale="zh" localized="主题：${preview?.renderedSubject}"/>
+    <moqui.basic.LocalizedMessage original="To check" locale="zh" localized="待检查"/>
+    <moqui.basic.LocalizedMessage original="Choose the winner" locale="zh" localized="选择胜出方"/>
+    <moqui.basic.LocalizedMessage original="Release ${exp.winnerText} to up to ${releasePreview.eligibleNowCount} recipients? It is released once." locale="zh" localized="将 ${exp.winnerText} 发给最多 ${releasePreview.eligibleNowCount} 名收件人？只发出一次。"/>
+    <moqui.basic.LocalizedMessage original="Open the send" locale="zh" localized="打开该发送"/>
+    <moqui.basic.LocalizedMessage original="Edit the setup" locale="zh" localized="编辑设置"/>
+    <moqui.basic.LocalizedMessage original="Choose again" locale="zh" localized="重新选择"/>
+    <moqui.basic.LocalizedMessage original="Remove the A/B test of ${send.sendName}?" locale="zh" localized="移除 ${send.sendName} 的 A/B 测试？"/>
+    <moqui.basic.LocalizedMessage original="Record this outcome for recipient ${campaignRecipientId}?" locale="zh" localized="为收件人 ${campaignRecipientId} 记录此结果？"/>
+    <moqui.basic.LocalizedMessage original="Try this delivery again?" locale="zh" localized="重试此次投递？"/>
+    <moqui.basic.LocalizedMessage original="Prepare" locale="zh" localized="准备"/>
+    <moqui.basic.LocalizedMessage original="Prepare ${send.sendName} now?" locale="zh" localized="现在准备 ${send.sendName}？"/>
+    <moqui.basic.LocalizedMessage original="Note for the approver" locale="zh" localized="给审批人的备注"/>
+    <moqui.basic.LocalizedMessage original="Decide on ${send.sendName} for ${send.eligibleCount} recipients at revision ${send.sendRevision}?" locale="zh" localized="对 ${send.sendName}（${send.eligibleCount} 名收件人，修订 ${send.sendRevision}）作出决定？"/>
+    <moqui.basic.LocalizedMessage original="Release ${send.sendName} to ${send.eligibleCount} recipients?" locale="zh" localized="将 ${send.sendName} 发给 ${send.eligibleCount} 名收件人？"/>
+    <moqui.basic.LocalizedMessage original="Resume ${send.sendName}?" locale="zh" localized="继续 ${send.sendName}？"/>
+    <moqui.basic.LocalizedMessage original="Select the recipients again now?" locale="zh" localized="现在重新选取收件人？"/>
+    <moqui.basic.LocalizedMessage original="Edit topic and sender" locale="zh" localized="编辑话题和发件人"/>
+    <moqui.basic.LocalizedMessage original="Sending profile" locale="zh" localized="发送档案"/>
+    <moqui.basic.LocalizedMessage original="Reply-to" locale="zh" localized="回复地址"/>
+    <moqui.basic.LocalizedMessage original="Pause ${send.sendName}?" locale="zh" localized="暂停 ${send.sendName}？"/>
+    <moqui.basic.LocalizedMessage original="Cancel ${send.sendName}? This cannot be undone." locale="zh" localized="取消 ${send.sendName}？此操作无法撤销。"/>
+    <moqui.basic.LocalizedMessage original="From ${send.profileName || 'no sending profile yet'}${send.profileName ? (send.profileReady ? ', ready' : ', not ready: ' + send.profileReasons.join('; ')) : ''}${send.replyToAddress ? ' · reply-to ' + send.replyToAddress : ''}" locale="zh" localized="发件人：${send.profileName || 'no sending profile yet'}${send.profileName ? (send.profileReady ? ', ready' : ', not ready: ' + send.profileReasons.join('; ')) : ''}${send.replyToAddress ? ' · reply-to ' + send.replyToAddress : ''}"/>
+    <moqui.basic.LocalizedMessage original="Content time ${send.contentDateText}; policy in effect since ${send.policyFromDateText || 'none: the defaults'}." locale="zh" localized="内容时间：${send.contentDateText}；政策生效起始：${send.policyFromDateText || 'none: the defaults'}。"/>
+    <moqui.basic.LocalizedMessage original="Edit audience" locale="zh" localized="编辑受众"/>
+    <moqui.basic.LocalizedMessage original="Set up an A/B test" locale="zh" localized="设置 A/B 测试"/>
+    <moqui.basic.LocalizedMessage original="Due within a day or sending" locale="zh" localized="一天内到期或正在发送"/>
+    <moqui.basic.LocalizedMessage original="With a failed or uncertain delivery" locale="zh" localized="有失败或不确定的投递"/>
+    <moqui.basic.LocalizedMessage original="Adopted" locale="zh" localized="已归入"/>
+    <moqui.basic.LocalizedMessage original="Start these campaign defaults now, ending the ones in effect?" locale="zh" localized="现在启用这些营销活动默认值，并结束当前生效的默认值？"/>
+    <moqui.basic.LocalizedMessage original="Stop offering ${label}? Its history stays." locale="zh" localized="停止提供 ${label}？其历史会保留。"/>
+    <moqui.basic.LocalizedMessage original="Back to surveys and forms" locale="zh" localized="返回调查和表单"/>
+    <moqui.basic.LocalizedMessage original="New publication" locale="zh" localized="新建发布"/>
+    <moqui.basic.LocalizedMessage original="Publication ${publication.description || formView.formName}" locale="zh" localized="发布 ${publication.description || formView.formName}"/>
+    <moqui.basic.LocalizedMessage original="Publish ${publication.description || formView.formName}" locale="zh" localized="发布 ${publication.description || formView.formName}"/>
+    <moqui.basic.LocalizedMessage original="Open ${publication.description || formView.formName} for answers?" locale="zh" localized="开放 ${publication.description || formView.formName} 以接收回答？"/>
+    <moqui.basic.LocalizedMessage original="New invitation send" locale="zh" localized="新建邀请发送"/>
+    <moqui.basic.LocalizedMessage original="Send name" locale="zh" localized="发送名称"/>
+    <moqui.basic.LocalizedMessage original="Close ${publication.description || formView.formName}" locale="zh" localized="关闭 ${publication.description || formView.formName}"/>
+    <moqui.basic.LocalizedMessage original="Stop taking answers? The answers are kept." locale="zh" localized="停止接收回答？已有回答会保留。"/>
+    <moqui.basic.LocalizedMessage original="Then: ${preview?.page?.completionMessage || ''}" locale="zh" localized="然后：${preview?.page?.completionMessage || ''}"/>
+    <moqui.basic.LocalizedMessage original="could not be read just now" locale="zh" localized="此刻无法读取"/>
+    <moqui.basic.LocalizedMessage original="List ${created.contactListId} created; it has no members until requests are filed" locale="zh" localized="列表 ${created.contactListId} 已创建；提交请求之前没有成员"/>
+    <moqui.basic.LocalizedMessage original="List saved" locale="zh" localized="列表已保存"/>
+    <moqui.basic.LocalizedMessage original="List archived" locale="zh" localized="列表已归档"/>
+    <moqui.basic.LocalizedMessage original="Subscription policy saved" locale="zh" localized="订阅政策已保存"/>
+    <moqui.basic.LocalizedMessage original="Withdrawn from the list" locale="zh" localized="已从列表中退出"/>
+    <moqui.basic.LocalizedMessage original="Only one send may use it: the first released send holds it" locale="zh" localized="只有一次发送可以使用它：由最先发出的发送占用"/>
+    <moqui.basic.LocalizedMessage original="Create list" locale="zh" localized="创建列表"/>
+    <moqui.basic.LocalizedMessage original="Automation ${created.marketingAutomationId} started as a draft: add its steps" locale="zh" localized="自动化 ${created.marketingAutomationId} 已作为草稿建立：请添加其步骤"/>
+    <moqui.basic.LocalizedMessage original="Enrollment rule saved${stored?.approvalEnded ? '; its approval ended: ask again' : ''}" locale="zh" localized="加入规则已保存${stored?.approvalEnded ? '; its approval ended: ask again' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Steps saved${stored?.approvalEnded ? '; its approval ended: ask again' : ''}" locale="zh" localized="步骤已保存${stored?.approvalEnded ? '; its approval ended: ask again' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Approval requested; ${asked.notifiedCount} approvers told" locale="zh" localized="已请求审批；已通知 ${asked.notifiedCount} 名审批人"/>
+    <moqui.basic.LocalizedMessage original="Paused; ${paused.inFlightCount} messages already with the delivery service may still go out" locale="zh" localized="已暂停；已交给投递服务的 ${paused.inFlightCount} 条消息仍可能发出"/>
+    <moqui.basic.LocalizedMessage original="Ended; ${ended.stoppedCount} enrollments stopped" locale="zh" localized="已结束；已停止 ${ended.stoppedCount} 个加入记录"/>
+    <moqui.basic.LocalizedMessage original="Enrollment stopped: its pending steps will not run" locale="zh" localized="加入已停止：其待执行的步骤不会运行"/>
+    <moqui.basic.LocalizedMessage original="An automation starts as a draft: it enrolls and sends nothing until its steps are approved and a dispatcher activates it." locale="zh" localized="自动化以草稿开始：在其步骤获批并由发送员启用之前，不会加入任何人，也不会发送任何内容。"/>
+    <moqui.basic.LocalizedMessage original="The list whose subscribers, with their consent, its emails may reach" locale="zh" localized="其电子邮件可以送达的列表：该列表中已同意的订阅者"/>
+    <moqui.basic.LocalizedMessage original="For a registration or attendance trigger: the event occurrence whose attendees are enrolled" locale="zh" localized="对于报名或出席触发器：其出席者将被加入的活动场次"/>
+    <moqui.basic.LocalizedMessage original="For a segment trigger: who newly matches it is enrolled" locale="zh" localized="对于细分触发器：新匹配该细分的人会被加入"/>
+    <moqui.basic.LocalizedMessage original="For an order or cart trigger: the store it reads" locale="zh" localized="对于订单或购物车触发器：它读取的商店"/>
+    <moqui.basic.LocalizedMessage original="Start the draft" locale="zh" localized="开始草稿"/>
+    <moqui.basic.LocalizedMessage original="Campaign ${created.marketingCampaignId} created" locale="zh" localized="营销活动 ${created.marketingCampaignId} 已创建"/>
+    <moqui.basic.LocalizedMessage original="Campaign saved" locale="zh" localized="营销活动已保存"/>
+    <moqui.basic.LocalizedMessage original="People saved" locale="zh" localized="人员已保存"/>
+    <moqui.basic.LocalizedMessage original="Links saved" locale="zh" localized="关联已保存"/>
+    <moqui.basic.LocalizedMessage original="Choose start, complete or cancel" locale="zh" localized="请选择开始、完成或取消"/>
+    <moqui.basic.LocalizedMessage original="Campaign ${copied.marketingCampaignId} created as a copy" locale="zh" localized="营销活动 ${copied.marketingCampaignId} 已作为副本创建"/>
+    <moqui.basic.LocalizedMessage original="Create campaign" locale="zh" localized="创建营销活动"/>
+    <moqui.basic.LocalizedMessage original="Send ${created.campaignSendId} started as a draft; it takes the approved posts when it is prepared" locale="zh" localized="发送 ${created.campaignSendId} 已作为草稿建立；准备时会取用已批准的文章"/>
+    <moqui.basic.LocalizedMessage original="The post is in the category" locale="zh" localized="文章已加入该类别"/>
+    <moqui.basic.LocalizedMessage original="The post is out of the category" locale="zh" localized="文章已移出该类别"/>
+    <moqui.basic.LocalizedMessage original="Linking plans the content for the campaign; it publishes nothing and the content stays with its owner." locale="zh" localized="关联是为营销活动规划内容；不会发布任何内容，内容仍归其所有者。"/>
+    <moqui.basic.LocalizedMessage original="Campaign file" locale="zh" localized="营销活动文件"/>
+    <moqui.basic.LocalizedMessage original="What the campaign uses it for, such as the landing page or a newsletter article" locale="zh" localized="营销活动用它做什么，例如着陆页或简报文章"/>
+    <moqui.basic.LocalizedMessage original="A plan, not a release: publishing stays with the content's owner" locale="zh" localized="只是计划，不是发布：发布仍由内容所有者负责"/>
+    <moqui.basic.LocalizedMessage original="The Marketing list whose consenting members receive it" locale="zh" localized="由其中已同意的成员接收的营销列表"/>
+    <moqui.basic.LocalizedMessage original="Its approved posts as of the send's preparation; empty: the list's newsletter category, else the post's first" locale="zh" localized="准备发送时该类别中已批准的文章；为空：取列表的简报类别，否则取文章的第一个类别"/>
+    <moqui.basic.LocalizedMessage original="Engagement with ${(customerDetail.organizationNames || []).join(', ')}" locale="zh" localized="与 ${(customerDetail.organizationNames || []).join(', ')} 的互动"/>
+    <moqui.basic.LocalizedMessage original="Merged into ${customerDetail.merged?.mergedToPartyId}" locale="zh" localized="已合并到 ${customerDetail.merged?.mergedToPartyId}"/>
+    <moqui.basic.LocalizedMessage original="Not shown to you: ${omittedText}." locale="zh" localized="未向您显示：${omittedText}。"/>
+    <moqui.basic.LocalizedMessage original="Could not be read now: ${failedText}." locale="zh" localized="目前无法读取：${failedText}。"/>
+    <moqui.basic.LocalizedMessage original="No campaign of your organizations has reached this contact." locale="zh" localized="您组织的营销活动均未触达此联系人。"/>
+    <moqui.basic.LocalizedMessage original="No send of your organizations has gone to this contact." locale="zh" localized="您的组织没有向此联系人发送过内容。"/>
+    <moqui.basic.LocalizedMessage original="Opens and clicks" locale="zh" localized="打开和点击"/>
+    <moqui.basic.LocalizedMessage original="Nothing observed: opens and clicks show only while the person allows tracking." locale="zh" localized="未观察到任何记录：只有在此人允许跟踪期间，才会显示打开和点击。"/>
+    <moqui.basic.LocalizedMessage original="Lists and segments" locale="zh" localized="列表和细分"/>
+    <moqui.basic.LocalizedMessage original="On no list or segment of your organizations." locale="zh" localized="不在您组织的任何列表或细分中。"/>
+    <moqui.basic.LocalizedMessage original="Event registrations" locale="zh" localized="活动报名"/>
+    <moqui.basic.LocalizedMessage original="No registration for your organizations' events." locale="zh" localized="没有您组织活动的报名。"/>
+    <moqui.basic.LocalizedMessage original="Form answers" locale="zh" localized="表单回答"/>
+    <moqui.basic.LocalizedMessage original="No answer to your organizations' forms." locale="zh" localized="没有对您组织表单的回答。"/>
+    <moqui.basic.LocalizedMessage original="No promotion of your organizations' stores used." locale="zh" localized="未使用过您组织商店的促销活动。"/>
+    <moqui.basic.LocalizedMessage original="No consent recorded." locale="zh" localized="没有同意记录。"/>
+    <moqui.basic.LocalizedMessage original="Making a Marketing event needs the events manager's permission" locale="zh" localized="建立市场活动需要活动管理员权限"/>
+    <moqui.basic.LocalizedMessage original="Choose an organization of yours" locale="zh" localized="请选择您的一个组织"/>
+    <moqui.basic.LocalizedMessage original="Linking the event to a campaign needs the campaign's edit permission; make the event and ask the campaign's author to link it" locale="zh" localized="将活动关联到营销活动需要该营销活动的编辑权限；请先建立活动，再请营销活动的作者进行关联"/>
+    <moqui.basic.LocalizedMessage original="Event created; set up its registration" locale="zh" localized="活动已创建；请设置其报名"/>
+    <moqui.basic.LocalizedMessage original="Registration questions saved" locale="zh" localized="报名问题已保存"/>
+    <moqui.basic.LocalizedMessage original="Registration published${published?.publicUrl ? ': ' + published.publicUrl : ''}" locale="zh" localized="报名已发布${published?.publicUrl ? ': ' + published.publicUrl : ''}"/>
+    <moqui.basic.LocalizedMessage original="Registration closed" locale="zh" localized="报名已关闭"/>
+    <moqui.basic.LocalizedMessage original="Video call added; registrants get its link with their confirmation" locale="zh" localized="已添加视频通话；报名者会随确认收到其链接"/>
+    <moqui.basic.LocalizedMessage original="The event is a calendar event: you organize it, and its calendar's editors may change it. Its registration is set up next." locale="zh" localized="该活动是一个日历活动：由您组织，其日历的编辑者可以更改。接下来设置报名。"/>
+    <moqui.basic.LocalizedMessage original="An open campaign of the organization; optional" locale="zh" localized="该组织的一个未结营销活动；可选"/>
+    <moqui.basic.LocalizedMessage original="A calendar you edit; optional" locale="zh" localized="您可编辑的日历；可选"/>
+    <moqui.basic.LocalizedMessage original="A place, or leave empty for an online event" locale="zh" localized="地点；线上活动请留空"/>
+    <moqui.basic.LocalizedMessage original="Internal notes" locale="zh" localized="内部备注"/>
+    <moqui.basic.LocalizedMessage original="Create event" locale="zh" localized="创建活动"/>
+    <moqui.basic.LocalizedMessage original="Registration confirmed or its seat given" locale="zh" localized="报名已确认或已给予名额"/>
+    <moqui.basic.LocalizedMessage original="New entry code ${reissued.credentialRevision} sent; the earlier one no longer works" locale="zh" localized="新入场码 ${reissued.credentialRevision} 已发送；之前的入场码不再有效"/>
+    <moqui.basic.LocalizedMessage original="Segment ${created.marketSegmentId} created; it subscribes no one" locale="zh" localized="细分 ${created.marketSegmentId} 已创建；它不会让任何人订阅"/>
+    <moqui.basic.LocalizedMessage original="Segment saved" locale="zh" localized="细分已保存"/>
+    <moqui.basic.LocalizedMessage original="Segment archived" locale="zh" localized="细分已归档"/>
+    <moqui.basic.LocalizedMessage original="Segment ${copied.marketSegmentId} made as a copy" locale="zh" localized="细分 ${copied.marketSegmentId} 已作为副本创建"/>
+    <moqui.basic.LocalizedMessage original="Rules saved" locale="zh" localized="规则已保存"/>
+    <moqui.basic.LocalizedMessage original="Filter saved" locale="zh" localized="筛选条件已保存"/>
+    <moqui.basic.LocalizedMessage original="Create segment" locale="zh" localized="创建细分"/>
+    <moqui.basic.LocalizedMessage original="A segment finds people; it never subscribes anyone. A send still needs each person's accepted membership of its topic." locale="zh" localized="细分用于查找人员；它从不让任何人订阅。发送仍需要每个人对其话题的已接受成员资格。"/>
+    <moqui.basic.LocalizedMessage original="Send ${created.campaignSendId} started as a draft" locale="zh" localized="发送 ${created.campaignSendId} 已作为草稿建立"/>
+    <moqui.basic.LocalizedMessage original="Send saved${stored?.approvalEnded ? '; its approval ended: prepare and ask again' : ''}" locale="zh" localized="发送已保存${stored?.approvalEnded ? '; its approval ended: prepare and ask again' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Content saved${stored?.approvalEnded ? '; its approval ended: prepare and ask again' : ''}" locale="zh" localized="内容已保存${stored?.approvalEnded ? '; its approval ended: prepare and ask again' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Schedule saved${stored?.approvalEnded ? '; its approval ended: prepare and ask again' : ''}" locale="zh" localized="时间安排已保存${stored?.approvalEnded ? '; its approval ended: prepare and ask again' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Prepared: ${prepared.eligibleCount} eligible recipients" locale="zh" localized="已准备：${prepared.eligibleCount} 名符合条件的收件人"/>
+    <moqui.basic.LocalizedMessage original="Test to ${toAddress}: ${tested?.stateText}" locale="zh" localized="发往 ${toAddress} 的测试：${tested?.stateText}"/>
+    <moqui.basic.LocalizedMessage original="Cancelled: ${cancelled.cancelledCount} recipients not sent; ${cancelled.inFlightCount} messages already with the delivery service may still go out" locale="zh" localized="已取消：${cancelled.cancelledCount} 名收件人未发送；已交给投递服务的 ${cancelled.inFlightCount} 条消息仍可能发出"/>
+    <moqui.basic.LocalizedMessage original="${retried.retriedCount} recipients tried again${retried.results.length &gt; retried.retriedCount ? '; ' + (retried.results.length - retried.retriedCount) + ' not: no longer eligible or not a retryable failure' : ''}" locale="zh" localized="已重试 ${retried.retriedCount} 名收件人${retried.results.length &gt; retried.retriedCount ? '; ' + (retried.results.length - retried.retriedCount) + ' not: no longer eligible or not a retryable failure' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Variant saved${stored?.approvalEnded ? '; its approval ended: prepare and ask again' : ''}" locale="zh" localized="变体已保存${stored?.approvalEnded ? '; its approval ended: prepare and ask again' : ''}"/>
+    <moqui.basic.LocalizedMessage original="Winner chosen" locale="zh" localized="已选择胜出方"/>
+    <moqui.basic.LocalizedMessage original="${released.alreadyReleased ? 'Released already' : 'Winner released'}: ${released.releasedCount} recipients${released.droppedCount ? ', ' + released.droppedCount + ' left out' : ''}${released.selfDispatch ? ' (one-person team)' : ''}" locale="zh" localized="${released.alreadyReleased ? 'Released already' : 'Winner released'}：${released.releasedCount} 名收件人${released.droppedCount ? ', ' + released.droppedCount + ' left out' : ''}${released.selfDispatch ? ' (one-person team)' : ''}"/>
+    <moqui.basic.LocalizedMessage original="A send starts as a draft: it reaches no one until it is prepared, approved and released." locale="zh" localized="发送以草稿开始：在准备、批准并发出之前，不会送达任何人。"/>
+    <moqui.basic.LocalizedMessage original="The list whose subscribers, with their consent, may receive it" locale="zh" localized="可以接收它的列表：该列表中已同意的订阅者"/>
+    <moqui.basic.LocalizedMessage original="Its published content becomes the send's own" locale="zh" localized="其已发布的内容成为该发送自己的内容"/>
+    <moqui.basic.LocalizedMessage original="A link goes only to its registered destination: a landing page of the organization's Marketing mount, or an https address of its sites or its allowed list." locale="zh" localized="链接只会前往其登记的目标：组织营销挂载中的着陆页，或其站点或允许列表中的 https 地址。"/>
+    <moqui.basic.LocalizedMessage original="The site the link's address is on (its Marketing mount serves the campaign's organization)" locale="zh" localized="链接地址所在的站点（其营销挂载为该营销活动的组织提供服务）"/>
+    <moqui.basic.LocalizedMessage original="A landing page" locale="zh" localized="着陆页"/>
+    <moqui.basic.LocalizedMessage original="A web address" locale="zh" localized="网址"/>
+    <moqui.basic.LocalizedMessage original="For a landing page: one of the organization's Marketing mount" locale="zh" localized="对于着陆页：组织营销挂载中的一个页面"/>
+    <moqui.basic.LocalizedMessage original="For a web address: https, on a site of the organization or its allowed list" locale="zh" localized="对于网址：https，位于组织的站点或其允许列表中"/>
+    <moqui.basic.LocalizedMessage original="When ended" locale="zh" localized="结束后"/>
+    <moqui.basic.LocalizedMessage original="Where the link goes once it is disabled or ended; empty: a page saying it is not available" locale="zh" localized="链接停用或结束后前往何处；为空：显示其不可用的页面"/>
+    <moqui.basic.LocalizedMessage original="Content tag" locale="zh" localized="内容标签"/>
+    <moqui.basic.LocalizedMessage original="3. Preview" locale="zh" localized="3. 预览"/>
+    <moqui.basic.LocalizedMessage original=" · Add them with their evidence: Add members." locale="zh" localized=" · 请连同其依据一起添加：添加成员。"/>
+    <moqui.basic.LocalizedMessage original="all" locale="zh" localized="全部"/>
+    <moqui.basic.LocalizedMessage original="any" locale="zh" localized="任一"/>
+    <moqui.basic.LocalizedMessage original=": this segment matches no one until you add some." locale="zh" localized="：在您添加成员之前，此细分不匹配任何人。"/>
+    <moqui.basic.LocalizedMessage original=" · segment " locale="zh" localized=" · 细分 "/>
+    <moqui.basic.LocalizedMessage original=" · store " locale="zh" localized=" · 商店 "/>
+    <moqui.basic.LocalizedMessage original=" · event " locale="zh" localized=" · 活动 "/>
+    <moqui.basic.LocalizedMessage original="the user's zone" locale="zh" localized="用户所在时区"/>
+    <moqui.basic.LocalizedMessage original=" · waiting for: " locale="zh" localized=" · 正在等待： "/>
+    <moqui.basic.LocalizedMessage original="No summary yet." locale="zh" localized="尚无摘要。"/>
+    <moqui.basic.LocalizedMessage original=" · left " locale="zh" localized=" · 剩余 "/>
+    <moqui.basic.LocalizedMessage original="No post matches these filters." locale="zh" localized="没有符合这些筛选条件的文章。"/>
+    <moqui.basic.LocalizedMessage original="No blog posts yet." locale="zh" localized="还没有博客文章。"/>
+    <moqui.basic.LocalizedMessage original=" Start one with New post, or make one from a page with New from page." locale="zh" localized=" 用“新建文章”开始撰写，或用“从页面新建”由页面创建。"/>
+    <moqui.basic.LocalizedMessage original="No content matches these filters." locale="zh" localized="没有符合这些筛选条件的内容。"/>
+    <moqui.basic.LocalizedMessage original="No campaign plans content yet." locale="zh" localized="还没有营销活动计划内容。"/>
+    <moqui.basic.LocalizedMessage original=" Link a blog post, a landing page or a file with Link content." locale="zh" localized=" 用“关联内容”关联博客文章、着陆页或文件。"/>
+    <moqui.basic.LocalizedMessage original=" · published version " locale="zh" localized=" · 已发布版本 "/>
+    <moqui.basic.LocalizedMessage original="the page saying the link is not available" locale="zh" localized="提示链接不可用的页面"/>
+    <moqui.basic.LocalizedMessage original="a page saying the link is not available" locale="zh" localized="提示链接不可用的页面"/>
+    <moqui.basic.LocalizedMessage original="No link matches these filters." locale="zh" localized="没有符合这些筛选条件的链接。"/>
+    <moqui.basic.LocalizedMessage original=" Make one with New link to share a campaign page by address or QR code." locale="zh" localized=" 用“新建链接”创建一个，通过网址或二维码共享营销活动页面。"/>
+    <moqui.basic.LocalizedMessage original="Admit anyway" locale="zh" localized="仍然准入"/>
+    <moqui.basic.LocalizedMessage original="Their place is confirmed; say why they come in without their entry code." locale="zh" localized="其名额已确认；请说明为何在没有入场码的情况下入场。"/>
+    <moqui.basic.LocalizedMessage original=": an override records the attendance and changes neither the place nor its payment." locale="zh" localized="：覆盖操作只记录出席，不改变名额及其付款。"/>
+    <moqui.basic.LocalizedMessage original="No event matches these filters." locale="zh" localized="没有符合这些筛选条件的活动。"/>
+    <moqui.basic.LocalizedMessage original=" Make one with New event, then set up its registration." locale="zh" localized=" 用“新建事件”创建一个，然后设置其报名。"/>
+    <moqui.basic.LocalizedMessage original="Give a seat" locale="zh" localized="给予名额"/>
+    <moqui.basic.LocalizedMessage original="Its payment arrived after the hold ended. Where seats are free for every place it paid for, they are taken and its order is placed; its approval confirms them." locale="zh" localized="其付款在保留期结束后到达。如果其付款的所有名额都有空位，则占用这些名额并提交其订单；批准后即予确认。"/>
+    <moqui.basic.LocalizedMessage original="A free place held for this attendee is confirmed and its ticket sent." locale="zh" localized="为此出席者保留的免费名额将被确认，并发送其门票。"/>
+    <moqui.basic.LocalizedMessage original=" · online" locale="zh" localized=" · 线上"/>
+    <moqui.basic.LocalizedMessage original="Before it opens: " locale="zh" localized="开放之前： "/>
+    <moqui.basic.LocalizedMessage original="It is ready: its page opens on " locale="zh" localized="已就绪：其页面开放于 "/>
+    <moqui.basic.LocalizedMessage original=" Add one with New offer: its seats, then its tickets, questions and notices." locale="zh" localized=" 用“新建优惠”添加一个：先设名额，再设门票、问题和通知。"/>
+    <moqui.basic.LocalizedMessage original="store " locale="zh" localized="商店 "/>
+    <moqui.basic.LocalizedMessage original="storeless orders" locale="zh" localized="无商店的订单"/>
+    <moqui.basic.LocalizedMessage original="Published " locale="zh" localized="已发布 "/>
+    <moqui.basic.LocalizedMessage original=", asked of " locale="zh" localized="，回答者： "/>
+    <moqui.basic.LocalizedMessage original="the buyer once" locale="zh" localized="购买者（仅一次）"/>
+    <moqui.basic.LocalizedMessage original="each attendee" locale="zh" localized="每位出席者"/>
+    <moqui.basic.LocalizedMessage original="No questions: a registration asks only the attendee details." locale="zh" localized="没有问题：报名时只询问出席者的信息。"/>
+    <moqui.basic.LocalizedMessage original="No registration matches these filters." locale="zh" localized="没有符合这些筛选条件的报名。"/>
+    <moqui.basic.LocalizedMessage original="No registration yet." locale="zh" localized="还没有报名。"/>
+    <moqui.basic.LocalizedMessage original="Made the lead rule: the form's answers go to the team's queue" locale="zh" localized="线索规则已创建：表单的回答将进入团队的队列"/>
+    <moqui.basic.LocalizedMessage original="Saved: the changed rule applies from now" locale="zh" localized="已保存：更改后的规则从现在起生效"/>
+    <moqui.basic.LocalizedMessage original="attend" locale="zh" localized="出席"/>
+    <moqui.basic.LocalizedMessage original="register" locale="zh" localized="报名"/>
+    <moqui.basic.LocalizedMessage original="No rule yet" locale="zh" localized="尚无规则"/>
+    <moqui.basic.LocalizedMessage original="the UTM map, else none" locale="zh" localized="UTM 映射，否则无"/>
+    <moqui.basic.LocalizedMessage original="a lead in " locale="zh" localized="一条线索，进入 "/>
+    <moqui.basic.LocalizedMessage original="'s queue" locale="zh" localized="的队列"/>
+    <moqui.basic.LocalizedMessage original="This report is not available to you." locale="zh" localized="您无法查看此报表。"/>
+    <moqui.basic.LocalizedMessage original="No test" locale="zh" localized="无测试"/>
+    <moqui.basic.LocalizedMessage original=" (one-person team)" locale="zh" localized=" （单人团队）"/>
+    <moqui.basic.LocalizedMessage original=" · untracked" locale="zh" localized=" · 未跟踪"/>
+    <moqui.basic.LocalizedMessage original=" · message " locale="zh" localized=" · 消息 "/>
+    <moqui.basic.LocalizedMessage original="from " locale="zh" localized="从 "/>
+    <moqui.basic.LocalizedMessage original="Edit content" locale="zh" localized="编辑内容"/>
+    <moqui.basic.LocalizedMessage original=" messages already with the delivery service may still go out." locale="zh" localized=" 条已交给投递服务的消息仍可能发出。"/>
+    <moqui.basic.LocalizedMessage original=" not sent: cancelled" locale="zh" localized=" 条未发送：已取消"/>
+    <moqui.basic.LocalizedMessage original=" held for the A/B winner" locale="zh" localized=" 条为 A/B 胜出方保留"/>
+    <moqui.basic.LocalizedMessage original="no sending profile yet" locale="zh" localized="尚无发送档案"/>
+    <moqui.basic.LocalizedMessage original=", ready" locale="zh" localized="，已就绪"/>
+    <moqui.basic.LocalizedMessage original=", not ready: " locale="zh" localized="，未就绪： "/>
+    <moqui.basic.LocalizedMessage original=" · reply-to " locale="zh" localized=" · 回复地址 "/>
+    <moqui.basic.LocalizedMessage original="none: the defaults" locale="zh" localized="无：使用默认值"/>
+    <moqui.basic.LocalizedMessage original="Prepared content" locale="zh" localized="已准备的内容"/>
+    <moqui.basic.LocalizedMessage original="Draft content" locale="zh" localized="草稿内容"/>
+    <moqui.basic.LocalizedMessage original="Edit in Compose" locale="zh" localized="在撰写中编辑"/>
+    <moqui.basic.LocalizedMessage original="Open Compose" locale="zh" localized="打开撰写"/>
+    <moqui.basic.LocalizedMessage original=" · prepared: " locale="zh" localized=" · 已准备： "/>
+    <moqui.basic.LocalizedMessage original=" in the samples, " locale="zh" localized=" 个在样本中， "/>
+    <moqui.basic.LocalizedMessage original=" held" locale="zh" localized=" 个已保留"/>
+    <moqui.basic.LocalizedMessage original=" · winner: " locale="zh" localized=" · 胜出方： "/>
+    <moqui.basic.LocalizedMessage original="No policy yet: campaigns use the defaults (no self-approval, a manager required) and the accounting currency." locale="zh" localized="尚无策略：营销活动使用默认值（不可自行批准，必须有经理）和会计币种。"/>
+    <moqui.basic.LocalizedMessage original="Value offered" locale="zh" localized="值已提供"/>
+    <moqui.basic.LocalizedMessage original="Made the publication: publish it once it is ready" locale="zh" localized="发布项已创建：就绪后请将其发布"/>
+    <moqui.basic.LocalizedMessage original="Saved the publication" locale="zh" localized="发布项已保存"/>
+    <moqui.basic.LocalizedMessage original="No invitation send yet. Each recipient a send admits gets a link of their own that answers once." locale="zh" localized="尚无邀请发送。发送所接纳的每位收件人都会得到自己的链接，只能回答一次。"/>
+    <moqui.basic.LocalizedMessage original="This publication is answered on its page, without invitations." locale="zh" localized="此发布项在其页面上回答，无需邀请。"/>
+    <moqui.basic.LocalizedMessage original="By invitation only: each recipient opens it from their own link." locale="zh" localized="仅凭邀请：每位收件人通过自己的链接打开。"/>
+    <moqui.basic.LocalizedMessage original="No public page yet: choose a site whose Marketing pages serve the organization." locale="zh" localized="尚无公开页面：请选择一个其营销页面服务于该组织的站点。"/>
+    <moqui.basic.LocalizedMessage original="Open the lead rule" locale="zh" localized="打开线索规则"/>
+    <moqui.basic.LocalizedMessage original="Template binding ended" locale="zh" localized="模板绑定已结束"/>
+    <moqui.basic.LocalizedMessage original="Template bound" locale="zh" localized="模板已绑定"/>
+    <moqui.basic.LocalizedMessage original=" suppressed addresses" locale="zh" localized=" 个被抑制的地址"/>
+    <moqui.basic.LocalizedMessage original="; its approval ended: ask again" locale="zh" localized="；其批准已失效：请重新请求"/>
+    <moqui.basic.LocalizedMessage original="Approved: a dispatcher activates it" locale="zh" localized="已批准：由发送员激活"/>
+    <moqui.basic.LocalizedMessage original="Active already" locale="zh" localized="已处于激活状态"/>
+    <moqui.basic.LocalizedMessage original="Not enrolled: " locale="zh" localized="未加入： "/>
+    <moqui.basic.LocalizedMessage original="Cost reversed" locale="zh" localized="成本已冲销"/>
+    <moqui.basic.LocalizedMessage original="Cost recorded" locale="zh" localized="成本已登记"/>
+    <moqui.basic.LocalizedMessage original=" (self-approval)" locale="zh" localized=" （自行批准）"/>
+    <moqui.basic.LocalizedMessage original="The link ended; the content itself is unchanged" locale="zh" localized="关联已结束；内容本身未更改"/>
+    <moqui.basic.LocalizedMessage original="Linked to the campaign; linking publishes nothing" locale="zh" localized="已关联到营销活动；关联不会发布任何内容"/>
+    <moqui.basic.LocalizedMessage original="Post " locale="zh" localized="文章 "/>
+    <moqui.basic.LocalizedMessage original=" started; write and publish its page in Knowledge" locale="zh" localized=" 已创建；请在知识中撰写并发布其页面"/>
+    <moqui.basic.LocalizedMessage original="Post saved" locale="zh" localized="文章已保存"/>
+    <moqui.basic.LocalizedMessage original="Ticket type ended" locale="zh" localized="门票类型已结束"/>
+    <moqui.basic.LocalizedMessage original="Ticket type saved" locale="zh" localized="门票类型已保存"/>
+    <moqui.basic.LocalizedMessage original="Notice ended" locale="zh" localized="通知已结束"/>
+    <moqui.basic.LocalizedMessage original="Notice saved" locale="zh" localized="通知已保存"/>
+    <moqui.basic.LocalizedMessage original="Added to the waitlist" locale="zh" localized="已加入等候名单"/>
+    <moqui.basic.LocalizedMessage original="Registration confirmed" locale="zh" localized="报名已确认"/>
+    <moqui.basic.LocalizedMessage original="Places held: the buyer pays to confirm them" locale="zh" localized="名额已保留：购买者付款后即确认"/>
+    <moqui.basic.LocalizedMessage original=" failed: " locale="zh" localized=" 项失败： "/>
+    <moqui.basic.LocalizedMessage original="Registration cancelled; its refund (" locale="zh" localized="报名已取消；其退款（"/>
+    <moqui.basic.LocalizedMessage original="%) is handed to Accounting" locale="zh" localized="%）已移交会计"/>
+    <moqui.basic.LocalizedMessage original="Registration cancelled" locale="zh" localized="报名已取消"/>
+    <moqui.basic.LocalizedMessage original="Attendee substituted; the earlier entry code no longer works" locale="zh" localized="出席者已替换；之前的入场码不再有效"/>
+    <moqui.basic.LocalizedMessage original="Attendee corrected" locale="zh" localized="出席者信息已更正"/>
+    <moqui.basic.LocalizedMessage original="Member ended" locale="zh" localized="成员已结束"/>
+    <moqui.basic.LocalizedMessage original="; its approval ended: prepare and ask again" locale="zh" localized="；其批准已失效：请准备并重新请求"/>
+    <moqui.basic.LocalizedMessage original="Attachment removed" locale="zh" localized="附件已移除"/>
+    <moqui.basic.LocalizedMessage original="File attached" locale="zh" localized="文件已附加"/>
+    <moqui.basic.LocalizedMessage original="Released already" locale="zh" localized="先前已发出"/>
+    <moqui.basic.LocalizedMessage original="Released for its schedule" locale="zh" localized="已按其计划发出"/>
+    <moqui.basic.LocalizedMessage original=" not: no longer eligible or not a retryable failure" locale="zh" localized=" 名未重试：不再符合条件，或该失败不可重试"/>
+    <moqui.basic.LocalizedMessage original="to be tried again" locale="zh" localized="待重试"/>
+    <moqui.basic.LocalizedMessage original="Experiment removed" locale="zh" localized="实验已移除"/>
+    <moqui.basic.LocalizedMessage original="Experiment saved" locale="zh" localized="实验已保存"/>
+    <moqui.basic.LocalizedMessage original="Winner released" locale="zh" localized="胜出方已发出"/>
+    <moqui.basic.LocalizedMessage original=" left out" locale="zh" localized=" 名已排除"/>
+    <moqui.basic.LocalizedMessage original="Link created; share its address or QR code" locale="zh" localized="链接已创建；请分享其网址或二维码"/>
+    <moqui.basic.LocalizedMessage original="Link saved" locale="zh" localized="链接已保存"/>
+    <moqui.basic.LocalizedMessage original="Save link" locale="zh" localized="保存链接"/>
+    <moqui.basic.LocalizedMessage original="New offer##Registration" locale="zh" localized="新建方案"/>
+    <moqui.basic.LocalizedMessage original="New post##Blog" locale="zh" localized="新建文章"/>
 </entity-facade-xml>
