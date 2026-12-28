@@ -19,6 +19,9 @@ Locale `es` is neutral international Spanish: Latin American words that Spain al
 | settings | configuración |
 | save | guardar |
 | default | predeterminado |
+| household | hogar |
+| child (of a household) | menor |
+| who runs this server | quien administra este servidor |
 
 Actions use the infinitive (Guardar, Cancelar). The `es` files do not use ordenador, fichero, móvil, vosotros, or voseo.
 
@@ -223,6 +226,24 @@ Where two batches named the same original, the row already stored wins.
 | Event registration | registro | 报名 | not the account-registration row 注册 |
 
 Shop delivery sentences use Forma de entrega / 配送方式, Costo de entrega / 配送费, and Envíos de la orden / 订单发货. Do not add a second Delivery or Shipments row. A shop purchase in a new sentence is compra / 购买, not the procurement row 采购. A card ending is terminada en / 尾号. A subscription term is plazo / 期限. A rating star is estrella / 星. PASS theme phrases live in `theme/starter/locales/<locale>.json`, not in LocalizedMessage. `reviews.ofFive` is `de 5` / `（满分 5）`. Reaction keys and forum option keys stay English. Git commands stay byte for byte.
+
+## Spreadsheets and files
+
+CalcGrid's page and sheet, and the files that other apps open or import, use these. CalcGrid stays as written in a sentence; its stored title is Cuadrícula de cálculo / 计算网格.
+
+| English | es | zh | sense |
+| --- | --- | --- | --- |
+| Spreadsheet | hoja de cálculo | 电子表格 | |
+| Workbook | libro | 工作簿 | the file |
+| Sheet | hoja | 工作表 | a sheet of a workbook; the open spreadsheet as a whole is 表格 |
+| Data sheet | hoja de datos | 数据工作表 | filled from the database |
+| Range (of cells) | rango | 区域 | the stored Range stays 范围 |
+| Access profile | perfil de acceso | 访问配置文件 | |
+| Conditional format | formato condicional | 条件格式 | |
+| Board (to draw on) | pizarra | 白板 | not the stored Board, Tablero / 看板 |
+| Left out (of a file read) | omitido | 略去 | |
+
+A short word with another sense elsewhere has a key of its own, as `Bar##Calc` (Barra / 数据条; the stored Bar is the pressure unit) and `Open##Verb` (Abrir / 打开; the stored Open is the status). `Add##Calc` (添加; the stored Add is 新建) also adds a file to a board, and `Pages##Pdf` (页码; the stored Pages is 页面) asks for page numbers of a PDF.
 
 ## Dev AIDE's designs, lanes and flows
 

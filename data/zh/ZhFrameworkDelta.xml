@@ -680,6 +680,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Several things you sign in with end soon" locale="zh" localized="您用于登录的多项凭据即将到期"/>
     <moqui.basic.LocalizedMessage original="The email address of your account was changed" locale="zh" localized="您账号的电子邮件地址已更改"/>
     <moqui.basic.LocalizedMessage original="The password of your account was changed" locale="zh" localized="您账号的密码已更改"/>
+    <moqui.basic.LocalizedMessage original="The password of your account was set with a sign-in code" locale="zh" localized="您账号的密码是用登录代码设置的"/>
+    <moqui.basic.LocalizedMessage original="Somebody who helps you sign in made the code. Your other sessions were ended." locale="zh" localized="该代码由帮助您登录的人生成。您的其他会话已结束。"/>
+    <moqui.basic.LocalizedMessage original="If you did not use a code, tell somebody you trust, and set a new password." locale="zh" localized="如果您没有使用过代码，请告诉您信任的人，并设置新密码。"/>
+    <moqui.basic.LocalizedMessage original="Code made" locale="zh" localized="代码生成时间"/>
+    <moqui.basic.LocalizedMessage original="Code made by" locale="zh" localized="代码生成人"/>
     <moqui.basic.LocalizedMessage original="The right password was given for your account, and no right code after it. Nobody was signed in." locale="zh" localized="有人输入了您账号的正确密码，但之后没有输入正确的验证码。无人登录。"/>
     <moqui.basic.LocalizedMessage original="The sign-in provider of your account was changed" locale="zh" localized="您账号的登录提供商已更改"/>
     <moqui.basic.LocalizedMessage original="The username of your account was changed" locale="zh" localized="您账号的用户名已更改"/>
@@ -1552,4 +1557,65 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Outline##Map" locale="zh" localized="轮廓图"/>
     <moqui.basic.LocalizedMessage original="MCP server" locale="zh" localized="MCP 服务器"/>
     <moqui.basic.LocalizedMessage original="General Manager" locale="zh" localized="总经理"/>
+    <moqui.basic.LocalizedMessage original="This file is too large to open here. The most is ${most}." locale="zh" localized="此文件过大，无法在此处打开。最大为 ${most}。"/>
+    <moqui.basic.LocalizedMessage original="Save it as DOCX or ODT to read or import it here" locale="zh" localized="请另存为 DOCX 或 ODT，以便在此处阅读或导入"/>
+    <moqui.basic.LocalizedMessage original="Save it as PPTX or ODP to read or import it here" locale="zh" localized="请另存为 PPTX 或 ODP，以便在此处阅读或导入"/>
+    <moqui.basic.LocalizedMessage original="Save it as XLSX or ODS to read or import it here" locale="zh" localized="请另存为 XLSX 或 ODS，以便在此处阅读或导入"/>
+    <moqui.basic.LocalizedMessage original="Save it as EML to read it here" locale="zh" localized="请另存为 EML，以便在此处阅读"/>
+    <moqui.basic.LocalizedMessage original="This file is not a picture" locale="zh" localized="此文件不是图片"/>
+    <moqui.basic.LocalizedMessage original="This picture could not be read" locale="zh" localized="无法读取此图片"/>
+    <moqui.basic.LocalizedMessage original="This document is over data that this access does not offer: only its authors change it" locale="zh" localized="此文档所用的数据不在此访问权限的范围内：只有其作者可以更改"/>
+    <moqui.basic.LocalizedMessage original="This document belongs to someone else: under this access you change only your own" locale="zh" localized="此文档属于他人：在此访问权限下，您只能更改自己的文档"/>
+    <moqui.basic.LocalizedMessage original="Macros" locale="zh" localized="宏"/>
+    <moqui.basic.LocalizedMessage original="Pivot tables" locale="zh" localized="数据透视表"/>
+    <moqui.basic.LocalizedMessage original="Cell comments" locale="zh" localized="单元格批注"/>
+    <moqui.basic.LocalizedMessage original="Tables (their cells stay)" locale="zh" localized="表格格式（其单元格保留）"/>
+    <moqui.basic.LocalizedMessage original="Links to other workbooks" locale="zh" localized="指向其他工作簿的链接"/>
+    <moqui.basic.LocalizedMessage original="Form controls" locale="zh" localized="表单控件"/>
+    <moqui.basic.LocalizedMessage original="Pictures left out, as they are not in the file: ${count}" locale="zh" localized="因不在文件中而略去的图片：${count}"/>
+    <moqui.basic.LocalizedMessage original="Pictures left out, as a page cannot hold their kind: ${count}" locale="zh" localized="因页面不支持其类型而略去的图片：${count}"/>
+    <moqui.basic.LocalizedMessage original="Pictures left out, as they are too many or too large: ${count}" locale="zh" localized="因数量过多或过大而略去的图片：${count}"/>
+    <moqui.basic.LocalizedMessage original="Pictures that stay on other websites: ${count}" locale="zh" localized="仍保留在其他网站上的图片：${count}"/>
+    <moqui.basic.LocalizedMessage original="Links kept as words only, as they lead to no website: ${count}" locale="zh" localized="因不指向任何网站而仅保留文字的链接：${count}"/>
+    <moqui.basic.LocalizedMessage original="Parts left out, as they could not be read: ${count}" locale="zh" localized="因无法读取而略去的部分：${count}"/>
+    <moqui.basic.LocalizedMessage original="Some characters may be wrong, as the file does not say how it is written" locale="zh" localized="部分字符可能有误，因为文件未说明其编码"/>
+    <moqui.basic.LocalizedMessage original="Some characters may be wrong, as the file uses an old encoding that is not known here" locale="zh" localized="部分字符可能有误，因为文件使用了此处无法识别的旧编码"/>
+    <moqui.basic.LocalizedMessage original="Only the main article of the web page is kept" locale="zh" localized="仅保留网页中的主要文章"/>
+    <moqui.basic.LocalizedMessage original="Charts, diagrams and embedded objects left out: ${count}" locale="zh" localized="已略去的图表、示意图和嵌入对象：${count}"/>
+    <moqui.basic.LocalizedMessage original="Equations kept as plain text, to be checked: ${count}" locale="zh" localized="以纯文本保留、需要核对的公式：${count}"/>
+    <moqui.basic.LocalizedMessage original="Lists that have plain numbers here, not their own such as 1.1 or (a): ${count}" locale="zh" localized="此处改用普通编号、未保留原编号（如 1.1 或 (a)）的列表：${count}"/>
+    <moqui.basic.LocalizedMessage original="Headings kept without their numbers: ${count}" locale="zh" localized="已保留但不含编号的标题：${count}"/>
+    <moqui.basic.LocalizedMessage original="Signs of a symbol font left out: ${count}" locale="zh" localized="已略去的符号字体字符：${count}"/>
+    <moqui.basic.LocalizedMessage original="Headers and footers are left out" locale="zh" localized="已略去页眉和页脚"/>
+    <moqui.basic.LocalizedMessage original="Comments left out: ${count}" locale="zh" localized="已略去的批注：${count}"/>
+    <moqui.basic.LocalizedMessage original="Text deleted in tracked changes is left out, and text added in them is kept" locale="zh" localized="已略去修订中删除的文本，保留修订中新增的文本"/>
+    <moqui.basic.LocalizedMessage original="Hidden text is left out" locale="zh" localized="已略去隐藏的文本"/>
+    <moqui.basic.LocalizedMessage original="Hidden slides left out: ${count}" locale="zh" localized="已略去的隐藏幻灯片：${count}"/>
+    <moqui.basic.LocalizedMessage original="Slides whose speaker notes are left out: ${count}" locale="zh" localized="已略去演讲者备注的幻灯片：${count}"/>
+    <moqui.basic.LocalizedMessage original="No text was found in the file" locale="zh" localized="文件中未找到文本"/>
+    <moqui.basic.LocalizedMessage original="Opening pages" locale="zh" localized="开头部分"/>
+    <moqui.basic.LocalizedMessage original="Slide ${number}" locale="zh" localized="幻灯片 ${number}"/>
+    <moqui.basic.LocalizedMessage original="The server is reading other files. Try again in a moment." locale="zh" localized="服务器正在读取其他文件。请稍后重试。"/>
+    <moqui.basic.LocalizedMessage original="The file takes too long to read." locale="zh" localized="读取此文件耗时过长。"/>
+    <moqui.basic.LocalizedMessage original="The reading of the file was stopped." locale="zh" localized="已停止读取此文件。"/>
+    <moqui.basic.LocalizedMessage original="The file is too large, or has too much text for a page." locale="zh" localized="文件过大，或文本过多，一个页面容纳不下。"/>
+    <moqui.basic.LocalizedMessage original="The file is protected. Save a copy without a password and use that." locale="zh" localized="文件受保护。请另存一份不带密码的副本，然后使用该副本。"/>
+    <moqui.basic.LocalizedMessage original="This server does not read files of this kind." locale="zh" localized="此服务器不读取此类文件。"/>
+    <moqui.basic.LocalizedMessage original="The file could not be opened." locale="zh" localized="无法打开此文件。"/>
+    <moqui.basic.LocalizedMessage original="A file of this kind cannot be made a page." locale="zh" localized="无法将此类文件创建为页面。"/>
+    <moqui.basic.LocalizedMessage original="The file could not be read. It may be damaged." locale="zh" localized="无法读取此文件。文件可能已损坏。"/>
+    <moqui.basic.LocalizedMessage original="Attachments: ${names}" locale="zh" localized="附件：${names}"/>
+    <moqui.basic.LocalizedMessage original="Messages: ${count}" locale="zh" localized="邮件：${count}"/>
+    <moqui.basic.LocalizedMessage original="Choose a file" locale="zh" localized="请选择文件"/>
+    <moqui.basic.LocalizedMessage original="Make a page for each chapter, in a space other than My notes." locale="zh" localized="请为每章创建一个页面，并选择“我的备注”以外的空间。"/>
+    <moqui.basic.LocalizedMessage original="This book has ${count} chapters. The most is ${most}: make one page of it." locale="zh" localized="此书有 ${count} 章，最多允许 ${most} 章：请将其创建为一个页面。"/>
+    <moqui.basic.LocalizedMessage original="Pictures left out, as they did not pass the check of files: ${count}" locale="zh" localized="因未通过文件检查而略去的图片：${count}"/>
+    <moqui.basic.LocalizedMessage original="The check of files does not answer just now" locale="zh" localized="文件检查目前没有响应"/>
+    <moqui.basic.LocalizedMessage original="Pictures that could not be kept: ${count}" locale="zh" localized="未能保存的图片：${count}"/>
+    <moqui.basic.LocalizedMessage original="The original file could not be kept" locale="zh" localized="未能保存原始文件"/>
+    <moqui.basic.LocalizedMessage original="Chapters that could not be made pages: ${names}" locale="zh" localized="未能创建为页面的章节：${names}"/>
+    <moqui.basic.LocalizedMessage original="The import of this page failed" locale="zh" localized="此页面导入失败"/>
+    <moqui.basic.LocalizedMessage original="Imported page" locale="zh" localized="导入的页面"/>
+    <moqui.basic.LocalizedMessage original="Made from ${fileName}" locale="zh" localized="根据 ${fileName} 创建"/>
+    <moqui.basic.LocalizedMessage original="Chapter ${number}" locale="zh" localized="第 ${number} 章"/>
 </entity-facade-xml>

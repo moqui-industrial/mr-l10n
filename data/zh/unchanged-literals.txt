@@ -73,7 +73,7 @@ ${ready ? planText : 'Choose the options first.'}
 ${rowCount} ${rowCount === 1 ? 'contact' : 'contacts'}
 ${shortVersionName}${publishedVersionName ? ' (published ' + (String(publishedVersionName).length > 12 ? String(publishedVersionName).substring(0, 10) : publishedVersionName) + ')' : ''}
 ${status === 'any' ? 'Only open ones' : 'Decided ones too'}
-${topicFilter ? 'Approve here' : 'Approvals waiting'}
+${topicFilter ? ec.l10n.localize('Approve here') : approvalsTitle}
 ${filtered ? 'No contacts match' : 'No consent recorded yet · Record consent, or subscribe contacts to a list'}
 ${chargeText}${chargeText ? ' · ' + (customerConsentRef ? 'agreed: ' + customerConsentRef : 'not agreed yet') : ''}
 ${claim.isClaim ? 'Warranty claim' : 'Case'} ${requestId}
