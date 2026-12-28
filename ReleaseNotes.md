@@ -4,7 +4,7 @@
 
 MR L10n 0.1.0 is the first release of the language packs for MR Moqui and its applications, released with [MR Moqui
 0.1.0](https://github.com/moqui/mr-moqui/blob/master/ReleaseNotes.md): Spanish and Simplified Chinese for the framework,
-Mantle, Marble, the BOSS apps and PASS.
+Mantle, Marble, the BOSS apps, HOME and PASS.
 
 What this release includes is recorded in these files:
 

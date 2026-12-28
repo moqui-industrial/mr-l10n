@@ -19,6 +19,9 @@ Locale `es` is neutral international Spanish: Latin American words that Spain al
 | settings | configuración |
 | save | guardar |
 | default | predeterminado |
+| household | hogar |
+| child (of a household) | menor |
+| who runs this server | quien administra este servidor |
 
 Actions use the infinitive (Guardar, Cancelar). The `es` files do not use ordenador, fichero, móvil, vosotros, or voseo.
 
