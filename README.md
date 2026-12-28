@@ -22,6 +22,7 @@ database.
 | [mr-mantle](https://github.com/moqui/mr-mantle) | Enumerations and statuses, states and provinces, messages and templates | |
 | [mr-marble](https://github.com/moqui/mr-marble) | Screens, email and print | |
 | [mr-boss](https://github.com/moqui/mr-boss) | All sixteen apps, and the shared screens they mount | |
+| [mr-home](https://github.com/moqui/mr-home) | The Household app, joining by an invitation, and what HOME's roots say | |
 | [mr-pass](https://github.com/moqui/mr-pass) | Account, Billing, Forum, Marketing, Members, Sales, Shop, Sites, Smithy, Supplier, and Support | |
 
 Texts longer than 255 characters stay in English; they are listed in
@@ -62,9 +63,10 @@ large:
 | `Tools*`, `Webroot`, `Example` | The tools screens, login and shell, the example app |
 | `Comms*` | basic-comms: mail, chat and calls |
 | `DevAide` | Dev AIDE |
-| `Mantle*` | mr-mantle enumerations, states and provinces, messages and templates |
+| `Mantle*` | mr-mantle enumerations, states and provinces, messages and templates, and its households (`MantleHousehold`) |
 | `Marble*` | mr-marble screens, email and print |
 | `Boss*` | mr-boss: all sixteen apps, and the shared screens they mount |
+| `Home` | mr-home |
 | `Pass*` | mr-pass: Account, the customer and supplier portals, Smithy, Forum, and Shop |
 | `EsRegional.xml` | `es_ES` overrides (still type `es`); `es_MX` has none of its own |
 
