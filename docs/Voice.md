@@ -217,7 +217,7 @@ CalcGrid's page and sheet, and the files that other apps open or import, use the
 | Board (to draw on) | pizarra | 白板 | not the stored Board, Tablero / 看板 |
 | Left out (of a file read) | omitido | 略去 | |
 
-A short word with another sense elsewhere has a key of its own, as `Bar##Calc` (Barra / 数据条; the stored Bar is the pressure unit) and `Open##Verb` (Abrir / 打开; the stored Open is the status).
+A short word with another sense elsewhere has a key of its own, as `Bar##Calc` (Barra / 数据条; the stored Bar is the pressure unit) and `Open##Verb` (Abrir / 打开; the stored Open is the status). `Add##Calc` (添加; the stored Add is 新建) also adds a file to a board, and `Pages##Pdf` (页码; the stored Pages is 页面) asks for page numbers of a PDF.
 
 ## Dev AIDE's designs, lanes and flows
 
