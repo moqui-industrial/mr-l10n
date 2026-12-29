@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified Chinese for mr-three: meetings in 3D, their venues, and talking to who is near. CC0 plus patent grant. -->
+<entity-facade-xml type="zh">
+    <moqui.basic.LocalizedMessage original="Join in 3D" locale="zh" localized="在 3D 中加入"/>
+    <moqui.basic.LocalizedMessage original="Who is speaking" locale="zh" localized="谁在发言"/>
+    <moqui.basic.LocalizedMessage original="Shown by {name}" locale="zh" localized="由 {name} 展示"/>
+    <moqui.basic.LocalizedMessage original="What is shown" locale="zh" localized="展示的内容"/>
+    <moqui.basic.LocalizedMessage original="Camera of {name}" locale="zh" localized="{name} 的摄像头"/>
+    <moqui.basic.LocalizedMessage original="The camera is off." locale="zh" localized="摄像头已关闭。"/>
+    <moqui.basic.LocalizedMessage original="You hear nobody any more" locale="zh" localized="您不再听到任何人"/>
+    <moqui.basic.LocalizedMessage original="Talk: hear who is near, or no longer" locale="zh" localized="交谈：听到附近的人，或不再收听"/>
+    <moqui.basic.LocalizedMessage original="I will add you to the chat room" locale="zh" localized="我会把您加入聊天室"/>
+    <moqui.basic.LocalizedMessage original="One moment" locale="zh" localized="请稍等"/>
+    <moqui.basic.LocalizedMessage original="We are busy just now" locale="zh" localized="我们现在正忙"/>
+    <moqui.basic.LocalizedMessage original="{name} answers: {words}" locale="zh" localized="{name} 答复：{words}"/>
+    <moqui.basic.LocalizedMessage original="Open the chat room" locale="zh" localized="打开聊天室"/>
+    <moqui.basic.LocalizedMessage original="{name} comes in once they are a member of the chat room." locale="zh" localized="{name} 成为聊天室成员后即可进来。"/>
+    <moqui.basic.LocalizedMessage original="{name} knocks at the meeting's door" locale="zh" localized="{name} 在会议门口敲门"/>
+    <moqui.basic.LocalizedMessage original="You can go in now: {title}" locale="zh" localized="您现在可以进入：{title}"/>
+    <moqui.basic.LocalizedMessage original="Meeting: {title}" locale="zh" localized="会议：{title}"/>
+    <moqui.basic.LocalizedMessage original="Open here" locale="zh" localized="在此处打开"/>
+    <moqui.basic.LocalizedMessage original="This meeting is being recorded." locale="zh" localized="此会议正在录制。"/>
+    <moqui.basic.LocalizedMessage original="What is said is kept as text." locale="zh" localized="所说的内容会保存为文本。"/>
+    <moqui.basic.LocalizedMessage original="A page of {name}" locale="zh" localized="{name} 的页面"/>
+    <moqui.basic.LocalizedMessage original="The meeting could not be joined. Try again." locale="zh" localized="无法加入会议。请重试。"/>
+    <moqui.basic.LocalizedMessage original="The meeting could not begin. Try again." locale="zh" localized="会议未能开始。请重试。"/>
+    <moqui.basic.LocalizedMessage original="You may not join this meeting." locale="zh" localized="您不能加入此会议。"/>
+    <moqui.basic.LocalizedMessage original="The meeting is full." locale="zh" localized="会议人数已满。"/>
+    <moqui.basic.LocalizedMessage original="You are in this meeting in four tabs already. Leave it in one of them first, or move it here." locale="zh" localized="您已在四个标签页中参加此会议。请先在其中一个离开，或将会议移到这里。"/>
+    <moqui.basic.LocalizedMessage original="You are not in the meeting there any more. Join it here." locale="zh" localized="您已不在那边的会议中。请在这里加入。"/>
+    <moqui.basic.LocalizedMessage original="No meeting can begin now: the server for calls is not there." locale="zh" localized="目前无法开始会议：通话服务器不可用。"/>
+    <moqui.basic.LocalizedMessage original="This meeting is end-to-end encrypted, and this browser has no keys for it yet. Set them up in Chat first." locale="zh" localized="此会议采用端到端加密，而此浏览器还没有相应的密钥。请先在聊天中设置。"/>
+    <moqui.basic.LocalizedMessage original="This meeting is end-to-end encrypted, which this browser cannot do." locale="zh" localized="此会议采用端到端加密，此浏览器不支持。"/>
+    <moqui.basic.LocalizedMessage original="The meeting opens in the main window." locale="zh" localized="会议在主窗口中打开。"/>
+    <moqui.basic.LocalizedMessage original="There is no connection to the server." locale="zh" localized="未连接到服务器。"/>
+    <moqui.basic.LocalizedMessage original="This meeting is not open to you any more." locale="zh" localized="此会议不再对您开放。"/>
+    <moqui.basic.LocalizedMessage original="listens" locale="zh" localized="正在收听"/>
+    <moqui.basic.LocalizedMessage original="microphone on" locale="zh" localized="麦克风已打开"/>
+    <moqui.basic.LocalizedMessage original="1 listens" locale="zh" localized="1 人在收听"/>
+    <moqui.basic.LocalizedMessage original="nobody listens" locale="zh" localized="没有人在收听"/>
+    <moqui.basic.LocalizedMessage original="{count} listen" locale="zh" localized="{count} 人在收听"/>
+    <moqui.basic.LocalizedMessage original="1 has the microphone on" locale="zh" localized="1 人打开了麦克风"/>
+    <moqui.basic.LocalizedMessage original="nobody has the microphone on" locale="zh" localized="没有人打开麦克风"/>
+    <moqui.basic.LocalizedMessage original="{count} have the microphone on" locale="zh" localized="{count} 人打开了麦克风"/>
+    <moqui.basic.LocalizedMessage original="Others here: {listen}, {speak}" locale="zh" localized="这里的其他人：{listen}，{speak}"/>
+    <moqui.basic.LocalizedMessage original="In the streets" locale="zh" localized="在街上"/>
+    <moqui.basic.LocalizedMessage original="In the {house}" locale="zh" localized="在 {house}"/>
+    <moqui.basic.LocalizedMessage original="In the {zone} of the {house}" locale="zh" localized="在 {house} 的{zone}"/>
+    <moqui.basic.LocalizedMessage original="Your microphone is on. Anybody in the streets can hear you." locale="zh" localized="您的麦克风已打开。街上的任何人都能听到您。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone is on. Anybody in the {zone} of the {house} can hear you." locale="zh" localized="您的麦克风已打开。{house} 的{zone}里的任何人都能听到您。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone is on. Anybody in the {house} can hear you." locale="zh" localized="您的麦克风已打开。{house} 里的任何人都能听到您。"/>
+    <moqui.basic.LocalizedMessage original="The connection was lost. Your microphone goes on again by itself if it is back within ten seconds." locale="zh" localized="连接已断开。如果在十秒内恢复，您的麦克风会自动重新打开。"/>
+    <moqui.basic.LocalizedMessage original="Who is not seen here hears nobody and is not heard. Choose under People who sees you." locale="zh" localized="在这里不被看到的人，听不到任何人，也不会被听到。请在“人员”中选择谁能看到您。"/>
+    <moqui.basic.LocalizedMessage original="There is no sound where you are now." locale="zh" localized="您现在所在的地方没有声音。"/>
+    <moqui.basic.LocalizedMessage original="You have only just come here. In a moment you hear who is near." locale="zh" localized="您刚到这里。稍后即可听到附近的人。"/>
+    <moqui.basic.LocalizedMessage original="A call comes first. You hear who is near again when it is over." locale="zh" localized="通话优先。通话结束后，您会重新听到附近的人。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is heard while you look in at a meeting." locale="zh" localized="在您查看会议期间，听不到任何声音。"/>
+    <moqui.basic.LocalizedMessage original="There is no sound here just now. It is tried again." locale="zh" localized="这里目前没有声音。正在重试。"/>
+    <moqui.basic.LocalizedMessage original="Your browser plays nothing yet. Press anywhere on the page." locale="zh" localized="您的浏览器尚未播放任何声音。请点按页面任意位置。"/>
+    <moqui.basic.LocalizedMessage original="Connecting…" locale="zh" localized="正在连接…"/>
+    <moqui.basic.LocalizedMessage original="Who is not seen here hears nobody and is not heard." locale="zh" localized="在这里不被看到的人，听不到任何人，也不会被听到。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off as you came to another place." locale="zh" localized="您到了另一个地方，麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off here, as you turned it on in another tab." locale="zh" localized="您在另一个标签页中打开了麦克风，这里的麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="The connection was lost, and your microphone went off with it." locale="zh" localized="连接已断开，您的麦克风也随之关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off for a call." locale="zh" localized="因有通话，您的麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off as you looked in at a meeting." locale="zh" localized="您查看会议时，麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off as this page was hidden." locale="zh" localized="此页面被隐藏，您的麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off, as it or what you listen with was unplugged or changed." locale="zh" localized="麦克风或收听设备被拔出或更换，您的麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off as you opened a page." locale="zh" localized="您打开了一个页面，麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off, as nobody sees you here." locale="zh" localized="这里没有人能看到您，您的麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off, as there is no sound where you are now." locale="zh" localized="您现在所在的地方没有声音，您的麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off, as there is no sound here just now." locale="zh" localized="这里目前没有声音，您的麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone went off." locale="zh" localized="您的麦克风已关闭。"/>
+    <moqui.basic.LocalizedMessage original="A call comes first, so your microphone stayed off." locale="zh" localized="通话优先，您的麦克风保持关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone stays off while you look in at a meeting." locale="zh" localized="在您查看会议期间，麦克风保持关闭。"/>
+    <moqui.basic.LocalizedMessage original="This page was hidden, so your microphone stayed off." locale="zh" localized="此页面被隐藏，您的麦克风保持关闭。"/>
+    <moqui.basic.LocalizedMessage original="Your browser does not let this page use the microphone. You can allow it in the browser's settings for this page." locale="zh" localized="您的浏览器不允许此页面使用麦克风。您可以在浏览器中此页面的设置里允许。"/>
+    <moqui.basic.LocalizedMessage original="The microphone was not found. Which one is used is chosen in the settings of calls." locale="zh" localized="未找到麦克风。使用哪个麦克风，可在通话设置中选择。"/>
+    <moqui.basic.LocalizedMessage original="You were in another place before the microphone was on, so it stayed off." locale="zh" localized="麦克风打开之前您已到了另一个地方，因此保持关闭。"/>
+    <moqui.basic.LocalizedMessage original="Who is not seen here is not heard, so your microphone stayed off." locale="zh" localized="在这里不被看到的人不会被听到，因此您的麦克风保持关闭。"/>
+    <moqui.basic.LocalizedMessage original="There is no sound where you are now, so your microphone stayed off." locale="zh" localized="您现在所在的地方没有声音，因此您的麦克风保持关闭。"/>
+    <moqui.basic.LocalizedMessage original="There is no sound here just now, so your microphone stayed off." locale="zh" localized="这里目前没有声音，因此您的麦克风保持关闭。"/>
+    <moqui.basic.LocalizedMessage original="Choose under People who sees you." locale="zh" localized="请在“人员”中选择谁能看到您。"/>
+    <moqui.basic.LocalizedMessage original="Your microphone is off" locale="zh" localized="您的麦克风已关闭"/>
+    <moqui.basic.LocalizedMessage original="There is no sound to turn on here. In the town in 3D you can talk to who is near, under Talk." locale="zh" localized="这里没有可打开的声音。在 3D 小镇中，您可以在“交谈”中与附近的人说话。"/>
+    <moqui.basic.LocalizedMessage original="You hear nobody, and nobody hears you" locale="zh" localized="您听不到任何人，也没有人能听到您"/>
+    <moqui.basic.LocalizedMessage original="You hear who is near" locale="zh" localized="您能听到附近的人"/>
+    <moqui.basic.LocalizedMessage original="Your microphone is on" locale="zh" localized="您的麦克风已打开"/>
+    <moqui.basic.LocalizedMessage original="You hear nobody" locale="zh" localized="您听不到任何人"/>
+    <moqui.basic.LocalizedMessage original="You hear who is near, the nearer the louder" locale="zh" localized="您能听到附近的人，越近声音越大"/>
+    <moqui.basic.LocalizedMessage original="You can be heard" locale="zh" localized="其他人能听到您"/>
+    <moqui.basic.LocalizedMessage original="Turning on…" locale="zh" localized="正在打开…"/>
+    <moqui.basic.LocalizedMessage original="Nobody hears you" locale="zh" localized="没有人能听到您"/>
+    <moqui.basic.LocalizedMessage original="Anybody in this place can hear you, however far away they stand." locale="zh" localized="此处的任何人都能听到您，无论站得多远。"/>
+    <moqui.basic.LocalizedMessage original="Distance only turns a voice down in the browser of who listens, and each browser here can be sent every voice, up to eight at once." locale="zh" localized="距离只会在收听者的浏览器中调低声音；这里的每个浏览器都可能收到所有人的声音，最多同时八个。"/>
+    <moqui.basic.LocalizedMessage original="The server records nothing and keeps nothing of who talked, but it cannot keep anybody from recording at home. For what is private, use a call or a meeting." locale="zh" localized="服务器不录音，也不保存谁说过话，但无法阻止他人在自己那里录音。私密内容请使用通话或会议。"/>
+    <moqui.basic.LocalizedMessage original="Talk" locale="zh" localized="交谈"/>
+    <moqui.basic.LocalizedMessage original="With headphones your microphone does not send back what you hear." locale="zh" localized="使用耳机时，您的麦克风不会把您听到的声音再传回去。"/>
+    <moqui.basic.LocalizedMessage original="Talk: your microphone on or off" locale="zh" localized="交谈：打开或关闭您的麦克风"/>
+    <moqui.basic.LocalizedMessage original="Talk: your microphone off, also in a field and in a dialog" locale="zh" localized="交谈：关闭您的麦克风，在输入框和对话框中也有效"/>
+    <moqui.basic.LocalizedMessage original="In session, 1 inside" locale="zh" localized="进行中，1 人在内"/>
+    <moqui.basic.LocalizedMessage original="In session, {count} inside" locale="zh" localized="进行中，{count} 人在内"/>
+    <moqui.basic.LocalizedMessage original="In session · 1 person" locale="zh" localized="进行中 · 1 人"/>
+    <moqui.basic.LocalizedMessage original="In session · ${count} people" locale="zh" localized="进行中 · ${count} 人"/>
+    <moqui.basic.LocalizedMessage original="There is no such meeting for you" locale="zh" localized="没有供您参加的此会议"/>
+    <moqui.basic.LocalizedMessage original="{name} (phone)" locale="zh" localized="{name}（电话）"/>
+    <moqui.basic.LocalizedMessage original="Look at what is shown" locale="zh" localized="查看展示的内容"/>
+    <moqui.basic.LocalizedMessage original="Look at who speaks" locale="zh" localized="查看发言者"/>
+    <moqui.basic.LocalizedMessage original="Open the agenda" locale="zh" localized="打开日程"/>
+    <moqui.basic.LocalizedMessage original="See who speaks next" locale="zh" localized="查看接下来谁发言"/>
+    <moqui.basic.LocalizedMessage original="Open the notes" locale="zh" localized="打开备注"/>
+    <moqui.basic.LocalizedMessage original="See what is kept of the meeting" locale="zh" localized="查看会议保存了什么"/>
+    <moqui.basic.LocalizedMessage original="Big screen" locale="zh" localized="大屏幕"/>
+    <moqui.basic.LocalizedMessage original="Second screen" locale="zh" localized="第二屏幕"/>
+    <moqui.basic.LocalizedMessage original="Speaking order" locale="zh" localized="发言顺序"/>
+    <moqui.basic.LocalizedMessage original="Notes desk" locale="zh" localized="备注桌"/>
+    <moqui.basic.LocalizedMessage original="Scribe’s desk" locale="zh" localized="书记桌"/>
+    <moqui.basic.LocalizedMessage original="You are in this meeting already." locale="zh" localized="您已在此会议中。"/>
+    <moqui.basic.LocalizedMessage original="You are still in this meeting from before this page was loaded again: the others see you there." locale="zh" localized="从此页面重新加载之前起，您仍在此会议中：其他人能看到您在那里。"/>
+    <moqui.basic.LocalizedMessage original="You are in this meeting already, in another tab or on another device. Come in here too and you are there twice, each with a microphone, a camera and a hand of its own; or move the meeting here, and the other leaves it." locale="zh" localized="您已在另一个标签页或另一台设备上参加此会议。如果在这里也进入，您会在会议中出现两次，各有自己的麦克风、摄像头和举手；或者将会议移到这里，另一处则离开会议。"/>
+    <moqui.basic.LocalizedMessage original="You are in this meeting already, by a page that has no connection now." locale="zh" localized="您已在此会议中，但所用的页面目前没有连接。"/>
+    <moqui.basic.LocalizedMessage original="Until you join nobody in the meeting is told, and you hear nothing of it." locale="zh" localized="在您加入之前，会议中的人不会得到通知，您也听不到会议的任何声音。"/>
+    <moqui.basic.LocalizedMessage original="Move here from tab {tab}" locale="zh" localized="从标签页 {tab} 移到这里"/>
+    <moqui.basic.LocalizedMessage original="Move the meeting here" locale="zh" localized="将会议移到这里"/>
+    <moqui.basic.LocalizedMessage original="This browser gives no microphone or camera here." locale="zh" localized="此浏览器在这里不提供麦克风或摄像头。"/>
+    <moqui.basic.LocalizedMessage original="It could not be turned on. You can join without." locale="zh" localized="无法打开。您可以不使用它而加入。"/>
+    <moqui.basic.LocalizedMessage original="The browser does not let this page use it. You can join without." locale="zh" localized="浏览器不允许此页面使用它。您可以不使用它而加入。"/>
+    <moqui.basic.LocalizedMessage original="Who is inside" locale="zh" localized="谁在里面"/>
+    <moqui.basic.LocalizedMessage original="Your camera" locale="zh" localized="您的摄像头"/>
+    <moqui.basic.LocalizedMessage original="Camera on" locale="zh" localized="摄像头已打开"/>
+    <moqui.basic.LocalizedMessage original="Microphone off" locale="zh" localized="麦克风已关闭"/>
+    <moqui.basic.LocalizedMessage original="Microphone on" locale="zh" localized="麦克风已打开"/>
+    <moqui.basic.LocalizedMessage original="This meeting is being recorded. Who joins is in the recording." locale="zh" localized="此会议正在录制。加入的人会出现在录制内容中。"/>
+    <moqui.basic.LocalizedMessage original="What is said in this meeting is kept as text." locale="zh" localized="此会议中所说的内容会保存为文本。"/>
+    <moqui.basic.LocalizedMessage original="This meeting is end-to-end encrypted." locale="zh" localized="此会议采用端到端加密。"/>
+    <moqui.basic.LocalizedMessage original="You are in another call. Joining this meeting leaves it." locale="zh" localized="您正在另一个通话中。加入此会议将离开该通话。"/>
+    <moqui.basic.LocalizedMessage original="Come in here too" locale="zh" localized="在这里也进入"/>
+    <moqui.basic.LocalizedMessage original="Go in again" locale="zh" localized="重新进入"/>
+    <moqui.basic.LocalizedMessage original="{count} more" locale="zh" localized="另外 {count} 人"/>
+    <moqui.basic.LocalizedMessage original="You show a screen" locale="zh" localized="您正在展示屏幕"/>
+    <moqui.basic.LocalizedMessage original="{name} shows a screen" locale="zh" localized="{name} 正在展示屏幕"/>
+    <moqui.basic.LocalizedMessage original="Board: {title}" locale="zh" localized="白板：{title}"/>
+    <moqui.basic.LocalizedMessage original="The camera of {name}, who speaks" locale="zh" localized="发言者 {name} 的摄像头"/>
+    <moqui.basic.LocalizedMessage original="Nothing is shown." locale="zh" localized="没有展示内容。"/>
+    <moqui.basic.LocalizedMessage original="Notes: {title}" locale="zh" localized="备注：{title}"/>
+    <moqui.basic.LocalizedMessage original="The chat room" locale="zh" localized="聊天室"/>
+    <moqui.basic.LocalizedMessage original="Yes, as a figure" locale="zh" localized="是，以人物形象显示"/>
+    <moqui.basic.LocalizedMessage original="No, as a name" locale="zh" localized="否，仅显示姓名"/>
+    <moqui.basic.LocalizedMessage original="{name} came in" locale="zh" localized="{name} 进来了"/>
+    <moqui.basic.LocalizedMessage original="{name} raised a hand" locale="zh" localized="{name} 举手了"/>
+    <moqui.basic.LocalizedMessage original="{name} left" locale="zh" localized="{name} 离开了"/>
+    <moqui.basic.LocalizedMessage original="The meeting is being recorded" locale="zh" localized="会议正在录制"/>
+    <moqui.basic.LocalizedMessage original="What is said is kept as text" locale="zh" localized="所说的内容会保存为文本"/>
+    <moqui.basic.LocalizedMessage original="Do what the prompt says" locale="zh" localized="执行提示所说的操作"/>
+    <moqui.basic.LocalizedMessage original="Walk: the arrow keys or W A S D, with Shift to run" locale="zh" localized="行走：方向键或 W A S D，按住 Shift 奔跑"/>
+    <moqui.basic.LocalizedMessage original="The meeting as text" locale="zh" localized="会议（文本）"/>
+    <moqui.basic.LocalizedMessage original="{count} inside" locale="zh" localized="{count} 人在内"/>
+    <moqui.basic.LocalizedMessage original="The connection was lost. It is being made again." locale="zh" localized="连接已断开。正在重新连接。"/>
+    <moqui.basic.LocalizedMessage original="This meeting is being recorded, without you." locale="zh" localized="此会议正在录制，但不包括您。"/>
+    <moqui.basic.LocalizedMessage original="I agree" locale="zh" localized="我同意"/>
+    <moqui.basic.LocalizedMessage original="Without me" locale="zh" localized="不包括我"/>
+    <moqui.basic.LocalizedMessage original="On the screen" locale="zh" localized="屏幕上"/>
+    <moqui.basic.LocalizedMessage original="Open flat" locale="zh" localized="平面打开"/>
+    <moqui.basic.LocalizedMessage original="Open the call window" locale="zh" localized="打开通话窗口"/>
+    <moqui.basic.LocalizedMessage original="Open its page" locale="zh" localized="打开其页面"/>
+    <moqui.basic.LocalizedMessage original="1 minute left" locale="zh" localized="还剩 1 分钟"/>
+    <moqui.basic.LocalizedMessage original="Its time is over" locale="zh" localized="时间已到"/>
+    <moqui.basic.LocalizedMessage original="{count} minutes left" locale="zh" localized="还剩 {count} 分钟"/>
+    <moqui.basic.LocalizedMessage original="Who speaks next" locale="zh" localized="接下来谁发言"/>
+    <moqui.basic.LocalizedMessage original="(you)" locale="zh" localized="（您）"/>
+    <moqui.basic.LocalizedMessage original="Hear this tab" locale="zh" localized="收听此标签页"/>
+    <moqui.basic.LocalizedMessage original="Your own other tab is silent here until you ask for it: two on one computer howl." locale="zh" localized="您自己的另一个标签页在这里保持静音，除非您要求收听：同一台电脑上的两个标签页会产生啸叫。"/>
+    <moqui.basic.LocalizedMessage original="camera on" locale="zh" localized="摄像头已打开"/>
+    <moqui.basic.LocalizedMessage original="connecting" locale="zh" localized="正在连接"/>
+    <moqui.basic.LocalizedMessage original="hand raised" locale="zh" localized="已举手"/>
+    <moqui.basic.LocalizedMessage original="microphone off" locale="zh" localized="麦克风已关闭"/>
+    <moqui.basic.LocalizedMessage original="speaks" locale="zh" localized="正在发言"/>
+    <moqui.basic.LocalizedMessage original="Are you seen in the room?" locale="zh" localized="在房间里显示您吗？"/>
+    <moqui.basic.LocalizedMessage original="Everybody in the meeting has your name either way." locale="zh" localized="无论如何，会议中的每个人都有您的姓名。"/>
+    <moqui.basic.LocalizedMessage original="Yes is also for the houses of the town." locale="zh" localized="选择“是”也适用于小镇的房屋。"/>
+    <moqui.basic.LocalizedMessage original="Your part in the meeting" locale="zh" localized="您在会议中的操作"/>
+    <moqui.basic.LocalizedMessage original="Turn the microphone off" locale="zh" localized="关闭麦克风"/>
+    <moqui.basic.LocalizedMessage original="Turn the microphone on" locale="zh" localized="打开麦克风"/>
+    <moqui.basic.LocalizedMessage original="Turn the camera off" locale="zh" localized="关闭摄像头"/>
+    <moqui.basic.LocalizedMessage original="Turn the camera on" locale="zh" localized="打开摄像头"/>
+    <moqui.basic.LocalizedMessage original="Call window" locale="zh" localized="通话窗口"/>
+    <moqui.basic.LocalizedMessage original="Meetings in 3D" locale="zh" localized="3D 会议"/>
+    <moqui.basic.LocalizedMessage original="There is no meeting in 3D here for you." locale="zh" localized="这里没有供您参加的 3D 会议。"/>
+    <moqui.basic.LocalizedMessage original="No chat room of yours meets in 3D." locale="zh" localized="您的聊天室都没有 3D 会议。"/>
+    <moqui.basic.LocalizedMessage original="You moved this meeting to another tab or device, and it goes on there." locale="zh" localized="您已将此会议移到另一个标签页或设备，会议在那里继续。"/>
+    <moqui.basic.LocalizedMessage original="This meeting was made one with another call, which goes on, and you are in it: its window is on this page." locale="zh" localized="此会议已与另一个通话合并，该通话仍在继续，而且您在其中：其窗口就在此页面上。"/>
+    <moqui.basic.LocalizedMessage original="You are not in this meeting any more: it ended, or you left it elsewhere." locale="zh" localized="您已不在此会议中：会议已结束，或您在别处离开了会议。"/>
+    <moqui.basic.LocalizedMessage original="The meeting could not be asked for. Try again." locale="zh" localized="无法查询该会议。请重试。"/>
+    <moqui.basic.LocalizedMessage original="One moment…" locale="zh" localized="请稍候…"/>
+    <moqui.basic.LocalizedMessage original="Back to the meeting" locale="zh" localized="返回会议"/>
+    <moqui.basic.LocalizedMessage original="There is no room to show for this meeting, so here it is as text." locale="zh" localized="此会议没有可显示的房间，因此以文本显示。"/>
+    <moqui.basic.LocalizedMessage original="The room did not open, so here is the meeting as text." locale="zh" localized="房间未能打开，因此以文本显示会议。"/>
+    <moqui.basic.LocalizedMessage original="This browser cannot draw the room, so here is the meeting as text." locale="zh" localized="此浏览器无法绘制房间，因此以文本显示会议。"/>
+    <moqui.basic.LocalizedMessage original="The meeting {title} goes on where you moved it to." locale="zh" localized="会议“{title}”在您移到的地方继续。"/>
+    <moqui.basic.LocalizedMessage original="The meeting {title} was made one with another call, which you are in." locale="zh" localized="会议“{title}”已与您所在的另一个通话合并。"/>
+    <moqui.basic.LocalizedMessage original="You are not in the meeting {title} any more." locale="zh" localized="您已不在会议“{title}”中。"/>
+    <moqui.basic.LocalizedMessage original="You are in the meeting {title}, and the town is closed meanwhile." locale="zh" localized="您正在会议“{title}”中，在此期间小镇关闭。"/>
+    <moqui.basic.LocalizedMessage original="The meeting did not open." locale="zh" localized="会议未能打开。"/>
+    <moqui.basic.LocalizedMessage original="A meeting is joined in a browser: here, or by the call of its chat room." locale="zh" localized="会议要在浏览器中加入：在这里，或通过其聊天室的通话。"/>
+    <moqui.basic.LocalizedMessage original="Everybody who may enter the village, and nobody from outside" locale="zh" localized="所有可以进入村庄的人，不包括外部人员"/>
+    <moqui.basic.LocalizedMessage original="The one person of ours in this chat room." locale="zh" localized="此聊天室中唯一的内部人员。"/>
+    <moqui.basic.LocalizedMessage original="The one person in this chat room." locale="zh" localized="此聊天室中唯一的人。"/>
+    <moqui.basic.LocalizedMessage original="The ${count} people in this chat room." locale="zh" localized="此聊天室中的 ${count} 人。"/>
+    <moqui.basic.LocalizedMessage original="The ${count} people of ours in this chat room." locale="zh" localized="此聊天室中的 ${count} 名内部人员。"/>
+    <moqui.basic.LocalizedMessage original="One from outside joins by the ordinary call." locale="zh" localized="1 名外部人员通过普通通话加入。"/>
+    <moqui.basic.LocalizedMessage original="${count} from outside join by the ordinary call." locale="zh" localized="${count} 名外部人员通过普通通话加入。"/>
+    <moqui.basic.LocalizedMessage original="Anyone in the organization may join it in Chat." locale="zh" localized="组织中的任何人都可以在聊天中加入该聊天室。"/>
+    <moqui.basic.LocalizedMessage original="Whoever may see its record may join it in Chat." locale="zh" localized="任何可以查看其关联记录的人都可以在聊天中加入该聊天室。"/>
+    <moqui.basic.LocalizedMessage original="Any of them may add others in Chat." locale="zh" localized="其中任何人都可以在聊天中添加其他人。"/>
+    <moqui.basic.LocalizedMessage original="A chat room you are not in" locale="zh" localized="您不在其中的聊天室"/>
+    <moqui.basic.LocalizedMessage original="The people in that chat room" locale="zh" localized="该聊天室中的人"/>
+    <moqui.basic.LocalizedMessage original="No door in the town" locale="zh" localized="在小镇中没有门"/>
+    <moqui.basic.LocalizedMessage original="The small room behind the door" locale="zh" localized="门后的小房间"/>
+    <moqui.basic.LocalizedMessage original="${title}, ${seats} seats" locale="zh" localized="${title}，${seats} 个座位"/>
+    <moqui.basic.LocalizedMessage original="That meeting room is not there any more" locale="zh" localized="该会议室已不存在"/>
+    <moqui.basic.LocalizedMessage original="Choose a chat room of several people that you are in" locale="zh" localized="请选择一个您所在的多人聊天室"/>
+    <moqui.basic.LocalizedMessage original="Choose a door in the town, a venue, or both" locale="zh" localized="请选择小镇中的一扇门、一个会场，或两者都选"/>
+    <moqui.basic.LocalizedMessage original="Choose a house of the town" locale="zh" localized="请选择小镇的一座房屋"/>
+    <moqui.basic.LocalizedMessage original="Choose a venue" locale="zh" localized="请选择一个会场"/>
+    <moqui.basic.LocalizedMessage original="That chat room meets somewhere already" locale="zh" localized="该聊天室已有开会的地方"/>
+    <moqui.basic.LocalizedMessage original="That house has a meeting room already" locale="zh" localized="该房屋已有会议室"/>
+    <moqui.basic.LocalizedMessage original="Choose a page that you may read" locale="zh" localized="请选择您可以阅读的页面"/>
+    <moqui.basic.LocalizedMessage original="You knock. Whoever is inside hears your name." locale="zh" localized="您敲了敲门。里面的人会听到您的姓名。"/>
+    <moqui.basic.LocalizedMessage original="That knock is over" locale="zh" localized="该敲门已失效"/>
+    <moqui.basic.LocalizedMessage original="This room is for those who may enter the village" locale="zh" localized="此聊天室仅供可以进入村庄的人使用"/>
+    <moqui.basic.LocalizedMessage original="Cliff theatre" locale="zh" localized="悬崖剧场"/>
+    <moqui.basic.LocalizedMessage original="Half rings of stone seats before a round stage, over the sea" locale="zh" localized="海面之上，半环形石座围着圆形舞台"/>
+    <moqui.basic.LocalizedMessage original="Clock-face room" locale="zh" localized="钟面房间"/>
+    <moqui.basic.LocalizedMessage original="The room behind the glass dial of a great clock, high over a city in the evening" locale="zh" localized="大钟玻璃钟面后的房间，高悬于傍晚的城市之上"/>
+    <moqui.basic.LocalizedMessage original="Great hall" locale="zh" localized="大礼堂"/>
+    <moqui.basic.LocalizedMessage original="A hall with tall windows and rows of benches before a stage with two big screens" locale="zh" localized="高窗大厅，一排排长椅面向设有两块大屏幕的舞台"/>
+    <moqui.basic.LocalizedMessage original="Summit table" locale="zh" localized="山顶圆桌"/>
+    <moqui.basic.LocalizedMessage original="A round stone table on the top of a mountain, above a floor of cloud" locale="zh" localized="山顶上的圆形石桌，脚下是一片云海"/>
+</entity-facade-xml>
