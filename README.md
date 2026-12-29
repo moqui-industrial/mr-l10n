@@ -22,7 +22,7 @@ database.
 | [mr-mantle](https://github.com/moqui/mr-mantle) | Enumerations and statuses, states and provinces, messages and templates | |
 | [mr-marble](https://github.com/moqui/mr-marble) | Screens, email and print | |
 | [mr-boss](https://github.com/moqui/mr-boss) | All sixteen apps, and the shared screens they mount | |
-| [mr-home](https://github.com/moqui/mr-home) | The Household app, joining by an invitation, and what HOME's roots say | |
+| [mr-home](https://github.com/moqui/mr-home) | Today, Commons and the Household app, joining by an invitation, and what HOME's roots say | |
 | [mr-pass](https://github.com/moqui/mr-pass) | Account, Billing, Forum, Marketing, Members, Sales, Shop, Sites, Smithy, Supplier, and Support | |
 
 Texts longer than 255 characters stay in English; they are listed in
