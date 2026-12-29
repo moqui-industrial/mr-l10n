@@ -102,6 +102,49 @@ Do not use 軟體, 資訊, 預設, 檔案, 設定, 網路, 程式 (程序 is the
 
 A `zh` row is stored only when the text differs from the English original. The omitted originals are listed in `data/zh/unchanged-*.txt`, which the loader ignores. This pack follows the Spanish key set. A place name spelled the same in English and Spanish is a key all the same: it is listed in `data/es/unchanged-places.txt`, and has its own `zh` row, such as China, Hong Kong and Macao. Placeholders `${...}` and `{0}` `{1}` `{2}` `{3}` are copied unchanged, including a `{n,choice,...}` pattern. Natural-language words inside a `${}` string literal are translated (`'No Lot #'`, `'N/A'`) in the row of a message key only; the row of an English text keeps them, or the framework does not use it ([Strings-Left-In-English.md](Strings-Left-In-English.md#words-inside-an-expression)). A `##` inside a number pattern such as `#,##0.00` or `###-###` stays. The localized value is at most 255 characters.
 
+### The town of mr-three in Chinese
+
+The town, its houses, streets, places, the meeting rooms of its houses and its characters keep their English names, in a sentence too (`data/zh/unchanged-three.txt`): Millrace, Receiving barn, Quay Street, The Works, Tallystick. A space stands between such a name and Chinese. What stands in a room (Coat pegs, Cashier's slope) and the venues have Chinese names. An app is called as its own title is: 会计, 仓库, 人员; Insights and Smithy have none and stay.
+
+| English | zh | sense |
+| --- | --- | --- |
+| Village | 村庄 | the app |
+| Town | 小镇 | the place one walks in |
+| House | 房屋 | |
+| District | 街区 | |
+| Visitor | 访客 | the stored row; from outside: 外部 |
+| Staff | 员工 | |
+| Front, front office (of a house) | 前厅 | open to everybody |
+| Counter | 柜台 | the stored Counter is 计数器 |
+| Station | 工位 | |
+| Books (of a station) | 册子 | |
+| Blank slips | 空白单据 | forms for something new |
+| Job board, slip | 派工板, 单子 | |
+| Take (a case, a work order) | 接手 | |
+| Handcart, pile | 手推车, 堆 | |
+| Sign | 招牌 | the stored Sign is 签署 |
+| Satchel | 挎包 | |
+| Path (of the business), stop | 路径, 站 | |
+| Guided walk | 导览 | |
+| Figure | 人物形象 | |
+| Look | 外观 | |
+| Mod | 模组 | |
+| Lot | 地块 | the stored Lot is 批次 |
+| Venue | 会场 | |
+| Talk | 交谈 | hearing who is near; a call is 通话 |
+| Wave, nod, shrug, point | 挥手, 点头, 耸肩, 指向 | |
+| Knock, ring | 敲门, 按铃 | |
+| Viewer | 查看器 | |
+| To scale | （按比例） | behind the word |
+| Rack | 货架 | |
+| Location (in racks) | 库位 | as the stored Locations |
+| Section, level, position | 段, 层, 位 | |
+| Arrangement (of pieces in a box) | 摆放方案 | |
+| Readiness check | 就绪检查 | |
+| Close check | 结账检查 | |
+
+What waits for somebody is 待处理事项 as a whole; a sentence of a station says how many there are with the measure word of the thing (账单 and 订单 张, 案例 and 商机 个, 任务 and 检验 项, 收货 and 退货 笔, 报价 份). An open record is 未结, an open task or open work as such is 未完成.
+
 ## Boss apps
 
 Commons, Comms, and Projects add these words. Use them for that sense wherever the English says so. Words already in the pack stay as stored: Party is Participante / 参与方, Work item is Elemento de trabajo / 工作项, Timesheet is Hoja de horas / 工时表, Milestone is Hito / 里程碑, Repository is Repositorio / 代码库, Task is Tarea / 任务, Request is Solicitud / 请求, Note is Nota / 备注, Notes is Notas / 备注, Contact is Contacto / 联系人, Chat is Conversación / 聊天, Comms is Comunicaciones / 通信, Inbox is Bandeja de entrada / 收件箱, Billable is Facturable / 可计费, Commit (a git commit) is Confirmación / 提交记录, Branch is Rama / 分支, and the verb Merge is Fusionar / 合并. Submit stays 提交. Wiki Space stays Espacio Wiki.
