@@ -276,10 +276,16 @@ The town Millrace, its districts, streets, houses, rooms to meet in and characte
 | Reading | lectura | a number read for a station or a door |
 | Readiness check | comprobación de preparación | |
 | Person from outside | persona de fuera | an outside account is a cuenta externa |
+| Acknowledge (a purchase order) | acuse, acusar recibo | sin acuse, as in Purchasing; not confirmar |
+| Walk with (a person) | acompañarle | |
+| Holiday (of a person) | día festivo | the stored word; not feriado |
+| Speaking order | turnos de palabra | |
 
 A word of the town that has another sense elsewhere has a key of its own in mr-three, as `Map##Town` (Mapa / 地图; the stored Map is of data) or `Stop##TownPath` (Parada / 站; the stored Stop is what a button does). `##Town` is the suffix; `##TownPath`, `##TownStep` and `##TownWalk` tell two senses in the town apart. Every such key has a row in each language, though the word before the `##` may read the same: a language without the row shows that word's. The marks between the phrases of a sentence that the code puts together are keys too: `, ##Town`, `. ##Town` and, at the end, `.##Town` (，and 。 in Chinese; the same as in English in Spanish).
 
-People are addressed without gender: le ve, puede oírle, su nombre, for a man and a woman alike.
+People are addressed without gender: le ve, puede oírle, su nombre, for a man and a woman alike. A desk named after who works at it is named after the work: Escritorio de curaduría, Escritorio de dirección del taller.
+
+What waits is said as its page says it, not word for word: "1 item waits to be put away" is Hay 1 artículo por ubicar, "No inspection is open" No hay ninguna inspección abierta, and what is a person's own is Tiene 2 facturas abiertas. Esperar stays where someone is awaited: espera su aprobación, espera respuesta.
 
 ## Spreadsheets and files
 
