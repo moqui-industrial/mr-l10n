@@ -117,6 +117,9 @@ The town, its houses, streets, places, the meeting rooms of its houses and its c
 | Front, front office (of a house) | 前厅 | open to everybody |
 | Counter | 柜台 | the stored Counter is 计数器 |
 | Station | 工位 | |
+| Tally (shelf, hearth) | 统计 | where the reports are |
+| Cashier (slope) | 出纳 | of the accounts, not 收银 of a shop |
+| Scribe | 记录员 | never 书记, which is a rank |
 | Books (of a station) | 册子 | |
 | Blank slips | 空白单据 | forms for something new |
 | Job board, slip | 派工板, 单子 | |
@@ -143,7 +146,7 @@ The town, its houses, streets, places, the meeting rooms of its houses and its c
 | Readiness check | 就绪检查 | |
 | Close check | 结账检查 | |
 
-What waits for somebody is 待处理事项 as a whole; a sentence of a station says how many there are with the measure word of the thing (账单 and 订单 张, 案例 and 商机 个, 任务 and 检验 项, 收货 and 退货 笔, 报价 份). An open record is 未结, an open task or open work as such is 未完成.
+What waits for somebody is 待处理事项 as a whole; a sentence of a station says how many there are with the measure word of the thing (账单 and 订单 张, 案例 and 商机 个, 任务 and 检验 项, 收货 and 退货 笔, 报价 份). An open record is 未结, an open task or open work as such is 未完成. Materials of a work order are 物料. Another person met in the town is 对方, not 其.
 
 ## Boss apps
 
