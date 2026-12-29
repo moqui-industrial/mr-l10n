@@ -255,6 +255,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Changed; showing the result" locale="es" localized="Cambiado; mostrando el resultado"/>
     <moqui.basic.LocalizedMessage original="Changing the work items" locale="es" localized="Cambiando los elementos de trabajo"/>
     <moqui.basic.LocalizedMessage original="Copy ${workEffortId}" locale="es" localized="Copiar ${workEffortId}"/>
+    <moqui.basic.LocalizedMessage original="Copy ${itemRef}" locale="es" localized="Copiar ${itemRef}"/>
     <moqui.basic.LocalizedMessage original="Copy the selected work items, each beside its original or to a project" locale="es" localized="Copiar los elementos de trabajo seleccionados, cada uno junto a su original o a un proyecto"/>
     <moqui.basic.LocalizedMessage original="Edit ${workEffortId}" locale="es" localized="Editar ${workEffortId}"/>
     <moqui.basic.LocalizedMessage original="Edit the selected work items: a field left empty stays as it is" locale="es" localized="Editar los elementos de trabajo seleccionados: un campo vacío queda como está"/>
@@ -412,8 +413,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Take ${subItemId} out" locale="es" localized="Sacar ${subItemId}"/>
     <moqui.basic.LocalizedMessage original="Take ${subItemId} out from under ${workEffortId}? It becomes a top-level item." locale="es" localized="¿Sacar ${subItemId} de ${workEffortId}? Pasa a ser un elemento de primer nivel."/>
     <moqui.basic.LocalizedMessage original="Remove the link to ${otherId}" locale="es" localized="Quitar el enlace con ${otherId}"/>
-    <moqui.basic.LocalizedMessage original="Add a file to ${workEffortId}" locale="es" localized="Añadir un archivo a ${workEffortId}"/>
-    <moqui.basic.LocalizedMessage original="Add a person to ${workEffortId}" locale="es" localized="Añadir una persona a ${workEffortId}"/>
+    <moqui.basic.LocalizedMessage original="Add a file to ${itemRef}" locale="es" localized="Añadir un archivo a ${itemRef}"/>
+    <moqui.basic.LocalizedMessage original="Add a person to ${itemRef}" locale="es" localized="Añadir una persona a ${itemRef}"/>
     <moqui.basic.LocalizedMessage original="Take ${person.name} off" locale="es" localized="Quitar a ${person.name}"/>
     <moqui.basic.LocalizedMessage original="All time (${workItem.time.count})" locale="es" localized="Todo el tiempo (${workItem.time.count})"/>
     <moqui.basic.LocalizedMessage original="Your timer runs since ${workItem.time.running?.sinceText}" locale="es" localized="Su temporizador está en marcha desde ${workItem.time.running?.sinceText}"/>
@@ -423,10 +424,10 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="What the visitors of ${workItem.issue.repositoryPath} read and write on the issue's page${workItem.issue.confidential ? ' (a confidential issue: its Owners and its author only)' : ''}. Notes under Activity stay in BOSS." locale="es" localized="Lo que los visitantes de ${workItem.issue.repositoryPath} leen y escriben en la página de la incidencia${workItem.issue.confidential ? ' (a confidential issue: its Owners and its author only)' : ''}. Las notas de Actividad quedan en BOSS."/>
     <moqui.basic.LocalizedMessage original="The latest ${timeRows.length} entries are shown" locale="es" localized="Se muestran los ${timeRows.length} registros más recientes"/>
     <moqui.basic.LocalizedMessage original="You may push to no repository of this project here" locale="es" localized="Aquí no puede enviar a ningún repositorio de este proyecto"/>
-    <moqui.basic.LocalizedMessage original="${workEffortId} has ${hinderText}, so it is not deleted: cancel it instead" locale="es" localized="${workEffortId} tiene ${hinderText}, así que no se elimina: cancélelo en su lugar"/>
+    <moqui.basic.LocalizedMessage original="${itemRef} has ${hinderText}, so it is not deleted: cancel it instead" locale="es" localized="${itemRef} tiene ${hinderText}, así que no se elimina: cancélelo en su lugar"/>
     <moqui.basic.LocalizedMessage original="Also deleted: ${goesText}" locale="es" localized="También se elimina: ${goesText}"/>
     <moqui.basic.LocalizedMessage original="Its time goes to (key or words of its title)" locale="es" localized="Su tiempo pasa a (clave o palabras del título)"/>
-    <moqui.basic.LocalizedMessage original="Delete ${workEffortId}" locale="es" localized="Eliminar ${workEffortId}"/>
+    <moqui.basic.LocalizedMessage original="Delete ${itemRef}" locale="es" localized="Eliminar ${itemRef}"/>
     <moqui.basic.LocalizedMessage original="This server was built without git hosting, so its code cannot be shown here" locale="es" localized="Este servidor se compiló sin alojamiento git, así que su código no se puede mostrar aquí"/>
     <moqui.basic.LocalizedMessage original="Nothing of its code is in a repository you see" locale="es" localized="Nada de su código está en un repositorio que usted vea"/>
     <moqui.basic.LocalizedMessage original="${branch.name} (deleted)" locale="es" localized="${branch.name} (eliminada)"/>
@@ -478,7 +479,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="${roleTypeId} is not a role of a person on a work item" locale="es" localized="${roleTypeId} no es un rol de una persona en un elemento de trabajo"/>
     <moqui.basic.LocalizedMessage original="${name} is not ${role} any more" locale="es" localized="${name} ya no es ${role}"/>
     <moqui.basic.LocalizedMessage original="Sub-item" locale="es" localized="Subelemento"/>
-    <moqui.basic.LocalizedMessage original="Add a sub-item to ${workEffortId}" locale="es" localized="Añadir un subelemento a ${workEffortId}"/>
+    <moqui.basic.LocalizedMessage original="Add a sub-item to ${itemRef}" locale="es" localized="Añadir un subelemento a ${itemRef}"/>
     <moqui.basic.LocalizedMessage original="Put an item under ${workEffortId}" locale="es" localized="Poner un elemento bajo ${workEffortId}"/>
     <moqui.basic.LocalizedMessage original="Item (key or words of its title)" locale="es" localized="Elemento (clave o palabras del título)"/>
     <moqui.basic.LocalizedMessage original="Put under this item" locale="es" localized="Poner bajo este elemento"/>
@@ -844,4 +845,8 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="No other requirement is open for this work" locale="es" localized="No hay otro requisito abierto para este trabajo"/>
     <moqui.basic.LocalizedMessage original="Linking requirements needs the right to change this work" locale="es" localized="Vincular requisitos requiere el derecho de cambiar este trabajo"/>
     <moqui.basic.LocalizedMessage original="Add a requirement this work meets" locale="es" localized="Añadir un requisito que este trabajo cumple"/>
+    <moqui.basic.LocalizedMessage original="Protected files, separated by commas (ci.xml, docs/*)" locale="es" localized="Archivos protegidos, separados por comas (ci.xml, docs/*)"/>
+    <moqui.basic.LocalizedMessage original="Only this user group approves a change of the protected files (a user group id; none: a maintainer)" locale="es" localized="Solo este grupo de usuarios aprueba un cambio de los archivos protegidos (un ID de grupo de usuarios; ninguno: un mantenedor)"/>
+    <moqui.basic.LocalizedMessage original="protected files: ${value} (approved by ${group})" locale="es" localized="archivos protegidos: ${value} (los aprueba ${group})"/>
+    <moqui.basic.LocalizedMessage original="protected files: ${value} (approved by a maintainer)" locale="es" localized="archivos protegidos: ${value} (los aprueba un mantenedor)"/>
 </entity-facade-xml>

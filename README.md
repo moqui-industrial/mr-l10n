@@ -23,7 +23,7 @@ database.
 | [mr-mantle](https://github.com/moqui/mr-mantle) | Enumerations and statuses, states and provinces, messages and templates | |
 | [mr-marble](https://github.com/moqui/mr-marble) | Screens, email and print | |
 | [mr-boss](https://github.com/moqui/mr-boss) | All sixteen apps, and the shared screens they mount | |
-| [mr-home](https://github.com/moqui/mr-home) | The Household app, joining by an invitation, and what HOME's roots say | |
+| [mr-home](https://github.com/moqui/mr-home) | Today, Commons, Comms, Maps, Search, the Household app and Home Lab, joining by an invitation, and what HOME's roots say | |
 | [mr-pass](https://github.com/moqui/mr-pass) | Account, Billing, Forum, Marketing, Members, Sales, Shop, Sites, Smithy, Supplier, and Support | |
 | [moqui-math](https://github.com/moqui-industrial/moqui-math) | Italian only: the messages of the `.math` translator, the engines and the MathServices | Spanish, Simplified Chinese |
 
@@ -68,7 +68,7 @@ large:
 | `Mantle*` | mr-mantle enumerations, states and provinces, messages and templates, and its households (`MantleHousehold`) |
 | `Marble*` | mr-marble screens, email and print |
 | `Boss*` | mr-boss: all sixteen apps, and the shared screens they mount |
-| `Home` | mr-home |
+| `Home*` | mr-home |
 | `Pass*` | mr-pass: Account, the customer and supplier portals, Smithy, Forum, and Shop |
 | `EsRegional.xml` | `es_ES` overrides (still type `es`); `es_MX` has none of its own |
 

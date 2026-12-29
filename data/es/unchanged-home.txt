@@ -1,12 +1,13 @@
 # Messages the same in this language. A missing catalog row returns the original.
 ${cell.on ? 'On##Switch' : 'Off'}
-${ec.user.userId ? 'Open HOME' : 'Sign in'}
 ${mode === 'keeper' ? 'Ask to join' : 'Join with this account'}
 ${on ? 'On##Switch' : 'Off'}
+${organizes ? "The household's, and what you gave" : 'What you gave'}
 ${person.isSelf && on ? 'Give this up? Another organizer may have to give it back.' : ''}
 ${person.isSelf ? 'Change what you are' : 'Change what they are'}
 ${person.isSelf ? 'What you can do' : 'What they can do'}
 ${person.isSelf ? 'You can' : 'They can'}
+${person.untilDay ? 'Change their last day' : 'Give them a last day'}
 ${setUp.address ? 'The address is there.' : 'There is no address yet.'}
 ${setUp.peopleCount === 1 ? 'It is just you so far.' : 'People here: ' + setUp.peopleCount}
 ${showAll === 'Y' ? 'All invitations' : 'Waiting'}
