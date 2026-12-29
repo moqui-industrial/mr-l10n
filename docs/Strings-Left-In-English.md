@@ -320,6 +320,7 @@
 - Who reads an archive: in a drive, those the drive's members and shares let view the file; in a git repository outside an
 - Who requested or received report output, and what was done in monitoring. ${found?.scopeText}. Addresses and values are 
 - Writes the spec test/acceptance/(name).spec.js in ${hempHead.component}'s acceptance suite, as a scenario that walks the
+- Type a part of the customer's name, username or address to find the account. Who works here or is in a group that is not f
 
 A refusal that begins with a code (`WIDGET_IN_USE: ...`), as some 435 messages of the services do, is English too where it
 has no row.
