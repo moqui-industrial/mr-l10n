@@ -186,7 +186,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="by ${ec.resource.expand('UsernameTemplate','',userAccount)}" locale="es" localized="Por ${ec.resource.expand('UsernameTemplate','',userAccount)}"/>
     <moqui.basic.LocalizedMessage original="diff cur" locale="es" localized="Comparar con actual"/>
     <moqui.basic.LocalizedMessage original="diff prev" locale="es" localized="Comparar con anterior"/>
-    <moqui.basic.LocalizedMessage original="from ${fromPerson ? fromPerson.firstName + ' ' + fromPerson?.lastName : 'Unknown'}" locale="es" localized="De ${fromPerson ? fromPerson.firstName + ' ' + fromPerson?.lastName : 'Unknown'}"/>
+    <moqui.basic.LocalizedMessage original="from ${fromPerson ? [fromPerson.firstName, fromPerson.lastName].filter(Boolean).join(' ') : 'Unknown'}" locale="es" localized="De ${fromPerson ? [fromPerson.firstName, fromPerson.lastName].filter(Boolean).join(' ') : 'Unknown'}"/>
     <moqui.basic.LocalizedMessage original="in ${gitRef.repositoryId}" locale="es" localized="En ${gitRef.repositoryId}"/>
     <moqui.basic.LocalizedMessage original="letters, digits, [.,'-_:()!? ] only" locale="es" localized="Letras, dígitos y [.,'-_:()!? ] solamente"/>
     <moqui.basic.LocalizedMessage original="letters, digits, [.,-_:()!? ] only" locale="es" localized="Letras, dígitos y [.,-_:()!? ] solamente"/>
