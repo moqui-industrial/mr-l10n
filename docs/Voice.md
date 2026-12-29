@@ -204,6 +204,38 @@ Where two batches named the same original, the row already stored wins.
 
 Shop delivery sentences use Forma de entrega / 配送方式, Costo de entrega / 配送费, and Envíos de la orden / 订单发货. Do not add a second Delivery or Shipments row. A shop purchase in a new sentence is compra / 购买, not the procurement row 采购. A card ending is terminada en / 尾号. A subscription term is plazo / 期限. A rating star is estrella / 星. PASS theme phrases live in `theme/starter/locales/<locale>.json`, not in LocalizedMessage. `reviews.ofFive` is `de 5` / `（满分 5）`. Reaction keys and forum option keys stay English. Git commands stay byte for byte.
 
+## IronStone THREE
+
+The town Millrace, its districts, streets, houses, rooms to meet in and characters are trade names and stay English in every sentence: Counting house, Quay Street, Grok. What stands in a house is translated, as it says what it is for (Mostrador de cotizaciones). So are the generic words of a sentence: the square is la plaza, the gate la puerta. A house's name takes no article: En Counting house.
+
+| English | es | sense |
+| --- | --- | --- |
+| Village, town | pueblo | |
+| District | distrito | of the town |
+| Station (of a room) | puesto | a piece of furniture that leads to pages |
+| Front / back (of a house) | frente / parte de atrás | behind the glass is detrás del vidrio |
+| Counter | mostrador | the stored Counter is Contador |
+| Job board | tablero de trabajos | |
+| Slip | papeleta | |
+| Satchel | morral | what a person carries records in |
+| Handcart | carretilla | in the street, with what waits |
+| Pile | pila | small, usual or high: pequeña, habitual, alta |
+| Sign | letrero | a number of a dashboard at a place |
+| Lot (of the town) | parcela | the stored Lot is of stock |
+| Look | aspecto | of the town, or of a person |
+| Mod | mod | plural mods |
+| Venue | recinto | a place to meet in that is not of the town |
+| Path, guided walk | ruta, recorrido guiado | of the business through the town |
+| Stop | parada | of a path |
+| Knock, ring | llamar a la puerta, tocar la campana | |
+| Rack | estantería | |
+| Viewer | visor | a picture to scale |
+| Reading | lectura | a number read for a station or a door |
+| Readiness check | comprobación de preparación | |
+| Person from outside | persona de fuera | an outside account is a cuenta externa |
+
+People are addressed without gender: le ve, puede oírle, su nombre, for a man and a woman alike.
+
 ## Spreadsheets and files
 
 CalcGrid's page and sheet, and the files that other apps open or import, use these. CalcGrid stays as written in a sentence; its stored title is Cuadrícula de cálculo / 计算网格.
