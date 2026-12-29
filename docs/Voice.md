@@ -277,6 +277,8 @@ The town Millrace, its districts, streets, houses, rooms to meet in and characte
 | Readiness check | comprobación de preparación | |
 | Person from outside | persona de fuera | an outside account is a cuenta externa |
 
+A word of the town that has another sense elsewhere has a key of its own in mr-three, as `Map##Town` (Mapa / 地图; the stored Map is of data) or `Stop##TownPath` (Parada / 站; the stored Stop is what a button does). `##Town` is the suffix; `##TownPath`, `##TownStep` and `##TownWalk` tell two senses in the town apart. Every such key has a row in each language, though the word before the `##` may read the same: a language without the row shows that word's. The marks between the phrases of a sentence that the code puts together are keys too: `, ##Town`, `. ##Town` and, at the end, `.##Town` (，and 。 in Chinese; the same as in English in Spanish).
+
 People are addressed without gender: le ve, puede oírle, su nombre, for a man and a woman alike.
 
 ## Spreadsheets and files
