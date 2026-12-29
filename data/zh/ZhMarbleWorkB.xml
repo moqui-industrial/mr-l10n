@@ -186,7 +186,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="by ${ec.resource.expand('UsernameTemplate','',userAccount)}" locale="zh" localized="由 ${ec.resource.expand('UsernameTemplate','',userAccount)}"/>
     <moqui.basic.LocalizedMessage original="diff cur" locale="zh" localized="对比当前"/>
     <moqui.basic.LocalizedMessage original="diff prev" locale="zh" localized="对比上一版"/>
-    <moqui.basic.LocalizedMessage original="from ${fromPerson ? fromPerson.firstName + ' ' + fromPerson?.lastName : 'Unknown'}" locale="zh" localized="来自 ${fromPerson ? fromPerson.firstName + ' ' + fromPerson?.lastName : 'Unknown'}"/>
+    <moqui.basic.LocalizedMessage original="from ${fromPerson ? [fromPerson.firstName, fromPerson.lastName].filter(Boolean).join(' ') : 'Unknown'}" locale="zh" localized="来自 ${fromPerson ? [fromPerson.firstName, fromPerson.lastName].filter(Boolean).join(' ') : 'Unknown'}"/>
     <moqui.basic.LocalizedMessage original="in ${gitRef.repositoryId}" locale="zh" localized="在 ${gitRef.repositoryId}"/>
     <moqui.basic.LocalizedMessage original="letters, digits, [.,'-_:()!? ] only" locale="zh" localized="仅限字母、数字和 [.,'-_:()!? ]"/>
     <moqui.basic.LocalizedMessage original="letters, digits, [.,-_:()!? ] only" locale="zh" localized="仅限字母、数字和 [.,-_:()!? ]"/>
