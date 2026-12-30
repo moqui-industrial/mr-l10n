@@ -24,6 +24,7 @@ database.
 | [mr-boss](https://github.com/moqui/mr-boss) | All sixteen apps, and the shared screens they mount | |
 | [mr-home](https://github.com/moqui/mr-home) | Today, Commons, Comms, Maps, Search, the Household app and Home Lab, joining by an invitation, and what HOME's roots say | |
 | [mr-pass](https://github.com/moqui/mr-pass) | Account, Billing, Forum, Marketing, Members, Sales, Shop, Sites, Smithy, Supplier, and Support | |
+| [mr-three](https://github.com/moqui/mr-three) | The town and its map, directory, rooms, meetings and viewers, its settings, and what Grok says of itself. The town Millrace, its houses, streets, places and characters keep their English names | |
 
 Texts longer than 255 characters stay in English; they are listed in
 [docs/Strings-Left-In-English.md](docs/Strings-Left-In-English.md).
@@ -68,6 +69,8 @@ large:
 | `Boss*` | mr-boss: all sixteen apps, and the shared screens they mount |
 | `Home*` | mr-home |
 | `Pass*` | mr-pass: Account, the customer and supplier portals, Smithy, Forum, and Shop |
+| `Three*` | mr-three: the map, people, rooms, what waits there (`ThreeReadings`), meetings, viewers, Grok and the other visitors' texts, settings and walks |
+| `OutsideAccounts` | Accounts of people from outside: what they are refused, their groups in Admin, and the questions they asked |
 | `EsRegional.xml` | `es_ES` overrides (still type `es`); `es_MX` has none of its own |
 
 `Geo.geoName`, enumeration and status descriptions, status transition names, and UOM description and symbol have `enable-localization="true"`, so these rows show on screen. Product feature description and abbreviation do too. `geoNameLocal` is the place's own name, not the viewer's language. Party names, product names, and GL account names are stored text and stay as entered.

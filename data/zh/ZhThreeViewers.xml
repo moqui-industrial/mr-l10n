@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified Chinese for mr-three: the viewers of boxes, racks, packing and product sizes. CC0 plus patent grant. -->
+<entity-facade-xml type="zh">
+    <moqui.basic.LocalizedMessage original="Box types used here, to scale" locale="zh" localized="此处使用的箱型（按比例）"/>
+    <moqui.basic.LocalizedMessage original="The racks are shown in Warehouse" locale="zh" localized="货架在“仓库”中显示"/>
+    <moqui.basic.LocalizedMessage original="Box types to scale" locale="zh" localized="箱型（按比例）"/>
+    <moqui.basic.LocalizedMessage original="No size that can be drawn" locale="zh" localized="没有可绘制的尺寸"/>
+    <moqui.basic.LocalizedMessage original="of {count}" locale="zh" localized="共 {count} 步"/>
+    <moqui.basic.LocalizedMessage original="{placed} of {count} pieces in the box" locale="zh" localized="{count} 件中已有 {placed} 件入箱"/>
+    <moqui.basic.LocalizedMessage original="The piece is in the box" locale="zh" localized="该件已入箱"/>
+    <moqui.basic.LocalizedMessage original="All {count} pieces in the box" locale="zh" localized="全部 {count} 件均已入箱"/>
+    <moqui.basic.LocalizedMessage original="Go through the steps from the first one." locale="zh" localized="从第一步开始逐步查看。"/>
+    <moqui.basic.LocalizedMessage original="Step {number}" locale="zh" localized="第 {number} 步"/>
+    <moqui.basic.LocalizedMessage original="Drawn from the recorded size. The shape is not known." locale="zh" localized="按记录的尺寸绘制。实际形状未知。"/>
+    <moqui.basic.LocalizedMessage original="Standard racks, not to scale" locale="zh" localized="标准货架，不按比例"/>
+    <moqui.basic.LocalizedMessage original="On the floor" locale="zh" localized="地面"/>
+    <moqui.basic.LocalizedMessage original="Section {section}, level {level}, position {position}" locale="zh" localized="第 {section} 段，第 {level} 层，第 {position} 位"/>
+    <moqui.basic.LocalizedMessage original="Section {section}, level {level}" locale="zh" localized="第 {section} 段，第 {level} 层"/>
+    <moqui.basic.LocalizedMessage original="Section ${section}, level ${level}, position ${position}" locale="zh" localized="第 ${section} 段，第 ${level} 层，第 ${position} 位"/>
+    <moqui.basic.LocalizedMessage original="Section ${section}, level ${level}" locale="zh" localized="第 ${section} 段，第 ${level} 层"/>
+    <moqui.basic.LocalizedMessage original="No stock recorded" locale="zh" localized="没有记录库存"/>
+    <moqui.basic.LocalizedMessage original="1 product, {count} on hand" locale="zh" localized="1 种产品，现有 {count}"/>
+    <moqui.basic.LocalizedMessage original="1 product, ${count} on hand" locale="zh" localized="1 种产品，现有 ${count}"/>
+    <moqui.basic.LocalizedMessage original="{count} products" locale="zh" localized="{count} 种产品"/>
+    <moqui.basic.LocalizedMessage original="${count} products" locale="zh" localized="${count} 种产品"/>
+    <moqui.basic.LocalizedMessage original="some of it on hold" locale="zh" localized="部分已暂挂"/>
+    <moqui.basic.LocalizedMessage original="all of it on hold" locale="zh" localized="全部已暂挂"/>
+    <moqui.basic.LocalizedMessage original="{count} of it on hold" locale="zh" localized="其中 {count} 已暂挂"/>
+    <moqui.basic.LocalizedMessage original="${count} of it on hold" locale="zh" localized="其中 ${count} 已暂挂"/>
+    <moqui.basic.LocalizedMessage original="No capacity recorded" locale="zh" localized="没有记录容量"/>
+    <moqui.basic.LocalizedMessage original="Room for {capacity} {unit}, the stock has no measure in it" locale="zh" localized="可容纳 {capacity} {unit}，库存没有以此单位计量"/>
+    <moqui.basic.LocalizedMessage original="Room for ${capacity} ${unit}, the stock has no measure in it" locale="zh" localized="可容纳 ${capacity} ${unit}，库存没有以此单位计量"/>
+    <moqui.basic.LocalizedMessage original="{share} in use, {used} of {capacity} {unit}" locale="zh" localized="已用 {share}，即 {used} / {capacity} {unit}"/>
+    <moqui.basic.LocalizedMessage original="${share} in use, ${used} of ${capacity} ${unit}" locale="zh" localized="已用 ${share}，即 ${used} / ${capacity} ${unit}"/>
+    <moqui.basic.LocalizedMessage original="Open picks: {count}" locale="zh" localized="未结拣货：{count}"/>
+    <moqui.basic.LocalizedMessage original="Open picks: ${count}" locale="zh" localized="未结拣货：${count}"/>
+    <moqui.basic.LocalizedMessage original="Open counts: {count}" locale="zh" localized="未结盘点：{count}"/>
+    <moqui.basic.LocalizedMessage original="Open counts: ${count}" locale="zh" localized="未结盘点：${count}"/>
+    <moqui.basic.LocalizedMessage original="No open work" locale="zh" localized="没有未完成的工作"/>
+    <moqui.basic.LocalizedMessage original="No stock" locale="zh" localized="无库存"/>
+    <moqui.basic.LocalizedMessage original="Stock, share not known" locale="zh" localized="有库存，占用比例未知"/>
+    <moqui.basic.LocalizedMessage original="Less than half in use" locale="zh" localized="已用不足一半"/>
+    <moqui.basic.LocalizedMessage original="Half or more" locale="zh" localized="一半或以上"/>
+    <moqui.basic.LocalizedMessage original="Full, {full} or more" locale="zh" localized="已满，{full} 或以上"/>
+    <moqui.basic.LocalizedMessage original="Stock, none on hold" locale="zh" localized="有库存，均未暂挂"/>
+    <moqui.basic.LocalizedMessage original="In an open count" locale="zh" localized="在未结盘点中"/>
+    <moqui.basic.LocalizedMessage original="Open picks" locale="zh" localized="未结拣货"/>
+    <moqui.basic.LocalizedMessage original="Picks and a count" locale="zh" localized="拣货和盘点"/>
+    <moqui.basic.LocalizedMessage original="Open work" locale="zh" localized="未完成的工作"/>
+    <moqui.basic.LocalizedMessage original="What the marks say" locale="zh" localized="标记的含义"/>
+    <moqui.basic.LocalizedMessage original="All are shown" locale="zh" localized="已全部显示"/>
+    <moqui.basic.LocalizedMessage original="Find a location" locale="zh" localized="查找库位"/>
+    <moqui.basic.LocalizedMessage original="No location is found by that" locale="zh" localized="未找到符合的库位"/>
+    <moqui.basic.LocalizedMessage original="Find a location, or choose one in the picture. A double click on it, or Enter once it is chosen, opens its stock." locale="zh" localized="查找库位，或在图中选择一个。双击它，或选中后按 Enter，可打开其库存。"/>
+    <moqui.basic.LocalizedMessage original="Find a location, or choose one in the picture. A double click on it, or Enter once it is chosen, opens its form." locale="zh" localized="查找库位，或在图中选择一个。双击它，或选中后按 Enter，可打开其表单。"/>
+    <moqui.basic.LocalizedMessage original="Find a location, or choose one in the picture." locale="zh" localized="查找库位，或在图中选择一个。"/>
+    <moqui.basic.LocalizedMessage original="Stock here" locale="zh" localized="此处的库存"/>
+    <moqui.basic.LocalizedMessage original="Color by" locale="zh" localized="着色依据"/>
+    <moqui.basic.LocalizedMessage original="2D or 3D" locale="zh" localized="2D 或 3D"/>
+    <moqui.basic.LocalizedMessage original="The aisles from above" locale="zh" localized="巷道俯视图"/>
+    <moqui.basic.LocalizedMessage original="The aisles from above, a cell for each section" locale="zh" localized="巷道俯视图，每段一格"/>
+    <moqui.basic.LocalizedMessage original="Area {area}" locale="zh" localized="{area} 区"/>
+    <moqui.basic.LocalizedMessage original="{aisle} from the front" locale="zh" localized="{aisle} 正面图"/>
+    <moqui.basic.LocalizedMessage original="On the floor, locations with no aisle, section or level" locale="zh" localized="地面，没有巷道、段或层的库位"/>
+    <moqui.basic.LocalizedMessage original="{count} more are found by their id" locale="zh" localized="另外 {count} 个可按其 ID 查找"/>
+    <moqui.basic.LocalizedMessage original="{count} more not shown" locale="zh" localized="另外 {count} 个未显示"/>
+    <moqui.basic.LocalizedMessage original="This could not be loaded." locale="zh" localized="无法加载此内容。"/>
+    <moqui.basic.LocalizedMessage original="The picture cannot be drawn here." locale="zh" localized="无法在这里绘制图形。"/>
+    <moqui.basic.LocalizedMessage original="The picture cannot be drawn here. The sizes are below." locale="zh" localized="无法在这里绘制图形。尺寸见下方。"/>
+    <moqui.basic.LocalizedMessage original="There is nothing to show here." locale="zh" localized="这里没有可显示的内容。"/>
+    <moqui.basic.LocalizedMessage original="Sizes to scale" locale="zh" localized="尺寸（按比例）"/>
+    <moqui.basic.LocalizedMessage original="Picture: the arrow keys turn it, + and - zoom, 0 shows all" locale="zh" localized="图形：方向键转动，+ 和 - 缩放，0 显示全部"/>
+    <moqui.basic.LocalizedMessage original="Drawing the picture" locale="zh" localized="正在绘制图形"/>
+    <moqui.basic.LocalizedMessage original="Front" locale="zh" localized="前侧"/>
+    <moqui.basic.LocalizedMessage original="Viewers" locale="zh" localized="查看器"/>
+    <moqui.basic.LocalizedMessage original="Boxes to scale" locale="zh" localized="箱子（按比例）"/>
+    <moqui.basic.LocalizedMessage original="Medium carton" locale="zh" localized="中号纸箱"/>
+    <moqui.basic.LocalizedMessage original="Shoe box" locale="zh" localized="鞋盒"/>
+    <moqui.basic.LocalizedMessage original="Component box" locale="zh" localized="元件盒"/>
+    <moqui.basic.LocalizedMessage original="Shipping container, 20 foot" locale="zh" localized="20 英尺集装箱"/>
+    <moqui.basic.LocalizedMessage original="Flat mailer" locale="zh" localized="扁平邮寄袋"/>
+    <moqui.basic.LocalizedMessage original="Box measured in hands" locale="zh" localized="以手宽计量的箱子"/>
+    <moqui.basic.LocalizedMessage original="Printer in its carton" locale="zh" localized="装在纸箱中的打印机"/>
+    <moqui.basic.LocalizedMessage original="Rail in three units" locale="zh" localized="使用三种单位的导轨"/>
+    <moqui.basic.LocalizedMessage original="Paint can" locale="zh" localized="油漆罐"/>
+    <moqui.basic.LocalizedMessage original="Mouse" locale="zh" localized="鼠标"/>
+    <moqui.basic.LocalizedMessage original="Chip" locale="zh" localized="芯片"/>
+    <moqui.basic.LocalizedMessage original="No size" locale="zh" localized="无尺寸"/>
+    <moqui.basic.LocalizedMessage original="No shipping height" locale="zh" localized="无运输高度"/>
+    <moqui.basic.LocalizedMessage original="A depth of zero" locale="zh" localized="深度为零"/>
+    <moqui.basic.LocalizedMessage original="Measured in hands" locale="zh" localized="以手宽计量"/>
+    <moqui.basic.LocalizedMessage original="Beside the door" locale="zh" localized="门旁"/>
+    <moqui.basic.LocalizedMessage original="It fits" locale="zh" localized="装得下"/>
+    <moqui.basic.LocalizedMessage original="No arrangement found" locale="zh" localized="未找到摆放方案"/>
+    <moqui.basic.LocalizedMessage original="Too large" locale="zh" localized="太大"/>
+    <moqui.basic.LocalizedMessage original="Too heavy" locale="zh" localized="太重"/>
+    <moqui.basic.LocalizedMessage original="Sizes missing" locale="zh" localized="缺少尺寸"/>
+    <moqui.basic.LocalizedMessage original="Too many pieces" locale="zh" localized="件数过多"/>
+    <moqui.basic.LocalizedMessage original="Large box" locale="zh" localized="大箱"/>
+    <moqui.basic.LocalizedMessage original="Small box" locale="zh" localized="小箱"/>
+    <moqui.basic.LocalizedMessage original="Table lamp" locale="zh" localized="台灯"/>
+    <moqui.basic.LocalizedMessage original="Mug in its box" locale="zh" localized="盒装马克杯"/>
+    <moqui.basic.LocalizedMessage original="Curtain rod" locale="zh" localized="窗帘杆"/>
+    <moqui.basic.LocalizedMessage original="Shelf board" locale="zh" localized="搁板"/>
+    <moqui.basic.LocalizedMessage original="Dumbbell" locale="zh" localized="哑铃"/>
+    <moqui.basic.LocalizedMessage original="Cable by the metre" locale="zh" localized="按米计的电缆"/>
+    <moqui.basic.LocalizedMessage original="Samples of each viewer, recorded in different units. What cannot be drawn says why." locale="zh" localized="每种查看器的示例，以不同单位记录。无法绘制的会说明原因。"/>
+    <moqui.basic.LocalizedMessage original="Boxes" locale="zh" localized="箱子"/>
+    <moqui.basic.LocalizedMessage original="Product size" locale="zh" localized="产品尺寸"/>
+    <moqui.basic.LocalizedMessage original="Packing plan" locale="zh" localized="装箱方案"/>
+    <moqui.basic.LocalizedMessage original="How to pack" locale="zh" localized="如何装箱"/>
+    <moqui.basic.LocalizedMessage original="Pack in" locale="zh" localized="装入"/>
+    <moqui.basic.LocalizedMessage original="A product's size is recorded on its Dimensions &amp; units tab." locale="zh" localized="产品的尺寸记录在其“维度与单位”选项卡上。"/>
+    <moqui.basic.LocalizedMessage original="Set the open box with a long side toward you: front is that side." locale="zh" localized="将打开的箱子以长边朝向自己放置：该侧即为前侧。"/>
+    <moqui.basic.LocalizedMessage original="How it lies" locale="zh" localized="摆放方式"/>
+    <moqui.basic.LocalizedMessage original="Aisles" locale="zh" localized="巷道"/>
+    <moqui.basic.LocalizedMessage original="Capacity in use" locale="zh" localized="已用容量"/>
+    <moqui.basic.LocalizedMessage original="Of the locations with a capacity whose stock can be measured in its unit. Empty: there is none" locale="zh" localized="针对有容量且其库存可按容量单位计量的库位。空白：没有此类库位"/>
+    <moqui.basic.LocalizedMessage original="With stock" locale="zh" localized="有库存"/>
+    <moqui.basic.LocalizedMessage original="On hold, in quarantine, damaged or defective" locale="zh" localized="暂挂、隔离、损坏或有缺陷"/>
+    <moqui.basic.LocalizedMessage original="With stock on hold" locale="zh" localized="有暂挂库存"/>
+    <moqui.basic.LocalizedMessage original="Once these are recorded, the product is drawn here to scale, beside something everyone knows." locale="zh" localized="记录这些尺寸后，产品会在这里按比例绘制，旁边放一件人人熟悉的物品。"/>
+    <moqui.basic.LocalizedMessage original="A person, ${personHeight} m tall" locale="zh" localized="一个人，高 ${personHeight} 米"/>
+    <moqui.basic.LocalizedMessage original="${moreCount} more not shown" locale="zh" localized="另外 ${moreCount} 个未显示"/>
+    <moqui.basic.LocalizedMessage original="Metric size" locale="zh" localized="公制尺寸"/>
+    <moqui.basic.LocalizedMessage original="Size as recorded" locale="zh" localized="记录的尺寸"/>
+    <moqui.basic.LocalizedMessage original="Its quantity is a weight, a length or a volume, not a number of pieces" locale="zh" localized="其数量是重量、长度或体积，而不是件数"/>
+    <moqui.basic.LocalizedMessage original="No size recorded" locale="zh" localized="没有记录尺寸"/>
+    <moqui.basic.LocalizedMessage original="Its size is not one to pack" locale="zh" localized="其尺寸不适合装箱"/>
+    <moqui.basic.LocalizedMessage original="Weight not checked, as none is recorded for ${productNames}" locale="zh" localized="未检查重量，因为没有记录以下产品的重量：${productNames}"/>
+    <moqui.basic.LocalizedMessage original="Weight: ${weightText}, and the box has no limit recorded" locale="zh" localized="重量：${weightText}，箱子没有记录限重"/>
+    <moqui.basic.LocalizedMessage original="Weight: ${weightText} of ${mostText}, with the box" locale="zh" localized="重量：${weightText}，限重 ${mostText}，含箱子"/>
+    <moqui.basic.LocalizedMessage original="Weight: ${weightText} of ${mostText}, without the box" locale="zh" localized="重量：${weightText}，限重 ${mostText}，不含箱子"/>
+    <moqui.basic.LocalizedMessage original="at the back" locale="zh" localized="靠后侧"/>
+    <moqui.basic.LocalizedMessage original="back" locale="zh" localized="后侧中间"/>
+    <moqui.basic.LocalizedMessage original="back left" locale="zh" localized="后侧左边"/>
+    <moqui.basic.LocalizedMessage original="back right" locale="zh" localized="后侧右边"/>
+    <moqui.basic.LocalizedMessage original="halfway to the front" locale="zh" localized="前后居中"/>
+    <moqui.basic.LocalizedMessage original="in the middle" locale="zh" localized="正中间"/>
+    <moqui.basic.LocalizedMessage original="left" locale="zh" localized="左侧"/>
+    <moqui.basic.LocalizedMessage original="right" locale="zh" localized="右侧"/>
+    <moqui.basic.LocalizedMessage original="at the front" locale="zh" localized="靠前侧"/>
+    <moqui.basic.LocalizedMessage original="front" locale="zh" localized="前侧中间"/>
+    <moqui.basic.LocalizedMessage original="front left" locale="zh" localized="前侧左边"/>
+    <moqui.basic.LocalizedMessage original="front right" locale="zh" localized="前侧右边"/>
+    <moqui.basic.LocalizedMessage original="flat" locale="zh" localized="平放"/>
+    <moqui.basic.LocalizedMessage original="flat, long side front to back" locale="zh" localized="平放，长边前后方向"/>
+    <moqui.basic.LocalizedMessage original="flat, long side left to right" locale="zh" localized="平放，长边左右方向"/>
+    <moqui.basic.LocalizedMessage original="on its edge" locale="zh" localized="侧放"/>
+    <moqui.basic.LocalizedMessage original="on its edge, long side front to back" locale="zh" localized="侧放，长边前后方向"/>
+    <moqui.basic.LocalizedMessage original="on its edge, long side left to right" locale="zh" localized="侧放，长边左右方向"/>
+    <moqui.basic.LocalizedMessage original="on end" locale="zh" localized="竖放"/>
+    <moqui.basic.LocalizedMessage original="on end, wide side front to back" locale="zh" localized="竖放，宽边前后方向"/>
+    <moqui.basic.LocalizedMessage original="on end, wide side left to right" locale="zh" localized="竖放，宽边左右方向"/>
+    <moqui.basic.LocalizedMessage original="On the bottom" locale="zh" localized="放在箱底"/>
+    <moqui.basic.LocalizedMessage original="On top of ${steps}" locale="zh" localized="放在第 ${steps} 步货物的上面"/>
+    <moqui.basic.LocalizedMessage original="right of ${step}" locale="zh" localized="在第 ${step} 步货物的右边"/>
+    <moqui.basic.LocalizedMessage original="in front of ${step}" locale="zh" localized="在第 ${step} 步货物的前面"/>
+    <moqui.basic.LocalizedMessage original="Arrangement found: ${boxName} holds ${goodsText}." locale="zh" localized="已找到摆放方案：${boxName} 可装下${goodsText}。"/>
+    <moqui.basic.LocalizedMessage original="Too heavy for one box: ${weightText}, and ${boxName} takes ${mostText}." locale="zh" localized="对一个箱子来说太重：${weightText}，而 ${boxName} 限重 ${mostText}。"/>
+    <moqui.basic.LocalizedMessage original="Too heavy for ${boxName}: ${weightText}, and it takes ${mostText}." locale="zh" localized="对 ${boxName} 来说太重：${weightText}，而其限重 ${mostText}。"/>
+    <moqui.basic.LocalizedMessage original="No other box here can hold it." locale="zh" localized="这里没有其他箱子能装下。"/>
+    <moqui.basic.LocalizedMessage original="No arrangement found: ${boxName} may still hold ${goodsText}." locale="zh" localized="未找到摆放方案：${boxName} 仍有可能装下${goodsText}。"/>
+    <moqui.basic.LocalizedMessage original="No arrangement found: one box may still hold ${goodsText}." locale="zh" localized="未找到摆放方案：一个箱子仍有可能装下${goodsText}。"/>
+    <moqui.basic.LocalizedMessage original="${boxName} cannot hold ${goodsText}: ${productName} is too large for it." locale="zh" localized="${boxName} 装不下${goodsText}：${productName} 对它来说太大。"/>
+    <moqui.basic.LocalizedMessage original="No box here can hold ${goodsText}: ${productName} is too large for each." locale="zh" localized="这里没有箱子能装下${goodsText}：${productName} 对每个箱子都太大。"/>
+    <moqui.basic.LocalizedMessage original="No box here can hold ${goodsText}: ${productName} is too large for ${boxName}." locale="zh" localized="这里没有箱子能装下${goodsText}：${productName} 对 ${boxName} 来说太大。"/>
+    <moqui.basic.LocalizedMessage original="${boxName} cannot hold ${goodsText}: it would be ${percent} % full." locale="zh" localized="${boxName} 装不下${goodsText}：装满程度将达 ${percent} %。"/>
+    <moqui.basic.LocalizedMessage original="No box here can hold ${goodsText}: ${boxName} would be ${percent} % full." locale="zh" localized="这里没有箱子能装下${goodsText}：${boxName} 的装满程度将达 ${percent} %。"/>
+    <moqui.basic.LocalizedMessage original="This way ${placedCount} of ${count} pieces go in ${boxName}." locale="zh" localized="这样摆放，${count} 件中有 ${placedCount} 件可装入 ${boxName}。"/>
+    <moqui.basic.LocalizedMessage original="One step at a time" locale="zh" localized="一步一步来"/>
+    <moqui.basic.LocalizedMessage original="Package ${number}, ${boxName}" locale="zh" localized="包裹 ${number}，${boxName}"/>
+    <moqui.basic.LocalizedMessage original="Package ${number} is empty." locale="zh" localized="包裹 ${number} 是空的。"/>
+    <moqui.basic.LocalizedMessage original="${quantity} is no whole number of pieces" locale="zh" localized="${quantity} 不是整件数"/>
+    <moqui.basic.LocalizedMessage original="Nothing is arranged: these products cannot be placed." locale="zh" localized="未做摆放：这些产品无法放置。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is arranged: ${count} pieces are too many, ${most} are the most." locale="zh" localized="未做摆放：${count} 件太多，最多 ${most} 件。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is arranged: ${boxName} has no full size recorded." locale="zh" localized="未做摆放：${boxName} 没有记录完整尺寸。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is arranged: no box type here has a full size recorded." locale="zh" localized="未做摆放：这里没有箱型记录了完整尺寸。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is arranged: package ${number} has no box type recorded." locale="zh" localized="未做摆放：包裹 ${number} 没有记录箱型。"/>
+    <moqui.basic.LocalizedMessage original="everything left to pack" locale="zh" localized="所有待装箱的货物"/>
+    <moqui.basic.LocalizedMessage original="what is in package ${number}" locale="zh" localized="包裹 ${number} 中的货物"/>
+    <moqui.basic.LocalizedMessage original="everything left to pack with what is in package ${number}" locale="zh" localized="所有待装箱的货物和包裹 ${number} 中的货物"/>
+    <moqui.basic.LocalizedMessage original="No arrangement was found with everything left to pack as well; it may still fit." locale="zh" localized="加上所有待装箱的货物后未找到摆放方案；但仍有可能装得下。"/>
+    <moqui.basic.LocalizedMessage original="What is left to pack does not go in as well." locale="zh" localized="待装箱的货物无法一并装入。"/>
+    <moqui.basic.LocalizedMessage original="With what is left to pack it would be too heavy." locale="zh" localized="加上待装箱的货物会太重。"/>
+    <moqui.basic.LocalizedMessage original="Left over: ${products}" locale="zh" localized="剩余：${products}"/>
+    <moqui.basic.LocalizedMessage original="Pieces: ${count}" locale="zh" localized="件数：${count}"/>
+    <moqui.basic.LocalizedMessage original="Space: ${percent} %" locale="zh" localized="占用空间：${percent} %"/>
+    <moqui.basic.LocalizedMessage original="Without a shipping size, so its own is used: ${productNames}" locale="zh" localized="没有运输尺寸，因此使用其自身尺寸：${productNames}"/>
+    <moqui.basic.LocalizedMessage original="The box's size is taken as its inside, and a piece is turned as it fits: check one that must stay upright." locale="zh" localized="箱子的尺寸按内部尺寸计算，货物会按合适的方向转动：请检查必须保持直立的货物。"/>
+    <moqui.basic.LocalizedMessage original="Shipping size, to scale" locale="zh" localized="运输尺寸（按比例）"/>
+    <moqui.basic.LocalizedMessage original="${side} wide" locale="zh" localized="宽 ${side}"/>
+    <moqui.basic.LocalizedMessage original="Add shipping width" locale="zh" localized="添加运输宽度"/>
+    <moqui.basic.LocalizedMessage original="Shipping width" locale="zh" localized="运输宽度"/>
+    <moqui.basic.LocalizedMessage original="${side} deep" locale="zh" localized="深 ${side}"/>
+    <moqui.basic.LocalizedMessage original="Add shipping depth" locale="zh" localized="添加运输深度"/>
+    <moqui.basic.LocalizedMessage original="Shipping depth" locale="zh" localized="运输深度"/>
+    <moqui.basic.LocalizedMessage original="${side} high" locale="zh" localized="高 ${side}"/>
+    <moqui.basic.LocalizedMessage original="Add shipping height" locale="zh" localized="添加运输高度"/>
+    <moqui.basic.LocalizedMessage original="Shipping height" locale="zh" localized="运输高度"/>
+    <moqui.basic.LocalizedMessage original="Product size, to scale" locale="zh" localized="产品尺寸（按比例）"/>
+    <moqui.basic.LocalizedMessage original="Add width" locale="zh" localized="添加宽度"/>
+    <moqui.basic.LocalizedMessage original="Add depth" locale="zh" localized="添加深度"/>
+    <moqui.basic.LocalizedMessage original="Add height" locale="zh" localized="添加高度"/>
+    <moqui.basic.LocalizedMessage original="${side} across" locale="zh" localized="直径 ${side}"/>
+    <moqui.basic.LocalizedMessage original="Add diameter" locale="zh" localized="添加直径"/>
+    <moqui.basic.LocalizedMessage original="A person, ${size} m tall" locale="zh" localized="一个人，高 ${size} 米"/>
+    <moqui.basic.LocalizedMessage original="A chair, ${size} cm tall" locale="zh" localized="一把椅子，高 ${size} 厘米"/>
+    <moqui.basic.LocalizedMessage original="A book, ${size} cm tall" locale="zh" localized="一本书，高 ${size} 厘米"/>
+    <moqui.basic.LocalizedMessage original="A coffee cup, ${size} cm tall" locale="zh" localized="一个咖啡杯，高 ${size} 厘米"/>
+    <moqui.basic.LocalizedMessage original="A coin, ${size} mm across" locale="zh" localized="一枚硬币，直径 ${size} 毫米"/>
+    <moqui.basic.LocalizedMessage original="Size to scale" locale="zh" localized="尺寸（按比例）"/>
+    <moqui.basic.LocalizedMessage original="To compare" locale="zh" localized="用于比较"/>
+    <moqui.basic.LocalizedMessage original="${count} locations" locale="zh" localized="${count} 个库位"/>
+    <moqui.basic.LocalizedMessage original="1 location" locale="zh" localized="1 个库位"/>
+    <moqui.basic.LocalizedMessage original="${count} with stock" locale="zh" localized="${count} 个有库存"/>
+    <moqui.basic.LocalizedMessage original="${count} with stock on hold" locale="zh" localized="${count} 个有暂挂库存"/>
+    <moqui.basic.LocalizedMessage original="${count} open picks" locale="zh" localized="${count} 次未结拣货"/>
+    <moqui.basic.LocalizedMessage original="1 open pick" locale="zh" localized="1 次未结拣货"/>
+    <moqui.basic.LocalizedMessage original="${count} in an open count" locale="zh" localized="${count} 个在未结盘点中"/>
+    <moqui.basic.LocalizedMessage original="${count} of ${all} locations" locale="zh" localized="${all} 个库位中的 ${count} 个"/>
+    <moqui.basic.LocalizedMessage original="${share} of the capacity in use" locale="zh" localized="已用容量 ${share}"/>
+    <moqui.basic.LocalizedMessage original="${inUse} in ${measuredText}" locale="zh" localized="${measuredText}：${inUse}"/>
+    <moqui.basic.LocalizedMessage original="Full: ${names} and ${rest} more." locale="zh" localized="已满：${names} 和另外 ${rest} 条。"/>
+    <moqui.basic.LocalizedMessage original="Full: ${names}." locale="zh" localized="已满：${names}。"/>
+    <moqui.basic.LocalizedMessage original="No aisle is full. The fullest is ${name}." locale="zh" localized="没有巷道已满。最满的是${name}。"/>
+    <moqui.basic.LocalizedMessage original="The fullest aisle that can be measured is ${name}." locale="zh" localized="可计量的巷道中最满的是${name}。"/>
+    <moqui.basic.LocalizedMessage original="How full an aisle is cannot be told: the stock has no measure in the unit of the capacity." locale="zh" localized="无法得知巷道有多满：库存没有以容量单位计量。"/>
+    <moqui.basic.LocalizedMessage original="How full an aisle is cannot be told: its locations have no capacity recorded." locale="zh" localized="无法得知巷道有多满：其库位没有记录容量。"/>
+    <moqui.basic.LocalizedMessage original="Aisles that cannot be measured: ${count} of ${all}." locale="zh" localized="无法计量的巷道：${all} 条中的 ${count} 条。"/>
+    <moqui.basic.LocalizedMessage original="Locations with stock: ${stocked} of ${count}." locale="zh" localized="有库存的库位：${count} 个中的 ${stocked} 个。"/>
+    <moqui.basic.LocalizedMessage original="Locations with stock on hold: ${count}." locale="zh" localized="有暂挂库存的库位：${count} 个。"/>
+    <moqui.basic.LocalizedMessage original="Products with stock that has no location: ${count}." locale="zh" localized="有库存但没有库位的产品：${count} 种。"/>
+    <moqui.basic.LocalizedMessage original="Locations left out here: ${count}." locale="zh" localized="此处略去的库位：${count} 个。"/>
+    <moqui.basic.LocalizedMessage original="Without a type" locale="zh" localized="无类型"/>
+    <moqui.basic.LocalizedMessage original="Aisle ${aisleId}" locale="zh" localized="巷道 ${aisleId}"/>
+    <moqui.basic.LocalizedMessage original="Area ${areaId} · Aisle ${aisleId}" locale="zh" localized="${areaId} 区 · 巷道 ${aisleId}"/>
+    <moqui.basic.LocalizedMessage original="On the floor · ${typeText}" locale="zh" localized="地面 · ${typeText}"/>
+    <moqui.basic.LocalizedMessage original="Where each location is" locale="zh" localized="每个库位的位置"/>
+    <moqui.basic.LocalizedMessage original="Locations on hold or with open work" locale="zh" localized="暂挂或有未完成工作的库位"/>
+    <moqui.basic.LocalizedMessage original="Locations with stock on hold" locale="zh" localized="有暂挂库存的库位"/>
+    <moqui.basic.LocalizedMessage original="Length is not a usable number" locale="zh" localized="长度不是可用的数字"/>
+    <moqui.basic.LocalizedMessage original="Length is not above zero" locale="zh" localized="长度不大于零"/>
+    <moqui.basic.LocalizedMessage original="No length recorded" locale="zh" localized="没有记录长度"/>
+    <moqui.basic.LocalizedMessage original="No width recorded" locale="zh" localized="没有记录宽度"/>
+    <moqui.basic.LocalizedMessage original="Width is not a usable number" locale="zh" localized="宽度不是可用的数字"/>
+    <moqui.basic.LocalizedMessage original="Width is not above zero" locale="zh" localized="宽度不大于零"/>
+    <moqui.basic.LocalizedMessage original="Depth is not a usable number" locale="zh" localized="深度不是可用的数字"/>
+    <moqui.basic.LocalizedMessage original="Depth is not above zero" locale="zh" localized="深度不大于零"/>
+    <moqui.basic.LocalizedMessage original="No depth recorded" locale="zh" localized="没有记录深度"/>
+    <moqui.basic.LocalizedMessage original="Height is not a usable number" locale="zh" localized="高度不是可用的数字"/>
+    <moqui.basic.LocalizedMessage original="Height is not above zero" locale="zh" localized="高度不大于零"/>
+    <moqui.basic.LocalizedMessage original="No height recorded" locale="zh" localized="没有记录高度"/>
+    <moqui.basic.LocalizedMessage original="Diameter is not a usable number" locale="zh" localized="直径不是可用的数字"/>
+    <moqui.basic.LocalizedMessage original="Diameter is not above zero" locale="zh" localized="直径不大于零"/>
+    <moqui.basic.LocalizedMessage original="No diameter recorded" locale="zh" localized="没有记录直径"/>
+    <moqui.basic.LocalizedMessage original="No unit recorded" locale="zh" localized="没有记录单位"/>
+    <moqui.basic.LocalizedMessage original="No conversion from ${unitName} to metres" locale="zh" localized="没有从 ${unitName} 到米的换算"/>
+</entity-facade-xml>

@@ -102,6 +102,52 @@ Do not use 軟體, 資訊, 預設, 檔案, 設定, 網路, 程式 (程序 is the
 
 A `zh` row is stored only when the text differs from the English original. The omitted originals are listed in `data/zh/unchanged-*.txt`, which the loader ignores. This pack follows the Spanish key set. A place name spelled the same in English and Spanish is a key all the same: it is listed in `data/es/unchanged-places.txt`, and has its own `zh` row, such as China, Hong Kong and Macao. Placeholders `${...}` and `{0}` `{1}` `{2}` `{3}` are copied unchanged, including a `{n,choice,...}` pattern. Natural-language words inside a `${}` string literal are translated (`'No Lot #'`, `'N/A'`) in the row of a message key only; the row of an English text keeps them, or the framework does not use it ([Strings-Left-In-English.md](Strings-Left-In-English.md#words-inside-an-expression)). A `##` inside a number pattern such as `#,##0.00` or `###-###` stays. The localized value is at most 255 characters.
 
+### The town of mr-three in Chinese
+
+The town, its houses, streets, places, the meeting rooms of its houses and its characters keep their English names, in a sentence too (`data/zh/unchanged-three.txt`): Millrace, Receiving barn, Quay Street, The Works, Tallystick. A space stands between such a name and Chinese. What stands in a room (Coat pegs, Cashier's slope) and the venues have Chinese names. An app is called as its own title is: 会计, 仓库, 人员; Insights and Smithy have none and stay.
+
+| English | zh | sense |
+| --- | --- | --- |
+| Village | 村庄 | the app |
+| Town | 小镇 | the place one walks in |
+| House | 房屋 | |
+| District | 街区 | |
+| Visitor | 访客 | the stored row; from outside: 外部 |
+| Staff | 员工 | |
+| Front, front office (of a house) | 前厅 | open to everybody |
+| Counter | 柜台 | the stored Counter is 计数器 |
+| Station | 工位 | |
+| Tally (shelf, hearth) | 统计 | where the reports are |
+| Cashier (slope) | 出纳 | of the accounts, not 收银 of a shop |
+| Scribe | 记录员 | never 书记, which is a rank |
+| Books (of a station) | 册子 | |
+| Blank slips | 空白单据 | forms for something new |
+| Job board, slip | 派工板, 单子 | |
+| Take (a case, a work order) | 接手 | |
+| Handcart, pile | 手推车, 堆 | |
+| Sign | 招牌 | the stored Sign is 签署 |
+| Satchel | 挎包 | |
+| Path (of the business), stop | 路径, 站 | |
+| Guided walk | 导览 | |
+| Figure | 人物形象 | |
+| Look | 外观 | |
+| Mod | 模组 | |
+| Lot | 地块 | the stored Lot is 批次 |
+| Venue | 会场 | |
+| Talk | 交谈 | hearing who is near; a call is 通话 |
+| Wave, nod, shrug, point | 挥手, 点头, 耸肩, 指向 | |
+| Knock, ring | 敲门, 按铃 | |
+| Viewer | 查看器 | |
+| To scale | （按比例） | behind the word |
+| Rack | 货架 | |
+| Location (in racks) | 库位 | as the stored Locations |
+| Section, level, position | 段, 层, 位 | |
+| Arrangement (of pieces in a box) | 摆放方案 | |
+| Readiness check | 就绪检查 | |
+| Close check | 结账检查 | |
+
+What waits for somebody is 待处理事项 as a whole; a sentence of a station says how many there are with the measure word of the thing (账单 and 订单 张, 案例 and 商机 个, 任务 and 检验 项, 收货 and 退货 笔, 报价 份). An open record is 未结, an open task or open work as such is 未完成. Materials of a work order are 物料. Another person met in the town is 对方, not 其.
+
 ## Boss apps
 
 Commons, Comms, and Projects add these words. Use them for that sense wherever the English says so. Words already in the pack stay as stored: Party is Participante / 参与方, Work item is Elemento de trabajo / 工作项, Timesheet is Hoja de horas / 工时表, Milestone is Hito / 里程碑, Repository is Repositorio / 代码库, Task is Tarea / 任务, Request is Solicitud / 请求, Note is Nota / 备注, Notes is Notas / 备注, Contact is Contacto / 联系人, Chat is Conversación / 聊天, Comms is Comunicaciones / 通信, Inbox is Bandeja de entrada / 收件箱, Billable is Facturable / 可计费, Commit (a git commit) is Confirmación / 提交记录, Branch is Rama / 分支, and the verb Merge is Fusionar / 合并. Submit stays 提交. Wiki Space stays Espacio Wiki.
@@ -203,6 +249,46 @@ Where two batches named the same original, the row already stored wins.
 | Event registration | registro | 报名 | not the account-registration row 注册 |
 
 Shop delivery sentences use Forma de entrega / 配送方式, Costo de entrega / 配送费, and Envíos de la orden / 订单发货. Do not add a second Delivery or Shipments row. A shop purchase in a new sentence is compra / 购买, not the procurement row 采购. A card ending is terminada en / 尾号. A subscription term is plazo / 期限. A rating star is estrella / 星. PASS theme phrases live in `theme/starter/locales/<locale>.json`, not in LocalizedMessage. `reviews.ofFive` is `de 5` / `（满分 5）`. Reaction keys and forum option keys stay English. Git commands stay byte for byte.
+
+## IronStone THREE
+
+The town Millrace, its districts, streets, houses, rooms to meet in and characters are trade names and stay English in every sentence: Counting house, Quay Street, Grok. What stands in a house is translated, as it says what it is for (Mostrador de cotizaciones). So are the generic words of a sentence: the square is la plaza, the gate la puerta. A house's name takes no article: En Counting house.
+
+| English | es | sense |
+| --- | --- | --- |
+| Village, town | pueblo | |
+| District | distrito | of the town |
+| Station (of a room) | puesto | a piece of furniture that leads to pages |
+| Front / back (of a house) | frente / parte de atrás | behind the glass is detrás del vidrio |
+| Counter | mostrador | the stored Counter is Contador |
+| Job board | tablero de trabajos | |
+| Slip | papeleta | |
+| Satchel | morral | what a person carries records in |
+| Handcart | carretilla | in the street, with what waits |
+| Pile | pila | small, usual or high: pequeña, habitual, alta |
+| Sign | letrero | a number of a dashboard at a place |
+| Lot (of the town) | parcela | the stored Lot is of stock |
+| Look | aspecto | of the town, or of a person |
+| Mod | mod | plural mods |
+| Venue | recinto | a place to meet in that is not of the town |
+| Path, guided walk | ruta, recorrido guiado | of the business through the town |
+| Stop | parada | of a path |
+| Knock, ring | llamar a la puerta, tocar la campana | |
+| Rack | estantería | |
+| Viewer | visor | a picture to scale |
+| Reading | lectura | a number read for a station or a door |
+| Readiness check | comprobación de preparación | |
+| Person from outside | persona de fuera | an outside account is a cuenta externa |
+| Acknowledge (a purchase order) | acuse, acusar recibo | sin acuse, as in Purchasing; not confirmar |
+| Walk with (a person) | acompañarle | |
+| Holiday (of a person) | día festivo | the stored word; not feriado |
+| Speaking order | turnos de palabra | |
+
+A word of the town that has another sense elsewhere has a key of its own in mr-three, as `Map##Town` (Mapa / 地图; the stored Map is of data) or `Stop##TownPath` (Parada / 站; the stored Stop is what a button does). `##Town` is the suffix; `##TownPath`, `##TownStep` and `##TownWalk` tell two senses in the town apart. Every such key has a row in each language, though the word before the `##` may read the same: a language without the row shows that word's. The marks between the phrases of a sentence that the code puts together are keys too: `, ##Town`, `. ##Town` and, at the end, `.##Town` (，and 。 in Chinese; the same as in English in Spanish).
+
+People are addressed without gender: le ve, puede oírle, su nombre, for a man and a woman alike. A desk named after who works at it is named after the work: Escritorio de curaduría, Escritorio de dirección del taller.
+
+What waits is said as its page says it, not word for word: "1 item waits to be put away" is Hay 1 artículo por ubicar, "No inspection is open" No hay ninguna inspección abierta, and what is a person's own is Tiene 2 facturas abiertas. Esperar stays where someone is awaited: espera su aprobación, espera respuesta.
 
 ## Spreadsheets and files
 
