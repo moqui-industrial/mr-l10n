@@ -54,7 +54,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="A product of the assortment that grants paid access (Product360's Paid access)" locale="zh" localized="商品组合中授予付费访问的产品（Product360 的付费访问）"/>
     <moqui.basic.LocalizedMessage original="A product, category, page or app of the site" locale="zh" localized="站点的产品、类别、页面或应用"/>
     <moqui.basic.LocalizedMessage original="A release of this store's" locale="zh" localized="此商店的一个版本"/>
-    <moqui.basic.LocalizedMessage original="${subscriptionName}, subscription ${contractId}, was charged ${amountText} after a refund cancelled it. Look at whether to refund it in Accounting." locale="zh" localized="${subscriptionName}（订阅 ${contractId}）在退款取消该订阅之后扣款 ${amountText}。请在会计中查看是否需要退款。"/>
+    <moqui.basic.LocalizedMessage original="${subscriptionName}, subscription ${contractId} of ${organizationName}, was charged ${amountText} although a refund cancelled it. Look at whether to refund it in Accounting." locale="zh" localized="${subscriptionName}（${organizationName} 的订阅 ${contractId}）已因退款取消，但仍扣款 ${amountText}。请在会计中查看是否需要退款。"/>
     <moqui.basic.LocalizedMessage original="A renewal payment is being processed: cancel and retry wait until it settles." locale="zh" localized="一笔续期付款正在处理：取消和重试会等到它结清。"/>
     <moqui.basic.LocalizedMessage original="A staff member then works only the stores they are assigned." locale="zh" localized="工作人员随后只处理分配给自己的商店。"/>
     <moqui.basic.LocalizedMessage original="A starter theme" locale="zh" localized="一个起始主题"/>
@@ -593,7 +593,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Subscription ${contractId} is not available: it does not exist, or it is not of a store you work." locale="zh" localized="订阅 ${contractId} 不可用：它不存在，或不是您经办的商店的订阅。"/>
     <moqui.basic.LocalizedMessage original="Subscription ${contractId} · ${sc.customerName}" locale="zh" localized="订阅 ${contractId} · ${sc.customerName}"/>
     <moqui.basic.LocalizedMessage original="Subscription address" locale="zh" localized="订阅地址"/>
-    <moqui.basic.LocalizedMessage original="Subscription charged after it was cancelled" locale="zh" localized="订阅在取消后被扣款"/>
+    <moqui.basic.LocalizedMessage original="Subscription charged although a refund cancelled it" locale="zh" localized="订阅已因退款取消但仍被扣款"/>
     <moqui.basic.LocalizedMessage original="Subscription not available" locale="zh" localized="订阅不可用"/>
     <moqui.basic.LocalizedMessage original="Subscription offers · ${offers.length}" locale="zh" localized="订阅优惠 · ${offers.length}"/>
     <moqui.basic.LocalizedMessage original="Summarize payment and fulfillment" locale="zh" localized="汇总付款和履约"/>
@@ -630,12 +630,13 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The product's catalog price: a buyer is refused an offer that differs" locale="zh" localized="产品的目录价格：与之不符的优惠会被拒绝"/>
     <moqui.basic.LocalizedMessage original="The promotion uses of orders placed in the period; an open cart's promotion is no use." locale="zh" localized="期间内已下达订单的促销活动使用；打开的购物车的促销活动不算使用。"/>
     <moqui.basic.LocalizedMessage original="the quarter before" locale="zh" localized="上一季度"/>
+    <moqui.basic.LocalizedMessage original="The customer keeps the access that renewal paid for." locale="zh" localized="客户保留该次续期所付费的访问权限。"/>
     <moqui.basic.LocalizedMessage original="The same renewal is charged once, with the card the customer agreed to (${sc.methodText}). Nothing is charged while a payment is still being processed." locale="zh" localized="同一续期只收费一次，使用客户同意的卡（${sc.methodText}）。付款仍在处理时不会收费。"/>
     <moqui.basic.LocalizedMessage original="The Shop carts opened in the period, each counted once; reminders go only to signed-in customers who turned cart reminders on." locale="zh" localized="期间内打开的商店购物车，每个只计一次；提醒只发给已登录且开启了购物车提醒的客户。"/>
     <moqui.basic.LocalizedMessage original="The site has no menus yet." locale="zh" localized="站点还没有菜单。"/>
     <moqui.basic.LocalizedMessage original="The site shows these items; each is checked again as it publishes, and the site's caches move to its next generation." locale="zh" localized="站点显示这些条目；发布时会再次检查每一条，站点缓存进入下一代。"/>
     <moqui.basic.LocalizedMessage original="The site's published Terms page (a policy page)" locale="zh" localized="站点已发布的条款页面（一个政策页面）"/>
-    <moqui.basic.LocalizedMessage original="The renewal from ${chargedRow?.periodText} was charged ${chargedRow?.paidText} after a refund cancelled this subscription. The customer keeps the access it paid for; look at whether to refund it in Accounting." locale="zh" localized="始于 ${chargedRow?.periodText} 的续期在退款取消此订阅之后扣款 ${chargedRow?.paidText}。客户保留已付费的访问权限；请在会计中查看是否需要退款。"/>
+    <moqui.basic.LocalizedMessage original="The renewal from ${chargedRow?.periodText} was charged ${chargedRow?.paidText} although a refund cancelled this subscription. Look at whether to refund it in Accounting." locale="zh" localized="此订阅已因退款取消，但始于 ${chargedRow?.periodText} 的续期仍扣款 ${chargedRow?.paidText}。请在会计中查看是否需要退款。"/>
     <moqui.basic.LocalizedMessage original="The store keeps the defaults of every setting." locale="zh" localized="商店保留每项设置的默认值。"/>
     <moqui.basic.LocalizedMessage original="The store starts with no site and no payment or shipping setup; its readiness lists what it needs." locale="zh" localized="商店开始时没有站点，也没有付款或发货设置；就绪情况列出它还需要什么。"/>
     <moqui.basic.LocalizedMessage original="The store uses no search document of its own." locale="zh" localized="商店不使用自己的搜索文档。"/>
