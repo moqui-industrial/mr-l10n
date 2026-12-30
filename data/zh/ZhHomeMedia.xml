@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Simplified Chinese for the libraries of Media in HOME: folders that are not connected or offered, the trash, and the media helper. CC0 plus patent grant. -->
+<!-- Simplified Chinese for Media in HOME: its pages of photos, music, videos, books, albums, shares, libraries and settings, media storage in Home Lab, and trusted households. CC0 plus patent grant. -->
 <entity-facade-xml type="zh">
     <moqui.basic.LocalizedMessage original="Taken out and trash" locale="zh" localized="已移出和回收站"/>
     <moqui.basic.LocalizedMessage original="Media storage" locale="zh" localized="媒体存储"/>
@@ -21,4 +21,1297 @@
     <moqui.basic.LocalizedMessage original="A folder of this server that you offered a household for media is offered no more, as somebody has a drive in it or around it now. Media storage says which" locale="zh" localized="您为某个家庭的媒体提供的此服务器文件夹已不再提供，因为现在有人的网盘位于其中或包含它。可在“媒体存储”中查看是哪一个"/>
     <moqui.basic.LocalizedMessage original="A folder of a library that you manage is offered no more" locale="zh" localized="您管理的媒体库中有一个文件夹已不再提供"/>
     <moqui.basic.LocalizedMessage original="A folder of a media library that you manage does not open now, as this server does not offer it to your household any more. Who runs the server can say more" locale="zh" localized="您管理的媒体库中有一个文件夹现在无法打开，因为此服务器不再向您的家庭提供它。详情请咨询此服务器的管理者"/>
+    <moqui.basic.LocalizedMessage original="HOME Media" locale="zh" localized="HOME 媒体"/>
+    <moqui.basic.LocalizedMessage original="IronStone HOME Media (via root screen)" locale="zh" localized="IronStone HOME 媒体（通过根屏幕）"/>
+    <moqui.basic.LocalizedMessage original="IronStone HOME Media: work in the background" locale="zh" localized="IronStone HOME 媒体：后台工作"/>
+    <moqui.basic.LocalizedMessage original="Library" locale="zh" localized="媒体库"/>
+    <moqui.basic.LocalizedMessage original="Music" locale="zh" localized="音乐"/>
+    <moqui.basic.LocalizedMessage original="Music album" locale="zh" localized="音乐专辑"/>
+    <moqui.basic.LocalizedMessage original="Song" locale="zh" localized="歌曲"/>
+    <moqui.basic.LocalizedMessage original="Series of books" locale="zh" localized="系列图书"/>
+    <moqui.basic.LocalizedMessage original="Where the photos and videos were taken that you see in Media" locale="zh" localized="您在“媒体”中看到的照片和视频的拍摄地点"/>
+    <moqui.basic.LocalizedMessage original="Offer a folder" locale="zh" localized="提供文件夹"/>
+    <moqui.basic.LocalizedMessage original="Choose where the folder is" locale="zh" localized="请选择文件夹的位置"/>
+    <moqui.basic.LocalizedMessage original="Where is the folder?" locale="zh" localized="文件夹在哪里？"/>
+    <moqui.basic.LocalizedMessage original="No disk of this server is named for media, and you manage no shared drive." locale="zh" localized="此服务器没有为媒体指定的磁盘，而您也没有管理任何共享网盘。"/>
+    <moqui.basic.LocalizedMessage original="Which folder of ${chosenPlace.name}?" locale="zh" localized="${chosenPlace.name} 中的哪个文件夹？"/>
+    <moqui.basic.LocalizedMessage original="Not this folder" locale="zh" localized="不能用此文件夹"/>
+    <moqui.basic.LocalizedMessage original="Somebody has a drive in this folder, or around it, so it cannot be offered. Choose another folder." locale="zh" localized="有人的网盘位于此文件夹中或包含它，因此无法提供。请选择其他文件夹。"/>
+    <moqui.basic.LocalizedMessage original="For whom?" locale="zh" localized="提供给谁？"/>
+    <moqui.basic.LocalizedMessage original="What the household is told that it is. The disk and the folder are not named to them" locale="zh" localized="向家庭说明这是什么。不会告知磁盘和文件夹的名称"/>
+    <moqui.basic.LocalizedMessage original="The household may add files here and put them in the trash" locale="zh" localized="家庭可以在此添加文件，并将其放入回收站"/>
+    <moqui.basic.LocalizedMessage original="Last day (optional)" locale="zh" localized="最后一天（可选）"/>
+    <moqui.basic.LocalizedMessage original="Offer it" locale="zh" localized="提供"/>
+    <moqui.basic.LocalizedMessage original="A folder is offered to one household at a time. Who can see its files is then theirs to say." locale="zh" localized="一个文件夹同一时间只提供给一个家庭。之后由该家庭决定谁可以查看其中的文件。"/>
+    <moqui.basic.LocalizedMessage original="It is offered. An organizer of the household can connect it to a library" locale="zh" localized="已提供。家庭的组织者可以把它连接到媒体库"/>
+    <moqui.basic.LocalizedMessage original="Disks for media" locale="zh" localized="用于媒体的磁盘"/>
+    <moqui.basic.LocalizedMessage original="These disks are not in this server's backup. Back them up on their own." locale="zh" localized="这些磁盘不在此服务器的备份中。请单独备份。"/>
+    <moqui.basic.LocalizedMessage original="No disk of this server is named for media." locale="zh" localized="此服务器没有为媒体指定的磁盘。"/>
+    <moqui.basic.LocalizedMessage original="Libraries can be kept in this server's database without one. To use films or music that are on a disk already, name its folder in the server's conf, and offer it here:" locale="zh" localized="没有磁盘时，媒体库可以保存在此服务器的数据库中。如要使用已在磁盘上的影片或音乐，请在服务器配置中指定其文件夹，并在此提供："/>
+    <moqui.basic.LocalizedMessage original="How a setting is made" locale="zh" localized="如何进行配置"/>
+    <moqui.basic.LocalizedMessage original="Offered to households" locale="zh" localized="提供给家庭的内容"/>
+    <moqui.basic.LocalizedMessage original="What is in use" locale="zh" localized="使用情况"/>
+    <moqui.basic.LocalizedMessage original="End the offer" locale="zh" localized="停止提供"/>
+    <moqui.basic.LocalizedMessage original="End the offer of ${label} to ${householdName}? Nobody there opens a file in it any more. The files stay where they are." locale="zh" localized="停止向 ${householdName} 提供 ${label}？那里的人将无法再打开其中的文件。文件保留在原处。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is offered." locale="zh" localized="没有提供任何内容。"/>
+    <moqui.basic.LocalizedMessage original="An offer opens no file by itself: an organizer of the household connects it to a library, and says who sees that. You see here how much is in use, and not what it is." locale="zh" localized="提供本身不会打开任何文件：由家庭的组织者把它连接到媒体库，并决定谁可以查看。您在此看到使用量，但看不到内容。"/>
+    <moqui.basic.LocalizedMessage original="Small pictures" locale="zh" localized="小图片"/>
+    <moqui.basic.LocalizedMessage original="Pages show photos and covers by small pictures that this server makes and keeps. Over the limit the oldest go, and are made again when somebody looks. They are in no backup and need none. The limit is media/derived-pictures@max-mb in the server's conf." locale="zh" localized="页面用此服务器生成并保存的小图片显示照片和封面。超过上限时删除最旧的，有人查看时会重新生成。它们不在任何备份中，也无需备份。上限为服务器配置中的 media/derived-pictures@max-mb。"/>
+    <moqui.basic.LocalizedMessage original="It reads how long videos and music are, makes the pictures of videos, and converts what a browser cannot play." locale="zh" localized="它读取视频和音乐的时长，生成视频的图片，并转换浏览器无法播放的内容。"/>
+    <moqui.basic.LocalizedMessage original="Without it this server does not read how long videos and music are, makes no picture of a video, and converts nothing: what a browser cannot play has to be saved and opened with another program. Photos and books need no helper." locale="zh" localized="没有它，此服务器不会读取视频和音乐的时长，不会生成视频图片，也不会转换任何内容：浏览器无法播放的内容需要保存后用其他程序打开。照片和图书不需要辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="How large a file may be" locale="zh" localized="文件大小上限"/>
+    <moqui.basic.LocalizedMessage original="The offer has ended" locale="zh" localized="已停止提供"/>
+    <moqui.basic.LocalizedMessage original="The household's libraries in Media" locale="zh" localized="“媒体”中的家庭媒体库"/>
+    <moqui.basic.LocalizedMessage original="Those that you can see. They count toward nobody's files." locale="zh" localized="您可以查看的媒体库。它们不计入任何人的文件用量。"/>
+    <moqui.basic.LocalizedMessage original="What somebody keeps private stays private, whatever is switched here. An app that is off keeps what is in it. What somebody may do in an app, as making libraries of the household in Media, is on their own page." locale="zh" localized="无论在此如何切换，个人的私密内容始终保持私密。关闭的应用会保留其中的内容。某人在应用中可以做什么（例如在“媒体”中创建家庭的媒体库），在其个人页面上设置。"/>
+    <moqui.basic.LocalizedMessage original="To trust it opens these. You can end that later in Settings, and they are not told." locale="zh" localized="信任该家庭会开放以下内容。您以后可以在“设置”中终止，对方不会收到通知。"/>
+    <moqui.basic.LocalizedMessage original="Agree, and trust ${question.householdName}" locale="zh" localized="同意，并信任 ${question.householdName}"/>
+    <moqui.basic.LocalizedMessage original="Agree without that" locale="zh" localized="同意，但不包括该项"/>
+    <moqui.basic.LocalizedMessage original="A child of the household asked them in. They are a guest as long as this household trusts theirs." locale="zh" localized="由家庭中的一名未成年人邀请。只要本家庭信任其家庭，其访客身份就有效。"/>
+    <moqui.basic.LocalizedMessage original="Keep them as a guest" locale="zh" localized="保留其访客身份"/>
+    <moqui.basic.LocalizedMessage original="Keep ${person.name} as a guest, also when this household no longer trusts theirs?" locale="zh" localized="即使本家庭不再信任对方的家庭，也保留 ${person.name} 的访客身份？"/>
+    <moqui.basic.LocalizedMessage original="${person.name} and other households" locale="zh" localized="${person.name} 与其他家庭"/>
+    <moqui.basic.LocalizedMessage original="Guest of ${away.householdName}" locale="zh" localized="${away.householdName} 的访客"/>
+    <moqui.basic.LocalizedMessage original="${person.name} writes first only to guests from households that this one trusts, and to others in rooms they share." locale="zh" localized="${person.name} 只能主动给来自本家庭信任的家庭的访客发消息，对其他人则只能在共同的聊天室中。"/>
+    <moqui.basic.LocalizedMessage original="Trusted households" locale="zh" localized="受信任的家庭"/>
+    <moqui.basic.LocalizedMessage original="What people of a trusted household share opens for the children here, also without Media." locale="zh" localized="受信任家庭的人共享的内容会对本家庭的未成年人开放，即使其没有“媒体”应用。"/>
+    <moqui.basic.LocalizedMessage original="A child here can share files, folders, calendars, events, contact books, a live location and albums of their own with guests who live there, until the trust ends." locale="zh" localized="本家庭的未成年人可以与住在那里的访客共享自己的文件、文件夹、日历、事件、通讯录、实时位置和相册，直到信任终止。"/>
+    <moqui.basic.LocalizedMessage original="With other guests a child shares nothing by name, unless they may invite guests." locale="zh" localized="对于其他访客，未成年人不能指名共享任何内容，除非其有权邀请访客。"/>
+    <moqui.basic.LocalizedMessage original="A child from here who is a guest there and the people there can write to each other first and call, and what they share with the child by name arrives." locale="zh" localized="本家庭的未成年人在那里做访客时，可以与那里的人互相主动发消息和通话，对方指名共享给其的内容也会送达。"/>
+    <moqui.basic.LocalizedMessage original="Where they trust this household too, everybody who lives in the two finds each other, children too. A child can then ask somebody who lives there to be a guest here, by sharing one thing of their own with them." locale="zh" localized="如果对方也信任本家庭，两个家庭的所有成员（包括未成年人）都可以互相找到。未成年人还可以通过共享一项自己的内容，请住在那里的人成为本家庭的访客。"/>
+    <moqui.basic.LocalizedMessage original="You are told when they agree, and their place ends with the trust unless you keep them as a guest." locale="zh" localized="对方同意时您会收到通知；信任终止时其访客身份随之结束，除非您保留。"/>
+    <moqui.basic.LocalizedMessage original="Without trust a child who is a guest somewhere and the people there write and call only in the rooms with others that they share." locale="zh" localized="没有信任时，在别处做访客的未成年人与那里的人只能在有其他人的共同聊天室中发消息和通话。"/>
+    <moqui.basic.LocalizedMessage original="A chat of the two alone, also a room that the others have left, stays to be read until there is trust or somebody else is in it." locale="zh" localized="只有两个人的聊天，以及其他人都已离开的聊天室，只能阅读，直到建立信任或有其他人加入。"/>
+    <moqui.basic.LocalizedMessage original="It gives them no place here and shows them nothing else, and they are not told." locale="zh" localized="这不会给予对方在此的任何身份，也不会向其显示其他内容，对方也不会收到通知。"/>
+    <moqui.basic.LocalizedMessage original="Trusted" locale="zh" localized="已信任"/>
+    <moqui.basic.LocalizedMessage original="Guests from there" locale="zh" localized="来自那里的访客"/>
+    <moqui.basic.LocalizedMessage original="Trust ${name} no more?" locale="zh" localized="不再信任 ${name}？"/>
+    <moqui.basic.LocalizedMessage original="No household is trusted." locale="zh" localized="没有受信任的家庭。"/>
+    <moqui.basic.LocalizedMessage original="You could trust" locale="zh" localized="您可以信任"/>
+    <moqui.basic.LocalizedMessage original="Trust ${name}?" locale="zh" localized="信任 ${name}？"/>
+    <moqui.basic.LocalizedMessage original="There is no other to choose. A household can be trusted when somebody who lives there is a guest here, or somebody who lives here is a guest there, or a child is invited there." locale="zh" localized="没有其他可选的家庭。当住在那里的人是本家庭的访客、本家庭的人是那里的访客，或有未成年人受邀前往时，即可信任该家庭。"/>
+    <moqui.basic.LocalizedMessage original="Whom children write to first" locale="zh" localized="未成年人可以主动联系谁"/>
+    <moqui.basic.LocalizedMessage original="A child here may write first to every guest of the household, and call them." locale="zh" localized="本家庭的未成年人可以主动给家庭的任何访客发消息和通话。"/>
+    <moqui.basic.LocalizedMessage original="A child here may write first only to guests who live in a trusted household, and call them. With other guests they write in the rooms with others that they share, and in a conversation that the guest began." locale="zh" localized="本家庭的未成年人只能主动给住在受信任家庭的访客发消息和通话。对其他访客，只能在有其他人的共同聊天室中，或在对方发起的对话中发消息。"/>
+    <moqui.basic.LocalizedMessage original="Only to guests from trusted households" locale="zh" localized="仅限来自受信任家庭的访客"/>
+    <moqui.basic.LocalizedMessage original="To every guest" locale="zh" localized="任何访客"/>
+    <moqui.basic.LocalizedMessage original="It is trusted no more. What had opened by it is closed from the next click on." locale="zh" localized="已不再信任。因信任而开放的内容从下一次点击起关闭。"/>
+    <moqui.basic.LocalizedMessage original="Forget my place" locale="zh" localized="忘记我的进度"/>
+    <moqui.basic.LocalizedMessage original="Only you see this" locale="zh" localized="只有您能看到"/>
+    <moqui.basic.LocalizedMessage original="Your stars" locale="zh" localized="您的星级"/>
+    <moqui.basic.LocalizedMessage original="Mark as finished" locale="zh" localized="标记为已读完"/>
+    <moqui.basic.LocalizedMessage original="Authors" locale="zh" localized="作者"/>
+    <moqui.basic.LocalizedMessage original="Shelves##Books" locale="zh" localized="书架"/>
+    <moqui.basic.LocalizedMessage original="Find a book" locale="zh" localized="查找图书"/>
+    <moqui.basic.LocalizedMessage original="Find an author" locale="zh" localized="查找作者"/>
+    <moqui.basic.LocalizedMessage original="Find a series##Books" locale="zh" localized="查找系列"/>
+    <moqui.basic.LocalizedMessage original="There are no shelves yet. Make one here, or from the menu of a book." locale="zh" localized="还没有书架。可在此创建，或从图书的菜单创建。"/>
+    <moqui.basic.LocalizedMessage original="No book here is like that." locale="zh" localized="这里没有符合条件的图书。"/>
+    <moqui.basic.LocalizedMessage original="No book here says that it is of a series." locale="zh" localized="这里没有注明所属系列的图书。"/>
+    <moqui.basic.LocalizedMessage original="There are no books yet. A library of books has the EPUB and PDF files that are in its folders." locale="zh" localized="还没有图书。图书媒体库包含其文件夹中的 EPUB 和 PDF 文件。"/>
+    <moqui.basic.LocalizedMessage original="All libraries" locale="zh" localized="所有媒体库"/>
+    <moqui.basic.LocalizedMessage original="All subjects" locale="zh" localized="所有主题"/>
+    <moqui.basic.LocalizedMessage original="All languages" locale="zh" localized="所有语言"/>
+    <moqui.basic.LocalizedMessage original="You are reading it" locale="zh" localized="正在阅读"/>
+    <moqui.basic.LocalizedMessage original="Not begun" locale="zh" localized="未开始"/>
+    <moqui.basic.LocalizedMessage original="Added last" locale="zh" localized="最近添加"/>
+    <moqui.basic.LocalizedMessage original="Mark as favorites" locale="zh" localized="标记为收藏"/>
+    <moqui.basic.LocalizedMessage original="Favorites no longer" locale="zh" localized="取消收藏"/>
+    <moqui.basic.LocalizedMessage original="Correct what is said of them" locale="zh" localized="更正其信息"/>
+    <moqui.basic.LocalizedMessage original="They are one book" locale="zh" localized="它们是同一本书"/>
+    <moqui.basic.LocalizedMessage original="Put on a shelf" locale="zh" localized="放入书架"/>
+    <moqui.basic.LocalizedMessage original="Correct what is said of it" locale="zh" localized="更正其信息"/>
+    <moqui.basic.LocalizedMessage original="Change the name" locale="zh" localized="更改名称"/>
+    <moqui.basic.LocalizedMessage original="Delete the shelf" locale="zh" localized="删除书架"/>
+    <moqui.basic.LocalizedMessage original="This book is not available to you." locale="zh" localized="您无法查看此图书。"/>
+    <moqui.basic.LocalizedMessage original="This shelf is not available to you." locale="zh" localized="您无法查看此书架。"/>
+    <moqui.basic.LocalizedMessage original="Choose {count} at the most" locale="zh" localized="最多选择 {count} 项"/>
+    <moqui.basic.LocalizedMessage original="One was changed since, and stays as it is now." locale="zh" localized="有一项此后已更改，保持现状。"/>
+    <moqui.basic.LocalizedMessage original="{count} were changed since, and stay as they are now." locale="zh" localized="有 {count} 项此后已更改，保持现状。"/>
+    <moqui.basic.LocalizedMessage original="One more favorite" locale="zh" localized="新增 1 项收藏"/>
+    <moqui.basic.LocalizedMessage original="{count} more favorites" locale="zh" localized="新增 {count} 项收藏"/>
+    <moqui.basic.LocalizedMessage original="One favorite less" locale="zh" localized="减少 1 项收藏"/>
+    <moqui.basic.LocalizedMessage original="{count} favorites less" locale="zh" localized="减少 {count} 项收藏"/>
+    <moqui.basic.LocalizedMessage original="Save the file" locale="zh" localized="保存文件"/>
+    <moqui.basic.LocalizedMessage original="You begin it anew. Your marks stay" locale="zh" localized="您将从头开始。标记会保留"/>
+    <moqui.basic.LocalizedMessage original="It is finished" locale="zh" localized="已读完"/>
+    <moqui.basic.LocalizedMessage original="Your place is forgotten. Your marks stay" locale="zh" localized="已忘记您的进度。标记会保留"/>
+    <moqui.basic.LocalizedMessage original="It is another book" locale="zh" localized="这是另一本书"/>
+    <moqui.basic.LocalizedMessage original="The {kind} becomes a book of its own in the library, with your places and marks in it. Nobody has it by a share of this one any more." locale="zh" localized="该{kind}会成为媒体库中的独立图书，保留您在其中的进度和标记。通过共享此书获得访问的人将不再拥有它。"/>
+    <moqui.basic.LocalizedMessage original="Take it apart" locale="zh" localized="拆分"/>
+    <moqui.basic.LocalizedMessage original="The first that you chose stays, with the files of both. Who has it by a share has them all, and what the other one was shared with ends. The page of the book takes them apart again." locale="zh" localized="保留您首先选择的一项，并包含两者的文件。通过共享拥有它的人可以访问全部文件，另一项的共享则终止。可在图书页面重新拆分。"/>
+    <moqui.basic.LocalizedMessage original="Make them one" locale="zh" localized="合并为一本"/>
+    <moqui.basic.LocalizedMessage original="They are one book now" locale="zh" localized="现在是同一本书了"/>
+    <moqui.basic.LocalizedMessage original="You changed this note on another device, so it stays." locale="zh" localized="您在另一台设备上更改了此备注，因此予以保留。"/>
+    <moqui.basic.LocalizedMessage original="It is gone" locale="zh" localized="已不存在"/>
+    <moqui.basic.LocalizedMessage original="New shelf" locale="zh" localized="新建书架"/>
+    <moqui.basic.LocalizedMessage original="{name} has it already" locale="zh" localized="{name} 中已有"/>
+    <moqui.basic.LocalizedMessage original="One book is on {name}" locale="zh" localized="已将 1 本书放入 {name}"/>
+    <moqui.basic.LocalizedMessage original="{count} books are on {name}" locale="zh" localized="已将 {count} 本书放入 {name}"/>
+    <moqui.basic.LocalizedMessage original="One of them is not yours to show others. On the shelf it is seen only by who sees it anyway." locale="zh" localized="其中一本您无权展示给他人。在书架上，只有本来就能看到它的人才能看到。"/>
+    <moqui.basic.LocalizedMessage original="{count} of them are not yours to show others. On the shelf they are seen only by who sees them anyway." locale="zh" localized="其中 {count} 本您无权展示给他人。在书架上，只有本来就能看到它们的人才能看到。"/>
+    <moqui.basic.LocalizedMessage original="Somebody changed this meanwhile. It is now: {said}. Save again to have yours." locale="zh" localized="期间有人更改了此内容。现在是：{said}。再次保存即可采用您的内容。"/>
+    <moqui.basic.LocalizedMessage original="{title} is gone for everybody who has it. Its books stay in their libraries. For 30 days you can have it back." locale="zh" localized="{title} 已对所有拥有者移除。其中的图书仍在各自的媒体库中。30 天内您可以恢复它。"/>
+    <moqui.basic.LocalizedMessage original="{title} is back, for everybody who had it" locale="zh" localized="{title} 已为所有原拥有者恢复"/>
+    <moqui.basic.LocalizedMessage original="Move to the start" locale="zh" localized="移到开头"/>
+    <moqui.basic.LocalizedMessage original="Move to the end" locale="zh" localized="移到末尾"/>
+    <moqui.basic.LocalizedMessage original="Take off the shelf" locale="zh" localized="移出书架"/>
+    <moqui.basic.LocalizedMessage original="{title} is off the shelf" locale="zh" localized="{title} 已移出书架"/>
+    <moqui.basic.LocalizedMessage original="{title} is moved" locale="zh" localized="已移动 {title}"/>
+    <moqui.basic.LocalizedMessage original="Who manages the library corrects this, or who added it." locale="zh" localized="由媒体库的管理者或添加者更正。"/>
+    <moqui.basic.LocalizedMessage original="Several names have ; between them" locale="zh" localized="多个名称以 ; 分隔"/>
+    <moqui.basic.LocalizedMessage original="Number in the series" locale="zh" localized="系列中的编号"/>
+    <moqui.basic.LocalizedMessage original="As its code: en, de or pt-BR" locale="zh" localized="语言代码：en、de 或 pt-BR"/>
+    <moqui.basic.LocalizedMessage original="Subjects" locale="zh" localized="主题"/>
+    <moqui.basic.LocalizedMessage original="Words about it" locale="zh" localized="简介"/>
+    <moqui.basic.LocalizedMessage original="Correct {count} books" locale="zh" localized="更正 {count} 本书"/>
+    <moqui.basic.LocalizedMessage original="one is not yours to correct" locale="zh" localized="其中一项您无权更正"/>
+    <moqui.basic.LocalizedMessage original="{count} are not yours to correct" locale="zh" localized="其中 {count} 项您无权更正"/>
+    <moqui.basic.LocalizedMessage original="It is saved" locale="zh" localized="已保存"/>
+    <moqui.basic.LocalizedMessage original="It is as the files say, as soon as they are read" locale="zh" localized="读取文件后，即按文件中的信息显示"/>
+    <moqui.basic.LocalizedMessage original="One of them is not there any more, or not yours to correct." locale="zh" localized="其中一项已不存在，或您无权更正。"/>
+    <moqui.basic.LocalizedMessage original="{count} of them are not there any more, or not yours to correct." locale="zh" localized="其中 {count} 项已不存在，或您无权更正。"/>
+    <moqui.basic.LocalizedMessage original="Save again to change the others." locale="zh" localized="再次保存以更改其余项。"/>
+    <moqui.basic.LocalizedMessage original="(several)" locale="zh" localized="（多个）"/>
+    <moqui.basic.LocalizedMessage original="What to do with what was chosen" locale="zh" localized="对所选内容的操作"/>
+    <moqui.basic.LocalizedMessage original="Choose none" locale="zh" localized="取消选择"/>
+    <moqui.basic.LocalizedMessage original="More to do with them" locale="zh" localized="更多操作"/>
+    <moqui.basic.LocalizedMessage original="All series##Books" locale="zh" localized="所有系列"/>
+    <moqui.basic.LocalizedMessage original="All authors" locale="zh" localized="所有作者"/>
+    <moqui.basic.LocalizedMessage original="Filter, {count} on" locale="zh" localized="筛选，已启用 {count} 项"/>
+    <moqui.basic.LocalizedMessage original="What to show" locale="zh" localized="显示哪些内容"/>
+    <moqui.basic.LocalizedMessage original="Show all books" locale="zh" localized="显示所有图书"/>
+    <moqui.basic.LocalizedMessage original="Libraries" locale="zh" localized="媒体库"/>
+    <moqui.basic.LocalizedMessage original="Who can see it" locale="zh" localized="谁可以查看"/>
+    <moqui.basic.LocalizedMessage original="More to do with it" locale="zh" localized="更多操作"/>
+    <moqui.basic.LocalizedMessage original="What there is of it" locale="zh" localized="包含的版本"/>
+    <moqui.basic.LocalizedMessage original="More to do with the {kind}" locale="zh" localized="对该{kind}的更多操作"/>
+    <moqui.basic.LocalizedMessage original="One star" locale="zh" localized="1 星"/>
+    <moqui.basic.LocalizedMessage original="{count} stars" locale="zh" localized="{count} 星"/>
+    <moqui.basic.LocalizedMessage original="Take this mark away" locale="zh" localized="移除此标记"/>
+    <moqui.basic.LocalizedMessage original="Save them as a file (Markdown)" locale="zh" localized="保存为文件（Markdown）"/>
+    <moqui.basic.LocalizedMessage original="What to do with {title}" locale="zh" localized="对 {title} 的操作"/>
+    <moqui.basic.LocalizedMessage original="Deleted shelves" locale="zh" localized="已删除的书架"/>
+    <moqui.basic.LocalizedMessage original="Have it back" locale="zh" localized="恢复"/>
+    <moqui.basic.LocalizedMessage original="Have {title} back" locale="zh" localized="恢复 {title}"/>
+    <moqui.basic.LocalizedMessage original="Your favorites alone" locale="zh" localized="仅您的收藏"/>
+    <moqui.basic.LocalizedMessage original="Or a new shelf" locale="zh" localized="或新建一个书架"/>
+    <moqui.basic.LocalizedMessage original="Make it" locale="zh" localized="创建"/>
+    <moqui.basic.LocalizedMessage original="Change the shelf" locale="zh" localized="更改书架"/>
+    <moqui.basic.LocalizedMessage original="Several, which stay" locale="zh" localized="有多个值，保持不变"/>
+    <moqui.basic.LocalizedMessage original="Use what the files say again" locale="zh" localized="重新采用文件中的信息"/>
+    <moqui.basic.LocalizedMessage original="{count} chosen" locale="zh" localized="已选 {count} 项"/>
+    <moqui.basic.LocalizedMessage original="Read aloud by {names}" locale="zh" localized="朗读者：{names}"/>
+    <moqui.basic.LocalizedMessage original="There is nothing to read of this book." locale="zh" localized="此图书没有可阅读的内容。"/>
+    <moqui.basic.LocalizedMessage original="Bookmarks, highlights and notes that you make as you read are listed here." locale="zh" localized="您在阅读时添加的书签、高亮和备注会列在这里。"/>
+    <moqui.basic.LocalizedMessage original="There are no books on it yet. Put some there from the menu of a book." locale="zh" localized="书架上还没有图书。可从图书的菜单放入。"/>
+    <moqui.basic.LocalizedMessage original="Which books" locale="zh" localized="哪些图书"/>
+    <moqui.basic.LocalizedMessage original="Nobody else sees it until you share it." locale="zh" localized="在您共享之前，其他人都看不到。"/>
+    <moqui.basic.LocalizedMessage original="There is no shelf that you may add to." locale="zh" localized="没有您可以添加内容的书架。"/>
+    <moqui.basic.LocalizedMessage original="A person corrected some of this." locale="zh" localized="其中部分信息由人更正过。"/>
+    <moqui.basic.LocalizedMessage original="The files themselves are not changed." locale="zh" localized="文件本身不会更改。"/>
+    <moqui.basic.LocalizedMessage original="Nothing here." locale="zh" localized="这里没有内容。"/>
+    <moqui.basic.LocalizedMessage original="Shelf" locale="zh" localized="书架"/>
+    <moqui.basic.LocalizedMessage original="About it" locale="zh" localized="简介"/>
+    <moqui.basic.LocalizedMessage original="Reader" locale="zh" localized="阅读器"/>
+    <moqui.basic.LocalizedMessage original="It could not be loaded." locale="zh" localized="无法加载。"/>
+    <moqui.basic.LocalizedMessage original="You changed this note on another device as well. Both are kept." locale="zh" localized="您在另一台设备上也更改了此备注。两者都已保留。"/>
+    <moqui.basic.LocalizedMessage original="You took this mark away on another device. Your note is kept as a new one." locale="zh" localized="您在另一台设备上移除了此标记。您的备注已作为新备注保留。"/>
+    <moqui.basic.LocalizedMessage original="You took this mark away on another device." locale="zh" localized="您在另一台设备上移除了此标记。"/>
+    <moqui.basic.LocalizedMessage original="The server did not take it. It stays here as not saved." locale="zh" localized="服务器未接受。它会作为未保存的内容留在此处。"/>
+    <moqui.basic.LocalizedMessage original="A mark or a note in {title} is not saved yet. It is sent as you open the book again." locale="zh" localized="{title} 中有标记或备注尚未保存。再次打开该图书时会发送。"/>
+    <moqui.basic.LocalizedMessage original="It is not saved yet, and is tried again by itself." locale="zh" localized="尚未保存，系统会自动重试。"/>
+    <moqui.basic.LocalizedMessage original="Back to the book" locale="zh" localized="返回图书"/>
+    <moqui.basic.LocalizedMessage original="Albums" locale="zh" localized="相册"/>
+    <moqui.basic.LocalizedMessage original="To the start" locale="zh" localized="移到开头"/>
+    <moqui.basic.LocalizedMessage original="To the end" locale="zh" localized="移到末尾"/>
+    <moqui.basic.LocalizedMessage original="As the cover" locale="zh" localized="设为封面"/>
+    <moqui.basic.LocalizedMessage original="Delete the album" locale="zh" localized="删除相册"/>
+    <moqui.basic.LocalizedMessage original="Delete the album ${album.name}? The photos stay in their libraries." locale="zh" localized="删除相册 ${album.name}？照片仍保留在各自的媒体库中。"/>
+    <moqui.basic.LocalizedMessage original="New album" locale="zh" localized="新建相册"/>
+    <moqui.basic.LocalizedMessage original="Albums you have here" locale="zh" localized="您在此拥有的相册"/>
+    <moqui.basic.LocalizedMessage original="What is in it" locale="zh" localized="内容"/>
+    <moqui.basic.LocalizedMessage original="There is no album yet." locale="zh" localized="还没有相册。"/>
+    <moqui.basic.LocalizedMessage original="An album holds photos and videos of any library. They stay in their library, and one photo can be in many albums." locale="zh" localized="相册可以包含任何媒体库的照片和视频。它们仍保留在所属媒体库中，一张照片可以在多个相册中。"/>
+    <moqui.basic.LocalizedMessage original="Choose photos for one" locale="zh" localized="为相册选择照片"/>
+    <moqui.basic.LocalizedMessage original="Make a library" locale="zh" localized="创建媒体库"/>
+    <moqui.basic.LocalizedMessage original="Needs an answer from you" locale="zh" localized="需要您答复"/>
+    <moqui.basic.LocalizedMessage original="A library holds photos, music, videos or books. Make one of your own, or ask somebody of the household to share theirs with you." locale="zh" localized="媒体库包含照片、音乐、视频或图书。您可以创建自己的媒体库，或请家庭中的人与您共享其媒体库。"/>
+    <moqui.basic.LocalizedMessage original="One upload waits for you." locale="zh" localized="有 1 个上传等待您处理。"/>
+    <moqui.basic.LocalizedMessage original="{count} uploads wait for you." locale="zh" localized="有 {count} 个上传等待您处理。"/>
+    <moqui.basic.LocalizedMessage original="Your photos could not be loaded." locale="zh" localized="无法加载您的照片。"/>
+    <moqui.basic.LocalizedMessage original="Add your first photos" locale="zh" localized="添加您的第一批照片"/>
+    <moqui.basic.LocalizedMessage original="Add a folder" locale="zh" localized="添加文件夹"/>
+    <moqui.basic.LocalizedMessage original="Add a folder to ${library.libraryName}" locale="zh" localized="向 ${library.libraryName} 添加文件夹"/>
+    <moqui.basic.LocalizedMessage original="Back to the library" locale="zh" localized="返回媒体库"/>
+    <moqui.basic.LocalizedMessage original="There is no drive that you manage." locale="zh" localized="没有由您管理的网盘。"/>
+    <moqui.basic.LocalizedMessage original="How is it used?" locale="zh" localized="如何使用？"/>
+    <moqui.basic.LocalizedMessage original="Look for changes" locale="zh" localized="查找更改"/>
+    <moqui.basic.LocalizedMessage original="Files may be added here, moved and put in the trash" locale="zh" localized="可以在此添加、移动文件，并将其放入回收站"/>
+    <moqui.basic.LocalizedMessage original="Leave out (optional)" locale="zh" localized="排除（可选）"/>
+    <moqui.basic.LocalizedMessage original="One to a line: a name for any folder or file of that name, or a path from this folder. * stands for any text in a name, ** for any folders" locale="zh" localized="每行一个：文件夹或文件的名称（适用于所有同名项），或从此文件夹起的路径。* 代表名称中的任意文本，** 代表任意文件夹"/>
+    <moqui.basic.LocalizedMessage original="Connect this folder" locale="zh" localized="连接此文件夹"/>
+    <moqui.basic.LocalizedMessage original="All who see the library see what is in this folder, and in the folders in it. ${chosenPlace.note}" locale="zh" localized="可查看媒体库的所有人都能看到此文件夹及其子文件夹中的内容。${chosenPlace.note}"/>
+    <moqui.basic.LocalizedMessage original="The folder is connected. What is in it shows within minutes" locale="zh" localized="文件夹已连接。其中的内容会在几分钟内显示"/>
+    <moqui.basic.LocalizedMessage original="This library is not available to you." locale="zh" localized="您无法查看此媒体库。"/>
+    <moqui.basic.LocalizedMessage original="Say first where the files are" locale="zh" localized="请先说明文件的位置"/>
+    <moqui.basic.LocalizedMessage original="Which folder of ${place.name}?" locale="zh" localized="${place.name} 中的哪个文件夹？"/>
+    <moqui.basic.LocalizedMessage original="Go on with the chosen folder, or open one in it. What is in its folders belongs to the library too." locale="zh" localized="使用所选文件夹继续，或打开其中的文件夹。其子文件夹中的内容也属于该媒体库。"/>
+    <moqui.basic.LocalizedMessage original="Say first where the files are." locale="zh" localized="请先说明文件的位置。"/>
+    <moqui.basic.LocalizedMessage original="Say first what the library is." locale="zh" localized="请先说明这是什么媒体库。"/>
+    <moqui.basic.LocalizedMessage original="An answer has changed since this was shown, so nothing was made. Look at it again" locale="zh" localized="此内容显示后有答案发生了更改，因此未创建任何内容。请重新核对"/>
+    <moqui.basic.LocalizedMessage original="Files that are there already show in the library within minutes. No file is moved or changed." locale="zh" localized="已在那里的文件会在几分钟内显示在媒体库中。不会移动或更改任何文件。"/>
+    <moqui.basic.LocalizedMessage original="Say first what the library is, where its files are and who can see it." locale="zh" localized="请先说明这是什么媒体库、文件在哪里以及谁可以查看。"/>
+    <moqui.basic.LocalizedMessage original="Give the library a name" locale="zh" localized="请为媒体库命名"/>
+    <moqui.basic.LocalizedMessage original="What is it?" locale="zh" localized="这是什么？"/>
+    <moqui.basic.LocalizedMessage original="What is in it?" locale="zh" localized="其中包含什么？"/>
+    <moqui.basic.LocalizedMessage original="Whose is it?" locale="zh" localized="归谁所有？"/>
+    <moqui.basic.LocalizedMessage original="Files of another kind that are in its folders are left alone." locale="zh" localized="其文件夹中其他类型的文件不受影响。"/>
+    <moqui.basic.LocalizedMessage original="An organizer of the household says who may make a library of the household." locale="zh" localized="由家庭的组织者决定谁可以创建家庭的媒体库。"/>
+    <moqui.basic.LocalizedMessage original="A library of ${householdName}" locale="zh" localized="${householdName} 的媒体库"/>
+    <moqui.basic.LocalizedMessage original="Making libraries of the household is not turned on for you. You organize it, so turn it on for yourself, and for whom you like, on each person's page: Make libraries of the household in Media. Who uses Media at all is in Apps and access." locale="zh" localized="您尚未开启“创建家庭的媒体库”。您是组织者，因此可以在每个人的页面上为自己和您希望的人开启：在“媒体”中创建家庭的媒体库。谁可以使用“媒体”，在“应用与权限”中设置。"/>
+    <moqui.basic.LocalizedMessage original="Your own page" locale="zh" localized="您自己的页面"/>
+    <moqui.basic.LocalizedMessage original="Where are its files?" locale="zh" localized="其文件在哪里？"/>
+    <moqui.basic.LocalizedMessage original="The files of ${draft.libraryName} are kept" locale="zh" localized="${draft.libraryName} 的文件保存在"/>
+    <moqui.basic.LocalizedMessage original="Films and music on a disk of the server: who runs it offers a folder to the household, in Home Lab, Media storage." locale="zh" localized="服务器磁盘上的影片和音乐：由服务器的管理者在“家庭实验室”的“媒体存储”中向家庭提供文件夹。"/>
+    <moqui.basic.LocalizedMessage original="Say who can see it" locale="zh" localized="请说明谁可以查看"/>
+    <moqui.basic.LocalizedMessage original="Who can see ${draft.libraryName}?" locale="zh" localized="谁可以查看 ${draft.libraryName}？"/>
+    <moqui.basic.LocalizedMessage original="Who can see it?" locale="zh" localized="谁可以查看？"/>
+    <moqui.basic.LocalizedMessage original="Show where photos, films and recordings were made to all who see the library" locale="zh" localized="向可查看媒体库的所有人显示照片、影片和录音的拍摄或录制地点"/>
+    <moqui.basic.LocalizedMessage original="Photos, films and recordings often say in their file where they were made. When you do not show it, who can only look has copies without it." locale="zh" localized="照片、影片和录音的文件中常含有拍摄或录制地点。如不显示，只能查看的人得到的是不含地点的副本。"/>
+    <moqui.basic.LocalizedMessage original="Who sees it can look at what is in it and save it. You manage it: you connect folders, and add and take out. An organizer sees it when they are among those who can see it." locale="zh" localized="可查看的人可以浏览并保存其中的内容。媒体库由您管理：您可以连接文件夹、添加和移出内容。组织者只有在可查看者之列时才能看到。"/>
+    <moqui.basic.LocalizedMessage original="Edit ${library.libraryName}" locale="zh" localized="编辑 ${library.libraryName}"/>
+    <moqui.basic.LocalizedMessage original="Its folders are looked through again for other kinds of file. What is in the library stays" locale="zh" localized="会重新检查其文件夹中的其他类型文件。媒体库中已有的内容保留"/>
+    <moqui.basic.LocalizedMessage original="New files go to" locale="zh" localized="新文件存放到"/>
+    <moqui.basic.LocalizedMessage original="Close the library" locale="zh" localized="关闭媒体库"/>
+    <moqui.basic.LocalizedMessage original="Close ${library.libraryName}" locale="zh" localized="关闭 ${library.libraryName}"/>
+    <moqui.basic.LocalizedMessage original="Nobody sees the library any more, and its folders are disconnected from it. No file is touched." locale="zh" localized="其他人将无法再看到该媒体库，其文件夹也会与之断开。不会改动任何文件。"/>
+    <moqui.basic.LocalizedMessage original="For 30 days you can open it again as it was. After that its albums, descriptions and everybody's place in its books and films are gone." locale="zh" localized="30 天内您可以按原样重新打开。之后，其相册、描述以及每个人在其图书和影片中的进度都会消失。"/>
+    <moqui.basic.LocalizedMessage original="Close it" locale="zh" localized="关闭"/>
+    <moqui.basic.LocalizedMessage original="${library.closedText}. Nobody else sees it." locale="zh" localized="${library.closedText}。其他人都看不到。"/>
+    <moqui.basic.LocalizedMessage original="Look at them" locale="zh" localized="查看这些内容"/>
+    <moqui.basic.LocalizedMessage original="Look for changes now" locale="zh" localized="立即查找更改"/>
+    <moqui.basic.LocalizedMessage original="It really is empty" locale="zh" localized="确实为空"/>
+    <moqui.basic.LocalizedMessage original="Is ${row.placeText} really empty? All of its files are marked as not found then. If its disk is not connected, connect that first." locale="zh" localized="${row.placeText} 确实为空吗？其所有文件将标记为未找到。如果其磁盘未连接，请先连接。"/>
+    <moqui.basic.LocalizedMessage original="Left out is, for example, Private or Scans/**/*.tif, each on a line. What is left out goes from the library, and its files stay where they are." locale="zh" localized="例如排除 Private 或 Scans/**/*.tif，每行一个。被排除的内容会从媒体库中移出，其文件保留在原处。"/>
+    <moqui.basic.LocalizedMessage original="Disconnect ${row.placeText}" locale="zh" localized="断开 ${row.placeText}"/>
+    <moqui.basic.LocalizedMessage original="Nobody has its files by this library any more. No file is touched." locale="zh" localized="任何人都无法再通过此媒体库访问其文件。不会改动任何文件。"/>
+    <moqui.basic.LocalizedMessage original="For 30 days you can connect the folder again, and everything is as it was: albums, descriptions and everybody's place. After that it is gone." locale="zh" localized="30 天内您可以重新连接该文件夹，一切恢复原样：相册、描述和每个人的进度。之后这些都会消失。"/>
+    <moqui.basic.LocalizedMessage original="Disconnect it" locale="zh" localized="断开"/>
+    <moqui.basic.LocalizedMessage original="Folders that are not connected any more" locale="zh" localized="已断开的文件夹"/>
+    <moqui.basic.LocalizedMessage original="Connect it again" locale="zh" localized="重新连接"/>
+    <moqui.basic.LocalizedMessage original="Who can see this" locale="zh" localized="谁可以查看"/>
+    <moqui.basic.LocalizedMessage original="Stop sharing ${library.libraryName} with ${plainName}? ${endText} A file that somebody saved stays with them." locale="zh" localized="停止与 ${plainName} 共享 ${library.libraryName}？${endText} 他人已保存的文件仍由其保留。"/>
+    <moqui.basic.LocalizedMessage original="Who manages the library decides who can see it and where its files are. Nobody is told what you look at." locale="zh" localized="由媒体库的管理者决定谁可以查看以及文件的位置。不会告知任何人您查看了什么。"/>
+    <moqui.basic.LocalizedMessage original="The library is closed" locale="zh" localized="媒体库已关闭"/>
+    <moqui.basic.LocalizedMessage original="The folder is disconnected from the library. Its files are where they were" locale="zh" localized="文件夹已与媒体库断开。其文件保留在原处"/>
+    <moqui.basic.LocalizedMessage original="The folder is connected again" locale="zh" localized="文件夹已重新连接"/>
+    <moqui.basic.LocalizedMessage original="Its files are marked as not found within a minute" locale="zh" localized="其文件会在一分钟内标记为未找到"/>
+    <moqui.basic.LocalizedMessage original="No folder is connected now." locale="zh" localized="目前没有已连接的文件夹。"/>
+    <moqui.basic.LocalizedMessage original="No folder is connected, so nothing is in the library." locale="zh" localized="没有已连接的文件夹，因此媒体库中没有内容。"/>
+    <moqui.basic.LocalizedMessage original="and save its files" locale="zh" localized="并保存其文件"/>
+    <moqui.basic.LocalizedMessage original="and save copies that do not say where they were made" locale="zh" localized="并保存不含拍摄或录制地点的副本"/>
+    <moqui.basic.LocalizedMessage original="and not save its files" locale="zh" localized="但不能保存其文件"/>
+    <moqui.basic.LocalizedMessage original="Libraries you have here" locale="zh" localized="您在此拥有的媒体库"/>
+    <moqui.basic.LocalizedMessage original="Needs an answer" locale="zh" localized="需要答复"/>
+    <moqui.basic.LocalizedMessage original="You have no library here yet." locale="zh" localized="您在此还没有媒体库。"/>
+    <moqui.basic.LocalizedMessage original="A library holds photos, music, videos or books. Its files stay where you keep them, and you say who sees it." locale="zh" localized="媒体库包含照片、音乐、视频或图书。其文件保留在您存放的位置，由您决定谁可以查看。"/>
+    <moqui.basic.LocalizedMessage original="Choose the file first" locale="zh" localized="请先选择文件"/>
+    <moqui.basic.LocalizedMessage original="Say whether they are the same, edited, or others" locale="zh" localized="请说明它们是相同的（已编辑）还是其他图片"/>
+    <moqui.basic.LocalizedMessage original="Choose the pictures first" locale="zh" localized="请先选择图片"/>
+    <moqui.basic.LocalizedMessage original="Say whether the songs belong in the album" locale="zh" localized="请说明这些歌曲是否属于该专辑"/>
+    <moqui.basic.LocalizedMessage original="Choose the songs first" locale="zh" localized="请先选择歌曲"/>
+    <moqui.basic.LocalizedMessage original="Say whether they are the same book" locale="zh" localized="请说明它们是否为同一本书"/>
+    <moqui.basic.LocalizedMessage original="Problems of ${page.library.libraryName}" locale="zh" localized="${page.library.libraryName} 的问题"/>
+    <moqui.basic.LocalizedMessage original="There is nothing to answer." locale="zh" localized="没有需要答复的内容。"/>
+    <moqui.basic.LocalizedMessage original="Another picture is in the place of a shared one" locale="zh" localized="某张已共享的图片被另一张图片取代"/>
+    <moqui.basic.LocalizedMessage original="Until you say what they are, nobody sees them by a share. The same pictures, edited, keep their albums and who can see them. Others are new, and nobody but the people of this library sees them." locale="zh" localized="在您说明它们是什么之前，任何人都无法通过共享看到它们。相同但已编辑的图片会保留其相册和可查看者。其他则为新图片，只有此媒体库的人能看到。"/>
+    <moqui.basic.LocalizedMessage original="To give many one answer, choose them first and answer by the menu of the list." locale="zh" localized="如要对多项给出同一答复，请先选中它们，再从列表的菜单中答复。"/>
+    <moqui.basic.LocalizedMessage original="The chosen ones are" locale="zh" localized="所选项是"/>
+    <moqui.basic.LocalizedMessage original="Say so" locale="zh" localized="确定"/>
+    <moqui.basic.LocalizedMessage original="The same, edited" locale="zh" localized="相同，已编辑"/>
+    <moqui.basic.LocalizedMessage original="Another picture" locale="zh" localized="另一张图片"/>
+    <moqui.basic.LocalizedMessage original="Songs that may belong in a shared album" locale="zh" localized="可能属于已共享专辑的歌曲"/>
+    <moqui.basic.LocalizedMessage original="The album is shared with others, or is in something that is. They hear the song once you say that it belongs there. Else it is on an album of that name that they do not have." locale="zh" localized="该专辑已与他人共享，或包含在已共享的内容中。您确认歌曲属于该专辑后，他们才能听到。否则它会归入一个他们没有的同名专辑。"/>
+    <moqui.basic.LocalizedMessage original="It belongs there" locale="zh" localized="属于该专辑"/>
+    <moqui.basic.LocalizedMessage original="Another album" locale="zh" localized="另一张专辑"/>
+    <moqui.basic.LocalizedMessage original="Books that may be the same" locale="zh" localized="可能相同的图书"/>
+    <moqui.basic.LocalizedMessage original="An EPUB, a PDF or an audiobook of one title by one author, in different folders. The same book is shown once from then on, with each of them, and people keep their places." locale="zh" localized="同一作者同一书名的 EPUB、PDF 或有声书，位于不同的文件夹中。确认为同一本书后只显示一次，并包含各个版本，每个人的进度保持不变。"/>
+    <moqui.basic.LocalizedMessage original="Other file" locale="zh" localized="另一个文件"/>
+    <moqui.basic.LocalizedMessage original="The same book" locale="zh" localized="同一本书"/>
+    <moqui.basic.LocalizedMessage original="Two books" locale="zh" localized="两本书"/>
+    <moqui.basic.LocalizedMessage original="Which one is it?" locale="zh" localized="是哪一个？"/>
+    <moqui.basic.LocalizedMessage original="Each of these is new, and has the content of more than one that was not found." locale="zh" localized="这些都是新文件，且其内容与多个未找到的文件相同。"/>
+    <moqui.basic.LocalizedMessage original="It is ${known.title}, from ${known.path}" locale="zh" localized="是 ${known.title}，来自 ${known.path}"/>
+    <moqui.basic.LocalizedMessage original="It is a new one" locale="zh" localized="是新文件"/>
+    <moqui.basic.LocalizedMessage original="They stay in the library, in its albums and with everybody's place. When a file is back, so is all of it." locale="zh" localized="它们保留在媒体库和相册中，每个人的进度也会保留。文件恢复后，一切随之恢复。"/>
+    <moqui.basic.LocalizedMessage original="Find it" locale="zh" localized="查找文件"/>
+    <moqui.basic.LocalizedMessage original="Which file is ${row.title}?" locale="zh" localized="${row.title} 是哪个文件？"/>
+    <moqui.basic.LocalizedMessage original="Choose the file that it is now. It has all that people did with it from then on." locale="zh" localized="请选择它现在对应的文件。此后，该文件将拥有人们对其所做的一切。"/>
+    <moqui.basic.LocalizedMessage original="A part of its name or of its folder's" locale="zh" localized="文件名或文件夹名的一部分"/>
+    <moqui.basic.LocalizedMessage original="It is this one" locale="zh" localized="就是这个"/>
+    <moqui.basic.LocalizedMessage original="Take it out of the library" locale="zh" localized="移出媒体库"/>
+    <moqui.basic.LocalizedMessage original="Take ${row.title} out of the library? It stays out until somebody puts it back, on the page Taken out and trash." locale="zh" localized="将 ${row.title} 移出媒体库？在有人于“已移出和回收站”页面放回之前，它不会再出现。"/>
+    <moqui.basic.LocalizedMessage original="Keep all of these" locale="zh" localized="全部保留"/>
+    <moqui.basic.LocalizedMessage original="Could not be looked through" locale="zh" localized="无法检查"/>
+    <moqui.basic.LocalizedMessage original="Nothing in these is taken for gone." locale="zh" localized="其中的任何内容都不会被视为已消失。"/>
+    <moqui.basic.LocalizedMessage original="Is ${nameText} really empty? The files that were in it are marked as not found then. If a disk belongs there, connect it first." locale="zh" localized="${nameText} 确实为空吗？其中原有的文件将标记为未找到。如果那里应有磁盘，请先连接。"/>
+    <moqui.basic.LocalizedMessage original="Files that could not be read" locale="zh" localized="无法读取的文件"/>
+    <moqui.basic.LocalizedMessage original="Take ${title} out of the library? Its file stays where it is, and it stays out until somebody puts it back, on the page Taken out and trash." locale="zh" localized="将 ${title} 移出媒体库？其文件保留在原处；在有人于“已移出和回收站”页面放回之前，它不会再出现。"/>
+    <moqui.basic.LocalizedMessage original="The same file more than once" locale="zh" localized="重复的文件"/>
+    <moqui.basic.LocalizedMessage original="Each group is one content in several places of this library. Only this library is compared." locale="zh" localized="每组是此媒体库中多个位置的同一内容。只比较此媒体库。"/>
+    <moqui.basic.LocalizedMessage original="Take this one out of the library" locale="zh" localized="将此项移出媒体库"/>
+    <moqui.basic.LocalizedMessage original="Take ${file.path} out of the library? Its file stays where it is, and it stays out until somebody puts it back, on the page Taken out and trash." locale="zh" localized="将 ${file.path} 移出媒体库？其文件保留在原处；在有人于“已移出和回收站”页面放回之前，它不会再出现。"/>
+    <moqui.basic.LocalizedMessage original="Put its file in the trash" locale="zh" localized="将其文件放入回收站"/>
+    <moqui.basic.LocalizedMessage original="Put ${file.path} in the trash? The copy that stays is ${file.keptText}." locale="zh" localized="将 ${file.path} 放入回收站？保留的副本是 ${file.keptText}。"/>
+    <moqui.basic.LocalizedMessage original="They belong to items with more files, so there is nothing to choose here." locale="zh" localized="它们属于包含多个文件的项目，因此此处无需选择。"/>
+    <moqui.basic.LocalizedMessage original="Keep them all" locale="zh" localized="全部保留"/>
+    <moqui.basic.LocalizedMessage original="It is out of the library until somebody puts it back, under Taken out and trash" locale="zh" localized="已移出媒体库，直到有人在“已移出和回收站”中放回"/>
+    <moqui.basic.LocalizedMessage original="Its file is in the trash. Taken out and trash says until when it can come back" locale="zh" localized="其文件在回收站中。“已移出和回收站”中会说明可还原的期限"/>
+    <moqui.basic.LocalizedMessage original="It is back in the library" locale="zh" localized="已放回媒体库"/>
+    <moqui.basic.LocalizedMessage original="Undo: take it out of the trash" locale="zh" localized="撤销：从回收站中还原"/>
+    <moqui.basic.LocalizedMessage original="Undo: put it back in the library" locale="zh" localized="撤销：放回媒体库"/>
+    <moqui.basic.LocalizedMessage original="Taken out of ${page.library.libraryName}" locale="zh" localized="从 ${page.library.libraryName} 移出的内容"/>
+    <moqui.basic.LocalizedMessage original="You see what you added. Who manages the library sees all of it." locale="zh" localized="您只能看到自己添加的内容。媒体库的管理者可以看到全部。"/>
+    <moqui.basic.LocalizedMessage original="Their files are where they were. They stay out, whatever is looked through, until somebody puts them back." locale="zh" localized="其文件保留在原处。无论如何检查文件夹，它们都不会再出现，直到有人将其放回。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is taken out." locale="zh" localized="没有移出的内容。"/>
+    <moqui.basic.LocalizedMessage original="Put it back" locale="zh" localized="放回"/>
+    <moqui.basic.LocalizedMessage original="No file of this library is in the trash." locale="zh" localized="回收站中没有此媒体库的文件。"/>
+    <moqui.basic.LocalizedMessage original="Delete ${title} for good? ${deleteText}" locale="zh" localized="彻底删除 ${title}？${deleteText}"/>
+    <moqui.basic.LocalizedMessage original="Its file is where it was, and it is in the library again" locale="zh" localized="其文件仍在原处，并已重新加入媒体库"/>
+    <moqui.basic.LocalizedMessage original="Albums##Music" locale="zh" localized="专辑"/>
+    <moqui.basic.LocalizedMessage original="Favorite no longer" locale="zh" localized="取消收藏"/>
+    <moqui.basic.LocalizedMessage original="Music plays in the browser alone." locale="zh" localized="音乐只能在浏览器中播放。"/>
+    <moqui.basic.LocalizedMessage original="Disc" locale="zh" localized="碟片"/>
+    <moqui.basic.LocalizedMessage original="Artists" locale="zh" localized="艺术家"/>
+    <moqui.basic.LocalizedMessage original="Songs" locale="zh" localized="歌曲"/>
+    <moqui.basic.LocalizedMessage original="In a browser you can also make playlists, add songs to them, and correct what is said of songs." locale="zh" localized="在浏览器中，您还可以创建播放列表、向其中添加歌曲，以及更正歌曲信息。"/>
+    <moqui.basic.LocalizedMessage original="Find an album" locale="zh" localized="查找专辑"/>
+    <moqui.basic.LocalizedMessage original="Find an artist" locale="zh" localized="查找艺术家"/>
+    <moqui.basic.LocalizedMessage original="Find a song" locale="zh" localized="查找歌曲"/>
+    <moqui.basic.LocalizedMessage original="There are no playlists yet. Make one here, or from the menu of an album or a song." locale="zh" localized="还没有播放列表。可在此创建，或从专辑或歌曲的菜单创建。"/>
+    <moqui.basic.LocalizedMessage original="No music here is like that." locale="zh" localized="这里没有符合条件的音乐。"/>
+    <moqui.basic.LocalizedMessage original="There is no music yet. A library of music has the songs that are in its folders." locale="zh" localized="还没有音乐。音乐媒体库包含其文件夹中的歌曲。"/>
+    <moqui.basic.LocalizedMessage original="All genres" locale="zh" localized="所有流派"/>
+    <moqui.basic.LocalizedMessage original="Add to the queue" locale="zh" localized="添加到队列"/>
+    <moqui.basic.LocalizedMessage original="Take out of the playlist" locale="zh" localized="移出播放列表"/>
+    <moqui.basic.LocalizedMessage original="Add to a playlist" locale="zh" localized="添加到播放列表"/>
+    <moqui.basic.LocalizedMessage original="Add the songs of a playlist file" locale="zh" localized="从播放列表文件添加歌曲"/>
+    <moqui.basic.LocalizedMessage original="Save as a playlist file (M3U8)" locale="zh" localized="保存为播放列表文件（M3U8）"/>
+    <moqui.basic.LocalizedMessage original="Delete the playlist" locale="zh" localized="删除播放列表"/>
+    <moqui.basic.LocalizedMessage original="Choose songs" locale="zh" localized="选择歌曲"/>
+    <moqui.basic.LocalizedMessage original="This album is not available to you." locale="zh" localized="您无法查看此专辑或相册。"/>
+    <moqui.basic.LocalizedMessage original="This playlist is not available to you." locale="zh" localized="您无法访问此播放列表。"/>
+    <moqui.basic.LocalizedMessage original="Disc {number}" locale="zh" localized="碟片 {number}"/>
+    <moqui.basic.LocalizedMessage original="Without a number" locale="zh" localized="无编号"/>
+    <moqui.basic.LocalizedMessage original="There is nothing here that can be played now." locale="zh" localized="这里目前没有可播放的内容。"/>
+    <moqui.basic.LocalizedMessage original="One song plays next" locale="zh" localized="接下来将播放 1 首歌曲"/>
+    <moqui.basic.LocalizedMessage original="One song is in the queue" locale="zh" localized="队列中已加入 1 首歌曲"/>
+    <moqui.basic.LocalizedMessage original="{count} songs play next" locale="zh" localized="接下来将播放 {count} 首歌曲"/>
+    <moqui.basic.LocalizedMessage original="{count} songs are in the queue" locale="zh" localized="队列中已加入 {count} 首歌曲"/>
+    <moqui.basic.LocalizedMessage original="{count} of these {all} songs are in the queue, as it holds no more." locale="zh" localized="这 {all} 首歌曲中有 {count} 首已加入队列，队列已满。"/>
+    <moqui.basic.LocalizedMessage original="Go to the album" locale="zh" localized="前往专辑"/>
+    <moqui.basic.LocalizedMessage original="Go to the artist" locale="zh" localized="前往艺术家"/>
+    <moqui.basic.LocalizedMessage original="One song is in {name}" locale="zh" localized="已将 1 首歌曲加入 {name}"/>
+    <moqui.basic.LocalizedMessage original="{count} songs are in {name}" locale="zh" localized="已将 {count} 首歌曲加入 {name}"/>
+    <moqui.basic.LocalizedMessage original="One of them is not yours to show others. In the playlist it is heard only by who hears it anyway." locale="zh" localized="其中一首您无权展示给他人。在播放列表中，只有本来就能听到它的人才能听到。"/>
+    <moqui.basic.LocalizedMessage original="{count} of them are not yours to show others. In the playlist they are heard only by who hears them anyway." locale="zh" localized="其中 {count} 首您无权展示给他人。在播放列表中，只有本来就能听到它们的人才能听到。"/>
+    <moqui.basic.LocalizedMessage original="{title} is gone for everybody who has it. Its songs stay in their libraries. For 30 days you can have it back." locale="zh" localized="{title} 已对所有拥有者移除。其中的歌曲仍在各自的媒体库中。30 天内您可以恢复它。"/>
+    <moqui.basic.LocalizedMessage original="Whose playlist it is takes these out, or who put them there." locale="zh" localized="由播放列表的所有者或加入这些歌曲的人移出。"/>
+    <moqui.basic.LocalizedMessage original="One song is out of the playlist" locale="zh" localized="已将 1 首歌曲移出播放列表"/>
+    <moqui.basic.LocalizedMessage original="{count} songs are out of the playlist" locale="zh" localized="已将 {count} 首歌曲移出播放列表"/>
+    <moqui.basic.LocalizedMessage original="That is too large for a playlist file" locale="zh" localized="对播放列表文件来说太大"/>
+    <moqui.basic.LocalizedMessage original="One song is in the playlist" locale="zh" localized="已将 1 首歌曲加入播放列表"/>
+    <moqui.basic.LocalizedMessage original="{count} songs are in the playlist" locale="zh" localized="已将 {count} 首歌曲加入播放列表"/>
+    <moqui.basic.LocalizedMessage original="No song of the file was found for certain" locale="zh" localized="未能确切找到文件中的任何歌曲"/>
+    <moqui.basic.LocalizedMessage original="No song of the file was found" locale="zh" localized="未找到文件中的任何歌曲"/>
+    <moqui.basic.LocalizedMessage original="Artist of the album" locale="zh" localized="专辑艺术家"/>
+    <moqui.basic.LocalizedMessage original="For an album of another title. Empty is the artist of the album they are on" locale="zh" localized="用于另一标题的专辑。留空则为其所在专辑的艺术家"/>
+    <moqui.basic.LocalizedMessage original="Number on the disc" locale="zh" localized="碟片中的曲号"/>
+    <moqui.basic.LocalizedMessage original="Correct {count} albums" locale="zh" localized="更正 {count} 张专辑"/>
+    <moqui.basic.LocalizedMessage original="Correct {count} songs" locale="zh" localized="更正 {count} 首歌曲"/>
+    <moqui.basic.LocalizedMessage original="All artists" locale="zh" localized="所有艺术家"/>
+    <moqui.basic.LocalizedMessage original="Shuffle" locale="zh" localized="随机播放"/>
+    <moqui.basic.LocalizedMessage original="Play all of these songs, mixed" locale="zh" localized="随机播放所有这些歌曲"/>
+    <moqui.basic.LocalizedMessage original="Import a playlist from a file" locale="zh" localized="从文件导入播放列表"/>
+    <moqui.basic.LocalizedMessage original="Show all music" locale="zh" localized="显示所有音乐"/>
+    <moqui.basic.LocalizedMessage original="Who can hear it" locale="zh" localized="谁可以收听"/>
+    <moqui.basic.LocalizedMessage original="Deleted playlists" locale="zh" localized="已删除的播放列表"/>
+    <moqui.basic.LocalizedMessage original="Choose {title}" locale="zh" localized="选择 {title}"/>
+    <moqui.basic.LocalizedMessage original="Or a new playlist" locale="zh" localized="或新建一个播放列表"/>
+    <moqui.basic.LocalizedMessage original="Change the playlist" locale="zh" localized="更改播放列表"/>
+    <moqui.basic.LocalizedMessage original="Add the chosen" locale="zh" localized="添加所选"/>
+    <moqui.basic.LocalizedMessage original="There are no songs in it yet. Add some from an album or from Songs." locale="zh" localized="其中还没有歌曲。可从专辑或“歌曲”中添加。"/>
+    <moqui.basic.LocalizedMessage original="There are no songs here." locale="zh" localized="这里没有歌曲。"/>
+    <moqui.basic.LocalizedMessage original="Which music" locale="zh" localized="哪些音乐"/>
+    <moqui.basic.LocalizedMessage original="Nobody else hears it until you share it." locale="zh" localized="在您共享之前，其他人都听不到。"/>
+    <moqui.basic.LocalizedMessage original="There is no playlist that you may add to." locale="zh" localized="没有您可以添加内容的播放列表。"/>
+    <moqui.basic.LocalizedMessage original="Of these only the name of the file agrees, or the title. Choose those that are right:" locale="zh" localized="以下歌曲仅文件名或标题相符。请选择正确的："/>
+    <moqui.basic.LocalizedMessage original="In the file: {said}" locale="zh" localized="文件中：{said}"/>
+    <moqui.basic.LocalizedMessage original="One song of the file was not found in your music:" locale="zh" localized="文件中有 1 首歌曲未在您的音乐中找到："/>
+    <moqui.basic.LocalizedMessage original="{count} songs of the file were not found in your music:" locale="zh" localized="文件中有 {count} 首歌曲未在您的音乐中找到："/>
+    <moqui.basic.LocalizedMessage original="In a browser you can also add songs to it, take them out and change their order." locale="zh" localized="在浏览器中，您还可以向其中添加歌曲、移出歌曲并更改顺序。"/>
+    <moqui.basic.LocalizedMessage original="Place in the song" locale="zh" localized="歌曲中的位置"/>
+    <moqui.basic.LocalizedMessage original="Now playing" locale="zh" localized="正在播放"/>
+    <moqui.basic.LocalizedMessage original="Nothing plays" locale="zh" localized="没有播放任何内容"/>
+    <moqui.basic.LocalizedMessage original="What you play in Music is shown here, with what comes after it." locale="zh" localized="您在“音乐”中播放的内容会显示在此，以及随后播放的内容。"/>
+    <moqui.basic.LocalizedMessage original="Add to an album" locale="zh" localized="添加到相册"/>
+    <moqui.basic.LocalizedMessage original="Back to the photo" locale="zh" localized="返回照片"/>
+    <moqui.basic.LocalizedMessage original="A new album" locale="zh" localized="新相册"/>
+    <moqui.basic.LocalizedMessage original="Photos on a map" locale="zh" localized="地图上的照片"/>
+    <moqui.basic.LocalizedMessage original="In a browser you see the pictures, and can add photos." locale="zh" localized="在浏览器中，您可以查看图片并添加照片。"/>
+    <moqui.basic.LocalizedMessage original="Added by" locale="zh" localized="添加者"/>
+    <moqui.basic.LocalizedMessage original="No photo here is like that." locale="zh" localized="这里没有符合条件的照片。"/>
+    <moqui.basic.LocalizedMessage original="All months" locale="zh" localized="所有月份"/>
+    <moqui.basic.LocalizedMessage original="No photo here shows you where it was taken." locale="zh" localized="这里没有向您显示拍摄地点的照片。"/>
+    <moqui.basic.LocalizedMessage original="These are the places with the most photos." locale="zh" localized="这些是照片最多的地点。"/>
+    <moqui.basic.LocalizedMessage original="All places" locale="zh" localized="所有地点"/>
+    <moqui.basic.LocalizedMessage original="One photo or video" locale="zh" localized="1 张照片或视频"/>
+    <moqui.basic.LocalizedMessage original="{count} photos and videos" locale="zh" localized="{count} 张照片和视频"/>
+    <moqui.basic.LocalizedMessage original="Back to all photos" locale="zh" localized="返回所有照片"/>
+    <moqui.basic.LocalizedMessage original="Photos of this place" locale="zh" localized="此地点的照片"/>
+    <moqui.basic.LocalizedMessage original="Open it in Photos" locale="zh" localized="在“照片”中打开"/>
+    <moqui.basic.LocalizedMessage original="A camera or phone writes the place in the file, when it is set to." locale="zh" localized="如果相机或手机设置为记录地点，会将其写入文件。"/>
+    <moqui.basic.LocalizedMessage original="There are more places here than the map shows. Go nearer to see them." locale="zh" localized="这里的地点比地图显示的更多。放大即可查看。"/>
+    <moqui.basic.LocalizedMessage original="Choose a point to see its photos." locale="zh" localized="选择一个点以查看其照片。"/>
+    <moqui.basic.LocalizedMessage original="They are not there any more." locale="zh" localized="它们已不存在。"/>
+    <moqui.basic.LocalizedMessage original="All years" locale="zh" localized="所有年份"/>
+    <moqui.basic.LocalizedMessage original="To one day" locale="zh" localized="改为同一天"/>
+    <moqui.basic.LocalizedMessage original="By some time, as when the clock of the camera was wrong" locale="zh" localized="按一定时间调整，例如相机时钟不准时"/>
+    <moqui.basic.LocalizedMessage original="To what the files say" locale="zh" localized="改为文件中的日期"/>
+    <moqui.basic.LocalizedMessage original="later" locale="zh" localized="推后"/>
+    <moqui.basic.LocalizedMessage original="earlier" locale="zh" localized="提前"/>
+    <moqui.basic.LocalizedMessage original="Put the new copy in the trash" locale="zh" localized="将新副本放入回收站"/>
+    <moqui.basic.LocalizedMessage original="Put the new copies in the trash" locale="zh" localized="将新副本放入回收站"/>
+    <moqui.basic.LocalizedMessage original="{title} was in the library already." locale="zh" localized="{title} 已在媒体库中。"/>
+    <moqui.basic.LocalizedMessage original="One of the new photos was in the library already." locale="zh" localized="新照片中有 1 张已在媒体库中。"/>
+    <moqui.basic.LocalizedMessage original="{count} of the new photos were in the library already." locale="zh" localized="新照片中有 {count} 张已在媒体库中。"/>
+    <moqui.basic.LocalizedMessage original="Put back as it was" locale="zh" localized="按原样放回"/>
+    <moqui.basic.LocalizedMessage original="Keep as new" locale="zh" localized="作为新照片保留"/>
+    <moqui.basic.LocalizedMessage original="{title} was in the library before, and was removed." locale="zh" localized="{title} 以前在媒体库中，后来被移除。"/>
+    <moqui.basic.LocalizedMessage original="One of the new photos was in the library before, and was removed." locale="zh" localized="新照片中有 1 张以前在媒体库中，后来被移除。"/>
+    <moqui.basic.LocalizedMessage original="{count} of the new photos were in the library before, and were removed." locale="zh" localized="新照片中有 {count} 张以前在媒体库中，后来被移除。"/>
+    <moqui.basic.LocalizedMessage original="This photo is not available to you." locale="zh" localized="您无法查看此照片。"/>
+    <moqui.basic.LocalizedMessage original="Its address" locale="zh" localized="其网址"/>
+    <moqui.basic.LocalizedMessage original="The address is copied" locale="zh" localized="网址已复制"/>
+    <moqui.basic.LocalizedMessage original="The others are as they were." locale="zh" localized="其余保持原样。"/>
+    <moqui.basic.LocalizedMessage original="One is not taken back yet" locale="zh" localized="还有 1 项未撤销"/>
+    <moqui.basic.LocalizedMessage original="{count} are not taken back yet" locale="zh" localized="还有 {count} 项未撤销"/>
+    <moqui.basic.LocalizedMessage original="They were your favorites already" locale="zh" localized="它们已在您的收藏中"/>
+    <moqui.basic.LocalizedMessage original="None of them was a favorite" locale="zh" localized="它们都不在收藏中"/>
+    <moqui.basic.LocalizedMessage original="Move the files to the trash" locale="zh" localized="将文件移入回收站"/>
+    <moqui.basic.LocalizedMessage original="Its file is not yours to put in the trash. Who manages the library can, or who added it, where its folder may be changed here." locale="zh" localized="您无权将其文件放入回收站。如果其文件夹可在此更改，媒体库的管理者或添加者可以操作。"/>
+    <moqui.basic.LocalizedMessage original="These are not yours to put in the trash. Who manages the library can, or who added them, where their folder may be changed here." locale="zh" localized="您无权将它们放入回收站。如果其文件夹可在此更改，媒体库的管理者或添加者可以操作。"/>
+    <moqui.basic.LocalizedMessage original="One of them is not yours to put in the trash, and stays." locale="zh" localized="其中 1 张您无权放入回收站，将保留。"/>
+    <moqui.basic.LocalizedMessage original="{count} of them are not yours to put in the trash, and stay." locale="zh" localized="其中 {count} 张您无权放入回收站，将保留。"/>
+    <moqui.basic.LocalizedMessage original="Move the other one" locale="zh" localized="移动另一张"/>
+    <moqui.basic.LocalizedMessage original="Move the other {count}" locale="zh" localized="移动其余 {count} 张"/>
+    <moqui.basic.LocalizedMessage original="Remove from the library" locale="zh" localized="从媒体库中移除"/>
+    <moqui.basic.LocalizedMessage original="Who manages the library takes it out, or who added it." locale="zh" localized="由媒体库的管理者或添加者移出。"/>
+    <moqui.basic.LocalizedMessage original="Who manages the library takes these out, or who added them." locale="zh" localized="由媒体库的管理者或添加者移出。"/>
+    <moqui.basic.LocalizedMessage original="One of them is not yours to take out, and stays." locale="zh" localized="其中 1 张您无权移出，将保留。"/>
+    <moqui.basic.LocalizedMessage original="{count} of them are not yours to take out, and stay." locale="zh" localized="其中 {count} 张您无权移出，将保留。"/>
+    <moqui.basic.LocalizedMessage original="Remove the other one" locale="zh" localized="移除另一张"/>
+    <moqui.basic.LocalizedMessage original="Remove the other {count}" locale="zh" localized="移除其余 {count} 张"/>
+    <moqui.basic.LocalizedMessage original="One is in the trash" locale="zh" localized="已将 1 张放入回收站"/>
+    <moqui.basic.LocalizedMessage original="{count} are in the trash" locale="zh" localized="已将 {count} 张放入回收站"/>
+    <moqui.basic.LocalizedMessage original="One is out of the library. Its file stays" locale="zh" localized="已将 1 张移出媒体库。其文件保留"/>
+    <moqui.basic.LocalizedMessage original="{count} are out of the library. Their files stay" locale="zh" localized="已将 {count} 张移出媒体库。其文件保留"/>
+    <moqui.basic.LocalizedMessage original="One is added to {name}" locale="zh" localized="已将 1 张添加到 {name}"/>
+    <moqui.basic.LocalizedMessage original="{count} are added to {name}" locale="zh" localized="已将 {count} 张添加到 {name}"/>
+    <moqui.basic.LocalizedMessage original="They were in {name} already" locale="zh" localized="它们已在 {name} 中"/>
+    <moqui.basic.LocalizedMessage original="One was there already by somebody who may not show it to others. By you, who has the album sees it now." locale="zh" localized="其中 1 张此前由无权展示给他人的人加入。现在经由您，拥有该相册的人可以看到它。"/>
+    <moqui.basic.LocalizedMessage original="{count} were there already by somebody who may not show them to others. By you, who has the album sees them now." locale="zh" localized="其中 {count} 张此前由无权展示给他人的人加入。现在经由您，拥有该相册的人可以看到它们。"/>
+    <moqui.basic.LocalizedMessage original="A guest who has the album does not see one of them, as somebody whose it is may not share with guests." locale="zh" localized="拥有该相册的访客看不到其中 1 张，因为其所有者无权与访客共享。"/>
+    <moqui.basic.LocalizedMessage original="A guest who has the album does not see {count} of them, as somebody whose they are may not share with guests." locale="zh" localized="拥有该相册的访客看不到其中 {count} 张，因为其所有者无权与访客共享。"/>
+    <moqui.basic.LocalizedMessage original="One of them is not yours to show others. In the album it is seen only by who sees it anyway." locale="zh" localized="其中 1 张您无权展示给他人。在相册中，只有本来就能看到它的人才能看到。"/>
+    <moqui.basic.LocalizedMessage original="{count} of them are not yours to show others. In the album they are seen only by who sees them anyway." locale="zh" localized="其中 {count} 张您无权展示给他人。在相册中，只有本来就能看到它们的人才能看到。"/>
+    <moqui.basic.LocalizedMessage original="Where it was taken" locale="zh" localized="拍摄地点"/>
+    <moqui.basic.LocalizedMessage original="The file was changed meanwhile. Load the page again." locale="zh" localized="文件在此期间已更改。请重新加载页面。"/>
+    <moqui.basic.LocalizedMessage original="It could not be downloaded." locale="zh" localized="无法下载。"/>
+    <moqui.basic.LocalizedMessage original="It is not ready yet. Try again in a while." locale="zh" localized="尚未就绪。请稍后重试。"/>
+    <moqui.basic.LocalizedMessage original="No connection. Try again." locale="zh" localized="没有连接。请重试。"/>
+    <moqui.basic.LocalizedMessage original="Choose {count} at the most to download" locale="zh" localized="最多选择 {count} 项下载"/>
+    <moqui.basic.LocalizedMessage original="The original was not shared with you." locale="zh" localized="原件未与您共享。"/>
+    <moqui.basic.LocalizedMessage original="The originals were not shared with you." locale="zh" localized="原件未与您共享。"/>
+    <moqui.basic.LocalizedMessage original="The original of one of them was not shared with you." locale="zh" localized="其中 1 张的原件未与您共享。"/>
+    <moqui.basic.LocalizedMessage original="The originals of {count} of them were not shared with you." locale="zh" localized="其中 {count} 张的原件未与您共享。"/>
+    <moqui.basic.LocalizedMessage original="Download the other one" locale="zh" localized="下载另一张"/>
+    <moqui.basic.LocalizedMessage original="Download the other {count}" locale="zh" localized="下载其余 {count} 张"/>
+    <moqui.basic.LocalizedMessage original="{count} could not be downloaded." locale="zh" localized="有 {count} 张无法下载。"/>
+    <moqui.basic.LocalizedMessage original="It is as the file says" locale="zh" localized="与文件中的信息一致"/>
+    <moqui.basic.LocalizedMessage original="Change the date" locale="zh" localized="更改日期"/>
+    <moqui.basic.LocalizedMessage original="Who manages the library corrects it, or who added it." locale="zh" localized="由媒体库的管理者或添加者更正。"/>
+    <moqui.basic.LocalizedMessage original="Who manages the library corrects these, or who added them." locale="zh" localized="由媒体库的管理者或添加者更正。"/>
+    <moqui.basic.LocalizedMessage original="One of them is not yours to correct, and stays as it is." locale="zh" localized="其中 1 张您无权更正，保持现状。"/>
+    <moqui.basic.LocalizedMessage original="{count} of them are not yours to correct, and stay as they are." locale="zh" localized="其中 {count} 张您无权更正，保持现状。"/>
+    <moqui.basic.LocalizedMessage original="Change the other one" locale="zh" localized="更改另一张"/>
+    <moqui.basic.LocalizedMessage original="Change the other {count}" locale="zh" localized="更改其余 {count} 张"/>
+    <moqui.basic.LocalizedMessage original="They have the dates of their files as soon as these are read" locale="zh" localized="读取文件后，即采用文件中的日期"/>
+    <moqui.basic.LocalizedMessage original="The date of one is changed" locale="zh" localized="已更改 1 张的日期"/>
+    <moqui.basic.LocalizedMessage original="The dates of {count} are changed" locale="zh" localized="已更改 {count} 张的日期"/>
+    <moqui.basic.LocalizedMessage original="{name} is no photo or video that can be shown here, and is left out." locale="zh" localized="{name} 不是可在此显示的照片或视频，已略去。"/>
+    <moqui.basic.LocalizedMessage original="{count} files are no photos or videos that can be shown here, and are left out: {names}" locale="zh" localized="{count} 个文件不是可在此显示的照片或视频，已略去：{names}"/>
+    <moqui.basic.LocalizedMessage original="One new copy stays, as something was changed meanwhile." locale="zh" localized="有 1 个新副本保留，因为期间有内容更改。"/>
+    <moqui.basic.LocalizedMessage original="{count} new copies stay, as something was changed meanwhile." locale="zh" localized="有 {count} 个新副本保留，因为期间有内容更改。"/>
+    <moqui.basic.LocalizedMessage original="It is in the library again" locale="zh" localized="已重新加入媒体库"/>
+    <moqui.basic.LocalizedMessage original="{count} are in the library again" locale="zh" localized="{count} 张已重新加入媒体库"/>
+    <moqui.basic.LocalizedMessage original="The new copy is in the trash" locale="zh" localized="新副本已放入回收站"/>
+    <moqui.basic.LocalizedMessage original="{count} new copies are in the trash" locale="zh" localized="{count} 个新副本已放入回收站"/>
+    <moqui.basic.LocalizedMessage original="What to do with the chosen photos" locale="zh" localized="对所选照片的操作"/>
+    <moqui.basic.LocalizedMessage original="Add to album" locale="zh" localized="添加到相册"/>
+    <moqui.basic.LocalizedMessage original="On a map" locale="zh" localized="在地图上"/>
+    <moqui.basic.LocalizedMessage original="Add photos" locale="zh" localized="添加照片"/>
+    <moqui.basic.LocalizedMessage original="Back to the album" locale="zh" localized="返回相册"/>
+    <moqui.basic.LocalizedMessage original="Show all photos" locale="zh" localized="显示所有照片"/>
+    <moqui.basic.LocalizedMessage original="Which album" locale="zh" localized="哪个相册"/>
+    <moqui.basic.LocalizedMessage original="Its name" locale="zh" localized="名称"/>
+    <moqui.basic.LocalizedMessage original="Give it a name." locale="zh" localized="请输入名称。"/>
+    <moqui.basic.LocalizedMessage original="To the library" locale="zh" localized="添加到媒体库"/>
+    <moqui.basic.LocalizedMessage original="Use the file's again" locale="zh" localized="重新采用文件中的信息"/>
+    <moqui.basic.LocalizedMessage original="Give a day." locale="zh" localized="请输入日期。"/>
+    <moqui.basic.LocalizedMessage original="Time there" locale="zh" localized="当地时间"/>
+    <moqui.basic.LocalizedMessage original="Each keeps its time." locale="zh" localized="每张保留各自的时间。"/>
+    <moqui.basic.LocalizedMessage original="How much" locale="zh" localized="多少"/>
+    <moqui.basic.LocalizedMessage original="Later or earlier" locale="zh" localized="推后或提前"/>
+    <moqui.basic.LocalizedMessage original="The files stay where they are" locale="zh" localized="文件保留在原处"/>
+    <moqui.basic.LocalizedMessage original="Where they were taken, on a map" locale="zh" localized="在地图上查看拍摄地点"/>
+    <moqui.basic.LocalizedMessage original="Choose photos for the album {name}." locale="zh" localized="为相册 {name} 选择照片。"/>
+    <moqui.basic.LocalizedMessage original="There are no photos yet." locale="zh" localized="还没有照片。"/>
+    <moqui.basic.LocalizedMessage original="Add some with the button above, or drop them on this page." locale="zh" localized="请使用上方的按钮添加，或将照片拖放到此页面。"/>
+    <moqui.basic.LocalizedMessage original="No folder of {name} takes new files. Whoever manages the library can say which one does." locale="zh" localized="{name} 中没有可接收新文件的文件夹。媒体库的管理者可以指定一个。"/>
+    <moqui.basic.LocalizedMessage original="Photos are kept in a library. Make one of your own, or ask somebody of the household to share theirs with you." locale="zh" localized="照片保存在媒体库中。您可以创建自己的媒体库，或请家庭中的人与您共享其媒体库。"/>
+    <moqui.basic.LocalizedMessage original="Drop photos and videos here to add them" locale="zh" localized="将照片和视频拖放到此处即可添加"/>
+    <moqui.basic.LocalizedMessage original="Copy its address" locale="zh" localized="复制其网址"/>
+    <moqui.basic.LocalizedMessage original="It opens for who may see the photo" locale="zh" localized="有权查看该照片的人可以打开"/>
+    <moqui.basic.LocalizedMessage original="The file stays where it is" locale="zh" localized="文件保留在原处"/>
+    <moqui.basic.LocalizedMessage original="Move the file to the trash" locale="zh" localized="将文件移入回收站"/>
+    <moqui.basic.LocalizedMessage original="The details could not be loaded." locale="zh" localized="无法加载详情。"/>
+    <moqui.basic.LocalizedMessage original="Add one to an album" locale="zh" localized="将 1 张添加到相册"/>
+    <moqui.basic.LocalizedMessage original="Add {count} to an album" locale="zh" localized="将 {count} 张添加到相册"/>
+    <moqui.basic.LocalizedMessage original="There is no album that you may add to." locale="zh" localized="没有您可以添加内容的相册。"/>
+    <moqui.basic.LocalizedMessage original="Which photos" locale="zh" localized="哪些照片"/>
+    <moqui.basic.LocalizedMessage original="{count} files, {size}" locale="zh" localized="{count} 个文件，{size}"/>
+    <moqui.basic.LocalizedMessage original="Everybody who can see that library sees them." locale="zh" localized="可查看该媒体库的所有人都能看到它们。"/>
+    <moqui.basic.LocalizedMessage original="A person gave it." locale="zh" localized="由人提供。"/>
+    <moqui.basic.LocalizedMessage original="A person wrote it." locale="zh" localized="由人填写。"/>
+    <moqui.basic.LocalizedMessage original="The file itself is not changed." locale="zh" localized="文件本身不会更改。"/>
+    <moqui.basic.LocalizedMessage original="Change its date" locale="zh" localized="更改其日期"/>
+    <moqui.basic.LocalizedMessage original="Change the date of {count}" locale="zh" localized="更改 {count} 张的日期"/>
+    <moqui.basic.LocalizedMessage original="In a browser you can correct its day too, take it out of the library and put it in the trash." locale="zh" localized="在浏览器中，您还可以更正其日期、将其移出媒体库或放入回收站。"/>
+    <moqui.basic.LocalizedMessage original="What you can do with media in ${householdName}" locale="zh" localized="您在 ${householdName} 中可以对媒体做什么"/>
+    <moqui.basic.LocalizedMessage original="An organizer of the household can give you more." locale="zh" localized="家庭的组织者可以给您更多权限。"/>
+    <moqui.basic.LocalizedMessage original="What others are told of you" locale="zh" localized="其他人能知道您的哪些信息"/>
+    <moqui.basic.LocalizedMessage original="Nobody is told what you look at, listen to, watch or read, and an organizer is not told that you have a library of your own." locale="zh" localized="不会告知任何人您查看、收听、观看或阅读了什么，也不会告知组织者您有自己的媒体库。"/>
+    <moqui.basic.LocalizedMessage original="Who manages a library sees who can see it. Who runs this server can read its disks and its database." locale="zh" localized="媒体库的管理者可以看到谁能查看它。此服务器的管理者可以读取其磁盘和数据库。"/>
+    <moqui.basic.LocalizedMessage original="What you read, listened to and watched" locale="zh" localized="您阅读、收听和观看的内容"/>
+    <moqui.basic.LocalizedMessage original="Media keeps where you are in a book, an audiobook or a video, so that you can go on from there on any of your devices. Nobody else sees it." locale="zh" localized="“媒体”会保存您在图书、有声书或视频中的进度，以便您在任何设备上继续。其他人看不到。"/>
+    <moqui.basic.LocalizedMessage original="Save my bookmarks and notes as a file (Markdown)" locale="zh" localized="将我的书签和备注保存为文件（Markdown）"/>
+    <moqui.basic.LocalizedMessage original="Forget what I read, listened to and watched" locale="zh" localized="忘记我阅读、收听和观看的内容"/>
+    <moqui.basic.LocalizedMessage original="Forget where you are in every book, audiobook and video, and which you finished? This cannot be undone. Your favorites, ratings, bookmarks and notes stay." locale="zh" localized="忘记您在所有图书、有声书和视频中的进度以及已完成的记录？此操作无法撤销。您的收藏、评分、书签和备注会保留。"/>
+    <moqui.basic.LocalizedMessage original="When a look for changes that you asked for ends you get a notice." locale="zh" localized="您请求的更改查找结束时，您会收到通知。"/>
+    <moqui.basic.LocalizedMessage original="It is forgotten." locale="zh" localized="已忘记。"/>
+    <moqui.basic.LocalizedMessage original="Who can see it now" locale="zh" localized="目前谁可以查看"/>
+    <moqui.basic.LocalizedMessage original="Nobody, by a share." locale="zh" localized="没有通过共享获得访问的人。"/>
+    <moqui.basic.LocalizedMessage original="Stop sharing ${target.name} with ${plainName}? ${endText} A file that somebody saved stays with them." locale="zh" localized="停止与 ${plainName} 共享 ${target.name}？${endText} 他人已保存的文件仍由其保留。"/>
+    <moqui.basic.LocalizedMessage original="Share it" locale="zh" localized="共享"/>
+    <moqui.basic.LocalizedMessage original="With whom" locale="zh" localized="与谁共享"/>
+    <moqui.basic.LocalizedMessage original="They can save the files" locale="zh" localized="可以保存文件"/>
+    <moqui.basic.LocalizedMessage original="The last day that they see it. Empty until you end it" locale="zh" localized="对方可查看的最后一天。留空则直到您停止共享"/>
+    <moqui.basic.LocalizedMessage original="What this does" locale="zh" localized="此操作的效果"/>
+    <moqui.basic.LocalizedMessage original="There is nobody here whom you could share it with." locale="zh" localized="这里没有您可以与之共享的人。"/>
+    <moqui.basic.LocalizedMessage original="Somebody who is not here yet comes in as a guest first, and the invitation can name this." locale="zh" localized="尚未加入的人需先成为访客，邀请中可以指明此内容。"/>
+    <moqui.basic.LocalizedMessage original="Invite a guest" locale="zh" localized="邀请访客"/>
+    <moqui.basic.LocalizedMessage original="This share has ended" locale="zh" localized="此共享已结束"/>
+    <moqui.basic.LocalizedMessage original="It is of ${ownerName}" locale="zh" localized="属于 ${ownerName}"/>
+    <moqui.basic.LocalizedMessage original="Give them what a file says of where it was recorded" locale="zh" localized="提供文件中的录制地点信息"/>
+    <moqui.basic.LocalizedMessage original="Show them where photos were taken" locale="zh" localized="向其显示照片的拍摄地点"/>
+    <moqui.basic.LocalizedMessage original="To share with another guest, ask an organizer of the household." locale="zh" localized="如要与其他访客共享，请联系家庭的组织者。"/>
+    <moqui.basic.LocalizedMessage original="To share with a guest, somebody who does not live here, ask an organizer of the household." locale="zh" localized="如要与访客（不住在这里的人）共享，请联系家庭的组织者。"/>
+    <moqui.basic.LocalizedMessage original="All series" locale="zh" localized="所有剧集"/>
+    <moqui.basic.LocalizedMessage original="Films" locale="zh" localized="影片"/>
+    <moqui.basic.LocalizedMessage original="Home videos" locale="zh" localized="家庭视频"/>
+    <moqui.basic.LocalizedMessage original="Videos play in the browser alone." locale="zh" localized="视频只能在浏览器中播放。"/>
+    <moqui.basic.LocalizedMessage original="Go on watching" locale="zh" localized="继续观看"/>
+    <moqui.basic.LocalizedMessage original="Watched" locale="zh" localized="已观看"/>
+    <moqui.basic.LocalizedMessage original="As usual" locale="zh" localized="默认顺序"/>
+    <moqui.basic.LocalizedMessage original="It can be watched in a browser." locale="zh" localized="可以在浏览器中观看。"/>
+    <moqui.basic.LocalizedMessage original="What is said of it can be corrected in a browser." locale="zh" localized="可以在浏览器中更正其信息。"/>
+    <moqui.basic.LocalizedMessage original="I watched it" locale="zh" localized="我已看过"/>
+    <moqui.basic.LocalizedMessage original="Forget where I am" locale="zh" localized="忘记我的进度"/>
+    <moqui.basic.LocalizedMessage original="Previous episode" locale="zh" localized="上一集"/>
+    <moqui.basic.LocalizedMessage original="Next episode" locale="zh" localized="下一集"/>
+    <moqui.basic.LocalizedMessage original="Subtitles" locale="zh" localized="字幕"/>
+    <moqui.basic.LocalizedMessage original="Begins at" locale="zh" localized="开始于"/>
+    <moqui.basic.LocalizedMessage original="{percent}% seen" locale="zh" localized="已看 {percent}%"/>
+    <moqui.basic.LocalizedMessage original="Find a film" locale="zh" localized="查找影片"/>
+    <moqui.basic.LocalizedMessage original="Find a series" locale="zh" localized="查找剧集"/>
+    <moqui.basic.LocalizedMessage original="Find a video" locale="zh" localized="查找视频"/>
+    <moqui.basic.LocalizedMessage original="No video here is like that." locale="zh" localized="这里没有符合条件的视频。"/>
+    <moqui.basic.LocalizedMessage original="There are no videos yet. A library of videos has the films and series that are in its folders." locale="zh" localized="还没有视频。视频媒体库包含其文件夹中的影片和剧集。"/>
+    <moqui.basic.LocalizedMessage original="Keep the converted version" locale="zh" localized="保留转换后的版本"/>
+    <moqui.basic.LocalizedMessage original="This video is not available to you." locale="zh" localized="您无法观看此视频。"/>
+    <moqui.basic.LocalizedMessage original="This series is not available to you." locale="zh" localized="您无法观看此剧集。"/>
+    <moqui.basic.LocalizedMessage original="It counts as watched" locale="zh" localized="已计为看过"/>
+    <moqui.basic.LocalizedMessage original="It begins at the start again" locale="zh" localized="将从头开始"/>
+    <moqui.basic.LocalizedMessage original="Of {title} the version that was made for a browser is kept as a file beside the original. Else it is thrown away some weeks after it was watched last." locale="zh" localized="为浏览器制作的 {title} 版本会作为文件保存在原件旁边。否则会在最后一次观看的几周后删除。"/>
+    <moqui.basic.LocalizedMessage original="It is kept as {name}" locale="zh" localized="已保存为 {name}"/>
+    <moqui.basic.LocalizedMessage original="{name} is a video of its own now" locale="zh" localized="{name} 现在是独立的视频"/>
+    <moqui.basic.LocalizedMessage original="Of an episode. Empty for a film" locale="zh" localized="用于剧集。影片请留空"/>
+    <moqui.basic.LocalizedMessage original="Season" locale="zh" localized="季"/>
+    <moqui.basic.LocalizedMessage original="0 for the specials" locale="zh" localized="特别篇填 0"/>
+    <moqui.basic.LocalizedMessage original="Episode" locale="zh" localized="集"/>
+    <moqui.basic.LocalizedMessage original="2, or 2-3 for two in one" locale="zh" localized="2，或两集合一时填 2-3"/>
+    <moqui.basic.LocalizedMessage original="Correct {count} videos" locale="zh" localized="更正 {count} 个视频"/>
+    <moqui.basic.LocalizedMessage original="Go on with {name}" locale="zh" localized="继续播放 {name}"/>
+    <moqui.basic.LocalizedMessage original="Play {name}" locale="zh" localized="播放 {name}"/>
+    <moqui.basic.LocalizedMessage original="Seasons" locale="zh" localized="季"/>
+    <moqui.basic.LocalizedMessage original="About {title}" locale="zh" localized="关于 {title}"/>
+    <moqui.basic.LocalizedMessage original="Other episodes" locale="zh" localized="其他剧集"/>
+    <moqui.basic.LocalizedMessage original="Chapters" locale="zh" localized="章节"/>
+    <moqui.basic.LocalizedMessage original="Download {name}" locale="zh" localized="下载 {name}"/>
+    <moqui.basic.LocalizedMessage original="Make it a video of its own" locale="zh" localized="使其成为独立的视频"/>
+    <moqui.basic.LocalizedMessage original="Make {name} a video of its own" locale="zh" localized="使 {name} 成为独立的视频"/>
+    <moqui.basic.LocalizedMessage original="Sound: {said}" locale="zh" localized="声音：{said}"/>
+    <moqui.basic.LocalizedMessage original="It was shared to watch, and not to save." locale="zh" localized="仅共享供观看，不能保存。"/>
+    <moqui.basic.LocalizedMessage original="Place in the video" locale="zh" localized="视频中的位置"/>
+    <moqui.basic.LocalizedMessage original="No subtitles" locale="zh" localized="无字幕"/>
+    <moqui.basic.LocalizedMessage original="Very large" locale="zh" localized="特大"/>
+    <moqui.basic.LocalizedMessage original="Shadow" locale="zh" localized="阴影"/>
+    <moqui.basic.LocalizedMessage original="These subtitles could not be read." locale="zh" localized="无法读取这些字幕。"/>
+    <moqui.basic.LocalizedMessage original="Sound {number}" locale="zh" localized="声音 {number}"/>
+    <moqui.basic.LocalizedMessage original="Your browser does not show it apart now." locale="zh" localized="您的浏览器目前无法单独显示它。"/>
+    <moqui.basic.LocalizedMessage original="Video: {title}" locale="zh" localized="视频：{title}"/>
+    <moqui.basic.LocalizedMessage original="Where to begin" locale="zh" localized="从哪里开始"/>
+    <moqui.basic.LocalizedMessage original="Go on from {time}" locale="zh" localized="从 {time} 继续"/>
+    <moqui.basic.LocalizedMessage original="It is over" locale="zh" localized="已结束"/>
+    <moqui.basic.LocalizedMessage original="Next: {name}" locale="zh" localized="下一个：{name}"/>
+    <moqui.basic.LocalizedMessage original="Watch it again" locale="zh" localized="重新观看"/>
+    <moqui.basic.LocalizedMessage original="Back 10 seconds" locale="zh" localized="后退 10 秒"/>
+    <moqui.basic.LocalizedMessage original="Forward 10 seconds" locale="zh" localized="前进 10 秒"/>
+    <moqui.basic.LocalizedMessage original="Size of subtitles" locale="zh" localized="字幕大小"/>
+    <moqui.basic.LocalizedMessage original="Background of subtitles" locale="zh" localized="字幕背景"/>
+    <moqui.basic.LocalizedMessage original="Speed and more" locale="zh" localized="速度及更多"/>
+    <moqui.basic.LocalizedMessage original="Start the next episode by itself" locale="zh" localized="自动播放下一集"/>
+    <moqui.basic.LocalizedMessage original="Download it" locale="zh" localized="下载"/>
+    <moqui.basic.LocalizedMessage original="Background" locale="zh" localized="背景"/>
+    <moqui.basic.LocalizedMessage original="Version {number}" locale="zh" localized="版本 {number}"/>
+    <moqui.basic.LocalizedMessage original="This is a version that was made for this device." locale="zh" localized="这是为此设备制作的版本。"/>
+    <moqui.basic.LocalizedMessage original="A playlist" locale="zh" localized="播放列表"/>
+    <moqui.basic.LocalizedMessage original="A library of music" locale="zh" localized="音乐媒体库"/>
+    <moqui.basic.LocalizedMessage original="Listen to it" locale="zh" localized="收听"/>
+    <moqui.basic.LocalizedMessage original="A bookshelf" locale="zh" localized="书架"/>
+    <moqui.basic.LocalizedMessage original="A library of books" locale="zh" localized="图书媒体库"/>
+    <moqui.basic.LocalizedMessage original="A book" locale="zh" localized="图书"/>
+    <moqui.basic.LocalizedMessage original="A library of videos" locale="zh" localized="视频媒体库"/>
+    <moqui.basic.LocalizedMessage original="A video" locale="zh" localized="视频"/>
+    <moqui.basic.LocalizedMessage original="See what is in it" locale="zh" localized="查看内容"/>
+    <moqui.basic.LocalizedMessage original="Watch it" locale="zh" localized="观看"/>
+    <moqui.basic.LocalizedMessage original="No album was asked for." locale="zh" localized="未指定相册。"/>
+    <moqui.basic.LocalizedMessage original="It may have been changed since. You see it as it is now." locale="zh" localized="此后可能已更改。您看到的是当前的内容。"/>
+    <moqui.basic.LocalizedMessage original="One is out of the album. It stays in its library" locale="zh" localized="已将 1 张移出相册。它仍在所属媒体库中"/>
+    <moqui.basic.LocalizedMessage original="{count} are out of the album. They stay in their libraries" locale="zh" localized="已将 {count} 张移出相册。它们仍在各自的媒体库中"/>
+    <moqui.basic.LocalizedMessage original="Choose {count} at the most to move" locale="zh" localized="最多选择 {count} 项移动"/>
+    <moqui.basic.LocalizedMessage original="One is moved" locale="zh" localized="已移动 1 张"/>
+    <moqui.basic.LocalizedMessage original="{count} are moved" locale="zh" localized="已移动 {count} 张"/>
+    <moqui.basic.LocalizedMessage original="It is the cover of the album" locale="zh" localized="已设为相册封面"/>
+    <moqui.basic.LocalizedMessage original="Delete the album {name}?" locale="zh" localized="删除相册 {name}？"/>
+    <moqui.basic.LocalizedMessage original="Who has it by a share sees it no more. The photos stay in their libraries." locale="zh" localized="通过共享拥有它的人将无法再看到。照片仍在各自的媒体库中。"/>
+    <moqui.basic.LocalizedMessage original="The photos stay in their libraries." locale="zh" localized="照片仍在各自的媒体库中。"/>
+    <moqui.basic.LocalizedMessage original="The album {name} is deleted. For 30 days it can be had back in Albums" locale="zh" localized="相册 {name} 已删除。30 天内可在“相册”中恢复"/>
+    <moqui.basic.LocalizedMessage original="Stop seeing {name}?" locale="zh" localized="不再查看 {name}？"/>
+    <moqui.basic.LocalizedMessage original="It is gone for you until somebody shares it with you again." locale="zh" localized="您将看不到它，直到有人再次与您共享。"/>
+    <moqui.basic.LocalizedMessage original="Stop seeing it" locale="zh" localized="不再查看"/>
+    <moqui.basic.LocalizedMessage original="What is shared with you" locale="zh" localized="与您共享的内容"/>
+    <moqui.basic.LocalizedMessage original="Take out of the album" locale="zh" localized="移出相册"/>
+    <moqui.basic.LocalizedMessage original="Name, words and order" locale="zh" localized="名称、说明和顺序"/>
+    <moqui.basic.LocalizedMessage original="Nothing of Media is shared with you now." locale="zh" localized="目前没有与您共享的媒体内容。"/>
+    <moqui.basic.LocalizedMessage original="Photos, albums and libraries that somebody shares with you are here." locale="zh" localized="他人与您共享的照片、相册和媒体库会显示在这里。"/>
+    <moqui.basic.LocalizedMessage original="Choose the photo that it goes before" locale="zh" localized="选择要放在哪张照片之前"/>
+    <moqui.basic.LocalizedMessage original="Choose the photo that the {count} go before" locale="zh" localized="选择这 {count} 张要放在哪张照片之前"/>
+    <moqui.basic.LocalizedMessage original="Use as the cover" locale="zh" localized="设为封面"/>
+    <moqui.basic.LocalizedMessage original="Move before …" locale="zh" localized="移到……之前"/>
+    <moqui.basic.LocalizedMessage original="Open in Media" locale="zh" localized="在“媒体”中打开"/>
+    <moqui.basic.LocalizedMessage original="The photos stay in their libraries" locale="zh" localized="照片仍在各自的媒体库中"/>
+    <moqui.basic.LocalizedMessage original="No photo or video is in it." locale="zh" localized="其中没有照片或视频。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is in it yet." locale="zh" localized="其中还没有内容。"/>
+    <moqui.basic.LocalizedMessage original="Open the book" locale="zh" localized="打开图书"/>
+    <moqui.basic.LocalizedMessage original="In a browser you can add photos to it, and take them out." locale="zh" localized="在浏览器中，您可以向其中添加照片或将其移出。"/>
+    <moqui.basic.LocalizedMessage original="${asked.inviterName} asks you to be a guest of ${asked.householdName}" locale="zh" localized="${asked.inviterName} 请您成为 ${asked.householdName} 的访客"/>
+    <moqui.basic.LocalizedMessage original="Shared with you: ${asked.thingsText}" locale="zh" localized="与您共享：${asked.thingsText}"/>
+    <moqui.basic.LocalizedMessage original="Somebody who helps you sign in is asked first." locale="zh" localized="会先询问协助您登录的人。"/>
+    <moqui.basic.LocalizedMessage original="Who lives there sees that you are a guest. You can leave at any time. Answer until ${asked.untilText}." locale="zh" localized="住在那里的人会看到您是访客。您可以随时离开。请在 ${asked.untilText} 之前答复。"/>
+    <moqui.basic.LocalizedMessage original="This is not available to you. It may not be shared any more, or it is gone." locale="zh" localized="您无法查看此内容。它可能已停止共享或已不存在。"/>
+    <moqui.basic.LocalizedMessage original="As you arrange it" locale="zh" localized="按您的排列"/>
+    <moqui.basic.LocalizedMessage original="By the day they were taken" locale="zh" localized="按拍摄日期"/>
+    <moqui.basic.LocalizedMessage original="By the day they were added" locale="zh" localized="按添加日期"/>
+    <moqui.basic.LocalizedMessage original="By title" locale="zh" localized="按标题"/>
+    <moqui.basic.LocalizedMessage original="${count} song" locale="zh" localized="${count} 首歌曲"/>
+    <moqui.basic.LocalizedMessage original="${count} songs" locale="zh" localized="${count} 首歌曲"/>
+    <moqui.basic.LocalizedMessage original="${count} book" locale="zh" localized="${count} 本书"/>
+    <moqui.basic.LocalizedMessage original="${count} books" locale="zh" localized="${count} 本书"/>
+    <moqui.basic.LocalizedMessage original="${count} photo or video" locale="zh" localized="${count} 张照片或视频"/>
+    <moqui.basic.LocalizedMessage original="${count} photos and videos" locale="zh" localized="${count} 张照片和视频"/>
+    <moqui.basic.LocalizedMessage original="What is in it, and what is added later, is heard by ${names}" locale="zh" localized="其中的内容以及以后添加的内容，${names} 可以听到"/>
+    <moqui.basic.LocalizedMessage original="What is in it, and what is added later, is seen by ${names}" locale="zh" localized="其中的内容以及以后添加的内容，${names} 可以看到"/>
+    <moqui.basic.LocalizedMessage original="Nothing yet" locale="zh" localized="还没有内容"/>
+    <moqui.basic.LocalizedMessage original="somebody" locale="zh" localized="某人"/>
+    <moqui.basic.LocalizedMessage original="Nobody else hears it" locale="zh" localized="其他人都听不到"/>
+    <moqui.basic.LocalizedMessage original="Nobody else sees it" locale="zh" localized="其他人都看不到"/>
+    <moqui.basic.LocalizedMessage original="It can be had back until ${day}" locale="zh" localized="${day} 之前可以恢复"/>
+    <moqui.basic.LocalizedMessage original="Shared by ${name}" locale="zh" localized="由 ${name} 共享"/>
+    <moqui.basic.LocalizedMessage original="Until ${day}" locale="zh" localized="直到 ${day}"/>
+    <moqui.basic.LocalizedMessage original="Look at what is in it" locale="zh" localized="查看其中的内容"/>
+    <moqui.basic.LocalizedMessage original="Listen to what is in it" locale="zh" localized="收听其中的内容"/>
+    <moqui.basic.LocalizedMessage original="Look, add files, and share single items" locale="zh" localized="查看、添加文件，并共享单个项目"/>
+    <moqui.basic.LocalizedMessage original="Listen, add files, and share single songs" locale="zh" localized="收听、添加文件，并共享单首歌曲"/>
+    <moqui.basic.LocalizedMessage original="Manage it: its folders, and who can see it" locale="zh" localized="管理：其文件夹以及谁可以查看"/>
+    <moqui.basic.LocalizedMessage original="Manage it: its folders, and who can hear it" locale="zh" localized="管理：其文件夹以及谁可以收听"/>
+    <moqui.basic.LocalizedMessage original="Look, and add photos of their own" locale="zh" localized="查看，并添加自己的照片"/>
+    <moqui.basic.LocalizedMessage original="Listen, and add songs of their own" locale="zh" localized="收听，并添加自己的歌曲"/>
+    <moqui.basic.LocalizedMessage original="Look, add, and change the album and who can see it" locale="zh" localized="查看、添加，并更改相册以及谁可以查看"/>
+    <moqui.basic.LocalizedMessage original="Listen, add, and change the playlist and who can hear it" locale="zh" localized="收听、添加，并更改播放列表以及谁可以收听"/>
+    <moqui.basic.LocalizedMessage original="You cannot share this, or it is not there any more." locale="zh" localized="您无法共享此内容，或它已不存在。"/>
+    <moqui.basic.LocalizedMessage original="By its library" locale="zh" localized="通过其媒体库"/>
+    <moqui.basic.LocalizedMessage original="By its album" locale="zh" localized="通过其专辑"/>
+    <moqui.basic.LocalizedMessage original="By a playlist it is in" locale="zh" localized="通过包含它的播放列表"/>
+    <moqui.basic.LocalizedMessage original="By a shelf it is on" locale="zh" localized="通过包含它的书架"/>
+    <moqui.basic.LocalizedMessage original="By an album it is in" locale="zh" localized="通过包含它的相册"/>
+    <moqui.basic.LocalizedMessage original="Does not open for them now" locale="zh" localized="目前无法为其打开"/>
+    <moqui.basic.LocalizedMessage original="They do not see it from their next click on." locale="zh" localized="对方从下一次点击起将看不到它。"/>
+    <moqui.basic.LocalizedMessage original="They do not hear it from their next click on." locale="zh" localized="对方从下一次点击起将听不到它。"/>
+    <moqui.basic.LocalizedMessage original="${what} (files and places of ${count} of the ${total})" locale="zh" localized="${what}（${total} 项中 ${count} 项的文件和地点）"/>
+    <moqui.basic.LocalizedMessage original="${what} (files of ${count} of the ${total})" locale="zh" localized="${what}（${total} 项中 ${count} 项的文件）"/>
+    <moqui.basic.LocalizedMessage original="${what} (places of ${count} of the ${total})" locale="zh" localized="${what}（${total} 项中 ${count} 项的地点）"/>
+    <moqui.basic.LocalizedMessage original="others whom you do not know" locale="zh" localized="您不认识的其他人"/>
+    <moqui.basic.LocalizedMessage original="One photo that you added stays hidden from ${guest}." locale="zh" localized="您添加的 1 张照片对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="One song that you added stays hidden from ${guest}." locale="zh" localized="您添加的 1 首歌曲对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="${count} photos that you added stay hidden from ${guest}." locale="zh" localized="您添加的 ${count} 张照片对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="${count} songs that you added stay hidden from ${guest}." locale="zh" localized="您添加的 ${count} 首歌曲对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="One photo of ${name} stays hidden from ${guest}." locale="zh" localized="${name} 的 1 张照片对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="One song of ${name} stays hidden from ${guest}." locale="zh" localized="${name} 的 1 首歌曲对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="${count} photos of ${name} stay hidden from ${guest}." locale="zh" localized="${name} 的 ${count} 张照片对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="${count} songs of ${name} stay hidden from ${guest}." locale="zh" localized="${name} 的 ${count} 首歌曲对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="Photos of somebody whom you do not know stay hidden from ${guest}." locale="zh" localized="您不认识的人的照片对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="Songs of somebody whom you do not know stay hidden from ${guest}." locale="zh" localized="您不认识的人的歌曲对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="A guest is shown only what may be shared with them by who added it." locale="zh" localized="访客只能看到添加者有权与其共享的内容。"/>
+    <moqui.basic.LocalizedMessage original="In it are photos that ${names} added. They go to ${guest} too." locale="zh" localized="其中有 ${names} 添加的照片。${guest} 也会看到它们。"/>
+    <moqui.basic.LocalizedMessage original="In it are songs that ${names} added. They go to ${guest} too." locale="zh" localized="其中有 ${names} 添加的歌曲。${guest} 也会听到它们。"/>
+    <moqui.basic.LocalizedMessage original="${guest} can see what is in it from your own library." locale="zh" localized="${guest} 可以看到其中来自您自己媒体库的内容。"/>
+    <moqui.basic.LocalizedMessage original="${guest} can hear what is in it from your own library." locale="zh" localized="${guest} 可以听到其中来自您自己媒体库的内容。"/>
+    <moqui.basic.LocalizedMessage original="${text}: ${names}. They open its files in Files, whatever is said here." locale="zh" localized="${text}：${names}。无论此处如何设置，他们都可以在“文件”中打开其文件。"/>
+    <moqui.basic.LocalizedMessage original="There is a link to it in Files, and who has the link opens it." locale="zh" localized="“文件”中有指向它的链接，拥有链接的人可以打开。"/>
+    <moqui.basic.LocalizedMessage original="${name} opens it in Files, by a share made there." locale="zh" localized="${name} 可通过“文件”中的共享打开它。"/>
+    <moqui.basic.LocalizedMessage original="Somebody whom you do not know sees it too. Who manages the library is told who." locale="zh" localized="还有一位您不认识的人可以看到。媒体库的管理者会得知是谁。"/>
+    <moqui.basic.LocalizedMessage original="Somebody whom you do not know hears it too. Who manages the library is told who." locale="zh" localized="还有一位您不认识的人可以听到。媒体库的管理者会得知是谁。"/>
+    <moqui.basic.LocalizedMessage original="an album it is in" locale="zh" localized="包含它的相册"/>
+    <moqui.basic.LocalizedMessage original="the share with everyone in ${householdName}" locale="zh" localized="与 ${householdName} 所有人的共享"/>
+    <moqui.basic.LocalizedMessage original="another share of it" locale="zh" localized="另一项共享"/>
+    <moqui.basic.LocalizedMessage original="A guest sees what is shared with them, and changes nothing" locale="zh" localized="访客只能查看与其共享的内容，不能更改任何内容"/>
+    <moqui.basic.LocalizedMessage original="${name} is asked to be a guest of ${householdName} first. An organizer is told when they agree." locale="zh" localized="会先请 ${name} 成为 ${householdName} 的访客。对方同意时会通知组织者。"/>
+    <moqui.basic.LocalizedMessage original="Then they hear what is in it, and what is added to it later." locale="zh" localized="之后对方可以听到其中的内容以及以后添加的内容。"/>
+    <moqui.basic.LocalizedMessage original="Then they see what is in it, and what is added to it later." locale="zh" localized="之后对方可以看到其中的内容以及以后添加的内容。"/>
+    <moqui.basic.LocalizedMessage original="They can save the files." locale="zh" localized="对方可以保存文件。"/>
+    <moqui.basic.LocalizedMessage original="They cannot save the files." locale="zh" localized="对方不能保存文件。"/>
+    <moqui.basic.LocalizedMessage original="They see where photos were taken." locale="zh" localized="对方可以看到照片的拍摄地点。"/>
+    <moqui.basic.LocalizedMessage original="They do not see where photos were taken." locale="zh" localized="对方看不到照片的拍摄地点。"/>
+    <moqui.basic.LocalizedMessage original="They see everything that is in the library, and all that is added later." locale="zh" localized="对方可以看到媒体库中的所有内容，以及以后添加的所有内容。"/>
+    <moqui.basic.LocalizedMessage original="They hear everything that is in the library, and all that is added later." locale="zh" localized="对方可以听到媒体库中的所有内容，以及以后添加的所有内容。"/>
+    <moqui.basic.LocalizedMessage original="By ${what} they can save the files." locale="zh" localized="通过${what}，对方可以保存文件。"/>
+    <moqui.basic.LocalizedMessage original="By a share of their own ${names} can save the files." locale="zh" localized="通过单独的共享，${names} 可以保存文件。"/>
+    <moqui.basic.LocalizedMessage original="By ${what} they get what a file says of where it was recorded." locale="zh" localized="通过${what}，对方会得到文件中的录制地点信息。"/>
+    <moqui.basic.LocalizedMessage original="By a share of their own ${names} get what a file says of where it was recorded." locale="zh" localized="通过单独的共享，${names} 会得到文件中的录制地点信息。"/>
+    <moqui.basic.LocalizedMessage original="By ${what} they can see where photos were taken." locale="zh" localized="通过${what}，对方可以看到照片的拍摄地点。"/>
+    <moqui.basic.LocalizedMessage original="By a share of their own ${names} can see where photos were taken." locale="zh" localized="通过单独的共享，${names} 可以看到照片的拍摄地点。"/>
+    <moqui.basic.LocalizedMessage original="Everyone in ${householdName} sees it, children too: ${names}. Whoever joins the household later does as well, and its guests do not." locale="zh" localized="${householdName} 的所有人都能看到，包括未成年人：${names}。以后加入家庭的人也能看到，其访客不能。"/>
+    <moqui.basic.LocalizedMessage original="Everyone in ${householdName} hears it, children too: ${names}. Whoever joins the household later does as well, and its guests do not." locale="zh" localized="${householdName} 的所有人都能听到，包括未成年人：${names}。以后加入家庭的人也能听到，其访客不能。"/>
+    <moqui.basic.LocalizedMessage original="${name} is a guest of the household. This share gives them this, and nothing beside it." locale="zh" localized="${name} 是家庭的访客。此共享只提供此内容，不包括其他内容。"/>
+    <moqui.basic.LocalizedMessage original="${name} can see what is in your own library." locale="zh" localized="${name} 可以看到您自己媒体库中的内容。"/>
+    <moqui.basic.LocalizedMessage original="${name} can hear what is in your own library." locale="zh" localized="${name} 可以听到您自己媒体库中的内容。"/>
+    <moqui.basic.LocalizedMessage original="${name} sees it." locale="zh" localized="${name} 可以看到。"/>
+    <moqui.basic.LocalizedMessage original="${name} hears it." locale="zh" localized="${name} 可以听到。"/>
+    <moqui.basic.LocalizedMessage original="It is shared with them already, so no notice tells of this." locale="zh" localized="已与其共享，因此不会发送通知。"/>
+    <moqui.basic.LocalizedMessage original="A notice tells those who have no share of their own that you shared something, and not what it is. While one from you of the last hour is unread, no other is sent." locale="zh" localized="没有单独共享的人会收到通知，告知您共享了内容，但不说明是什么。如您在一小时内发出的通知尚未阅读，则不再发送。"/>
+    <moqui.basic.LocalizedMessage original="A notice tells them that you shared something, and not what it is. While one from you of the last hour is unread, no other is sent." locale="zh" localized="对方会收到通知，告知您共享了内容，但不说明是什么。如您在一小时内发出的通知尚未阅读，则不再发送。"/>
+    <moqui.basic.LocalizedMessage original="They see what is in the album, and what is added to it later, of those who may share it with them." locale="zh" localized="对方可以看到相册中的内容以及以后添加的内容，但仅限有权与其共享的人所添加的。"/>
+    <moqui.basic.LocalizedMessage original="They hear what is in the playlist, and what is added to it later, of those who may share it with them." locale="zh" localized="对方可以听到播放列表中的内容以及以后添加的内容，但仅限有权与其共享的人所添加的。"/>
+    <moqui.basic.LocalizedMessage original="While ${name} has the album, only who may share with them adds photos of their own to it." locale="zh" localized="在 ${name} 拥有该相册期间，只有有权与其共享的人才能向其中添加自己的照片。"/>
+    <moqui.basic.LocalizedMessage original="While ${name} has the playlist, only who may share with them adds songs of their own to it." locale="zh" localized="在 ${name} 拥有该播放列表期间，只有有权与其共享的人才能向其中添加自己的歌曲。"/>
+    <moqui.basic.LocalizedMessage original="They see every photo and video that is in the album, and each that is added later, as long as who added it may share it." locale="zh" localized="对方可以看到相册中的每张照片和每个视频，以及以后添加的，只要添加者有权共享。"/>
+    <moqui.basic.LocalizedMessage original="They hear every song that is in the playlist, and each that is added later, as long as who added it may share it." locale="zh" localized="对方可以听到播放列表中的每首歌曲，以及以后添加的，只要添加者有权共享。"/>
+    <moqui.basic.LocalizedMessage original="What they add, everybody sees who has the album, as long as they may share it. A guest sees it only if they may share with that guest too." locale="zh" localized="对方添加的内容，只要其有权共享，拥有该相册的所有人都能看到。访客只有在对方也有权与其共享时才能看到。"/>
+    <moqui.basic.LocalizedMessage original="What they add, everybody hears who has the playlist, as long as they may share it. A guest hears it only if they may share with that guest too." locale="zh" localized="对方添加的内容，只要其有权共享，拥有该播放列表的所有人都能听到。访客只有在对方也有权与其共享时才能听到。"/>
+    <moqui.basic.LocalizedMessage original="They can save the files, and see where photos were taken." locale="zh" localized="对方可以保存文件，并看到照片的拍摄地点。"/>
+    <moqui.basic.LocalizedMessage original="They can save the files as they are, with all that is written in them." locale="zh" localized="对方可以保存原样的文件，包括其中写入的所有信息。"/>
+    <moqui.basic.LocalizedMessage original="By this share they look at it here, and are offered no file to save. A picture on a screen can always be copied." locale="zh" localized="通过此共享，对方只能在此查看，不能保存文件。屏幕上的图片总是可以被复制的。"/>
+    <moqui.basic.LocalizedMessage original="By this share they listen to it here, and are offered no file to save. What is played can always be recorded." locale="zh" localized="通过此共享，对方只能在此收听，不能保存文件。播放的内容总是可以被录制的。"/>
+    <moqui.basic.LocalizedMessage original="They can save the files as they are, with all that the camera wrote in them." locale="zh" localized="对方可以保存原样的文件，包括相机写入的所有信息。"/>
+    <moqui.basic.LocalizedMessage original="They can save copies. Of photos and videos these do not say where they were taken, nor with which camera." locale="zh" localized="对方可以保存副本。照片和视频的副本不含拍摄地点和所用相机。"/>
+    <moqui.basic.LocalizedMessage original="They can save copies, which do not say where something was recorded." locale="zh" localized="对方可以保存副本，其中不含录制地点。"/>
+    <moqui.basic.LocalizedMessage original="They see where photos were taken, on a map too." locale="zh" localized="对方可以看到照片的拍摄地点，也可在地图上查看。"/>
+    <moqui.basic.LocalizedMessage original="What a file says of where it was recorded, they get too." locale="zh" localized="对方也会得到文件中的录制地点信息。"/>
+    <moqui.basic.LocalizedMessage original="By this share they are not shown where photos were taken, here or on a map." locale="zh" localized="通过此共享，对方在此处和地图上都看不到照片的拍摄地点。"/>
+    <moqui.basic.LocalizedMessage original="By this share they are not told where something was recorded." locale="zh" localized="通过此共享，对方不会得知录制地点。"/>
+    <moqui.basic.LocalizedMessage original="This gives files and places only of what is in libraries that you may add to. The rest they look at." locale="zh" localized="只提供您有权添加内容的媒体库中的文件和地点。其余内容对方只能查看。"/>
+    <moqui.basic.LocalizedMessage original="This gives files and places only of what is in libraries that you may add to. The rest they listen to." locale="zh" localized="只提供您有权添加内容的媒体库中的文件和地点。其余内容对方只能收听。"/>
+    <moqui.basic.LocalizedMessage original="This gives files only of what is in libraries that you may add to. The rest they look at." locale="zh" localized="只提供您有权添加内容的媒体库中的文件。其余内容对方只能查看。"/>
+    <moqui.basic.LocalizedMessage original="This gives files only of what is in libraries that you may add to. The rest they listen to." locale="zh" localized="只提供您有权添加内容的媒体库中的文件。其余内容对方只能收听。"/>
+    <moqui.basic.LocalizedMessage original="This shows places only of what is in libraries that you may add to." locale="zh" localized="只显示您有权添加内容的媒体库中的地点。"/>
+    <moqui.basic.LocalizedMessage original="This tells places only of what is in libraries that you may add to." locale="zh" localized="只告知您有权添加内容的媒体库中的地点。"/>
+    <moqui.basic.LocalizedMessage original="In the album now these are ${count} of ${total}." locale="zh" localized="相册中目前有 ${count} / ${total} 项。"/>
+    <moqui.basic.LocalizedMessage original="In the playlist now these are ${count} of ${total}." locale="zh" localized="播放列表中目前有 ${count} / ${total} 项。"/>
+    <moqui.basic.LocalizedMessage original="PDF and EPUB files are given as they are, with what is written in them, as the names of who made them." locale="zh" localized="PDF 和 EPUB 文件按原样提供，包括其中写入的信息，例如制作者的姓名。"/>
+    <moqui.basic.LocalizedMessage original="By this share videos and music do not play for them, as this server has no media helper that can take the place out of the file." locale="zh" localized="通过此共享，对方无法播放视频和音乐，因为此服务器没有能从文件中去除地点的媒体辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="By this share songs do not play for them, as this server has no media helper that can take what else a file may say out of it." locale="zh" localized="通过此共享，对方无法播放歌曲，因为此服务器没有能从文件中去除其他信息的媒体辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="By this share it does not play for them, as this server has no media helper that can take the place out of the file." locale="zh" localized="通过此共享，对方无法播放，因为此服务器没有能从文件中去除地点的媒体辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="A video from a library that you may not add to does not play for them by this share, as this server has no media helper that can take the place out of the file." locale="zh" localized="对于您无权添加内容的媒体库中的视频，对方无法通过此共享播放，因为此服务器没有能从文件中去除地点的媒体辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="A song from a library that you may not add to does not play for them by this share, as this server has no media helper that can take what else a file may say out of it." locale="zh" localized="对于您无权添加内容的媒体库中的歌曲，对方无法通过此共享播放，因为此服务器没有能从文件中去除其他信息的媒体辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="By this share videos do not play for them, as this server has no media helper that can take the place out of the file." locale="zh" localized="通过此共享，对方无法播放视频，因为此服务器没有能从文件中去除地点的媒体辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="It ends by itself after ${day}." locale="zh" localized="${day} 之后自动结束。"/>
+    <moqui.basic.LocalizedMessage original="It goes on until you end it, or your household trusts theirs no more." locale="zh" localized="会一直持续，直到您停止，或您的家庭不再信任对方的家庭。"/>
+    <moqui.basic.LocalizedMessage original="It goes on until you end it." locale="zh" localized="会一直持续，直到您停止。"/>
+    <moqui.basic.LocalizedMessage original="When it ends, they see it by this share no more, from their next click on." locale="zh" localized="结束后，对方从下一次点击起无法再通过此共享看到它。"/>
+    <moqui.basic.LocalizedMessage original="When it ends, they hear it by this share no more, from their next click on." locale="zh" localized="结束后，对方从下一次点击起无法再通过此共享听到它。"/>
+    <moqui.basic.LocalizedMessage original="They have it still by ${what}." locale="zh" localized="对方仍可通过${what}访问。"/>
+    <moqui.basic.LocalizedMessage original="${names} can hear it still, by a share of their own." locale="zh" localized="${names} 仍可通过单独的共享听到。"/>
+    <moqui.basic.LocalizedMessage original="${names} can see it still, by a share of their own." locale="zh" localized="${names} 仍可通过单独的共享看到。"/>
+    <moqui.basic.LocalizedMessage original="A file that somebody saved stays with them, and what a browser has shown may stay in it for a day." locale="zh" localized="他人已保存的文件仍由其保留，浏览器显示过的内容可能在其中保留一天。"/>
+    <moqui.basic.LocalizedMessage original="It is shared" locale="zh" localized="已共享"/>
+    <moqui.basic.LocalizedMessage original="${count} episode" locale="zh" localized="${count} 集"/>
+    <moqui.basic.LocalizedMessage original="${count} episodes" locale="zh" localized="${count} 集"/>
+    <moqui.basic.LocalizedMessage original="Film" locale="zh" localized="影片"/>
+    <moqui.basic.LocalizedMessage original="Your playlist" locale="zh" localized="您的播放列表"/>
+    <moqui.basic.LocalizedMessage original="Playlist from ${name}" locale="zh" localized="来自 ${name} 的播放列表"/>
+    <moqui.basic.LocalizedMessage original="Your bookshelf" locale="zh" localized="您的书架"/>
+    <moqui.basic.LocalizedMessage original="Bookshelf from ${name}" locale="zh" localized="来自 ${name} 的书架"/>
+    <moqui.basic.LocalizedMessage original="Your album" locale="zh" localized="您的相册"/>
+    <moqui.basic.LocalizedMessage original="Album from ${name}" locale="zh" localized="来自 ${name} 的相册"/>
+    <moqui.basic.LocalizedMessage original="Look, and add books of their own" locale="zh" localized="查看，并添加自己的图书"/>
+    <moqui.basic.LocalizedMessage original="Look, add, and change the shelf and who can see it" locale="zh" localized="查看、添加，并更改书架以及谁可以查看"/>
+    <moqui.basic.LocalizedMessage original="One book that you added stays hidden from ${guest}." locale="zh" localized="您添加的 1 本书对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="${count} books that you added stay hidden from ${guest}." locale="zh" localized="您添加的 ${count} 本书对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="One book of ${name} stays hidden from ${guest}." locale="zh" localized="${name} 的 1 本书对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="${count} books of ${name} stay hidden from ${guest}." locale="zh" localized="${name} 的 ${count} 本书对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="Books of somebody whom you do not know stay hidden from ${guest}." locale="zh" localized="您不认识的人的图书对 ${guest} 保持隐藏。"/>
+    <moqui.basic.LocalizedMessage original="In it are books that ${names} added. They go to ${guest} too." locale="zh" localized="其中有 ${names} 添加的图书。${guest} 也会看到它们。"/>
+    <moqui.basic.LocalizedMessage original="They see what is on the shelf, and what is added to it later, of those who may share it with them." locale="zh" localized="对方可以看到书架上的内容以及以后添加的内容，但仅限有权与其共享的人所添加的。"/>
+    <moqui.basic.LocalizedMessage original="While ${name} has the shelf, only who may share with them adds books of their own to it." locale="zh" localized="在 ${name} 拥有该书架期间，只有有权与其共享的人才能向其中添加自己的图书。"/>
+    <moqui.basic.LocalizedMessage original="They see every book that is on the shelf, and each that is added later, as long as who added it may share it." locale="zh" localized="对方可以看到书架上的每本书，以及以后添加的，只要添加者有权共享。"/>
+    <moqui.basic.LocalizedMessage original="What they add, everybody sees who has the shelf, as long as they may share it. A guest sees it only if they may share with that guest too." locale="zh" localized="对方添加的内容，只要其有权共享，拥有该书架的所有人都能看到。访客只有在对方也有权与其共享时才能看到。"/>
+    <moqui.basic.LocalizedMessage original="By this share they read here, and are offered no file to save. What is on a screen can always be copied." locale="zh" localized="通过此共享，对方只能在此阅读，不能保存文件。屏幕上的内容总是可以被复制的。"/>
+    <moqui.basic.LocalizedMessage original="This gives files only of what is in libraries that you may add to. The rest they read here." locale="zh" localized="只提供您有权添加内容的媒体库中的文件。其余内容对方只能在此阅读。"/>
+    <moqui.basic.LocalizedMessage original="On the shelf now these are ${count} of ${total}." locale="zh" localized="书架上目前有 ${count} / ${total} 项。"/>
+    <moqui.basic.LocalizedMessage original="Nobody is told what they read, nor are they told what you read." locale="zh" localized="不会告知任何人对方阅读了什么，也不会告知对方您阅读了什么。"/>
+    <moqui.basic.LocalizedMessage original="Arabic" locale="zh" localized="阿拉伯语"/>
+    <moqui.basic.LocalizedMessage original="Czech" locale="zh" localized="捷克语"/>
+    <moqui.basic.LocalizedMessage original="Danish" locale="zh" localized="丹麦语"/>
+    <moqui.basic.LocalizedMessage original="German" locale="zh" localized="德语"/>
+    <moqui.basic.LocalizedMessage original="Greek" locale="zh" localized="希腊语"/>
+    <moqui.basic.LocalizedMessage original="English" locale="zh" localized="英语"/>
+    <moqui.basic.LocalizedMessage original="Spanish" locale="zh" localized="西班牙语"/>
+    <moqui.basic.LocalizedMessage original="Finnish" locale="zh" localized="芬兰语"/>
+    <moqui.basic.LocalizedMessage original="French" locale="zh" localized="法语"/>
+    <moqui.basic.LocalizedMessage original="Hebrew" locale="zh" localized="希伯来语"/>
+    <moqui.basic.LocalizedMessage original="Hindi" locale="zh" localized="印地语"/>
+    <moqui.basic.LocalizedMessage original="Hungarian" locale="zh" localized="匈牙利语"/>
+    <moqui.basic.LocalizedMessage original="Italian" locale="zh" localized="意大利语"/>
+    <moqui.basic.LocalizedMessage original="Japanese" locale="zh" localized="日语"/>
+    <moqui.basic.LocalizedMessage original="Korean" locale="zh" localized="韩语"/>
+    <moqui.basic.LocalizedMessage original="Latin" locale="zh" localized="拉丁语"/>
+    <moqui.basic.LocalizedMessage original="Dutch" locale="zh" localized="荷兰语"/>
+    <moqui.basic.LocalizedMessage original="Norwegian" locale="zh" localized="挪威语"/>
+    <moqui.basic.LocalizedMessage original="Polish" locale="zh" localized="波兰语"/>
+    <moqui.basic.LocalizedMessage original="Portuguese" locale="zh" localized="葡萄牙语"/>
+    <moqui.basic.LocalizedMessage original="Romanian" locale="zh" localized="罗马尼亚语"/>
+    <moqui.basic.LocalizedMessage original="Russian" locale="zh" localized="俄语"/>
+    <moqui.basic.LocalizedMessage original="Swedish" locale="zh" localized="瑞典语"/>
+    <moqui.basic.LocalizedMessage original="Turkish" locale="zh" localized="土耳其语"/>
+    <moqui.basic.LocalizedMessage original="Ukrainian" locale="zh" localized="乌克兰语"/>
+    <moqui.basic.LocalizedMessage original="Chinese" locale="zh" localized="中文"/>
+    <moqui.basic.LocalizedMessage original="Begun" locale="zh" localized="已开始"/>
+    <moqui.basic.LocalizedMessage original="${percent}% read" locale="zh" localized="已读 ${percent}%"/>
+    <moqui.basic.LocalizedMessage original="${series}, book ${number}" locale="zh" localized="${series}，第 ${number} 册"/>
+    <moqui.basic.LocalizedMessage original="Unknown author" locale="zh" localized="未知作者"/>
+    <moqui.basic.LocalizedMessage original="Its file is not there." locale="zh" localized="其文件不存在。"/>
+    <moqui.basic.LocalizedMessage original="Its file could not be read." locale="zh" localized="无法读取其文件。"/>
+    <moqui.basic.LocalizedMessage original="By ${name}" locale="zh" localized="作者：${name}"/>
+    <moqui.basic.LocalizedMessage original="Next in the series: ${title}" locale="zh" localized="系列中的下一册：${title}"/>
+    <moqui.basic.LocalizedMessage original="Go on reading" locale="zh" localized="继续阅读"/>
+    <moqui.basic.LocalizedMessage original="Audiobook" locale="zh" localized="有声书"/>
+    <moqui.basic.LocalizedMessage original="Read (${kind})" locale="zh" localized="阅读（${kind}）"/>
+    <moqui.basic.LocalizedMessage original="${count} page" locale="zh" localized="${count} 页"/>
+    <moqui.basic.LocalizedMessage original="${count} pages" locale="zh" localized="${count} 页"/>
+    <moqui.basic.LocalizedMessage original="Finished on ${day}" locale="zh" localized="${day} 读完"/>
+    <moqui.basic.LocalizedMessage original="You are at ${place}" locale="zh" localized="您的进度：${place}"/>
+    <moqui.basic.LocalizedMessage original="The first ${count} of them are shown." locale="zh" localized="仅显示前 ${count} 项。"/>
+    <moqui.basic.LocalizedMessage original="${title}, by ${name}" locale="zh" localized="${title}，${name}"/>
+    <moqui.basic.LocalizedMessage original="Highlight" locale="zh" localized="高亮"/>
+    <moqui.basic.LocalizedMessage original="Books that you do not see any more" locale="zh" localized="您已无法查看的图书"/>
+    <moqui.basic.LocalizedMessage original="My bookmarks and notes" locale="zh" localized="我的书签和备注"/>
+    <moqui.basic.LocalizedMessage original="There is nothing yet." locale="zh" localized="还没有内容。"/>
+    <moqui.basic.LocalizedMessage original="A PDF is read in the browser." locale="zh" localized="PDF 需在浏览器中阅读。"/>
+    <moqui.basic.LocalizedMessage original="Photos and family videos" locale="zh" localized="照片和家庭视频"/>
+    <moqui.basic.LocalizedMessage original="${count} album or song" locale="zh" localized="${count} 张专辑或歌曲"/>
+    <moqui.basic.LocalizedMessage original="${count} albums and songs" locale="zh" localized="${count} 张专辑和歌曲"/>
+    <moqui.basic.LocalizedMessage original="Films and videos" locale="zh" localized="影片和视频"/>
+    <moqui.basic.LocalizedMessage original="${count} video" locale="zh" localized="${count} 个视频"/>
+    <moqui.basic.LocalizedMessage original="${count} videos" locale="zh" localized="${count} 个视频"/>
+    <moqui.basic.LocalizedMessage original="Books and audiobooks" locale="zh" localized="图书和有声书"/>
+    <moqui.basic.LocalizedMessage original="Some of everything" locale="zh" localized="各类内容"/>
+    <moqui.basic.LocalizedMessage original="${count} item" locale="zh" localized="${count} 项"/>
+    <moqui.basic.LocalizedMessage original="${count} items" locale="zh" localized="${count} 项"/>
+    <moqui.basic.LocalizedMessage original="You can look" locale="zh" localized="您可以查看"/>
+    <moqui.basic.LocalizedMessage original="You can add files" locale="zh" localized="您可以添加文件"/>
+    <moqui.basic.LocalizedMessage original="You manage it" locale="zh" localized="由您管理"/>
+    <moqui.basic.LocalizedMessage original="${count} folder is not available" locale="zh" localized="${count} 个文件夹不可用"/>
+    <moqui.basic.LocalizedMessage original="${count} folders are not available" locale="zh" localized="${count} 个文件夹不可用"/>
+    <moqui.basic.LocalizedMessage original="${count} folder is not connected any more" locale="zh" localized="${count} 个文件夹已断开"/>
+    <moqui.basic.LocalizedMessage original="${count} folders are not connected any more" locale="zh" localized="${count} 个文件夹已断开"/>
+    <moqui.basic.LocalizedMessage original="${count} file was not found" locale="zh" localized="${count} 个文件未找到"/>
+    <moqui.basic.LocalizedMessage original="${count} files were not found" locale="zh" localized="${count} 个文件未找到"/>
+    <moqui.basic.LocalizedMessage original="${count} new file needs an answer" locale="zh" localized="${count} 个新文件需要答复"/>
+    <moqui.basic.LocalizedMessage original="${count} new files need an answer" locale="zh" localized="${count} 个新文件需要答复"/>
+    <moqui.basic.LocalizedMessage original="${count} file or folder could not be read" locale="zh" localized="${count} 个文件或文件夹无法读取"/>
+    <moqui.basic.LocalizedMessage original="${count} files and folders could not be read" locale="zh" localized="${count} 个文件和文件夹无法读取"/>
+    <moqui.basic.LocalizedMessage original="The household's##Whose" locale="zh" localized="家庭的"/>
+    <moqui.basic.LocalizedMessage original="Closed ${day}. Until ${until} it can be opened again" locale="zh" localized="${day} 关闭。${until} 之前可以重新打开"/>
+    <moqui.basic.LocalizedMessage original="In HOME" locale="zh" localized="在 HOME 中"/>
+    <moqui.basic.LocalizedMessage original="Kept in this server's database, and in its backup. Earlier versions of a file are kept." locale="zh" localized="保存在此服务器的数据库及其备份中。会保留文件的早期版本。"/>
+    <moqui.basic.LocalizedMessage original="In HOME, with full history" locale="zh" localized="在 HOME 中，带完整历史"/>
+    <moqui.basic.LocalizedMessage original="Kept in this server's database, and in its backup. What is removed stays in its history and goes on taking room." locale="zh" localized="保存在此服务器的数据库及其备份中。移除的内容仍保留在历史中并继续占用空间。"/>
+    <moqui.basic.LocalizedMessage original="On this server's disk, with full history" locale="zh" localized="在此服务器的磁盘上，带完整历史"/>
+    <moqui.basic.LocalizedMessage original="The files are on this server's disk, large ones too. That disk needs a backup of its own. What is removed stays in its history and goes on taking room." locale="zh" localized="文件（包括大文件）位于此服务器的磁盘上。该磁盘需要单独备份。移除的内容仍保留在历史中并继续占用空间。"/>
+    <moqui.basic.LocalizedMessage original="The files stay where they are, on a disk of this server. That disk needs a backup of its own." locale="zh" localized="文件保留在原处，即此服务器的磁盘上。该磁盘需要单独备份。"/>
+    <moqui.basic.LocalizedMessage original="The files stay where they are in Files, and are in the backup of this server's database." locale="zh" localized="文件保留在“文件”中的原处，并包含在此服务器数据库的备份中。"/>
+    <moqui.basic.LocalizedMessage original="Offered storage" locale="zh" localized="提供的存储"/>
+    <moqui.basic.LocalizedMessage original="The files of ${name}" locale="zh" localized="${name} 的文件"/>
+    <moqui.basic.LocalizedMessage original="Every ${count} minutes" locale="zh" localized="每 ${count} 分钟"/>
+    <moqui.basic.LocalizedMessage original="Disconnected on ${day}. ${why}." locale="zh" localized="${day} 断开。${why}。"/>
+    <moqui.basic.LocalizedMessage original="Disconnected on ${day} by ${name}." locale="zh" localized="由 ${name} 于 ${day} 断开。"/>
+    <moqui.basic.LocalizedMessage original="Disconnected on ${day}." locale="zh" localized="${day} 断开。"/>
+    <moqui.basic.LocalizedMessage original="The library lists ${count} item of it still, which cannot be opened." locale="zh" localized="媒体库仍列出其中的 ${count} 项，但无法打开。"/>
+    <moqui.basic.LocalizedMessage original="The library lists ${count} items of it still, which cannot be opened." locale="zh" localized="媒体库仍列出其中的 ${count} 项，但无法打开。"/>
+    <moqui.basic.LocalizedMessage original="Until ${day} it can be connected again with all that the library knew of it." locale="zh" localized="${day} 之前可以重新连接，并恢复媒体库中的所有相关记录。"/>
+    <moqui.basic.LocalizedMessage original="It waits for its turn, with ${count} folder of this server before it." locale="zh" localized="正在排队，前面还有此服务器的 ${count} 个文件夹。"/>
+    <moqui.basic.LocalizedMessage original="It waits for its turn, with ${count} folders of this server before it." locale="zh" localized="正在排队，前面还有此服务器的 ${count} 个文件夹。"/>
+    <moqui.basic.LocalizedMessage original="It is the next one to be looked through." locale="zh" localized="下一个就会检查它。"/>
+    <moqui.basic.LocalizedMessage original="Nobody looks for changes in it. Its files are there as before." locale="zh" localized="不会查找其中的更改。其文件保持原样。"/>
+    <moqui.basic.LocalizedMessage original="Looking for changes" locale="zh" localized="正在查找更改"/>
+    <moqui.basic.LocalizedMessage original="${count} file so far" locale="zh" localized="目前 ${count} 个文件"/>
+    <moqui.basic.LocalizedMessage original="${count} files so far" locale="zh" localized="目前 ${count} 个文件"/>
+    <moqui.basic.LocalizedMessage original="${count} file" locale="zh" localized="${count} 个文件"/>
+    <moqui.basic.LocalizedMessage original="No files yet" locale="zh" localized="还没有文件"/>
+    <moqui.basic.LocalizedMessage original="Looked through ${when}" locale="zh" localized="${when} 检查过"/>
+    <moqui.basic.LocalizedMessage original="Files can be added here" locale="zh" localized="可以在此添加文件"/>
+    <moqui.basic.LocalizedMessage original="Files are only read here" locale="zh" localized="此处的文件只读"/>
+    <moqui.basic.LocalizedMessage original="Offered until ${day}" locale="zh" localized="提供至 ${day}"/>
+    <moqui.basic.LocalizedMessage original="Can add files" locale="zh" localized="可以添加文件"/>
+    <moqui.basic.LocalizedMessage original="Manages it" locale="zh" localized="管理"/>
+    <moqui.basic.LocalizedMessage original="Can look, and not save the files" locale="zh" localized="可以查看，不能保存文件"/>
+    <moqui.basic.LocalizedMessage original="Can listen, and not save the files" locale="zh" localized="可以收听，不能保存文件"/>
+    <moqui.basic.LocalizedMessage original="Can look, and save the files" locale="zh" localized="可以查看并保存文件"/>
+    <moqui.basic.LocalizedMessage original="Can listen, and save the files" locale="zh" localized="可以收听并保存文件"/>
+    <moqui.basic.LocalizedMessage original="Can look, and save copies that do not say where they were made" locale="zh" localized="可以查看，并保存不含拍摄或录制地点的副本"/>
+    <moqui.basic.LocalizedMessage original="Can listen, and save copies that do not say where they were made" locale="zh" localized="可以收听，并保存不含拍摄或录制地点的副本"/>
+    <moqui.basic.LocalizedMessage original="They have films and music without the place, which this server's media helper takes out." locale="zh" localized="他们得到的影片和音乐不含地点，由此服务器的媒体辅助程序去除。"/>
+    <moqui.basic.LocalizedMessage original="Media is not turned on for ${names}, who opens it under Today, Shared with you." locale="zh" localized="${names} 未开启“媒体”，可在“今天”的“共享给您”中打开。"/>
+    <moqui.basic.LocalizedMessage original="Media is not turned on for ${names}, who open it under Today, Shared with you." locale="zh" localized="${names} 未开启“媒体”，可在“今天”的“共享给您”中打开。"/>
+    <moqui.basic.LocalizedMessage original="Whether ${name} can open it is for their own household to decide." locale="zh" localized="${name} 能否打开由其自己的家庭决定。"/>
+    <moqui.basic.LocalizedMessage original="${names} and ${last}" locale="zh" localized="${names}和${last}"/>
+    <moqui.basic.LocalizedMessage original="${name} (guest)" locale="zh" localized="${name}（访客）"/>
+    <moqui.basic.LocalizedMessage original="${name} (child)" locale="zh" localized="${name}（未成年人）"/>
+    <moqui.basic.LocalizedMessage original="everyone in the household" locale="zh" localized="家庭的所有人"/>
+    <moqui.basic.LocalizedMessage original="${name} sees it still, by another share" locale="zh" localized="${name} 仍可通过另一项共享看到"/>
+    <moqui.basic.LocalizedMessage original="${name} sees it still, as everyone in ${group} does" locale="zh" localized="${name} 仍可看到，与 ${group} 的所有人一样"/>
+    <moqui.basic.LocalizedMessage original="${names} see it still, by a share of their own" locale="zh" localized="${names} 仍可通过单独的共享看到"/>
+    <moqui.basic.LocalizedMessage original="People of the drive ${driveName} open its files in Files still" locale="zh" localized="网盘 ${driveName} 的成员仍可在“文件”中打开其文件"/>
+    <moqui.basic.LocalizedMessage original="Who has the link to ${path} in Files opens that still" locale="zh" localized="在“文件”中拥有 ${path} 链接的人仍可打开"/>
+    <moqui.basic.LocalizedMessage original="${name} opens ${path} in Files still" locale="zh" localized="${name} 仍可在“文件”中打开 ${path}"/>
+    <moqui.basic.LocalizedMessage original="${text}: ${names}. They open its files in Files, whatever the library says." locale="zh" localized="${text}：${names}。无论媒体库如何设置，他们都可以在“文件”中打开其文件。"/>
+    <moqui.basic.LocalizedMessage original="Shared in Files by a link: ${path}. ${name} opens it." locale="zh" localized="在“文件”中通过链接共享：${path}。${name} 可以打开。"/>
+    <moqui.basic.LocalizedMessage original="Shared in Files: ${path}, with ${name}." locale="zh" localized="在“文件”中共享：${path}，与 ${name}。"/>
+    <moqui.basic.LocalizedMessage original="The children of the household see it too. Its guests do not." locale="zh" localized="家庭的未成年人也能看到。其访客不能。"/>
+    <moqui.basic.LocalizedMessage original="The guests of the household do not see it by this." locale="zh" localized="家庭的访客不会因此看到。"/>
+    <moqui.basic.LocalizedMessage original="Who sees it is shown where photos, films and recordings were made." locale="zh" localized="可查看的人能看到照片、影片和录音的拍摄或录制地点。"/>
+    <moqui.basic.LocalizedMessage original="Who sees it is shown where photos, films and recordings were made, but for a share that says otherwise." locale="zh" localized="可查看的人能看到照片、影片和录音的拍摄或录制地点，除非某项共享另有规定。"/>
+    <moqui.basic.LocalizedMessage original="Who can only look is not shown where photos, films and recordings were made." locale="zh" localized="只能查看的人看不到照片、影片和录音的拍摄或录制地点。"/>
+    <moqui.basic.LocalizedMessage original="Who may save a file and see where it was taken opens it by its address in Files too, and no file beside it." locale="zh" localized="可以保存文件并看到其拍摄地点的人，也可以通过其网址在“文件”中打开它，但不能打开旁边的文件。"/>
+    <moqui.basic.LocalizedMessage original="A folder that is connected opens the files that are in the library to all who see the library, and not the folder itself or any other file in it." locale="zh" localized="连接的文件夹会向可查看媒体库的所有人开放已在媒体库中的文件，但不开放文件夹本身或其中的其他文件。"/>
+    <moqui.basic.LocalizedMessage original="An organizer who is not in this list does not see the library." locale="zh" localized="不在此列表中的组织者看不到该媒体库。"/>
+    <moqui.basic.LocalizedMessage original="${count} new file is being read. Its picture and details come by themselves." locale="zh" localized="正在读取 ${count} 个新文件。其图片和详情会自动显示。"/>
+    <moqui.basic.LocalizedMessage original="${count} new files are being read. Their pictures and details come by themselves." locale="zh" localized="正在读取 ${count} 个新文件。其图片和详情会自动显示。"/>
+    <moqui.basic.LocalizedMessage original="Of ${count} video or sound file only the name is known: this server has no media helper to read more." locale="zh" localized="有 ${count} 个视频或声音文件仅知道名称：此服务器没有可读取更多信息的媒体辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="Of ${count} video and sound files only the names are known: this server has no media helper to read more." locale="zh" localized="有 ${count} 个视频和声音文件仅知道名称：此服务器没有可读取更多信息的媒体辅助程序。"/>
+    <moqui.basic.LocalizedMessage original="Not found since ${day}" locale="zh" localized="自 ${day} 起未找到"/>
+    <moqui.basic.LocalizedMessage original="Others have one of them by a share. If they are the same, they have both files." locale="zh" localized="他人通过共享拥有其中之一。如果它们相同，他人将拥有这两个文件。"/>
+    <moqui.basic.LocalizedMessage original="Tried again on ${day}" locale="zh" localized="将于 ${day} 重试"/>
+    <moqui.basic.LocalizedMessage original="Tried again when the file changes" locale="zh" localized="文件更改后重试"/>
+    <moqui.basic.LocalizedMessage original="The folder itself" locale="zh" localized="文件夹本身"/>
+    <moqui.basic.LocalizedMessage original="It could not be read" locale="zh" localized="无法读取"/>
+    <moqui.basic.LocalizedMessage original="Only the first ${count} of each kind are listed. Answer them, and the next ones show." locale="zh" localized="每类仅列出前 ${count} 项。答复后会显示后面的项。"/>
+    <moqui.basic.LocalizedMessage original="Taken out on ${day}" locale="zh" localized="${day} 移出"/>
+    <moqui.basic.LocalizedMessage original="Its file is not there now. Put back, it is listed as not found." locale="zh" localized="其文件目前不存在。放回后会列为未找到。"/>
+    <moqui.basic.LocalizedMessage original="In the trash since ${day}, by ${name}" locale="zh" localized="由 ${name} 于 ${day} 放入回收站"/>
+    <moqui.basic.LocalizedMessage original="In the trash since ${day}" locale="zh" localized="${day} 起在回收站中"/>
+    <moqui.basic.LocalizedMessage original="Until ${day}, then it is deleted" locale="zh" localized="保留至 ${day}，之后删除"/>
+    <moqui.basic.LocalizedMessage original="Until somebody deletes it" locale="zh" localized="直到有人将其删除"/>
+    <moqui.basic.LocalizedMessage original="Another file is where it was, so it cannot be put back now." locale="zh" localized="原位置现有另一个文件，因此目前无法还原。"/>
+    <moqui.basic.LocalizedMessage original="Its small pictures and everybody's place in it go too, and nothing brings those back. The history of the storage keeps the file, and goes on taking room." locale="zh" localized="其小图片和每个人的进度也会一并删除，且无法恢复。存储的历史会保留该文件，并继续占用空间。"/>
+    <moqui.basic.LocalizedMessage original="The file, its small pictures and everybody's place in it go too, and nothing brings them back." locale="zh" localized="该文件、其小图片和每个人的进度都会一并删除，且无法恢复。"/>
+    <moqui.basic.LocalizedMessage original="Only the latest ${count} of each are listed." locale="zh" localized="每类仅列出最近的 ${count} 项。"/>
+    <moqui.basic.LocalizedMessage original="In ${name}, offered by who runs this server" locale="zh" localized="在此服务器管理者提供的 ${name} 中"/>
+    <moqui.basic.LocalizedMessage original="HOME only reads it: nothing is added to it or taken out." locale="zh" localized="HOME 只读取它：不会添加或移除任何内容。"/>
+    <moqui.basic.LocalizedMessage original="In a folder of ${name}, in Files" locale="zh" localized="在“文件”中 ${name} 的文件夹里"/>
+    <moqui.basic.LocalizedMessage original="In a new folder of My files" locale="zh" localized="在“我的文件”的新文件夹中"/>
+    <moqui.basic.LocalizedMessage original="Kept in this server's database, and in its backup. The files count toward the room that your files may take." locale="zh" localized="保存在此服务器的数据库及其备份中。这些文件计入您的文件可用空间。"/>
+    <moqui.basic.LocalizedMessage original="Choose where the files are kept" locale="zh" localized="请选择文件的保存位置"/>
+    <moqui.basic.LocalizedMessage original="That folder is not there" locale="zh" localized="该文件夹不存在"/>
+    <moqui.basic.LocalizedMessage original="Only the first 200 folders are listed." locale="zh" localized="仅列出前 200 个文件夹。"/>
+    <moqui.basic.LocalizedMessage original="Also open to people of the drive ${driveName}: ${names}. They open its files in Files, whatever the library says." locale="zh" localized="也向网盘 ${driveName} 的成员开放：${names}。无论媒体库如何设置，他们都可以在“文件”中打开其文件。"/>
+    <moqui.basic.LocalizedMessage original="Everyone in ${householdName}, children too" locale="zh" localized="${householdName} 的所有人，包括未成年人"/>
+    <moqui.basic.LocalizedMessage original="Only you, until you share it" locale="zh" localized="仅您自己，直到您共享"/>
+    <moqui.basic.LocalizedMessage original="Where things were made" locale="zh" localized="拍摄或录制地点"/>
+    <moqui.basic.LocalizedMessage original="Shown to all who see it" locale="zh" localized="向所有可查看的人显示"/>
+    <moqui.basic.LocalizedMessage original="Not shown to who can only look" locale="zh" localized="不向只能查看的人显示"/>
+    <moqui.basic.LocalizedMessage original="Its folder is not on this server now" locale="zh" localized="其文件夹目前不在此服务器上"/>
+    <moqui.basic.LocalizedMessage original="${used} used, ${free} left of ${most}" locale="zh" localized="已用 ${used}，剩余 ${free}，共 ${most}"/>
+    <moqui.basic.LocalizedMessage original="Its size is not known" locale="zh" localized="大小未知"/>
+    <moqui.basic.LocalizedMessage original="This server only reads it" locale="zh" localized="此服务器只读取它"/>
+    <moqui.basic.LocalizedMessage original="This server may write to it" locale="zh" localized="此服务器可以写入"/>
+    <moqui.basic.LocalizedMessage original="Not all of it is found" locale="zh" localized="未能全部找到"/>
+    <moqui.basic.LocalizedMessage original="Somebody has a drive there now, so the household has nothing by this offer" locale="zh" localized="现在有人的网盘位于那里，因此家庭无法从中获得任何内容"/>
+    <moqui.basic.LocalizedMessage original="The household may add files and take them out" locale="zh" localized="家庭可以添加和移除文件"/>
+    <moqui.basic.LocalizedMessage original="Up to ${most}. How much it holds now is not known: it was not counted in time." locale="zh" localized="最多 ${most}。目前的用量未知：未能及时统计。"/>
+    <moqui.basic.LocalizedMessage original="Not there" locale="zh" localized="不存在"/>
+    <moqui.basic.LocalizedMessage original="Turned off" locale="zh" localized="已关闭"/>
+    <moqui.basic.LocalizedMessage original="Not in this server" locale="zh" localized="此服务器中没有"/>
+    <moqui.basic.LocalizedMessage original="Files of up to ${size}. A larger one is neither sent nor taken by SFTP; in the pages and by WebDAV it is." locale="zh" localized="文件最大 ${size}。更大的文件无法通过 SFTP 发送或接收；在页面中和通过 WebDAV 则可以。"/>
+    <moqui.basic.LocalizedMessage original="The scanner for malware" locale="zh" localized="恶意软件扫描程序"/>
+    <moqui.basic.LocalizedMessage original="There is none on this server, so no file is looked at." locale="zh" localized="此服务器上没有扫描程序，因此不检查任何文件。"/>
+    <moqui.basic.LocalizedMessage original="Files of up to ${size}. A larger one that somebody adds is refused, as films often are." locale="zh" localized="文件最大 ${size}。添加更大的文件会被拒绝，影片常常如此。"/>
+    <moqui.basic.LocalizedMessage original="Files of up to ${size}. A larger one that somebody adds is kept and not looked at." locale="zh" localized="文件最大 ${size}。添加更大的文件会被保留，但不检查。"/>
+    <moqui.basic.LocalizedMessage original="Photos that are added" locale="zh" localized="添加的照片"/>
+    <moqui.basic.LocalizedMessage original="This server takes out when and where a photo was taken as it is added, so Media sorts it by the date of its file." locale="zh" localized="此服务器在添加照片时会去除拍摄时间和地点，因此“媒体”按文件日期排序。"/>
+    <moqui.basic.LocalizedMessage original="The disk ${name}" locale="zh" localized="磁盘 ${name}"/>
+    <moqui.basic.LocalizedMessage original="${name}, a drive of Files that you manage" locale="zh" localized="${name}，由您管理的“文件”网盘"/>
+    <moqui.basic.LocalizedMessage original="Choose a day" locale="zh" localized="请选择日期"/>
+    <moqui.basic.LocalizedMessage original="${hours} h ${minutes} min" locale="zh" localized="${hours} 小时 ${minutes} 分钟"/>
+    <moqui.basic.LocalizedMessage original="Various artists" locale="zh" localized="群星"/>
+    <moqui.basic.LocalizedMessage original="Unknown artist" locale="zh" localized="未知艺术家"/>
+    <moqui.basic.LocalizedMessage original="Its files are not there." locale="zh" localized="其文件不存在。"/>
+    <moqui.basic.LocalizedMessage original="This sound file could not be read." locale="zh" localized="无法读取此声音文件。"/>
+    <moqui.basic.LocalizedMessage original="${count} album" locale="zh" localized="${count} 张专辑"/>
+    <moqui.basic.LocalizedMessage original="${count} albums" locale="zh" localized="${count} 张专辑"/>
+    <moqui.basic.LocalizedMessage original="It is not available to you any more." locale="zh" localized="您已无法访问它。"/>
+    <moqui.basic.LocalizedMessage original="${household} is trusted." locale="zh" localized="已信任 ${household}。"/>
+    <moqui.basic.LocalizedMessage original="${children} and the people of ${household} can now write to each other and call, and what they share with ${children} by name arrives." locale="zh" localized="${children} 现在可以与 ${household} 的人互相发消息和通话，对方指名共享给 ${children} 的内容也会送达。"/>
+    <moqui.basic.LocalizedMessage original="${children} can now open what people of ${household} share." locale="zh" localized="${children} 现在可以打开 ${household} 的人共享的内容。"/>
+    <moqui.basic.LocalizedMessage original="${children} can now open what ${guests} shares." locale="zh" localized="${children} 现在可以打开 ${guests} 共享的内容。"/>
+    <moqui.basic.LocalizedMessage original="${children} can now open what ${guests} share." locale="zh" localized="${children} 现在可以打开 ${guests} 共享的内容。"/>
+    <moqui.basic.LocalizedMessage original="${guests} can now see what is shared with them from the own library of ${children}." locale="zh" localized="${guests} 现在可以看到从 ${children} 自己的媒体库与其共享的内容。"/>
+    <moqui.basic.LocalizedMessage original="${household} is trusted now." locale="zh" localized="现在已信任 ${household}。"/>
+    <moqui.basic.LocalizedMessage original="${day} at ${time}" locale="zh" localized="${day} ${time}"/>
+    <moqui.basic.LocalizedMessage original="The camera said so" locale="zh" localized="由相机记录"/>
+    <moqui.basic.LocalizedMessage original="By the name of the file" locale="zh" localized="根据文件名"/>
+    <moqui.basic.LocalizedMessage original="By the time of the file, as nothing else says it" locale="zh" localized="根据文件时间，因为没有其他依据"/>
+    <moqui.basic.LocalizedMessage original="Set by a person" locale="zh" localized="由人设置"/>
+    <moqui.basic.LocalizedMessage original="The camera said so, and not in which time zone: that was assumed" locale="zh" localized="由相机记录，但未注明时区：时区为推定"/>
+    <moqui.basic.LocalizedMessage original="File not found since ${day}" locale="zh" localized="文件自 ${day} 起未找到"/>
+    <moqui.basic.LocalizedMessage original="This is a camera's raw file, which cannot be shown here." locale="zh" localized="这是相机的 RAW 文件，无法在此显示。"/>
+    <moqui.basic.LocalizedMessage original="This video could not be read." locale="zh" localized="无法读取此视频。"/>
+    <moqui.basic.LocalizedMessage original="This photo could not be read." locale="zh" localized="无法读取此照片。"/>
+    <moqui.basic.LocalizedMessage original="Another version" locale="zh" localized="另一个版本"/>
+    <moqui.basic.LocalizedMessage original="Added ${day} by ${name}" locale="zh" localized="由 ${name} 于 ${day} 添加"/>
+    <moqui.basic.LocalizedMessage original="${count} year ago" locale="zh" localized="${count} 年前"/>
+    <moqui.basic.LocalizedMessage original="${count} years ago" locale="zh" localized="${count} 年前"/>
+    <moqui.basic.LocalizedMessage original="On this day" locale="zh" localized="历史上的今天"/>
+    <moqui.basic.LocalizedMessage original="Your favorites" locale="zh" localized="您的收藏"/>
+    <moqui.basic.LocalizedMessage original="chapter ${chapter}, ${title}" locale="zh" localized="第 ${chapter} 章，${title}"/>
+    <moqui.basic.LocalizedMessage original="chapter ${chapter}" locale="zh" localized="第 ${chapter} 章"/>
+    <moqui.basic.LocalizedMessage original="page ${page}" locale="zh" localized="第 ${page} 页"/>
+    <moqui.basic.LocalizedMessage original="another place" locale="zh" localized="另一个位置"/>
+    <moqui.basic.LocalizedMessage original="On this device you were at ${place} when the connection was lost." locale="zh" localized="连接中断时，您在此设备上的进度是 ${place}。"/>
+    <moqui.basic.LocalizedMessage original="On your device ${device} you were at ${place}." locale="zh" localized="您在设备 ${device} 上的进度是 ${place}。"/>
+    <moqui.basic.LocalizedMessage original="On another device you were at ${place}." locale="zh" localized="您在另一台设备上的进度是 ${place}。"/>
+    <moqui.basic.LocalizedMessage original="From the start" locale="zh" localized="从头开始"/>
+    <moqui.basic.LocalizedMessage original="Specials" locale="zh" localized="特别篇"/>
+    <moqui.basic.LocalizedMessage original="Episodes" locale="zh" localized="剧集"/>
+    <moqui.basic.LocalizedMessage original="Season ${season}" locale="zh" localized="第 ${season} 季"/>
+    <moqui.basic.LocalizedMessage original="Episode ${episode}" locale="zh" localized="第 ${episode} 集"/>
+    <moqui.basic.LocalizedMessage original="Special ${episode}" locale="zh" localized="特别篇 ${episode}"/>
+    <moqui.basic.LocalizedMessage original="Season ${season}, episode ${episode}" locale="zh" localized="第 ${season} 季第 ${episode} 集"/>
+    <moqui.basic.LocalizedMessage original="${count} season" locale="zh" localized="${count} 季"/>
+    <moqui.basic.LocalizedMessage original="${count} seasons" locale="zh" localized="${count} 季"/>
+    <moqui.basic.LocalizedMessage original="mono" locale="zh" localized="单声道"/>
+    <moqui.basic.LocalizedMessage original="stereo" locale="zh" localized="立体声"/>
+    <moqui.basic.LocalizedMessage original="This version" locale="zh" localized="此版本"/>
+    <moqui.basic.LocalizedMessage original="what is said in other languages" locale="zh" localized="仅其他语言的对白"/>
+    <moqui.basic.LocalizedMessage original="for who does not hear" locale="zh" localized="听障字幕"/>
+    <moqui.basic.LocalizedMessage original="Year not known" locale="zh" localized="年份未知"/>
+    <moqui.basic.LocalizedMessage original="You watched it" locale="zh" localized="您已看过"/>
+    <moqui.basic.LocalizedMessage original="Chosen: ${browsed.chosenText || ec.l10n.localize('all of it')}" locale="zh" localized="已选：${browsed.chosenText || ec.l10n.localize('all of it')}"/>
+    <moqui.basic.LocalizedMessage original="Up to the folder above" locale="zh" localized="返回上级文件夹"/>
+    <moqui.basic.LocalizedMessage original="Folders in it" locale="zh" localized="其中的文件夹"/>
+    <moqui.basic.LocalizedMessage original="${name} (somebody has a drive there)" locale="zh" localized="${name}（已有人的网盘）"/>
+    <moqui.basic.LocalizedMessage original="${name} (offered already)" locale="zh" localized="${name}（已提供）"/>
+    <moqui.basic.LocalizedMessage original="There is no folder in it." locale="zh" localized="其中没有文件夹。"/>
+    <moqui.basic.LocalizedMessage original="A folder of the server: no earlier versions" locale="zh" localized="服务器的文件夹：没有早期版本"/>
+    <moqui.basic.LocalizedMessage original="There is more. Another word finds fewer." locale="zh" localized="还有更多结果。换一个词可缩小范围。"/>
+    <moqui.basic.LocalizedMessage original="Order##Sort" locale="zh" localized="排序"/>
+    <moqui.basic.LocalizedMessage original="Day##Date" locale="zh" localized="日期"/>
+    <moqui.basic.LocalizedMessage original="Camera##Photo" locale="zh" localized="相机"/>
+    <moqui.basic.LocalizedMessage original="Watch##Video" locale="zh" localized="观看"/>
+    <moqui.basic.LocalizedMessage original="Length##Time" locale="zh" localized="时长"/>
+    <moqui.basic.LocalizedMessage original="Room##Disk" locale="zh" localized="空间"/>
+    <moqui.basic.LocalizedMessage original="Starting##State" locale="zh" localized="正在启动"/>
+    <moqui.basic.LocalizedMessage original="Places##Media" locale="zh" localized="地点"/>
+    <moqui.basic.LocalizedMessage original="Books##Media" locale="zh" localized="图书"/>
+    <moqui.basic.LocalizedMessage original="Trash##Files" locale="zh" localized="回收站"/>
+    <moqui.basic.LocalizedMessage original="Original##Photo" locale="zh" localized="原件"/>
+    <moqui.basic.LocalizedMessage original="Motion##Photo" locale="zh" localized="动态照片"/>
+    <moqui.basic.LocalizedMessage original="Series##Videos" locale="zh" localized="剧集"/>
+    <moqui.basic.LocalizedMessage original="Add##Files" locale="zh" localized="添加"/>
+    <moqui.basic.LocalizedMessage original="Album##Music" locale="zh" localized="专辑"/>
+    <moqui.basic.LocalizedMessage original="Change##Date" locale="zh" localized="更改"/>
+    <moqui.basic.LocalizedMessage original="Series##Books" locale="zh" localized="系列"/>
+    <moqui.basic.LocalizedMessage original="Audiobooks play in the browser alone." locale="zh" localized="有声书只能在浏览器中播放。"/>
+    <moqui.basic.LocalizedMessage original="It is music, not a book" locale="zh" localized="这是音乐，不是图书"/>
+    <moqui.basic.LocalizedMessage original="There are no books yet. A library of books has the EPUB and PDF files and the audiobooks that are in its folders." locale="zh" localized="还没有图书。图书媒体库包含其文件夹中的 EPUB、PDF 文件和有声书。"/>
+    <moqui.basic.LocalizedMessage original="What you do##Books" locale="zh" localized="用途"/>
+    <moqui.basic.LocalizedMessage original="To read or to listen to" locale="zh" localized="阅读或收听"/>
+    <moqui.basic.LocalizedMessage original="To read" locale="zh" localized="阅读"/>
+    <moqui.basic.LocalizedMessage original="To listen to" locale="zh" localized="收听"/>
+    <moqui.basic.LocalizedMessage original="You are in it##Books" locale="zh" localized="阅读中"/>
+    <moqui.basic.LocalizedMessage original="The server did not take it." locale="zh" localized="服务器未接受。"/>
+    <moqui.basic.LocalizedMessage original="Your music is still here. It is paused, and comes back when you close the book." locale="zh" localized="您的音乐仍在这里。它已暂停，关闭图书后会恢复。"/>
+    <moqui.basic.LocalizedMessage original="It is not saved yet, and is tried again by itself. What you typed stays here, also when you leave this page." locale="zh" localized="尚未保存，会自动重试。您输入的内容会保留在这里，离开此页也不会丢失。"/>
+    <moqui.basic.LocalizedMessage original="Save the file of {name}" locale="zh" localized="保存 {name} 的文件"/>
+    <moqui.basic.LocalizedMessage original="Change the note at {time}" locale="zh" localized="更改 {time} 处的备注"/>
+    <moqui.basic.LocalizedMessage original="Write a note at {time}" locale="zh" localized="在 {time} 处写备注"/>
+    <moqui.basic.LocalizedMessage original="Change the note" locale="zh" localized="更改备注"/>
+    <moqui.basic.LocalizedMessage original="Write a note" locale="zh" localized="写备注"/>
+    <moqui.basic.LocalizedMessage original="Take the bookmark at {time} away" locale="zh" localized="移除 {time} 处的书签"/>
+    <moqui.basic.LocalizedMessage original="Note at this time" locale="zh" localized="在此刻添加备注"/>
+    <moqui.basic.LocalizedMessage original="Note at {time}" locale="zh" localized="{time} 处的备注"/>
+    <moqui.basic.LocalizedMessage original="Your bookmarks in the audiobook" locale="zh" localized="您在此有声书中的书签"/>
+    <moqui.basic.LocalizedMessage original="The part that it was in is not there any more." locale="zh" localized="其所在的部分已不存在。"/>
+    <moqui.basic.LocalizedMessage original="Bookmarks that you make as you listen are listed here, each with its time, and a note if you write one. Only you see them." locale="zh" localized="您在收听时添加的书签会列在这里，附有时间；如写了备注，也会显示。只有您能看到。"/>
+    <moqui.basic.LocalizedMessage original="You typed this before, and it was not saved." locale="zh" localized="这是您之前输入的内容，尚未保存。"/>
+    <moqui.basic.LocalizedMessage original="Book or music" locale="zh" localized="图书或音乐"/>
+    <moqui.basic.LocalizedMessage original="Say whether they are books or music" locale="zh" localized="请说明它们是图书还是音乐"/>
+    <moqui.basic.LocalizedMessage original="There is nothing to change here." locale="zh" localized="这里没有可更改的内容。"/>
+    <moqui.basic.LocalizedMessage original="This cannot be taken back any more. It was more than a day ago, or was taken back or changed since." locale="zh" localized="此操作已无法撤销。它发生在一天多以前，或此后已被撤销或更改。"/>
+    <moqui.basic.LocalizedMessage original="Until a day after it was said you can take this back." locale="zh" localized="说明后的一天内可以撤销。"/>
+    <moqui.basic.LocalizedMessage original="Problems of the library" locale="zh" localized="媒体库的问题"/>
+    <moqui.basic.LocalizedMessage original="It is a book" locale="zh" localized="这是图书"/>
+    <moqui.basic.LocalizedMessage original="It is music" locale="zh" localized="这是音乐"/>
+    <moqui.basic.LocalizedMessage original="Albums that may be audiobooks" locale="zh" localized="可能是有声书的专辑"/>
+    <moqui.basic.LocalizedMessage original="They are music until you say else. A book has its parts and chapters under Books, and everybody's own place in it. What saying so changes is said before. To give many one answer, choose them first and answer by the menu of the list." locale="zh" localized="在您另行说明之前，它们都是音乐。图书在“图书”中有各部分和章节，并保留每个人的进度。会先告知更改的影响。如要统一答复多项，请先选择，再使用列表菜单。"/>
+    <moqui.basic.LocalizedMessage original="Undo: ask again whether it is a book" locale="zh" localized="撤销：重新询问是否为图书"/>
+    <moqui.basic.LocalizedMessage original="It is a book, not music" locale="zh" localized="这是图书，不是音乐"/>
+    <moqui.basic.LocalizedMessage original="Back to your music" locale="zh" localized="返回您的音乐"/>
+    <moqui.basic.LocalizedMessage original="What you play in Music or listen to in Books is shown here, with what comes after it." locale="zh" localized="您在“音乐”中播放或在“图书”中收听的内容会显示在这里，以及接下来的内容。"/>
+    <moqui.basic.LocalizedMessage original="less than a minute" locale="zh" localized="不到一分钟"/>
+    <moqui.basic.LocalizedMessage original="${minutes} min" locale="zh" localized="${minutes} 分钟"/>
+    <moqui.basic.LocalizedMessage original="${time} left" locale="zh" localized="剩余 ${time}"/>
+    <moqui.basic.LocalizedMessage original="You began it" locale="zh" localized="您已开始"/>
+    <moqui.basic.LocalizedMessage original="${time}, chapter ${chapter}: ${title}" locale="zh" localized="${time}，第 ${chapter} 章：${title}"/>
+    <moqui.basic.LocalizedMessage original="${time}, chapter ${chapter}" locale="zh" localized="${time}，第 ${chapter} 章"/>
+    <moqui.basic.LocalizedMessage original="This audiobook changed since you last listened to it. Your place is in the same part as before." locale="zh" localized="自您上次收听后，此有声书已更改。您的进度仍在原来的部分。"/>
+    <moqui.basic.LocalizedMessage original="This audiobook changed since you last listened to it, and the part that you were in is not there any more. You were about ${percent}% through." locale="zh" localized="自您上次收听后，此有声书已更改，您所在的部分已不存在。您大约听到了 ${percent}%。"/>
+    <moqui.basic.LocalizedMessage original="Part ${number}" locale="zh" localized="第 ${number} 部分"/>
+    <moqui.basic.LocalizedMessage original="${count} part" locale="zh" localized="${count} 个部分"/>
+    <moqui.basic.LocalizedMessage original="${count} parts" locale="zh" localized="${count} 个部分"/>
+    <moqui.basic.LocalizedMessage original="Listen again" locale="zh" localized="重新收听"/>
+    <moqui.basic.LocalizedMessage original="Go on listening" locale="zh" localized="继续收听"/>
+    <moqui.basic.LocalizedMessage original="At ${speed} times the speed" locale="zh" localized="${speed} 倍速"/>
+    <moqui.basic.LocalizedMessage original="The file of ${count} part is not there." locale="zh" localized="${count} 个部分的文件不存在。"/>
+    <moqui.basic.LocalizedMessage original="The files of ${count} parts are not there." locale="zh" localized="${count} 个部分的文件不存在。"/>
+    <moqui.basic.LocalizedMessage original="By its genre" locale="zh" localized="根据流派"/>
+    <moqui.basic.LocalizedMessage original="By the length of its songs" locale="zh" localized="根据歌曲时长"/>
+    <moqui.basic.LocalizedMessage original="${count} of them" locale="zh" localized="其中 ${count} 项"/>
+    <moqui.basic.LocalizedMessage original="Your bookmarks and notes in it are kept for a day. After that they are gone." locale="zh" localized="您在其中的书签和备注会保留一天，之后将被删除。"/>
+    <moqui.basic.LocalizedMessage original="One other person has bookmarks or notes in it. They are kept for a day. After that they are gone." locale="zh" localized="另有 1 人在其中有书签或备注。它们会保留一天，之后将被删除。"/>
+    <moqui.basic.LocalizedMessage original="The album is a book from then on, under Books." locale="zh" localized="此后该专辑成为图书，位于“图书”中。"/>
+    <moqui.basic.LocalizedMessage original="${count} albums are books from then on, under Books." locale="zh" localized="此后 ${count} 张专辑成为图书，位于“图书”中。"/>
+    <moqui.basic.LocalizedMessage original="Its songs are the parts of the book. Who has the album by a share has the book." locale="zh" localized="其歌曲成为图书的各部分。通过共享拥有该专辑的人将拥有该图书。"/>
+    <moqui.basic.LocalizedMessage original="Songs of it leave ${count} playlist, yours or that of somebody else." locale="zh" localized="其歌曲会从 ${count} 个播放列表中移出，该列表属于您或他人。"/>
+    <moqui.basic.LocalizedMessage original="Songs of it leave ${count} playlists. Those of other people are counted too." locale="zh" localized="其歌曲会从 ${count} 个播放列表中移出，其中包括他人的列表。"/>
+    <moqui.basic.LocalizedMessage original="One share of a single song shows nothing from then on. Who has only that song does not have the book." locale="zh" localized="此后 1 项单独歌曲的共享将不再显示任何内容。仅拥有该歌曲的人不会拥有该图书。"/>
+    <moqui.basic.LocalizedMessage original="${count} shares of single songs show nothing from then on. Who has only such a song does not have the book." locale="zh" localized="此后 ${count} 项单独歌曲的共享将不再显示任何内容。仅拥有这类歌曲的人不会拥有该图书。"/>
+    <moqui.basic.LocalizedMessage original="The book is an album from then on, under Music." locale="zh" localized="此后该图书成为专辑，位于“音乐”中。"/>
+    <moqui.basic.LocalizedMessage original="${count} books are albums from then on, under Music." locale="zh" localized="此后 ${count} 本图书成为专辑，位于“音乐”中。"/>
+    <moqui.basic.LocalizedMessage original="Its parts are songs. Who has the book by a share has the album. Where people are in it, and their bookmarks and notes, are kept for a day, and for them alone." locale="zh" localized="其各部分成为歌曲。通过共享拥有该图书的人将拥有该专辑。每个人的进度、书签和备注会保留一天，且仅供本人使用。"/>
+    <moqui.basic.LocalizedMessage original="It leaves ${count} bookshelf, yours or that of somebody else." locale="zh" localized="会从 ${count} 个书架中移出，该书架属于您或他人。"/>
+    <moqui.basic.LocalizedMessage original="It leaves ${count} bookshelves. Those of other people are counted too." locale="zh" localized="会从 ${count} 个书架中移出，其中包括他人的书架。"/>
+    <moqui.basic.LocalizedMessage original="For a day you can take this back." locale="zh" localized="一天之内可以撤销。"/>
+    <moqui.basic.LocalizedMessage original="${count} song is at the end of its playlist, which was changed meanwhile." locale="zh" localized="${count} 首歌曲位于其播放列表末尾，因为该列表在此期间已更改。"/>
+    <moqui.basic.LocalizedMessage original="${count} songs are at the end of their playlists, which were changed meanwhile." locale="zh" localized="${count} 首歌曲位于其播放列表末尾，因为这些列表在此期间已更改。"/>
+    <moqui.basic.LocalizedMessage original="By this share they read and listen here, and are offered no file to save. What is shown or played can always be copied." locale="zh" localized="通过此共享，对方只能在此阅读和收听，不能保存文件。显示或播放的内容总是可以被复制的。"/>
+    <moqui.basic.LocalizedMessage original="This gives files only of what is in libraries that you may add to. The rest they read and listen to here." locale="zh" localized="只提供您有权添加内容的媒体库中的文件。其余内容对方只能在此阅读和收听。"/>
+    <moqui.basic.LocalizedMessage original="Nobody is told what they read or listen to, nor are they told what you do." locale="zh" localized="不会告知任何人对方阅读或收听了什么，也不会告知对方您做了什么。"/>
+    <moqui.basic.LocalizedMessage original="${percent}% heard" locale="zh" localized="已听 ${percent}%"/>
+    <moqui.basic.LocalizedMessage original="Listen (${kind}), ${length}" locale="zh" localized="收听（${kind}），${length}"/>
+    <moqui.basic.LocalizedMessage original="Listen (${kind})" locale="zh" localized="收听（${kind}）"/>
+    <moqui.basic.LocalizedMessage original="Listen, ${length}" locale="zh" localized="收听，${length}"/>
+    <moqui.basic.LocalizedMessage original="${count} album may be an audiobook" locale="zh" localized="${count} 张专辑可能是有声书"/>
+    <moqui.basic.LocalizedMessage original="${count} albums may be audiobooks" locale="zh" localized="${count} 张专辑可能是有声书"/>
+    <moqui.basic.LocalizedMessage original="${count} people have bookmarks or notes in it, and you are one of them. They are kept for a day. After that they are gone." locale="zh" localized="${count} 人在其中有书签或备注，包括您。它们会保留一天，之后将被删除。"/>
+    <moqui.basic.LocalizedMessage original="${count} people have bookmarks or notes in it. They are kept for a day. After that they are gone." locale="zh" localized="${count} 人在其中有书签或备注。它们会保留一天，之后将被删除。"/>
+    <moqui.basic.LocalizedMessage original="It is as it was" locale="zh" localized="已恢复原状"/>
+    <moqui.basic.LocalizedMessage original="${count} are as they were" locale="zh" localized="${count} 项已恢复原状"/>
+    <moqui.basic.LocalizedMessage original="One stays as it is: that was longer ago, or it was changed or has an edition to read since." locale="zh" localized="1 项保持不变：时间已过，或此后已更改，或已有可阅读的版本。"/>
+    <moqui.basic.LocalizedMessage original="${count} stay as they are: that was longer ago, or they were changed or have an edition to read since." locale="zh" localized="${count} 项保持不变：时间已过，或此后已更改，或已有可阅读的版本。"/>
+    <moqui.basic.LocalizedMessage original="The book that it was joined with is one of its own again." locale="zh" localized="与其合并的图书已重新成为单独的图书。"/>
+    <moqui.basic.LocalizedMessage original="The books that ${count} of them were joined with are books of their own again." locale="zh" localized="与其中 ${count} 项合并的图书已重新成为单独的图书。"/>
+    <moqui.basic.LocalizedMessage original="It is a book now, under Books" locale="zh" localized="现在是图书，位于“图书”中"/>
+    <moqui.basic.LocalizedMessage original="${count} are books now, under Books" locale="zh" localized="${count} 项现在是图书，位于“图书”中"/>
+    <moqui.basic.LocalizedMessage original="It is music, and is not asked again" locale="zh" localized="这是音乐，不会再次询问"/>
+    <moqui.basic.LocalizedMessage original="${count} are music, and are not asked again" locale="zh" localized="${count} 项是音乐，不会再次询问"/>
+    <moqui.basic.LocalizedMessage original="One is something else by now, and was left alone." locale="zh" localized="1 项已变为其他内容，未作更改。"/>
+    <moqui.basic.LocalizedMessage original="${count} are something else by now, and were left alone." locale="zh" localized="${count} 项已变为其他内容，未作更改。"/>
+    <moqui.basic.LocalizedMessage original="At##Time" locale="zh" localized="时间"/>
+    <moqui.basic.LocalizedMessage original="Finished##Book" locale="zh" localized="已读完"/>
+    <moqui.basic.LocalizedMessage original="Read##Book" locale="zh" localized="阅读"/>
+    <moqui.basic.LocalizedMessage original="Where##Book" locale="zh" localized="位置"/>
+    <moqui.basic.LocalizedMessage original="Words##Book" locale="zh" localized="文字"/>
+    <moqui.basic.LocalizedMessage original="Previous part" locale="zh" localized="上一部分"/>
+    <moqui.basic.LocalizedMessage original="Next part" locale="zh" localized="下一部分"/>
+    <moqui.basic.LocalizedMessage original="Read the book again" locale="zh" localized="重新阅读本书"/>
+    <moqui.basic.LocalizedMessage original="Afrikaans" locale="zh" localized="南非荷兰语"/>
+    <moqui.basic.LocalizedMessage original="Bulgarian" locale="zh" localized="保加利亚语"/>
+    <moqui.basic.LocalizedMessage original="Bengali" locale="zh" localized="孟加拉语"/>
+    <moqui.basic.LocalizedMessage original="Bosnian" locale="zh" localized="波斯尼亚语"/>
+    <moqui.basic.LocalizedMessage original="Catalan" locale="zh" localized="加泰罗尼亚语"/>
+    <moqui.basic.LocalizedMessage original="Welsh" locale="zh" localized="威尔士语"/>
+    <moqui.basic.LocalizedMessage original="Estonian" locale="zh" localized="爱沙尼亚语"/>
+    <moqui.basic.LocalizedMessage original="Basque" locale="zh" localized="巴斯克语"/>
+    <moqui.basic.LocalizedMessage original="Persian" locale="zh" localized="波斯语"/>
+    <moqui.basic.LocalizedMessage original="Irish" locale="zh" localized="爱尔兰语"/>
+    <moqui.basic.LocalizedMessage original="Galician" locale="zh" localized="加利西亚语"/>
+    <moqui.basic.LocalizedMessage original="Croatian" locale="zh" localized="克罗地亚语"/>
+    <moqui.basic.LocalizedMessage original="Armenian" locale="zh" localized="亚美尼亚语"/>
+    <moqui.basic.LocalizedMessage original="Indonesian" locale="zh" localized="印度尼西亚语"/>
+    <moqui.basic.LocalizedMessage original="Icelandic" locale="zh" localized="冰岛语"/>
+    <moqui.basic.LocalizedMessage original="Georgian" locale="zh" localized="格鲁吉亚语"/>
+    <moqui.basic.LocalizedMessage original="Kazakh" locale="zh" localized="哈萨克语"/>
+    <moqui.basic.LocalizedMessage original="Lithuanian" locale="zh" localized="立陶宛语"/>
+    <moqui.basic.LocalizedMessage original="Latvian" locale="zh" localized="拉脱维亚语"/>
+    <moqui.basic.LocalizedMessage original="Macedonian" locale="zh" localized="马其顿语"/>
+    <moqui.basic.LocalizedMessage original="Malayalam" locale="zh" localized="马拉雅拉姆语"/>
+    <moqui.basic.LocalizedMessage original="Malay" locale="zh" localized="马来语"/>
+    <moqui.basic.LocalizedMessage original="Slovak" locale="zh" localized="斯洛伐克语"/>
+    <moqui.basic.LocalizedMessage original="Slovenian" locale="zh" localized="斯洛文尼亚语"/>
+    <moqui.basic.LocalizedMessage original="Albanian" locale="zh" localized="阿尔巴尼亚语"/>
+    <moqui.basic.LocalizedMessage original="Serbian" locale="zh" localized="塞尔维亚语"/>
+    <moqui.basic.LocalizedMessage original="Swahili" locale="zh" localized="斯瓦希里语"/>
+    <moqui.basic.LocalizedMessage original="Tamil" locale="zh" localized="泰米尔语"/>
+    <moqui.basic.LocalizedMessage original="Telugu" locale="zh" localized="泰卢固语"/>
+    <moqui.basic.LocalizedMessage original="Thai" locale="zh" localized="泰语"/>
+    <moqui.basic.LocalizedMessage original="Filipino" locale="zh" localized="菲律宾语"/>
+    <moqui.basic.LocalizedMessage original="Urdu" locale="zh" localized="乌尔都语"/>
+    <moqui.basic.LocalizedMessage original="Vietnamese" locale="zh" localized="越南语"/>
+    <moqui.basic.LocalizedMessage original="Files, calendars, events, contacts and live locations that they share with ${name} by name do not arrive, nor photos unless ${name} has Media." locale="zh" localized="他们指名共享给 ${name} 的文件、日历、活动、联系人和实时位置不会送达；照片也不会，除非 ${name} 可以使用“媒体”。"/>
+    <moqui.basic.LocalizedMessage original="While this household does not trust ${household}, ${name} and the people there write to each other and call only in the rooms with others that they share." locale="zh" localized="只要本家庭不信任 ${household}，${name} 与那里的人就只能在有他人参与的共同聊天室中互相发消息和通话。"/>
+    <moqui.basic.LocalizedMessage original="To those of them who are guests of this household ${name} writes as to its other guests." locale="zh" localized="对其中是本家庭客人的人，${name} 可以像对其他客人一样发消息。"/>
 </entity-facade-xml>
