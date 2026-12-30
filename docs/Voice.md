@@ -200,6 +200,33 @@ Products, Accounting, Warehouse, Manufacturing, Purchasing, and Customer Service
 
 The single stored words Post (Publicar / 发布), Statement (Sentencia / 语句), and Release (Lanzamiento / 版本) keep those older senses; a work order's status Released is its own key, `Released##Production` (Liberado / 已发放, as in Manufacturing's sentences), so the shared Released of Projects' software releases, Commerce and Marketing keeps Lanzado / 已发布. The stored Book (Reservar / 预订) is the verb that books a room or equipment; the HEMP book in Dev AIDE is its own key, `Book##Hemp` (Libro / 书籍). A longer sentence in these apps uses the table. Payment application is aplicación / 核销. A financial account is Cuenta / 账户. PO, RFQ, ASN, BOM, WIP, MRP, OEE, SKU, RMA, UOM, GL, ATP, and NACHA stay as written when the English is the token. BOM spelled out is Lista de materiales / 物料清单.
 
+## Media
+
+HOME's Media, the uploads, the player, the viewer and the reader use these. A guest is named without gender (`Un invitado` in a rule, le and esa persona for whom one shares with; 对方 or 其 in Chinese), and somebody's place in a book or a film is not a place on a map.
+
+| English | es | zh | sense |
+| --- | --- | --- | --- |
+| Library | biblioteca | 媒体库 | |
+| Album (of photos), album (of music) | álbum | 相册, 专辑 | the music one is the key `Album##Music` |
+| Folder, drive | carpeta, unidad | 文件夹, 网盘 | |
+| Share | compartir | 共享 | the stored button Share is 分享 |
+| Shelf, bookshelf | estante | 书架 | |
+| Playlist | lista de reproducción, short: lista | 播放列表 | |
+| Song, artist | canción, artista | 歌曲, 艺术家 | |
+| Film, series, episode, season | película, serie, episodio, temporada | 影片, 剧集, 集, 季 | |
+| Place (where somebody is in a book or film) | lugar | 进度 | a place on a map is 地点 |
+| Highlight, mark, bookmark, note | resaltado, marca, marcador, nota | 高亮, 标记, 书签, 备注 | in a book |
+| Taken out (of a library) | retirado | 移出 | its file stays |
+| Trash | papelera | 回收站 | the stored Trash of mail is 已删除 |
+| Media helper | programa auxiliar de medios | 媒体辅助程序 | |
+| Small picture | imagen pequeña | 小图片 | made by the server |
+| Offer (a folder to a household) | ofrecer, oferta | 提供 | |
+| Look for changes | buscar cambios | 查找更改 | in a folder |
+| Trusted household | hogar de confianza | 受信任的家庭 | |
+| By name (shared) | por nombre | 指名 | with one person |
+
+Short words that have another sense elsewhere have keys of their own: `Book##Media` and `Books##Media` (the stored Book is Reservar / 预订, Books are address books), `Order##Sort`, `Day##Date`, `Camera##Photo`, `Length##Time`, `Track##Music`, `Places##Media`, `Room##Disk`, `Volume##Sound`, `Watch##Video`, `Trash##Files`.
+
 ## Later BOSS apps and PASS
 
 The neutral catalog `File` row is Archivo / 文件. Fichero is only the `es_ES` overlay in `EsRegional.xml`. Dashboard is Panel de control / 仪表板, never Tablero. Board is Tablero / 看板. Pipeline is Canal / 管道, not 流水线. Do not add a second row for `of` (de /) or `in` (en / 属于). Constitution is Constitución / 宪章, except the title of the agents' rules document itself, which is 共同准则 (rules people share, not a legal charter; mr-moqui's `Constitution.json`, kept Dec 2, 2026, LLM-A2A-Assist2 AS32). The accounting workbench subtitle Receipts, the Incoming, Outgoing, and Transfer chips, and Check as an output stay English. Catalog Check is the verb Comprobar / 检查. Inventory receipt is Recepción / 收货. Payment receipt is Recibo / 收据. A quote-response acknowledgement is acuse / 回执.

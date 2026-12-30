@@ -22,7 +22,7 @@ database.
 | [mr-mantle](https://github.com/moqui/mr-mantle) | Enumerations and statuses, states and provinces, messages and templates | |
 | [mr-marble](https://github.com/moqui/mr-marble) | Screens, email and print | |
 | [mr-boss](https://github.com/moqui/mr-boss) | All sixteen apps, and the shared screens they mount | |
-| [mr-home](https://github.com/moqui/mr-home) | Today, Commons, Comms, Maps, Search, the Household app and Home Lab, joining by an invitation, and what HOME's roots say | |
+| [mr-home](https://github.com/moqui/mr-home) | Today, Commons, Comms, Maps, Media, Search, the Household app and Home Lab, joining by an invitation, and what HOME's roots say | |
 | [mr-pass](https://github.com/moqui/mr-pass) | Account, Billing, Forum, Marketing, Members, Sales, Shop, Sites, Smithy, Supplier, and Support | |
 | [mr-three](https://github.com/moqui/mr-three) | The town and its map, directory, rooms, meetings and viewers, its settings, and what Grok says of itself. The town Millrace, its houses, streets, places and characters keep their English names | |
 
@@ -62,9 +62,10 @@ large:
 | `Messages*`, `FrameworkExtra` | Service, screen and framework messages, including seed text added after the first catalog |
 | `SeedEnum*`, `SeedMeasure`, `Geo` | Framework enumeration and status text, currency and unit descriptions, country names |
 | `Tools*`, `Webroot`, `Example` | The tools screens, login and shell, the example app |
+| `FrameworkMedia` | Uploads, large files, the media player and viewer, and the reader of books |
 | `Comms*` | basic-comms: mail, chat and calls |
 | `DevAide` | Dev AIDE |
-| `Mantle*` | mr-mantle enumerations, states and provinces, messages and templates, and its households (`MantleHousehold`) |
+| `Mantle*` | mr-mantle enumerations, states and provinces, messages and templates, its households (`MantleHousehold`) and its media libraries (`MantleMedia`) |
 | `Marble*` | mr-marble screens, email and print |
 | `Boss*` | mr-boss: all sixteen apps, and the shared screens they mount |
 | `Home*` | mr-home |
