@@ -225,7 +225,7 @@ HOME's Media, the uploads, the player, the viewer and the reader use these. A gu
 | Trusted household | hogar de confianza | 受信任的家庭 | |
 | By name (shared) | por nombre | 指名 | with one person |
 
-Short words that have another sense elsewhere have keys of their own: `Book##Media` and `Books##Media` (the stored Book is Reservar / 预订, Books are address books), `Order##Sort`, `Day##Date`, `Camera##Photo`, `Length##Time`, `Track##Music`, `Places##Media`, `Room##Disk`, `Volume##Sound`, `Watch##Video`, `Trash##Files`.
+Short words that have another sense elsewhere have keys of their own: `Book##Media` and `Books##Media` (the stored Book is Reservar / 预订, Books are address books), `Order##Sort`, `Day##Date`, `Camera##Photo`, `Length##Time`, `Track##Music`, `Places##Media`, `Room##Disk`, `Volume##Sound`, `Watch##Video`, `Trash##Files`; of the reader and the player `Read##Book`, `Contents##Book`, `Finished##Book`, `Where##Book`, `Words##Book`, `Go##Page`, `Fit##Page`, `Width##Fit`, `Color##Look`, `Medium##Spacing`, `Reading##Flow`, `At##Time`, `Position##Time`, `Next##Item`, `Previous##Item`, `On##Switch` and `Open##Verb`.
 
 ## Later BOSS apps and PASS
 
