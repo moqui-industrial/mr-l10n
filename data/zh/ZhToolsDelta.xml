@@ -552,6 +552,11 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="The provider's amr values, separated by spaces, such as mfa: a sign-in with none of them is refused. Empty is not checked" locale="zh" localized="提供商的 amr 值，用空格分隔，例如 mfa：不含其中任何一个的登录会被拒绝。留空则不检查"/>
     <moqui.basic.LocalizedMessage original="Minutes since the sign-in" locale="zh" localized="登录后经过的分钟数"/>
     <moqui.basic.LocalizedMessage original="A user who signed in at the provider longer ago is asked to sign in there again. Empty is not checked" locale="zh" localized="在提供商处登录距今超过此分钟数的用户，须在该处重新登录。留空则不检查"/>
+    <moqui.basic.LocalizedMessage original="An access administrator changes how strong and how recent a sign-in at an enabled provider must be." locale="zh" localized="在已启用的提供商处登录须达到的级别和时限由访问管理员更改。"/>
+    <moqui.basic.LocalizedMessage original="Sign-in strength" locale="zh" localized="登录强度"/>
+    <moqui.basic.LocalizedMessage original="Save sign-in strength" locale="zh" localized="保存登录强度"/>
+    <moqui.basic.LocalizedMessage original="not checked" locale="zh" localized="不检查"/>
+    <moqui.basic.LocalizedMessage original="Changed since the provider was last enabled. Before: ${before}." locale="zh" localized="提供商上次启用之后有更改。之前：${before}。"/>
     <moqui.basic.LocalizedMessage original="Default group for a first sign-in with no mapped role: ${defaultGroupText}." locale="zh" localized="首次登录且没有映射角色时所用的默认组：${defaultGroupText}。"/>
     <moqui.basic.LocalizedMessage original="Given once, when a sign-in makes or first links the account and no mapped role gives a group; empty for none. Now: ${defaultGroupText}" locale="zh" localized="仅授予一次：当登录创建账号或首次关联账号，且没有映射角色给出组时；留空表示无。当前：${defaultGroupText}"/>
     <moqui.basic.LocalizedMessage original="Everyone owes a second factor then, a site's customers included, and none of them can replace a lost one themselves: an administrator has to verify each person." locale="zh" localized="届时每个人都必须有第二因素，包括站点的客户，而他们都无法自行更换丢失的第二因素：须由管理员逐一核实身份。"/>
@@ -1900,7 +1905,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Replace the branch with the imported one?" locale="zh" localized="用导入的分支替换该分支？"/>
     <moqui.basic.LocalizedMessage original="Run the gitECA rules of this update again?" locale="zh" localized="再次运行此更新的 gitECA 规则？"/>
     <moqui.basic.LocalizedMessage original="Run the test" locale="zh" localized="运行测试"/>
-    <moqui.basic.LocalizedMessage original="Enable ${provider.description}? People can then sign in through it, and a sign-in gives the groups its role mappings name." locale="zh" localized="启用“${provider.description}”？之后用户可以通过它登录，登录时会授予其角色映射指定的组。"/>
+    <moqui.basic.LocalizedMessage original="Enable ${provider.description}? People can then sign in through it, and a sign-in gives the groups its role mappings name.${enableAssuranceText}" locale="zh" localized="启用“${provider.description}”？之后用户可以通过它登录，登录时会授予其角色映射指定的组。${enableAssuranceText}"/>
     <moqui.basic.LocalizedMessage original="Disable ${provider.description}? Nobody signs in through it until it is enabled again; people with no password here cannot sign in." locale="zh" localized="禁用“${provider.description}”？在重新启用之前，任何人都无法通过它登录；在此没有密码的用户将无法登录。"/>
     <moqui.basic.LocalizedMessage original="Client: ${configuration.clientId || 'none'} · secret ${configuration.secretSet ? 'stored' : 'not stored'}" locale="zh" localized="客户端：${configuration.clientId || 'none'} · 密钥 ${configuration.secretSet ? 'stored' : 'not stored'}"/>
     <moqui.basic.LocalizedMessage original="Metadata: ${configuration.identityProviderMetadataLocation || 'none'}" locale="zh" localized="元数据：${configuration.identityProviderMetadataLocation || 'none'}"/>
