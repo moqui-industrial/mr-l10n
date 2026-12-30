@@ -12,3 +12,22 @@ ${setUp.address ? 'The address is there.' : 'There is no address yet.'}
 ${setUp.peopleCount === 1 ? 'It is just you so far.' : 'People here: ' + setUp.peopleCount}
 ${showAll === 'Y' ? 'All invitations' : 'Waiting'}
 ${showAll === 'Y' ? 'Show those that wait' : 'Show all'}
+ISBN ${number}
+${question.isTrusted ? 'Agree' : 'Agree without that'}
+${isFinished ? (isRead ? 'Read the book again' : 'Listen again') : 'Mark as finished'}
+${goneList.length ? 'No folder is connected now.' : 'No folder is connected, so nothing is in the library.'}
+${row.isPaused ? 'Go on' : 'Pause'}
+${undoKind === 'trash' ? 'Undo: take it out of the trash' : undoKind === 'spoken' ? 'Undo: ask again whether it is a book' : 'Undo: put it back in the library'}
+All##Books
+All##Music
+All##Photos
+All##Videos
+N##Compass
+S##Compass
+E##Compass
+W##Compass
+Newer##Photos
+Older##Photos
+Subject##Books
+${isBook ? 'It is a book' : 'It is music'}
+${found.title || ec.l10n.localize('Book##Media')}
