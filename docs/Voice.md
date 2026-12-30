@@ -202,14 +202,14 @@ The single stored words Post (Publicar / 发布), Statement (Sentencia / 语句)
 
 ## Media
 
-HOME's Media, the uploads, the player, the viewer and the reader use these. A guest is named without gender (`Un invitado` in a rule, le and esa persona for whom one shares with; 对方 or 其 in Chinese), and somebody's place in a book or a film is not a place on a map.
+HOME's Media, the uploads, the player, the viewer and the reader use these. A guest is named without gender (`Un invitado` in a rule; 对方 or 其 in Chinese), what a share gives is said with se, as it is for one person or a household (Se pueden guardar los archivos), and somebody's place in a book or a film is not a place on a map.
 
 | English | es | zh | sense |
 | --- | --- | --- | --- |
 | Library | biblioteca | 媒体库 | |
 | Album (of photos), album (of music) | álbum | 相册, 专辑 | the music one is the key `Album##Music` |
 | Folder, drive | carpeta, unidad | 文件夹, 网盘 | |
-| Share | compartir | 共享 | the stored button Share is 分享 |
+| Share | compartir | 共享 | giving access, everywhere. 分享 is only sending something on: to a chat room, a link |
 | Shelf, bookshelf | estante | 书架 | |
 | Playlist | lista de reproducción, short: lista | 播放列表 | |
 | Song, artist | canción, artista | 歌曲, 艺术家 | |
