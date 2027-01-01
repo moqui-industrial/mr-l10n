@@ -273,7 +273,7 @@ A household's homes, rooms, belongings and boxes use these.
 | Place | lugar | 地点 | a home, a room, a yard |
 | Room (of a home) | cuarto | 房间 | sala / 客厅 is the living room; a chat room is sala / 聊天室 |
 | Belonging | pertenencia | 物品 | one of them in a sentence or a count is cosa / 件物品 |
-| Box | caja | 箱子 | a box with no name is Caja 3 / 3 号箱子 |
+| Box | caja | 箱子 | a box with no name is Caja 3 / 3号箱子, with no space in Chinese, as a search matches it as it is typed |
 | Maker | marca | 品牌 | |
 | No longer ours | Ya no lo tenemos | 不再拥有 | sold, lost or given away: Se vendió, Se perdió, Se regaló, which fit every thing |
 | Bring back (to the list) | devolver a la lista | 恢复 | the record, not the thing |
