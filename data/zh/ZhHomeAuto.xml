@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified Chinese for HOME's Home & Auto (mr-home screen/HomeAndAuto and service/ironstone/home): places, belongings, boxes and warranties,
+    and what a person may do there in the words of the Household app. CC0 plus patent grant. -->
+<entity-facade-xml type="zh">
+    <!-- the app -->
+    <moqui.basic.LocalizedMessage original="Home &amp; Auto" locale="zh" localized="家居与汽车"/>
+    <moqui.basic.LocalizedMessage original="HOME Home &amp; Auto" locale="zh" localized="HOME 家居与汽车"/>
+    <moqui.basic.LocalizedMessage original="IronStone HOME Home &amp; Auto (via root screen)" locale="zh" localized="IronStone HOME 家居与汽车（通过根屏幕）"/>
+    <moqui.basic.LocalizedMessage original="That is not shown in Home &amp; Auto" locale="zh" localized="这在“家居与汽车”中不显示"/>
+    <moqui.basic.LocalizedMessage original="An app is set up as it is turned on" locale="zh" localized="应用在开启时进行设置"/>
+    <moqui.basic.LocalizedMessage original="The home in Home &amp; Auto has no address: ${failure}" locale="zh" localized="“家居与汽车”中的家还没有地址：${failure}"/>
+    <moqui.basic.LocalizedMessage original="This part cannot be shown now." locale="zh" localized="这部分现在无法显示。"/>
+    <!-- what a person may do there, after "They can: " -->
+    <moqui.basic.LocalizedMessage original="see the household's places and belongings" locale="zh" localized="查看家里的地点和物品"/>
+    <moqui.basic.LocalizedMessage original="add and change belongings" locale="zh" localized="添加和更改物品"/>
+    <moqui.basic.LocalizedMessage original="add and change homes and rooms, and who to call about them" locale="zh" localized="添加和更改住处和房间，以及有事时联系谁"/>
+    <moqui.basic.LocalizedMessage original="report something that is broken" locale="zh" localized="报告损坏的东西"/>
+    <moqui.basic.LocalizedMessage original="follow what they reported" locale="zh" localized="跟进自己报告过的问题"/>
+    <moqui.basic.LocalizedMessage original="see repairs and care" locale="zh" localized="查看维修和保养"/>
+    <moqui.basic.LocalizedMessage original="see the repairs given to them" locale="zh" localized="查看交给自己的维修"/>
+    <moqui.basic.LocalizedMessage original="plan repairs and care" locale="zh" localized="安排维修和保养"/>
+    <moqui.basic.LocalizedMessage original="do repairs and care" locale="zh" localized="进行维修和保养"/>
+    <moqui.basic.LocalizedMessage original="say who does a repair" locale="zh" localized="指定由谁来维修"/>
+    <moqui.basic.LocalizedMessage original="change the settings of Home &amp; Auto" locale="zh" localized="更改“家居与汽车”的设置"/>
+    <moqui.basic.LocalizedMessage original="see what belongings cost and are worth" locale="zh" localized="查看物品花了多少钱、值多少钱"/>
+    <!-- its first page -->
+    <moqui.basic.LocalizedMessage original="Add a place" locale="zh" localized="添加地点"/>
+    <moqui.basic.LocalizedMessage original="What is there" locale="zh" localized="那里有什么"/>
+    <moqui.basic.LocalizedMessage original="Recently added" locale="zh" localized="最近添加"/>
+    <moqui.basic.LocalizedMessage original="Thing" locale="zh" localized="物品"/>
+    <moqui.basic.LocalizedMessage original="Start with the rooms" locale="zh" localized="先从房间开始"/>
+    <moqui.basic.LocalizedMessage original="Your home is here already. Add its rooms and the places around it, so that everybody finds where things are." locale="zh" localized="您的家已经在这里了。请添加家里的房间和周围的地点，这样大家都能找到东西在哪里。"/>
+    <moqui.basic.LocalizedMessage original="Your home is here already, with no rooms yet. Who organizes the household adds them." locale="zh" localized="您的家已经在这里了，还没有房间。房间由家庭的组织者添加。"/>
+    <moqui.basic.LocalizedMessage original="Under Details you can say where the water and the power are turned off, and who to call." locale="zh" localized="在“详情”中可以写明在哪里关水、关电，以及该联系谁。"/>
+    <moqui.basic.LocalizedMessage original="Add rooms" locale="zh" localized="添加房间"/>
+    <moqui.basic.LocalizedMessage original="The household has no place in use. Add a home to begin with." locale="zh" localized="这个家庭还没有正在使用的地点。请先添加自己的家。"/>
+    <moqui.basic.LocalizedMessage original="The household has no place in use." locale="zh" localized="这个家庭还没有正在使用的地点。"/>
+    <moqui.basic.LocalizedMessage original="Warranties that end soon" locale="zh" localized="即将到期的质保"/>
+    <moqui.basic.LocalizedMessage original="And ${ending.moreCount} more." locale="zh" localized="还有 ${ending.moreCount} 项。"/>
+    <!-- places -->
+    <moqui.basic.LocalizedMessage original="Show closed places" locale="zh" localized="显示已关闭的地点"/>
+    <moqui.basic.LocalizedMessage original="Hide closed places" locale="zh" localized="隐藏已关闭的地点"/>
+    <moqui.basic.LocalizedMessage original="Closed##Place" locale="zh" localized="已关闭"/>
+    <moqui.basic.LocalizedMessage original="Go to ${page.aboveList[0]?.placeName}, which this is in" locale="zh" localized="前往${page.aboveList[0]?.placeName}，这个地点就在那里"/>
+    <moqui.basic.LocalizedMessage original="Edit place" locale="zh" localized="编辑地点"/>
+    <moqui.basic.LocalizedMessage original="Close this place" locale="zh" localized="关闭这个地点"/>
+    <moqui.basic.LocalizedMessage original="Close ${place.placeName}?" locale="zh" localized="要关闭“${place.placeName}”吗？"/>
+    <moqui.basic.LocalizedMessage original="It is closed with ${page.closedAbove}, which is opened first." locale="zh" localized="它随“${page.closedAbove}”一起关闭，要先打开那个地点。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is deleted. It leaves the lists of places, and nothing new is put there. You can open it again." locale="zh" localized="不会删除任何内容。这个地点会从列表中消失，也不能再放新的东西。您可以重新打开它。"/>
+    <moqui.basic.LocalizedMessage original="1 place in it is closed with it." locale="zh" localized="里面的 1 个地点会一起关闭。"/>
+    <moqui.basic.LocalizedMessage original="${count} places in it are closed with it." locale="zh" localized="里面的 ${count} 个地点会一起关闭。"/>
+    <moqui.basic.LocalizedMessage original="What is there stays listed there until somebody moves it: ${things}" locale="zh" localized="那里的东西仍列在那里，直到有人移走：${things}"/>
+    <moqui.basic.LocalizedMessage original="Its chores go on until somebody ends them: ${names}" locale="zh" localized="那里的家务会继续，直到有人结束它们：${names}"/>
+    <moqui.basic.LocalizedMessage original="It is closed" locale="zh" localized="已关闭"/>
+    <moqui.basic.LocalizedMessage original="It is open again" locale="zh" localized="已重新打开"/>
+    <moqui.basic.LocalizedMessage original="${place} is added" locale="zh" localized="已添加“${place}”"/>
+    <moqui.basic.LocalizedMessage original="There already: ${names}" locale="zh" localized="那里已经有了：${names}"/>
+    <moqui.basic.LocalizedMessage original="In no other place" locale="zh" localized="不在其他地点里"/>
+    <moqui.basic.LocalizedMessage original="Of a place that is in no other. What is in a place goes by the time zone of that place" locale="zh" localized="只用于不在其他地点里的地点。一个地点里面的一切都按该地点的时区"/>
+    <moqui.basic.LocalizedMessage original="Others, one a line" locale="zh" localized="其他，每行一个"/>
+    <moqui.basic.LocalizedMessage original="Such as: Bedroom of Maya, Attic, Cellar" locale="zh" localized="例如“阁楼”或“地下室”，也可以是“Maya 的卧室”"/>
+    <moqui.basic.LocalizedMessage original="Bedroom" locale="zh" localized="卧室"/>
+    <moqui.basic.LocalizedMessage original="Living room" locale="zh" localized="客厅"/>
+    <moqui.basic.LocalizedMessage original="Rooms and other places in it" locale="zh" localized="里面的房间和其他地点"/>
+    <moqui.basic.LocalizedMessage original="Rooms of ${place.placeName}" locale="zh" localized="${place.placeName}的房间"/>
+    <moqui.basic.LocalizedMessage original="1 room or other place in it" locale="zh" localized="里面有 1 个房间或其他地点"/>
+    <moqui.basic.LocalizedMessage original="${count} rooms and other places in it" locale="zh" localized="里面有 ${count} 个房间和其他地点"/>
+    <moqui.basic.LocalizedMessage original="1 thing" locale="zh" localized="1 件物品"/>
+    <moqui.basic.LocalizedMessage original="${count} things" locale="zh" localized="${count} 件物品"/>
+    <moqui.basic.LocalizedMessage original="1 box" locale="zh" localized="1 个箱子"/>
+    <moqui.basic.LocalizedMessage original="${count} boxes" locale="zh" localized="${count} 个箱子"/>
+    <moqui.basic.LocalizedMessage original="Add belongings at ${place.placeName}" locale="zh" localized="在${place.placeName}添加物品"/>
+    <moqui.basic.LocalizedMessage original="No belongings are listed here." locale="zh" localized="这里还没有列出物品。"/>
+    <moqui.basic.LocalizedMessage original="No chores are linked to this place." locale="zh" localized="没有与这个地点相关的家务。"/>
+    <!-- what one has to know when something breaks -->
+    <moqui.basic.LocalizedMessage original="Where to turn things off" locale="zh" localized="在哪里关水电气"/>
+    <moqui.basic.LocalizedMessage original="Edit the notes" locale="zh" localized="编辑说明"/>
+    <moqui.basic.LocalizedMessage original="Water, power and gas, and what is done first" locale="zh" localized="水、电、燃气，以及先做什么"/>
+    <moqui.basic.LocalizedMessage original="Nobody has written where the water and the power are turned off." locale="zh" localized="还没有人写下在哪里关水、关电。"/>
+    <moqui.basic.LocalizedMessage original="In ${note.placeName}" locale="zh" localized="在${note.placeName}"/>
+    <moqui.basic.LocalizedMessage original="Who to call" locale="zh" localized="联系谁"/>
+    <moqui.basic.LocalizedMessage original="Add a contact" locale="zh" localized="添加联系人"/>
+    <moqui.basic.LocalizedMessage original="Who to call about ${place.placeName}" locale="zh" localized="${place.placeName}有事时联系谁"/>
+    <moqui.basic.LocalizedMessage original="One that the household shares in Contacts. Everybody who sees this place reads it" locale="zh" localized="家庭在“联系人”中共享的联系人。能看到这个地点的人都能看到"/>
+    <moqui.basic.LocalizedMessage original="What for, such as: the landlord, the plumber, the power company" locale="zh" localized="用途，例如房东、水管工、电力公司"/>
+    <moqui.basic.LocalizedMessage original="Choose a contact" locale="zh" localized="请选择联系人"/>
+    <moqui.basic.LocalizedMessage original="Choose a contact that the household shares. Everybody who sees this place reads who is called about it" locale="zh" localized="请选择家庭共享的联系人。能看到这个地点的人都能看到该联系谁"/>
+    <moqui.basic.LocalizedMessage original="Nobody yet." locale="zh" localized="还没有人。"/>
+    <moqui.basic.LocalizedMessage original="Of the place" locale="zh" localized="所属地点"/>
+    <moqui.basic.LocalizedMessage original="Remove ${name} from this place? The contact itself stays." locale="zh" localized="要把 ${name} 从这个地点移除吗？联系人本身会保留。"/>
+    <moqui.basic.LocalizedMessage original="The contact is removed" locale="zh" localized="联系人已移除"/>
+    <moqui.basic.LocalizedMessage original="Use the household's address" locale="zh" localized="使用家庭的地址"/>
+    <moqui.basic.LocalizedMessage original="Edit the address" locale="zh" localized="编辑地址"/>
+    <moqui.basic.LocalizedMessage original="Address of ${place.placeName}" locale="zh" localized="${place.placeName}的地址"/>
+    <moqui.basic.LocalizedMessage original="The address of ${place.addressOfName}" locale="zh" localized="${place.addressOfName}的地址"/>
+    <moqui.basic.LocalizedMessage original="Time zone: ${place.timeZone}" locale="zh" localized="时区：${place.timeZone}"/>
+    <moqui.basic.LocalizedMessage original="It has no time zone yet, and neither has the household. Edit it to choose one." locale="zh" localized="它还没有时区，家庭也没有。请编辑这个地点来选择时区。"/>
+    <moqui.basic.LocalizedMessage original="By the place it is in, or the household" locale="zh" localized="按它所在的地点或家庭"/>
+    <!-- what happened, of a place and of a thing -->
+    <moqui.basic.LocalizedMessage original="Nothing yet. Things that come, go and are moved will be here, and chores that are done." locale="zh" localized="还没有记录。物品的添加、离开和移动，以及做完的家务，都会显示在这里。"/>
+    <moqui.basic.LocalizedMessage original="The latest" locale="zh" localized="最新的"/>
+    <moqui.basic.LocalizedMessage original="${name} was added" locale="zh" localized="添加了“${name}”"/>
+    <moqui.basic.LocalizedMessage original="${name} was moved from ${from} to ${to}" locale="zh" localized="“${name}”从${from}移到了${to}"/>
+    <moqui.basic.LocalizedMessage original="${name} was put at ${to}" locale="zh" localized="“${name}”放到了${to}"/>
+    <moqui.basic.LocalizedMessage original="${name} was taken from ${from}" locale="zh" localized="“${name}”从${from}拿走了"/>
+    <moqui.basic.LocalizedMessage original="${name} was moved" locale="zh" localized="“${name}”移动了"/>
+    <moqui.basic.LocalizedMessage original="${name} is no longer the household's: ${reason}" locale="zh" localized="“${name}”不再是家里的了：${reason}"/>
+    <moqui.basic.LocalizedMessage original="${name} is the household's again" locale="zh" localized="“${name}”又是家里的了"/>
+    <moqui.basic.LocalizedMessage original="${chore} was done by ${name}" locale="zh" localized="${name} 做完了“${chore}”"/>
+    <moqui.basic.LocalizedMessage original="${chore} was done" locale="zh" localized="“${chore}”做完了"/>
+    <moqui.basic.LocalizedMessage original="What it cost was changed from ${from} to ${to}" locale="zh" localized="花费从 ${from} 改为 ${to}"/>
+    <moqui.basic.LocalizedMessage original="It is noted that it cost ${price}" locale="zh" localized="记下了花费：${price}"/>
+    <moqui.basic.LocalizedMessage original="What it cost was taken out" locale="zh" localized="删去了花费"/>
+    <!-- belongings -->
+    <moqui.basic.LocalizedMessage original="Belongings" locale="zh" localized="物品"/>
+    <moqui.basic.LocalizedMessage original="Belonging" locale="zh" localized="物品"/>
+    <moqui.basic.LocalizedMessage original="All belongings" locale="zh" localized="所有物品"/>
+    <moqui.basic.LocalizedMessage original="Add##Belonging" locale="zh" localized="添加"/>
+    <moqui.basic.LocalizedMessage original="Photos##Show" locale="zh" localized="照片"/>
+    <moqui.basic.LocalizedMessage original="List##Show" locale="zh" localized="列表"/>
+    <moqui.basic.LocalizedMessage original="Name, maker, number or notes" locale="zh" localized="名称、品牌、号码或备注"/>
+    <moqui.basic.LocalizedMessage original="More ways to find" locale="zh" localized="更多查找方式"/>
+    <moqui.basic.LocalizedMessage original="Place, with what is in it" locale="zh" localized="地点（含里面的）"/>
+    <moqui.basic.LocalizedMessage original="Which ones" locale="zh" localized="哪些"/>
+    <moqui.basic.LocalizedMessage original="What you have" locale="zh" localized="现有的"/>
+    <moqui.basic.LocalizedMessage original="No longer ours" locale="zh" localized="不再拥有"/>
+    <moqui.basic.LocalizedMessage original="Scan a barcode or a number" locale="zh" localized="扫描条码或编号"/>
+    <moqui.basic.LocalizedMessage original="Show all##Belongings" locale="zh" localized="显示全部"/>
+    <moqui.basic.LocalizedMessage original="Nothing like that." locale="zh" localized="没有符合的物品。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is listed yet. A photo and a name are enough for each thing worth finding, fixing or insuring." locale="zh" localized="还没有列出任何物品。值得查找、维修或投保的东西，每件只要一张照片和一个名称就够了。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is listed yet." locale="zh" localized="还没有列出任何物品。"/>
+    <moqui.basic.LocalizedMessage original="Move what is ticked" locale="zh" localized="移动勾选的物品"/>
+    <moqui.basic.LocalizedMessage original="To which place?" locale="zh" localized="移到哪个地点？"/>
+    <moqui.basic.LocalizedMessage original="Put in a box" locale="zh" localized="放进箱子"/>
+    <moqui.basic.LocalizedMessage original="Put what is ticked in a box" locale="zh" localized="把勾选的物品放进箱子"/>
+    <moqui.basic.LocalizedMessage original="In which box?" locale="zh" localized="放进哪个箱子？"/>
+    <moqui.basic.LocalizedMessage original="Put in the box" locale="zh" localized="放进箱子"/>
+    <moqui.basic.LocalizedMessage original="Set the kind" locale="zh" localized="设置种类"/>
+    <moqui.basic.LocalizedMessage original="The kind of what is ticked" locale="zh" localized="勾选物品的种类"/>
+    <moqui.basic.LocalizedMessage original="What became of it" locale="zh" localized="去向"/>
+    <moqui.basic.LocalizedMessage original="Earlier ones##Page" locale="zh" localized="上一页"/>
+    <moqui.basic.LocalizedMessage original="More of them##Page" locale="zh" localized="下一页"/>
+    <moqui.basic.LocalizedMessage original="Choose one or more things first" locale="zh" localized="请先选择一件或多件物品"/>
+    <moqui.basic.LocalizedMessage original="That is more than can be changed at once" locale="zh" localized="一次不能更改这么多"/>
+    <moqui.basic.LocalizedMessage original="Its kind is changed" locale="zh" localized="种类已更改"/>
+    <moqui.basic.LocalizedMessage original="The kind of ${count} things is changed" locale="zh" localized="已更改 ${count} 件物品的种类"/>
+    <moqui.basic.LocalizedMessage original="It is moved##Belonging" locale="zh" localized="已移动"/>
+    <moqui.basic.LocalizedMessage original="${count} things are moved" locale="zh" localized="已移动 ${count} 件物品"/>
+    <moqui.basic.LocalizedMessage original="You may not change the household's belongings" locale="zh" localized="您不能更改家里的物品"/>
+    <!-- adding one after the other, and what is known of a thing -->
+    <moqui.basic.LocalizedMessage original="Add belongings" locale="zh" localized="添加物品"/>
+    <moqui.basic.LocalizedMessage original="A note for the household. It gives nobody a right" locale="zh" localized="只是给家里人看的备注，不代表任何权利"/>
+    <moqui.basic.LocalizedMessage original="How many##Belonging" locale="zh" localized="数量"/>
+    <moqui.basic.LocalizedMessage original="Maker" locale="zh" localized="品牌"/>
+    <moqui.basic.LocalizedMessage original="Year##Model" locale="zh" localized="型号年份"/>
+    <moqui.basic.LocalizedMessage original="Barcode of the shop" locale="zh" localized="商店条码"/>
+    <moqui.basic.LocalizedMessage original="Bought on" locale="zh" localized="购买日期"/>
+    <moqui.basic.LocalizedMessage original="Bought from" locale="zh" localized="购买处"/>
+    <moqui.basic.LocalizedMessage original="What it cost" locale="zh" localized="花费"/>
+    <moqui.basic.LocalizedMessage original="The warranty is for life" locale="zh" localized="终身质保"/>
+    <moqui.basic.LocalizedMessage original="For life" locale="zh" localized="终身"/>
+    <moqui.basic.LocalizedMessage original="It ended on ${day}##Warranty" locale="zh" localized="已于${day}到期"/>
+    <moqui.basic.LocalizedMessage original="Added on" locale="zh" localized="添加日期"/>
+    <moqui.basic.LocalizedMessage original="Added by you" locale="zh" localized="您添加的"/>
+    <moqui.basic.LocalizedMessage original="Take back ${assetName}" locale="zh" localized="撤回“${assetName}”"/>
+    <moqui.basic.LocalizedMessage original="Take back ${assetName}? It is deleted, with its photo." locale="zh" localized="要撤回“${assetName}”吗？它和照片都会被删除。"/>
+    <moqui.basic.LocalizedMessage original="${name} is taken back" locale="zh" localized="已撤回“${name}”"/>
+    <moqui.basic.LocalizedMessage original="${name} is added##Belonging" locale="zh" localized="已添加“${name}”"/>
+    <moqui.basic.LocalizedMessage original="${name} was added already, and somebody else has changed it since. It stays as it is now." locale="zh" localized="“${name}”之前已经添加，此后又有别人更改过。它会保持现在的样子。"/>
+    <moqui.basic.LocalizedMessage original="${name} is saved, but without its photo: ${why}. Add one where you open it." locale="zh" localized="“${name}”已保存，但没有照片：${why}。打开它就可以添加照片。"/>
+    <moqui.basic.LocalizedMessage original="That box is at another place now. Choose the place where it stands, or another box" locale="zh" localized="那个箱子现在在别的地点。请选择它所在的地点，或选择另一个箱子"/>
+    <moqui.basic.LocalizedMessage original="The household has with this code: ${names}" locale="zh" localized="家里已有相同条码的物品：${names}"/>
+    <moqui.basic.LocalizedMessage original="Another photo" locale="zh" localized="再加一张照片"/>
+    <moqui.basic.LocalizedMessage original="Photo of ${name}" locale="zh" localized="“${name}”的照片"/>
+    <moqui.basic.LocalizedMessage original="Open the photo" locale="zh" localized="打开照片"/>
+    <moqui.basic.LocalizedMessage original="There are more under Files." locale="zh" localized="更多照片在“文件”中。"/>
+    <moqui.basic.LocalizedMessage original="Nobody has said where" locale="zh" localized="还没有人注明在哪里"/>
+    <!-- one thing: where it is, its chores, and when it leaves -->
+    <moqui.basic.LocalizedMessage original="Where is it now?" locale="zh" localized="它现在在哪里？"/>
+    <moqui.basic.LocalizedMessage original="Or in a box" locale="zh" localized="或在箱子里"/>
+    <moqui.basic.LocalizedMessage original="A box says the place, so none is needed beside it" locale="zh" localized="箱子已经说明了地点，所以不必再选"/>
+    <moqui.basic.LocalizedMessage original="Add a chore for this" locale="zh" localized="为它添加家务"/>
+    <moqui.basic.LocalizedMessage original="A chore for ${thing.assetName}" locale="zh" localized="“${thing.assetName}”的家务"/>
+    <moqui.basic.LocalizedMessage original="No chores are linked to this." locale="zh" localized="没有与它相关的家务。"/>
+    <moqui.basic.LocalizedMessage original="No longer ours: ${thing.assetName}" locale="zh" localized="不再拥有：${thing.assetName}"/>
+    <moqui.basic.LocalizedMessage original="It leaves the lists and its box, and keeps its history. You can bring it back." locale="zh" localized="它会从列表和箱子中移除，历史会保留。您可以把它恢复。"/>
+    <moqui.basic.LocalizedMessage original="Its parts stay the household's: ${names}" locale="zh" localized="它的部件仍是家里的：${names}"/>
+    <moqui.basic.LocalizedMessage original="These go on until somebody ends them: ${names}" locale="zh" localized="这些家务会继续，直到有人结束它们：${names}"/>
+    <moqui.basic.LocalizedMessage original="What became of it?" locale="zh" localized="它去哪儿了？"/>
+    <moqui.basic.LocalizedMessage original="On which day?" locale="zh" localized="哪一天？"/>
+    <moqui.basic.LocalizedMessage original="Who has it now, if anybody" locale="zh" localized="现在归谁（如果有人接手）"/>
+    <moqui.basic.LocalizedMessage original="End these chores too. The others go on" locale="zh" localized="同时结束这些家务，其他的会继续"/>
+    <moqui.basic.LocalizedMessage original="It is off the list. You can bring it back here." locale="zh" localized="它已从列表中移除。您可以在这里把它恢复。"/>
+    <moqui.basic.LocalizedMessage original="Undo: it is ours" locale="zh" localized="撤销：还是我们的"/>
+    <moqui.basic.LocalizedMessage original="It is the household's again" locale="zh" localized="它又是家里的了"/>
+    <moqui.basic.LocalizedMessage original="to ${name}##Belonging" locale="zh" localized="给 ${name}"/>
+    <moqui.basic.LocalizedMessage original="These chores go on until somebody ends them:" locale="zh" localized="这些家务会继续，直到有人结束它们："/>
+    <!-- boxes -->
+    <moqui.basic.LocalizedMessage original="Add a box" locale="zh" localized="添加箱子"/>
+    <moqui.basic.LocalizedMessage original="Number on the box" locale="zh" localized="箱子上的编号"/>
+    <moqui.basic.LocalizedMessage original="Such as Winter clothes" locale="zh" localized="例如“冬天的衣服”"/>
+    <moqui.basic.LocalizedMessage original="Where it stands" locale="zh" localized="放在哪里"/>
+    <moqui.basic.LocalizedMessage original="In use##Box" locale="zh" localized="在用"/>
+    <moqui.basic.LocalizedMessage original="No longer in use" locale="zh" localized="不再使用"/>
+    <moqui.basic.LocalizedMessage original="Use it again" locale="zh" localized="重新使用"/>
+    <moqui.basic.LocalizedMessage original="No boxes like that." locale="zh" localized="没有符合的箱子。"/>
+    <moqui.basic.LocalizedMessage original="There are no boxes yet. Write a number on a box, and this says what is in it and where it stands." locale="zh" localized="还没有箱子。在箱子上写个编号，这里就会说明里面有什么、放在哪里。"/>
+    <moqui.basic.LocalizedMessage original="Box ${box.boxNumber}" locale="zh" localized="${box.boxNumber} 号箱子"/>
+    <moqui.basic.LocalizedMessage original="Go to ${box.placeName}, where this box stands" locale="zh" localized="前往${box.placeName}，这个箱子就在那里"/>
+    <moqui.basic.LocalizedMessage original="Edit or move" locale="zh" localized="编辑或移动"/>
+    <moqui.basic.LocalizedMessage original="Empty##Box" locale="zh" localized="空的"/>
+    <moqui.basic.LocalizedMessage original="It is empty." locale="zh" localized="里面是空的。"/>
+    <moqui.basic.LocalizedMessage original="Add new belongings in this box" locale="zh" localized="在这个箱子里添加新物品"/>
+    <moqui.basic.LocalizedMessage original="Take out ${assetName}" locale="zh" localized="拿出“${assetName}”"/>
+    <moqui.basic.LocalizedMessage original="Put something in" locale="zh" localized="放东西进去"/>
+    <moqui.basic.LocalizedMessage original="Scan it" locale="zh" localized="扫描"/>
+    <moqui.basic.LocalizedMessage original="Or choose what you have" locale="zh" localized="或从现有物品中选择"/>
+    <moqui.basic.LocalizedMessage original="Put in" locale="zh" localized="放入"/>
+    <moqui.basic.LocalizedMessage original="The box is added" locale="zh" localized="箱子已添加"/>
+    <moqui.basic.LocalizedMessage original="The box is no longer in use" locale="zh" localized="箱子不再使用了"/>
+    <moqui.basic.LocalizedMessage original="The box is in use again" locale="zh" localized="箱子又重新使用了"/>
+    <moqui.basic.LocalizedMessage original="${name} is not in this box any more" locale="zh" localized="“${name}”已经不在这个箱子里了"/>
+    <moqui.basic.LocalizedMessage original="${name} is taken out, and is at ${place}" locale="zh" localized="“${name}”已拿出来，现在在${place}"/>
+    <moqui.basic.LocalizedMessage original="${name} is in this box now" locale="zh" localized="“${name}”现在在这个箱子里了"/>
+    <moqui.basic.LocalizedMessage original="${count} things are in this box now" locale="zh" localized="已有 ${count} 件物品放进这个箱子"/>
+</entity-facade-xml>

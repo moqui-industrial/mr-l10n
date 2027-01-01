@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Spanish for HOME's Home & Auto (mr-home screen/HomeAndAuto and service/ironstone/home): places, belongings, boxes and warranties,
+    and what a person may do there in the words of the Household app. CC0 plus patent grant. -->
+<entity-facade-xml type="es">
+    <!-- the app -->
+    <moqui.basic.LocalizedMessage original="Home &amp; Auto" locale="es" localized="Casa y auto"/>
+    <moqui.basic.LocalizedMessage original="HOME Home &amp; Auto" locale="es" localized="HOME Casa y auto"/>
+    <moqui.basic.LocalizedMessage original="IronStone HOME Home &amp; Auto (via root screen)" locale="es" localized="IronStone HOME Casa y auto (por la pantalla raíz)"/>
+    <moqui.basic.LocalizedMessage original="That is not shown in Home &amp; Auto" locale="es" localized="Eso no se muestra en Casa y auto"/>
+    <moqui.basic.LocalizedMessage original="An app is set up as it is turned on" locale="es" localized="Una aplicación se prepara al activarla"/>
+    <moqui.basic.LocalizedMessage original="The home in Home &amp; Auto has no address: ${failure}" locale="es" localized="La casa no tiene dirección en Casa y auto: ${failure}"/>
+    <moqui.basic.LocalizedMessage original="This part cannot be shown now." locale="es" localized="Esta parte no se puede mostrar ahora."/>
+    <!-- what a person may do there, after "They can: " -->
+    <moqui.basic.LocalizedMessage original="see the household's places and belongings" locale="es" localized="ver los lugares y las pertenencias del hogar"/>
+    <moqui.basic.LocalizedMessage original="add and change belongings" locale="es" localized="agregar y cambiar pertenencias"/>
+    <moqui.basic.LocalizedMessage original="add and change homes and rooms, and who to call about them" locale="es" localized="agregar y cambiar casas y cuartos, y a quién llamar por ellos"/>
+    <moqui.basic.LocalizedMessage original="report something that is broken" locale="es" localized="avisar de algo que se rompió"/>
+    <moqui.basic.LocalizedMessage original="follow what they reported" locale="es" localized="seguir lo que avisó"/>
+    <moqui.basic.LocalizedMessage original="see repairs and care" locale="es" localized="ver las reparaciones y el mantenimiento"/>
+    <moqui.basic.LocalizedMessage original="see the repairs given to them" locale="es" localized="ver las reparaciones que le tocan"/>
+    <moqui.basic.LocalizedMessage original="plan repairs and care" locale="es" localized="planear las reparaciones y el mantenimiento"/>
+    <moqui.basic.LocalizedMessage original="do repairs and care" locale="es" localized="hacer las reparaciones y el mantenimiento"/>
+    <moqui.basic.LocalizedMessage original="say who does a repair" locale="es" localized="decir quién hace una reparación"/>
+    <moqui.basic.LocalizedMessage original="change the settings of Home &amp; Auto" locale="es" localized="cambiar la configuración de Casa y auto"/>
+    <moqui.basic.LocalizedMessage original="see what belongings cost and are worth" locale="es" localized="ver cuánto costaron las pertenencias y cuánto valen"/>
+    <!-- its first page -->
+    <moqui.basic.LocalizedMessage original="Add a place" locale="es" localized="Agregar un lugar"/>
+    <moqui.basic.LocalizedMessage original="What is there" locale="es" localized="Qué hay ahí"/>
+    <moqui.basic.LocalizedMessage original="Recently added" locale="es" localized="Agregado hace poco"/>
+    <moqui.basic.LocalizedMessage original="Thing" locale="es" localized="Cosa"/>
+    <moqui.basic.LocalizedMessage original="Start with the rooms" locale="es" localized="Empiece por los cuartos"/>
+    <moqui.basic.LocalizedMessage original="Your home is here already. Add its rooms and the places around it, so that everybody finds where things are." locale="es" localized="Su casa ya está aquí. Agregue sus cuartos y los lugares de alrededor, para que todos sepan dónde está cada cosa."/>
+    <moqui.basic.LocalizedMessage original="Your home is here already, with no rooms yet. Who organizes the household adds them." locale="es" localized="Su casa ya está aquí, todavía sin cuartos. Los agrega quien organiza el hogar."/>
+    <moqui.basic.LocalizedMessage original="Under Details you can say where the water and the power are turned off, and who to call." locale="es" localized="En Detalles puede indicar dónde se cortan el agua y la luz, y a quién llamar."/>
+    <moqui.basic.LocalizedMessage original="Add rooms" locale="es" localized="Agregar cuartos"/>
+    <moqui.basic.LocalizedMessage original="The household has no place in use. Add a home to begin with." locale="es" localized="El hogar no tiene ningún lugar en uso. Para empezar, agregue una casa."/>
+    <moqui.basic.LocalizedMessage original="The household has no place in use." locale="es" localized="El hogar no tiene ningún lugar en uso."/>
+    <moqui.basic.LocalizedMessage original="Warranties that end soon" locale="es" localized="Garantías que vencen pronto"/>
+    <moqui.basic.LocalizedMessage original="And ${ending.moreCount} more." locale="es" localized="Y ${ending.moreCount} más."/>
+    <!-- places -->
+    <moqui.basic.LocalizedMessage original="Show closed places" locale="es" localized="Mostrar los lugares cerrados"/>
+    <moqui.basic.LocalizedMessage original="Hide closed places" locale="es" localized="Ocultar los lugares cerrados"/>
+    <moqui.basic.LocalizedMessage original="Closed##Place" locale="es" localized="Cerrado"/>
+    <moqui.basic.LocalizedMessage original="Go to ${page.aboveList[0]?.placeName}, which this is in" locale="es" localized="Ir a ${page.aboveList[0]?.placeName}, donde está este lugar"/>
+    <moqui.basic.LocalizedMessage original="Edit place" locale="es" localized="Editar lugar"/>
+    <moqui.basic.LocalizedMessage original="Close this place" locale="es" localized="Cerrar este lugar"/>
+    <moqui.basic.LocalizedMessage original="Close ${place.placeName}?" locale="es" localized="¿Cerrar ${place.placeName}?"/>
+    <moqui.basic.LocalizedMessage original="It is closed with ${page.closedAbove}, which is opened first." locale="es" localized="Está cerrado junto con ${page.closedAbove}, que se abre primero."/>
+    <moqui.basic.LocalizedMessage original="Nothing is deleted. It leaves the lists of places, and nothing new is put there. You can open it again." locale="es" localized="No se elimina nada. El lugar sale de las listas y ahí no se pone nada nuevo. Puede abrirlo de nuevo."/>
+    <moqui.basic.LocalizedMessage original="1 place in it is closed with it." locale="es" localized="También se cierra 1 lugar que está dentro."/>
+    <moqui.basic.LocalizedMessage original="${count} places in it are closed with it." locale="es" localized="También se cierran ${count} lugares que están dentro."/>
+    <moqui.basic.LocalizedMessage original="What is there stays listed there until somebody moves it: ${things}" locale="es" localized="Lo que hay ahí sigue en la lista de ese lugar hasta que alguien lo mueva: ${things}"/>
+    <moqui.basic.LocalizedMessage original="Its chores go on until somebody ends them: ${names}" locale="es" localized="Sus quehaceres siguen hasta que alguien los termine: ${names}"/>
+    <moqui.basic.LocalizedMessage original="It is closed" locale="es" localized="Está cerrado"/>
+    <moqui.basic.LocalizedMessage original="It is open again" locale="es" localized="Está abierto de nuevo"/>
+    <moqui.basic.LocalizedMessage original="${place} is added" locale="es" localized="Se agregó ${place}"/>
+    <moqui.basic.LocalizedMessage original="There already: ${names}" locale="es" localized="Ya estaban ahí: ${names}"/>
+    <moqui.basic.LocalizedMessage original="In no other place" locale="es" localized="En ningún otro lugar"/>
+    <moqui.basic.LocalizedMessage original="Of a place that is in no other. What is in a place goes by the time zone of that place" locale="es" localized="Solo para un lugar que no está dentro de otro. Lo que está dentro de un lugar sigue la zona horaria de ese lugar"/>
+    <moqui.basic.LocalizedMessage original="Others, one a line" locale="es" localized="Otros, uno por línea"/>
+    <moqui.basic.LocalizedMessage original="Such as: Bedroom of Maya, Attic, Cellar" locale="es" localized="Por ejemplo: Dormitorio de Maya, Ático, Sótano"/>
+    <moqui.basic.LocalizedMessage original="Bedroom" locale="es" localized="Dormitorio"/>
+    <moqui.basic.LocalizedMessage original="Living room" locale="es" localized="Sala"/>
+    <moqui.basic.LocalizedMessage original="Rooms and other places in it" locale="es" localized="Cuartos y otros lugares dentro"/>
+    <moqui.basic.LocalizedMessage original="Rooms of ${place.placeName}" locale="es" localized="Cuartos de ${place.placeName}"/>
+    <moqui.basic.LocalizedMessage original="1 room or other place in it" locale="es" localized="1 cuarto u otro lugar dentro"/>
+    <moqui.basic.LocalizedMessage original="${count} rooms and other places in it" locale="es" localized="${count} cuartos y otros lugares dentro"/>
+    <moqui.basic.LocalizedMessage original="1 thing" locale="es" localized="1 cosa"/>
+    <moqui.basic.LocalizedMessage original="${count} things" locale="es" localized="${count} cosas"/>
+    <moqui.basic.LocalizedMessage original="1 box" locale="es" localized="1 caja"/>
+    <moqui.basic.LocalizedMessage original="${count} boxes" locale="es" localized="${count} cajas"/>
+    <moqui.basic.LocalizedMessage original="Add belongings at ${place.placeName}" locale="es" localized="Agregar pertenencias en ${place.placeName}"/>
+    <moqui.basic.LocalizedMessage original="No belongings are listed here." locale="es" localized="Aquí no hay pertenencias en la lista."/>
+    <moqui.basic.LocalizedMessage original="No chores are linked to this place." locale="es" localized="Ningún quehacer es para este lugar."/>
+    <!-- what one has to know when something breaks -->
+    <moqui.basic.LocalizedMessage original="Where to turn things off" locale="es" localized="Dónde cortar agua, luz y gas"/>
+    <moqui.basic.LocalizedMessage original="Edit the notes" locale="es" localized="Editar las notas"/>
+    <moqui.basic.LocalizedMessage original="Water, power and gas, and what is done first" locale="es" localized="Agua, luz y gas, y qué se hace primero"/>
+    <moqui.basic.LocalizedMessage original="Nobody has written where the water and the power are turned off." locale="es" localized="Nadie ha escrito dónde se cortan el agua y la luz."/>
+    <moqui.basic.LocalizedMessage original="In ${note.placeName}" locale="es" localized="En ${note.placeName}"/>
+    <moqui.basic.LocalizedMessage original="Who to call" locale="es" localized="A quién llamar"/>
+    <moqui.basic.LocalizedMessage original="Add a contact" locale="es" localized="Agregar un contacto"/>
+    <moqui.basic.LocalizedMessage original="Who to call about ${place.placeName}" locale="es" localized="A quién llamar por ${place.placeName}"/>
+    <moqui.basic.LocalizedMessage original="One that the household shares in Contacts. Everybody who sees this place reads it" locale="es" localized="Uno que el hogar comparte en Contactos. Lo lee todo el que ve este lugar"/>
+    <moqui.basic.LocalizedMessage original="What for, such as: the landlord, the plumber, the power company" locale="es" localized="Para qué, por ejemplo: dueño, plomero, compañía de luz"/>
+    <moqui.basic.LocalizedMessage original="Choose a contact" locale="es" localized="Elija un contacto"/>
+    <moqui.basic.LocalizedMessage original="Choose a contact that the household shares. Everybody who sees this place reads who is called about it" locale="es" localized="Elija un contacto que el hogar comparta. Todo el que ve este lugar lee a quién se llama"/>
+    <moqui.basic.LocalizedMessage original="Nobody yet." locale="es" localized="Todavía nadie."/>
+    <moqui.basic.LocalizedMessage original="Of the place" locale="es" localized="Del lugar"/>
+    <moqui.basic.LocalizedMessage original="Remove ${name} from this place? The contact itself stays." locale="es" localized="¿Quitar a ${name} de este lugar? El contacto no se elimina."/>
+    <moqui.basic.LocalizedMessage original="The contact is removed" locale="es" localized="Se quitó el contacto"/>
+    <moqui.basic.LocalizedMessage original="Use the household's address" locale="es" localized="Usar la dirección del hogar"/>
+    <moqui.basic.LocalizedMessage original="Edit the address" locale="es" localized="Editar la dirección"/>
+    <moqui.basic.LocalizedMessage original="Address of ${place.placeName}" locale="es" localized="Dirección de ${place.placeName}"/>
+    <moqui.basic.LocalizedMessage original="The address of ${place.addressOfName}" locale="es" localized="La dirección de ${place.addressOfName}"/>
+    <moqui.basic.LocalizedMessage original="Time zone: ${place.timeZone}" locale="es" localized="Zona horaria: ${place.timeZone}"/>
+    <moqui.basic.LocalizedMessage original="It has no time zone yet, and neither has the household. Edit it to choose one." locale="es" localized="Todavía no tiene zona horaria, y el hogar tampoco. Edítelo para elegir una."/>
+    <moqui.basic.LocalizedMessage original="By the place it is in, or the household" locale="es" localized="Según el lugar donde está, o el hogar"/>
+    <!-- what happened, of a place and of a thing -->
+    <moqui.basic.LocalizedMessage original="Nothing yet. Things that come, go and are moved will be here, and chores that are done." locale="es" localized="Todavía nada. Aquí se verá lo que llega, lo que se va y lo que se mueve, y los quehaceres que se hacen."/>
+    <moqui.basic.LocalizedMessage original="The latest" locale="es" localized="Lo más reciente"/>
+    <moqui.basic.LocalizedMessage original="${name} was added" locale="es" localized="Se agregó ${name}"/>
+    <moqui.basic.LocalizedMessage original="${name} was moved from ${from} to ${to}" locale="es" localized="${name} se movió de ${from} a ${to}"/>
+    <moqui.basic.LocalizedMessage original="${name} was put at ${to}" locale="es" localized="${name} se puso en ${to}"/>
+    <moqui.basic.LocalizedMessage original="${name} was taken from ${from}" locale="es" localized="${name} se sacó de ${from}"/>
+    <moqui.basic.LocalizedMessage original="${name} was moved" locale="es" localized="${name} se movió"/>
+    <moqui.basic.LocalizedMessage original="${name} is no longer the household's: ${reason}" locale="es" localized="${name} ya no es del hogar: ${reason}"/>
+    <moqui.basic.LocalizedMessage original="${name} is the household's again" locale="es" localized="${name} vuelve a ser del hogar"/>
+    <moqui.basic.LocalizedMessage original="${chore} was done by ${name}" locale="es" localized="${chore}: lo hizo ${name}"/>
+    <moqui.basic.LocalizedMessage original="${chore} was done" locale="es" localized="${chore}: se hizo"/>
+    <moqui.basic.LocalizedMessage original="What it cost was changed from ${from} to ${to}" locale="es" localized="Cuánto costó cambió de ${from} a ${to}"/>
+    <moqui.basic.LocalizedMessage original="It is noted that it cost ${price}" locale="es" localized="Se anotó que costó ${price}"/>
+    <moqui.basic.LocalizedMessage original="What it cost was taken out" locale="es" localized="Se borró cuánto costó"/>
+    <!-- belongings -->
+    <moqui.basic.LocalizedMessage original="Belongings" locale="es" localized="Pertenencias"/>
+    <moqui.basic.LocalizedMessage original="Belonging" locale="es" localized="Pertenencia"/>
+    <moqui.basic.LocalizedMessage original="All belongings" locale="es" localized="Todas las pertenencias"/>
+    <moqui.basic.LocalizedMessage original="Add##Belonging" locale="es" localized="Agregar"/>
+    <moqui.basic.LocalizedMessage original="Photos##Show" locale="es" localized="Fotos"/>
+    <moqui.basic.LocalizedMessage original="List##Show" locale="es" localized="Lista"/>
+    <moqui.basic.LocalizedMessage original="Name, maker, number or notes" locale="es" localized="Nombre, marca, número o notas"/>
+    <moqui.basic.LocalizedMessage original="More ways to find" locale="es" localized="Más formas de buscar"/>
+    <moqui.basic.LocalizedMessage original="Place, with what is in it" locale="es" localized="Lugar, con lo que hay dentro"/>
+    <moqui.basic.LocalizedMessage original="Which ones" locale="es" localized="Cuáles"/>
+    <moqui.basic.LocalizedMessage original="What you have" locale="es" localized="Lo que tienen"/>
+    <moqui.basic.LocalizedMessage original="No longer ours" locale="es" localized="Ya no lo tenemos"/>
+    <moqui.basic.LocalizedMessage original="Scan a barcode or a number" locale="es" localized="Escanee un código o un número"/>
+    <moqui.basic.LocalizedMessage original="Show all##Belongings" locale="es" localized="Mostrar todo"/>
+    <moqui.basic.LocalizedMessage original="Nothing like that." locale="es" localized="No hay nada así."/>
+    <moqui.basic.LocalizedMessage original="Nothing is listed yet. A photo and a name are enough for each thing worth finding, fixing or insuring." locale="es" localized="La lista está vacía. Basta una foto y un nombre para cada cosa que convenga encontrar, reparar o asegurar."/>
+    <moqui.basic.LocalizedMessage original="Nothing is listed yet." locale="es" localized="La lista está vacía."/>
+    <moqui.basic.LocalizedMessage original="Move what is ticked" locale="es" localized="Mover lo marcado"/>
+    <moqui.basic.LocalizedMessage original="To which place?" locale="es" localized="¿A qué lugar?"/>
+    <moqui.basic.LocalizedMessage original="Put in a box" locale="es" localized="Meter en una caja"/>
+    <moqui.basic.LocalizedMessage original="Put what is ticked in a box" locale="es" localized="Meter lo marcado en una caja"/>
+    <moqui.basic.LocalizedMessage original="In which box?" locale="es" localized="¿En qué caja?"/>
+    <moqui.basic.LocalizedMessage original="Put in the box" locale="es" localized="Meter en la caja"/>
+    <moqui.basic.LocalizedMessage original="Set the kind" locale="es" localized="Poner la clase"/>
+    <moqui.basic.LocalizedMessage original="The kind of what is ticked" locale="es" localized="La clase de lo marcado"/>
+    <moqui.basic.LocalizedMessage original="What became of it" locale="es" localized="Qué pasó"/>
+    <moqui.basic.LocalizedMessage original="Earlier ones##Page" locale="es" localized="Anteriores"/>
+    <moqui.basic.LocalizedMessage original="More of them##Page" locale="es" localized="Siguientes"/>
+    <moqui.basic.LocalizedMessage original="Choose one or more things first" locale="es" localized="Elija primero una o más cosas"/>
+    <moqui.basic.LocalizedMessage original="That is more than can be changed at once" locale="es" localized="Son más de las que se pueden cambiar de una vez"/>
+    <moqui.basic.LocalizedMessage original="Its kind is changed" locale="es" localized="Se cambió su clase"/>
+    <moqui.basic.LocalizedMessage original="The kind of ${count} things is changed" locale="es" localized="Se cambió la clase de ${count} cosas"/>
+    <moqui.basic.LocalizedMessage original="It is moved##Belonging" locale="es" localized="Se movió"/>
+    <moqui.basic.LocalizedMessage original="${count} things are moved" locale="es" localized="Se movieron ${count} cosas"/>
+    <moqui.basic.LocalizedMessage original="You may not change the household's belongings" locale="es" localized="No puede cambiar las pertenencias del hogar"/>
+    <!-- adding one after the other, and what is known of a thing -->
+    <moqui.basic.LocalizedMessage original="Add belongings" locale="es" localized="Agregar pertenencias"/>
+    <moqui.basic.LocalizedMessage original="A note for the household. It gives nobody a right" locale="es" localized="Una nota para el hogar. No le da derechos a nadie"/>
+    <moqui.basic.LocalizedMessage original="How many##Belonging" locale="es" localized="Cuántos hay"/>
+    <moqui.basic.LocalizedMessage original="Maker" locale="es" localized="Marca"/>
+    <moqui.basic.LocalizedMessage original="Year##Model" locale="es" localized="Año del modelo"/>
+    <moqui.basic.LocalizedMessage original="Barcode of the shop" locale="es" localized="Código de barras"/>
+    <moqui.basic.LocalizedMessage original="Bought on" locale="es" localized="Se compró el"/>
+    <moqui.basic.LocalizedMessage original="Bought from" locale="es" localized="Dónde se compró"/>
+    <moqui.basic.LocalizedMessage original="What it cost" locale="es" localized="Cuánto costó"/>
+    <moqui.basic.LocalizedMessage original="The warranty is for life" locale="es" localized="La garantía es de por vida"/>
+    <moqui.basic.LocalizedMessage original="For life" locale="es" localized="De por vida"/>
+    <moqui.basic.LocalizedMessage original="It ended on ${day}##Warranty" locale="es" localized="Venció el ${day}"/>
+    <moqui.basic.LocalizedMessage original="Added on" locale="es" localized="Se agregó"/>
+    <moqui.basic.LocalizedMessage original="Added by you" locale="es" localized="Agregado por usted"/>
+    <moqui.basic.LocalizedMessage original="Take back ${assetName}" locale="es" localized="Quitar ${assetName}"/>
+    <moqui.basic.LocalizedMessage original="Take back ${assetName}? It is deleted, with its photo." locale="es" localized="¿Quitar ${assetName}? Se elimina, junto con su foto."/>
+    <moqui.basic.LocalizedMessage original="${name} is taken back" locale="es" localized="Se quitó ${name}"/>
+    <moqui.basic.LocalizedMessage original="${name} is added##Belonging" locale="es" localized="Se agregó ${name}"/>
+    <moqui.basic.LocalizedMessage original="${name} was added already, and somebody else has changed it since. It stays as it is now." locale="es" localized="${name} ya se había agregado, y desde entonces otra persona lo cambió. Se queda como está ahora."/>
+    <moqui.basic.LocalizedMessage original="${name} is saved, but without its photo: ${why}. Add one where you open it." locale="es" localized="Se guardó ${name}, pero sin su foto: ${why}. Puede agregarla al abrirlo."/>
+    <moqui.basic.LocalizedMessage original="That box is at another place now. Choose the place where it stands, or another box" locale="es" localized="Esa caja está ahora en otro lugar. Elija el lugar donde está, u otra caja"/>
+    <moqui.basic.LocalizedMessage original="The household has with this code: ${names}" locale="es" localized="Con este código el hogar ya tiene: ${names}"/>
+    <moqui.basic.LocalizedMessage original="Another photo" locale="es" localized="Otra foto"/>
+    <moqui.basic.LocalizedMessage original="Photo of ${name}" locale="es" localized="Foto de ${name}"/>
+    <moqui.basic.LocalizedMessage original="Open the photo" locale="es" localized="Abrir la foto"/>
+    <moqui.basic.LocalizedMessage original="There are more under Files." locale="es" localized="Hay más en Archivos."/>
+    <moqui.basic.LocalizedMessage original="Nobody has said where" locale="es" localized="Nadie ha dicho dónde"/>
+    <!-- one thing: where it is, its chores, and when it leaves -->
+    <moqui.basic.LocalizedMessage original="Where is it now?" locale="es" localized="¿Dónde está ahora?"/>
+    <moqui.basic.LocalizedMessage original="Or in a box" locale="es" localized="O en una caja"/>
+    <moqui.basic.LocalizedMessage original="A box says the place, so none is needed beside it" locale="es" localized="La caja ya indica el lugar, así que no hace falta ponerlo"/>
+    <moqui.basic.LocalizedMessage original="Add a chore for this" locale="es" localized="Agregar un quehacer para esto"/>
+    <moqui.basic.LocalizedMessage original="A chore for ${thing.assetName}" locale="es" localized="Un quehacer para ${thing.assetName}"/>
+    <moqui.basic.LocalizedMessage original="No chores are linked to this." locale="es" localized="Ningún quehacer es para esto."/>
+    <moqui.basic.LocalizedMessage original="No longer ours: ${thing.assetName}" locale="es" localized="Ya no lo tenemos: ${thing.assetName}"/>
+    <moqui.basic.LocalizedMessage original="It leaves the lists and its box, and keeps its history. You can bring it back." locale="es" localized="Sale de las listas y de su caja, y conserva su historial. Puede devolverlo a la lista."/>
+    <moqui.basic.LocalizedMessage original="Its parts stay the household's: ${names}" locale="es" localized="Sus partes siguen siendo del hogar: ${names}"/>
+    <moqui.basic.LocalizedMessage original="These go on until somebody ends them: ${names}" locale="es" localized="Estos quehaceres siguen hasta que alguien los termine: ${names}"/>
+    <moqui.basic.LocalizedMessage original="What became of it?" locale="es" localized="¿Qué pasó con esto?"/>
+    <moqui.basic.LocalizedMessage original="On which day?" locale="es" localized="¿Qué día?"/>
+    <moqui.basic.LocalizedMessage original="Who has it now, if anybody" locale="es" localized="Quién lo tiene ahora, si alguien lo tiene"/>
+    <moqui.basic.LocalizedMessage original="End these chores too. The others go on" locale="es" localized="Terminar también estos quehaceres. Los demás siguen"/>
+    <moqui.basic.LocalizedMessage original="It is off the list. You can bring it back here." locale="es" localized="Ya no está en la lista. Aquí puede devolverlo."/>
+    <moqui.basic.LocalizedMessage original="Undo: it is ours" locale="es" localized="Deshacer: sí lo tenemos"/>
+    <moqui.basic.LocalizedMessage original="It is the household's again" locale="es" localized="Vuelve a ser del hogar"/>
+    <moqui.basic.LocalizedMessage original="to ${name}##Belonging" locale="es" localized="a ${name}"/>
+    <moqui.basic.LocalizedMessage original="These chores go on until somebody ends them:" locale="es" localized="Estos quehaceres siguen hasta que alguien los termine:"/>
+    <!-- boxes -->
+    <moqui.basic.LocalizedMessage original="Add a box" locale="es" localized="Agregar una caja"/>
+    <moqui.basic.LocalizedMessage original="Number on the box" locale="es" localized="Número en la caja"/>
+    <moqui.basic.LocalizedMessage original="Such as Winter clothes" locale="es" localized="Por ejemplo, Ropa de invierno"/>
+    <moqui.basic.LocalizedMessage original="Where it stands" locale="es" localized="Dónde está"/>
+    <moqui.basic.LocalizedMessage original="In use##Box" locale="es" localized="En uso"/>
+    <moqui.basic.LocalizedMessage original="No longer in use" locale="es" localized="Ya no se usa"/>
+    <moqui.basic.LocalizedMessage original="Use it again" locale="es" localized="Volver a usarla"/>
+    <moqui.basic.LocalizedMessage original="No boxes like that." locale="es" localized="No hay cajas así."/>
+    <moqui.basic.LocalizedMessage original="There are no boxes yet. Write a number on a box, and this says what is in it and where it stands." locale="es" localized="Todavía no hay cajas. Escriba un número en una caja, y aquí se ve qué contiene y dónde está."/>
+    <moqui.basic.LocalizedMessage original="Box ${box.boxNumber}" locale="es" localized="Caja ${box.boxNumber}"/>
+    <moqui.basic.LocalizedMessage original="Go to ${box.placeName}, where this box stands" locale="es" localized="Ir a ${box.placeName}, donde está esta caja"/>
+    <moqui.basic.LocalizedMessage original="Edit or move" locale="es" localized="Editar o mover"/>
+    <moqui.basic.LocalizedMessage original="Empty##Box" locale="es" localized="Vacía"/>
+    <moqui.basic.LocalizedMessage original="It is empty." locale="es" localized="Está vacía."/>
+    <moqui.basic.LocalizedMessage original="Add new belongings in this box" locale="es" localized="Agregar pertenencias nuevas en esta caja"/>
+    <moqui.basic.LocalizedMessage original="Take out ${assetName}" locale="es" localized="Sacar ${assetName}"/>
+    <moqui.basic.LocalizedMessage original="Put something in" locale="es" localized="Meter algo"/>
+    <moqui.basic.LocalizedMessage original="Scan it" locale="es" localized="Escanearlo"/>
+    <moqui.basic.LocalizedMessage original="Or choose what you have" locale="es" localized="O elegir de lo que tienen"/>
+    <moqui.basic.LocalizedMessage original="Put in" locale="es" localized="Meter aquí"/>
+    <moqui.basic.LocalizedMessage original="The box is added" locale="es" localized="Se agregó la caja"/>
+    <moqui.basic.LocalizedMessage original="The box is no longer in use" locale="es" localized="La caja ya no se usa"/>
+    <moqui.basic.LocalizedMessage original="The box is in use again" locale="es" localized="La caja se usa de nuevo"/>
+    <moqui.basic.LocalizedMessage original="${name} is not in this box any more" locale="es" localized="${name} ya no está en esta caja"/>
+    <moqui.basic.LocalizedMessage original="${name} is taken out, and is at ${place}" locale="es" localized="Se sacó ${name}, y ahora está en ${place}"/>
+    <moqui.basic.LocalizedMessage original="${name} is in this box now" locale="es" localized="${name} está ahora en esta caja"/>
+    <moqui.basic.LocalizedMessage original="${count} things are in this box now" locale="es" localized="Ahora hay ${count} cosas más en esta caja"/>
+</entity-facade-xml>

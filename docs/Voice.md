@@ -262,6 +262,29 @@ colon in Spanish (Cada semana: lunes y jueves), as sábado and domingo would nee
 has another sense elsewhere has a key of its own with `##Chore`, as `Away##Chore` and `End##Chore`. What an idea says of cleaners, heat, power, gas,
 alarms and ladders is translated for its exact meaning first: nothing is left out or softened.
 
+## Home & Auto
+
+A household's homes, rooms, belongings and boxes use these.
+
+| English | es | zh | sense |
+| --- | --- | --- | --- |
+| Home & Auto | Casa y auto | 家居与汽车 | the app; the household is hogar / 家庭 |
+| Home (a place) | casa | 家 | |
+| Place | lugar | 地点 | a home, a room, a yard |
+| Room (of a home) | cuarto | 房间 | sala / 客厅 is the living room; a chat room is sala / 聊天室 |
+| Belonging | pertenencia | 物品 | one of them in a sentence or a count is cosa / 件物品 |
+| Box | caja | 箱子 | a box with no name is Caja 3 / 3 号箱子 |
+| Maker | marca | 品牌 | |
+| No longer ours | Ya no lo tenemos | 不再拥有 | sold, lost or given away: Se vendió, Se perdió, Se regaló, which fit every thing |
+| Bring back (to the list) | devolver a la lista | 恢复 | the record, not the thing |
+| Take back (what one added) | quitar | 撤回 | it is deleted |
+| Close, open again (a place) | cerrar, abrir de nuevo | 关闭, 重新打开 | it is no longer used |
+| Turn off (water, power) | cortar | 关 | |
+| Repairs and care | reparaciones y mantenimiento | 维修和保养 | |
+
+What happened to a thing is said with se, as its name may be of either gender: Se agregó Silla, Silla se movió de Cocina a Patio. In Chinese
+the name of a thing stands in “ ”, and that of a place does not. Keys of their own end in `##Belonging`, `##Place` or `##Box`.
+
 ## Later BOSS apps and PASS
 
 The neutral catalog `File` row is Archivo / 文件. Fichero is only the `es_ES` overlay in `EsRegional.xml`. Dashboard is Panel de control / 仪表板, never Tablero. Board is Tablero / 看板. Pipeline is Canal / 管道, not 流水线. Do not add a second row for `of` (de /) or `in` (en / 属于). Constitution is Constitución / 宪章, except the title of the agents' rules document itself, which is 共同准则 (rules people share, not a legal charter; mr-moqui's `Constitution.json`, kept Dec 2, 2026, LLM-A2A-Assist2 AS32). The accounting workbench subtitle Receipts, the Incoming, Outgoing, and Transfer chips, and Check as an output stay English. Catalog Check is the verb Comprobar / 检查. Inventory receipt is Recepción / 收货. Payment receipt is Recibo / 收据. A quote-response acknowledgement is acuse / 回执.
