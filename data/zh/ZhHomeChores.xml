@@ -12,17 +12,34 @@
     <moqui.basic.LocalizedMessage original="Add chore" locale="zh" localized="添加家务"/>
     <moqui.basic.LocalizedMessage original="Chore added: ${choreName}" locale="zh" localized="已添加家务：${choreName}"/>
     <moqui.basic.LocalizedMessage original="That is not shown in Chores" locale="zh" localized="这在“家务”中不显示"/>
+    <!-- what a search says of one -->
+    <moqui.basic.LocalizedMessage original="Chore · Paused" locale="zh" localized="家务 · 已暂停"/>
+    <moqui.basic.LocalizedMessage original="Chore · Ended" locale="zh" localized="家务 · 已结束"/>
+    <!-- short words that have another sense elsewhere -->
+    <moqui.basic.LocalizedMessage original="Take back##Chore" locale="zh" localized="撤回"/>
+    <moqui.basic.LocalizedMessage original="End##Chore" locale="zh" localized="结束"/>
+    <moqui.basic.LocalizedMessage original="Away##Chore" locale="zh" localized="不在"/>
+    <moqui.basic.LocalizedMessage original="Time##Chore" locale="zh" localized="时间"/>
+    <moqui.basic.LocalizedMessage original="At##Chore" locale="zh" localized="时间"/>
+    <moqui.basic.LocalizedMessage original="By##Chore" locale="zh" localized="提醒方式"/>
+    <moqui.basic.LocalizedMessage original="Starting##Chore" locale="zh" localized="开始日期"/>
+    <moqui.basic.LocalizedMessage original="The last day##Chore" locale="zh" localized="最后一天"/>
+    <moqui.basic.LocalizedMessage original="Everywhere##Chore" locale="zh" localized="所有地方"/>
+    <!-- a day of another year; the one of this year is MMM d -->
+    <moqui.basic.LocalizedMessage original="MMM d, yyyy" locale="zh" localized="yyyy年M月d日"/>
     <!-- what a person may do with it, after "You can" -->
     <moqui.basic.LocalizedMessage original="see the household's chores and who has them" locale="zh" localized="查看家里的家务以及由谁负责"/>
     <moqui.basic.LocalizedMessage original="do chores, and add some for oneself or for anyone" locale="zh" localized="做家务，并为自己或任何人添加家务"/>
     <moqui.basic.LocalizedMessage original="change any chore and say who does it" locale="zh" localized="更改任何家务，并指定由谁来做"/>
     <moqui.basic.LocalizedMessage original="look at a chore that somebody else did, where it asks for that" locale="zh" localized="在家务有此要求时，看一看别人做得怎么样"/>
+    <moqui.basic.LocalizedMessage original="do the chores that name them" locale="zh" localized="做指定给自己的家务"/>
     <!-- My chores -->
     <moqui.basic.LocalizedMessage original="Nothing to do right now." locale="zh" localized="现在没有要做的。"/>
     <moqui.basic.LocalizedMessage original="Here is what anyone can take, if you like." locale="zh" localized="如果愿意，可以做下面这些谁都能做的。"/>
     <moqui.basic.LocalizedMessage original="Asked of me" locale="zh" localized="别人拜托我的"/>
     <moqui.basic.LocalizedMessage original="Anyone can do" locale="zh" localized="谁都可以做"/>
     <moqui.basic.LocalizedMessage original="Done today" locale="zh" localized="今天做完的"/>
+    <moqui.basic.LocalizedMessage original="Not your turn now" locale="zh" localized="现在还没轮到您"/>
     <moqui.basic.LocalizedMessage original="Not this time" locale="zh" localized="这次不行"/>
     <moqui.basic.LocalizedMessage original="I'll help" locale="zh" localized="我来帮忙"/>
     <moqui.basic.LocalizedMessage original="${name} asks you to swap" locale="zh" localized="${name} 想换您来做"/>
@@ -41,6 +58,8 @@
     <moqui.basic.LocalizedMessage original="${name} skipped it" locale="zh" localized="${name} 跳过了"/>
     <moqui.basic.LocalizedMessage original="${names}, ${name}" locale="zh" localized="${names}、${name}"/>
     <moqui.basic.LocalizedMessage original="${names} or ${name}" locale="zh" localized="${names}或 ${name}"/>
+    <moqui.basic.LocalizedMessage original="${names} and ${name}##BeforeI" locale="zh" localized="${names}和${name}"/>
+    <moqui.basic.LocalizedMessage original="${names} or ${name}##BeforeO" locale="zh" localized="${names}或 ${name}"/>
     <moqui.basic.LocalizedMessage original="${words}: ${text}" locale="zh" localized="${words}：${text}"/>
     <moqui.basic.LocalizedMessage original="${names} can look at it before it is done." locale="zh" localized="算完成前，可以由 ${names} 来看一看。"/>
     <moqui.basic.LocalizedMessage original="Somebody of the household looks at it before it is done." locale="zh" localized="要有家里人看过才算完成。"/>
@@ -51,6 +70,7 @@
     <moqui.basic.LocalizedMessage original="It waits for ${names} to look at it." locale="zh" localized="正在等 ${names} 来看。"/>
     <moqui.basic.LocalizedMessage original="Look at it, and say how it is." locale="zh" localized="请看一看，再说说做得怎么样。"/>
     <moqui.basic.LocalizedMessage original="One more thing: ${text}" locale="zh" localized="还差一件事：${text}"/>
+    <moqui.basic.LocalizedMessage original="One more thing for ${title}: ${text}" locale="zh" localized="“${title}”还差一件事：${text}"/>
     <moqui.basic.LocalizedMessage original="You asked ${name} to swap" locale="zh" localized="您想换 ${name} 来做，等对方答复"/>
     <moqui.basic.LocalizedMessage original="You asked if anyone can swap" locale="zh" localized="您想换人做，在等人答复"/>
     <moqui.basic.LocalizedMessage original="${name} said yes to the swap" locale="zh" localized="${name} 答应换过来做"/>
@@ -109,11 +129,12 @@
     <moqui.basic.LocalizedMessage original="When a day passes it stays to do" locale="zh" localized="日子过了，仍留着待做"/>
     <moqui.basic.LocalizedMessage original="When a day passes it moves on to the next one" locale="zh" localized="日子过了，就转到下一次"/>
     <moqui.basic.LocalizedMessage original="${names} take turns" locale="zh" localized="轮流做：${names}"/>
+    <moqui.basic.LocalizedMessage original="Anyone, ${names} too" locale="zh" localized="任何人，包括 ${names}"/>
     <moqui.basic.LocalizedMessage original="Move ${person.name} up" locale="zh" localized="将 ${person.name} 上移"/>
     <moqui.basic.LocalizedMessage original="Move ${person.name} down" locale="zh" localized="将 ${person.name} 下移"/>
     <moqui.basic.LocalizedMessage original="Until that day it goes to somebody else, and then it is as before." locale="zh" localized="到那天为止由别人来做，之后和以前一样。"/>
     <moqui.basic.LocalizedMessage original="Away until" locale="zh" localized="不在的最后一天"/>
-    <moqui.basic.LocalizedMessage original="Away until ${day}" locale="zh" localized="到 ${day} 为止不在"/>
+    <moqui.basic.LocalizedMessage original="Away until ${day}" locale="zh" localized="到${day}为止不在"/>
     <moqui.basic.LocalizedMessage original="Empty for not away" locale="zh" localized="没有不在的日子就留空"/>
     <moqui.basic.LocalizedMessage original="My reminder" locale="zh" localized="我的提醒"/>
     <moqui.basic.LocalizedMessage original="You have none for this." locale="zh" localized="您没有为这项家务设置提醒。"/>
@@ -173,8 +194,8 @@
     <moqui.basic.LocalizedMessage original="Every ${count} months on day ${days}" locale="zh" localized="每 ${count} 个月的 ${days} 日"/>
     <moqui.basic.LocalizedMessage original="On the last day of every month" locale="zh" localized="每月的最后一天"/>
     <moqui.basic.LocalizedMessage original="On the last day of every ${count} months" locale="zh" localized="每 ${count} 个月，在当月的最后一天"/>
-    <moqui.basic.LocalizedMessage original="Every year on ${days}" locale="zh" localized="每年 ${days}"/>
-    <moqui.basic.LocalizedMessage original="Every ${count} years on ${days}" locale="zh" localized="每 ${count} 年的 ${days}"/>
+    <moqui.basic.LocalizedMessage original="Every year on ${days}" locale="zh" localized="每年${days}"/>
+    <moqui.basic.LocalizedMessage original="Every ${count} years on ${days}" locale="zh" localized="每 ${count} 年的${days}"/>
     <moqui.basic.LocalizedMessage original="A day after it was last done" locale="zh" localized="上次做完 1 天后"/>
     <moqui.basic.LocalizedMessage original="${count} days after it was last done" locale="zh" localized="上次做完 ${count} 天后"/>
     <moqui.basic.LocalizedMessage original="A week after it was last done" locale="zh" localized="上次做完 1 周后"/>

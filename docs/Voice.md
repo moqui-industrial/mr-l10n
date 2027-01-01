@@ -258,7 +258,8 @@ The chores of a household and the questions about them use these, on the pages t
 
 Who did or has a chore is said so that it fits every name: Lo hizo Ana, Lo omitió Ana, Esto ya lo tiene Ana; 是 Ana 做的. A list of names
 stands behind a colon or at the end (Por turnos: Ana, Óscar y Lucía), so that one name and several read well. Days of the week stand behind a
-colon in Spanish (Cada semana: lunes y jueves), as sábado and domingo would need a plural. What an idea says of cleaners, heat, power, gas,
+colon in Spanish (Cada semana: lunes y jueves), as sábado and domingo would need a plural. A short word that
+has another sense elsewhere has a key of its own with `##Chore`, as `Away##Chore` and `End##Chore`. What an idea says of cleaners, heat, power, gas,
 alarms and ladders is translated for its exact meaning first: nothing is left out or softened.
 
 ## Later BOSS apps and PASS
