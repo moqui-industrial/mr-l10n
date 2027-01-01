@@ -1,9 +1,10 @@
 # mr-l10n - Language Packs for MR Moqui
 
-> **Not ready for production (before 0.1.0).** Like [MR Moqui](https://github.com/moqui/mr-moqui#readme), whose
-> text these packs carry into other languages, this component is in early development. Screens and messages still
-> change, so a pack can trail the English, and the data model changes without migrations. MR Moqui is for development
-> machines only for now; the full notice is at the top of the [mr-moqui README](https://github.com/moqui/mr-moqui#readme).
+> **Read this first.** These packs are for applications you customize, not for a finished product, and screens and
+> messages still change, so a pack can trail the English. There is no company behind it, and no assurance that it is
+> fit or safe for your use: whether to run it is your decision and your responsibility. More on that, and on security,
+> is in [MR Moqui's README](https://github.com/moqui/mr-moqui#read-this-first). Until 0.1.0 the data model and stored
+> data change without migrations: use development machines and demo data only, off the public internet.
 
 Language packs for [MR Moqui](https://github.com/moqui/mr-moqui), the Moqui framework in Rust, and its applications:
 the labels, field titles, messages, enumeration and status names, and email and print text, as data that loads into a
