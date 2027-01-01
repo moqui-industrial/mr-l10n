@@ -23,7 +23,7 @@ database.
 | [mr-mantle](https://github.com/moqui/mr-mantle) | Enumerations and statuses, states and provinces, messages and templates | |
 | [mr-marble](https://github.com/moqui/mr-marble) | Screens, email and print | |
 | [mr-boss](https://github.com/moqui/mr-boss) | All sixteen apps, and the shared screens they mount | |
-| [mr-home](https://github.com/moqui/mr-home) | Today, Commons, Comms, Maps, Media, Search, the Household app and Home Lab, joining by an invitation, and what HOME's roots say | |
+| [mr-home](https://github.com/moqui/mr-home) | Today, Chores with its ideas, Commons, Comms, Maps, Media, Search, the Household app and Home Lab, joining by an invitation, and what HOME's roots say | |
 | [mr-pass](https://github.com/moqui/mr-pass) | Account, Billing, Forum, Marketing, Members, Sales, Shop, Sites, Smithy, Supplier, and Support | |
 | [mr-three](https://github.com/moqui/mr-three) | The town and its map, directory, rooms, meetings and viewers, its settings, and what Grok says of itself. The town Millrace, its houses, streets, places and characters keep their English names | |
 
@@ -69,7 +69,7 @@ large:
 | `Mantle*` | mr-mantle enumerations, states and provinces, messages and templates, its households (`MantleHousehold`), their chores (`MantleChores`) and its media libraries (`MantleMedia`) |
 | `Marble*` | mr-marble screens, email and print |
 | `Boss*` | mr-boss: all sixteen apps, and the shared screens they mount |
-| `Home*` | mr-home |
+| `Home*` | mr-home, by app: `HomeChores` is its Chores, and `HomeChoreIdeas` the common chores that it offers |
 | `Pass*` | mr-pass: Account, the customer and supplier portals, Smithy, Forum, and Shop |
 | `Three*` | mr-three: the map, people, rooms, what waits there (`ThreeReadings`), meetings, viewers, Grok and the other visitors' texts, settings and walks |
 | `OutsideAccounts` | Accounts of people from outside: what they are refused, their groups in Admin, and the questions they asked |

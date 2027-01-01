@@ -245,6 +245,21 @@ The chores of a household and the questions about them use these, on the pages t
 | I can't this time | Esta vez no puedo | 这次我做不了 | |
 | Skip | omitir | 跳过 | |
 | The next one, the one before | la siguiente vez, la vez anterior | 下一次, 上一次 | one time of a chore |
+| Last done | última vez | 上次做完 | |
+| Move to another day | mover a otro día | 移到另一天 | this time only |
+| Give (a chore to somebody, this time) | dar | 交给 | |
+| Help (with a chore) | ayudar, ayuda | 帮忙 | |
+| Anyone can do it | lo puede hacer cualquiera | 谁都可以做 | |
+| Away | ausente | 不在 | of a person, until a day; the stored Away is 离开 |
+| Ideas | ideas | 点子 | the list of common chores |
+| Cleaner | limpiador | 清洁剂 | one at a time, never two |
+| Adult | adulto | 大人 | in a note for a chore that a child has |
+| Bin | bote de basura | 垃圾桶 | the stored Bin is of a warehouse |
+
+Who did or has a chore is said so that it fits every name: Lo hizo Ana, Lo omitió Ana, Esto ya lo tiene Ana; 是 Ana 做的. A list of names
+stands behind a colon or at the end (Por turnos: Ana, Óscar y Lucía), so that one name and several read well. Days of the week stand behind a
+colon in Spanish (Cada semana: lunes y jueves), as sábado and domingo would need a plural. What an idea says of cleaners, heat, power, gas,
+alarms and ladders is translated for its exact meaning first: nothing is left out or softened.
 
 ## Later BOSS apps and PASS
 
