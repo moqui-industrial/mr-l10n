@@ -66,7 +66,7 @@ large:
 | `FrameworkMedia` | Uploads, large files, the media player and viewer, and the reader of books |
 | `Comms*` | basic-comms: mail, chat and calls |
 | `DevAide` | Dev AIDE |
-| `Mantle*` | mr-mantle enumerations, states and provinces, messages and templates, its households (`MantleHousehold`) and its media libraries (`MantleMedia`) |
+| `Mantle*` | mr-mantle enumerations, states and provinces, messages and templates, its households (`MantleHousehold`), their chores (`MantleChores`) and its media libraries (`MantleMedia`) |
 | `Marble*` | mr-marble screens, email and print |
 | `Boss*` | mr-boss: all sixteen apps, and the shared screens they mount |
 | `Home*` | mr-home |

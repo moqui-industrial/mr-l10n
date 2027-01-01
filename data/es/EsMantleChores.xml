@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Spanish for the chores of a household and the questions about them (mr-mantle service/mantle/work): their records, messages and
+    notices. A refusal is thrown as "CODE: words", and the key is the words alone. CC0 plus patent grant. -->
+<entity-facade-xml type="es">
+    <!-- what the records are called -->
+    <moqui.basic.LocalizedMessage original="Chore" locale="es" localized="Quehacer"/>
+    <moqui.basic.LocalizedMessage original="A chore" locale="es" localized="Un quehacer"/>
+    <moqui.basic.LocalizedMessage original="Somebody" locale="es" localized="Alguien"/>
+    <moqui.basic.LocalizedMessage original="Look at a chore before it is done" locale="es" localized="Revisar un quehacer antes de darlo por hecho"/>
+    <moqui.basic.LocalizedMessage original="Chore Status" locale="es" localized="Estado del quehacer"/>
+    <moqui.basic.LocalizedMessage original="Chore Schedule" locale="es" localized="Cuándo toca el quehacer"/>
+    <moqui.basic.LocalizedMessage original="On certain days" locale="es" localized="En días determinados"/>
+    <moqui.basic.LocalizedMessage original="Some time after it was last done" locale="es" localized="Un tiempo después de la última vez"/>
+    <moqui.basic.LocalizedMessage original="Whenever it needs it" locale="es" localized="Cuando haga falta"/>
+    <moqui.basic.LocalizedMessage original="Chore Assignment" locale="es" localized="A quién le toca el quehacer"/>
+    <moqui.basic.LocalizedMessage original="Take turns" locale="es" localized="Por turnos"/>
+    <moqui.basic.LocalizedMessage original="When a date of a chore passes" locale="es" localized="Cuando pasa la fecha de un quehacer"/>
+    <moqui.basic.LocalizedMessage original="It stays" locale="es" localized="Se queda pendiente"/>
+    <moqui.basic.LocalizedMessage original="It moves on" locale="es" localized="Pasa a la siguiente vez"/>
+    <moqui.basic.LocalizedMessage original="Chore Content Type" locale="es" localized="Tipo de contenido del quehacer"/>
+    <moqui.basic.LocalizedMessage original="Chore Outcome" locale="es" localized="Cómo terminó el quehacer"/>
+    <moqui.basic.LocalizedMessage original="The day passed" locale="es" localized="Pasó el día"/>
+    <moqui.basic.LocalizedMessage original="What a person of a household is asked for" locale="es" localized="Lo que se le pide a alguien del hogar"/>
+    <moqui.basic.LocalizedMessage original="A look at it" locale="es" localized="Una revisión"/>
+    <moqui.basic.LocalizedMessage original="A swap" locale="es" localized="Un cambio de turno"/>
+    <moqui.basic.LocalizedMessage original="Close the chores of a household whose day passed and make their next times" locale="es" localized="Cerrar los quehaceres del hogar cuyo día pasó y crear la siguiente vez"/>
+    <!-- notices -->
+    <moqui.basic.LocalizedMessage original="Somebody of your household asks you for help, a look or a swap" locale="es" localized="Alguien de su hogar le pide ayuda, una revisión o un cambio de turno"/>
+    <moqui.basic.LocalizedMessage original="Somebody answered what you asked for help, a look or a swap" locale="es" localized="Alguien respondió cuando usted pidió ayuda, una revisión o un cambio de turno"/>
+    <moqui.basic.LocalizedMessage original="You are asked for help" locale="es" localized="Le piden ayuda"/>
+    <moqui.basic.LocalizedMessage original="You are asked to have a look at something" locale="es" localized="Le piden que revise algo"/>
+    <moqui.basic.LocalizedMessage original="You are asked to swap" locale="es" localized="Le piden un cambio de turno"/>
+    <moqui.basic.LocalizedMessage original="What you asked has an answer" locale="es" localized="Ya hay respuesta a lo que pidió"/>
+    <moqui.basic.LocalizedMessage original="Reminder: ${workEffortName}, ${whenText}" locale="es" localized="Recordatorio: ${workEffortName}, ${whenText}"/>
+    <!-- who may do what -->
+    <moqui.basic.LocalizedMessage original="A chore is changed in Chores" locale="es" localized="Los quehaceres se cambian en Quehaceres"/>
+    <moqui.basic.LocalizedMessage original="That chore is not available" locale="es" localized="Ese quehacer no está disponible"/>
+    <moqui.basic.LocalizedMessage original="That is for who has the chore" locale="es" localized="Eso le corresponde a quien tiene el quehacer"/>
+    <moqui.basic.LocalizedMessage original="That is for who has the chore, or for who arranges the chores" locale="es" localized="Eso le corresponde a quien tiene el quehacer o a quien reparte los quehaceres"/>
+    <moqui.basic.LocalizedMessage original="That is for who does the chores here" locale="es" localized="Eso le corresponde a quien hace los quehaceres aquí"/>
+    <moqui.basic.LocalizedMessage original="Somebody else is on this chore: who arranges the chores changes it" locale="es" localized="Hay otra persona en este quehacer: lo cambia quien reparte los quehaceres"/>
+    <moqui.basic.LocalizedMessage original="An organizer of the household gives leave to add chores" locale="es" localized="Un organizador del hogar da permiso para agregar quehaceres"/>
+    <moqui.basic.LocalizedMessage original="Add it for yourself or for anyone: who arranges the chores names other people" locale="es" localized="Agréguelo para usted o para cualquiera: a otras personas las elige quien reparte los quehaceres"/>
+    <moqui.basic.LocalizedMessage original="Add it for anyone, or ask: a child puts no other child on a chore" locale="es" localized="Agréguelo para cualquiera, o pídalo: un menor no le asigna quehaceres a otro"/>
+    <moqui.basic.LocalizedMessage original="Who arranges the chores changes the order. You may say when you are away" locale="es" localized="El orden lo cambia quien reparte los quehaceres. Usted puede indicar cuándo no estará"/>
+    <moqui.basic.LocalizedMessage original="Who arranges the chores says whether somebody looks at the work" locale="es" localized="Quien reparte los quehaceres decide si alguien revisa el trabajo"/>
+    <moqui.basic.LocalizedMessage original="You are not on this chore" locale="es" localized="Usted no está en este quehacer"/>
+    <!-- a chore and its days -->
+    <moqui.basic.LocalizedMessage original="Give the chore a name" locale="es" localized="Dé un nombre al quehacer"/>
+    <moqui.basic.LocalizedMessage original="That text is too long" locale="es" localized="Ese texto es demasiado largo"/>
+    <moqui.basic.LocalizedMessage original="This chore has ended" locale="es" localized="Este quehacer ya terminó"/>
+    <moqui.basic.LocalizedMessage original="This chore is not paused" locale="es" localized="Este quehacer no está en pausa"/>
+    <moqui.basic.LocalizedMessage original="This chore is paused already" locale="es" localized="Este quehacer ya está en pausa"/>
+    <moqui.basic.LocalizedMessage original="This chore is paused or has ended" locale="es" localized="Este quehacer está en pausa o ya terminó"/>
+    <moqui.basic.LocalizedMessage original="Choose one of those offered" locale="es" localized="Elija una de las opciones"/>
+    <moqui.basic.LocalizedMessage original="Choose a place of the household" locale="es" localized="Elija un lugar del hogar"/>
+    <moqui.basic.LocalizedMessage original="Choose a thing of the household" locale="es" localized="Elija una cosa del hogar"/>
+    <moqui.basic.LocalizedMessage original="Say on which days it comes round" locale="es" localized="Diga qué días toca"/>
+    <moqui.basic.LocalizedMessage original="That is not a schedule of days" locale="es" localized="Eso no indica los días en que toca"/>
+    <moqui.basic.LocalizedMessage original="That schedule has no day left" locale="es" localized="A ese calendario ya no le quedan días"/>
+    <moqui.basic.LocalizedMessage original="Say how many days, weeks, months or years after it was last done" locale="es" localized="Diga cuántos días, semanas, meses o años después de la última vez"/>
+    <moqui.basic.LocalizedMessage original="Give the time of day as hours and minutes" locale="es" localized="Indique la hora con horas y minutos"/>
+    <moqui.basic.LocalizedMessage original="Give the first day as a date" locale="es" localized="Indique el primer día como fecha"/>
+    <moqui.basic.LocalizedMessage original="Give the last day away as a date" locale="es" localized="Indique como fecha el último día que no estará"/>
+    <moqui.basic.LocalizedMessage original="Give the day as a date" locale="es" localized="Indique el día como fecha"/>
+    <moqui.basic.LocalizedMessage original="Give the day too" locale="es" localized="Indique también el día"/>
+    <moqui.basic.LocalizedMessage original="Choose today or a day after it" locale="es" localized="Elija hoy o un día posterior"/>
+    <moqui.basic.LocalizedMessage original="Give a time of day, or how long before" locale="es" localized="Indique una hora, o cuánto tiempo antes"/>
+    <moqui.basic.LocalizedMessage original="This chore has no time of day: give the time of the reminder" locale="es" localized="Este quehacer no tiene hora: indique la hora del recordatorio"/>
+    <moqui.basic.LocalizedMessage original="A reminder is at most a week before" locale="es" localized="Un recordatorio puede ser como máximo una semana antes"/>
+    <!-- its people -->
+    <moqui.basic.LocalizedMessage original="Choose the one person who does it" locale="es" localized="Elija a la persona que lo hace"/>
+    <moqui.basic.LocalizedMessage original="Choose at least two people to take turns" locale="es" localized="Elija al menos a dos personas para hacerlo por turnos"/>
+    <moqui.basic.LocalizedMessage original="That is more people than a chore has" locale="es" localized="Son demasiadas personas para un quehacer"/>
+    <!-- somebody looks at it before it counts as done -->
+    <moqui.basic.LocalizedMessage original="Say why somebody looks at the work" locale="es" localized="Diga por qué alguien revisa el trabajo"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody who may look over the work of others and sees this chore" locale="es" localized="Elija a alguien que pueda revisar el trabajo de otros y que vea este quehacer"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody who may look at this" locale="es" localized="Elija a alguien que pueda revisar esto"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody other than who does it to look at the work" locale="es" localized="Elija para la revisión a alguien distinto de quien lo hace"/>
+    <moqui.basic.LocalizedMessage original="Nobody else here may look at what one of them does: choose other people, or leave the look out" locale="es" localized="Nadie más aquí puede revisar lo que hace una de estas personas: elija a otras o quite la revisión"/>
+    <moqui.basic.LocalizedMessage original="Somebody looks at this chore before it is done. Start it and say that it is ready in Chores" locale="es" localized="Alguien revisa este quehacer antes de darlo por hecho. Empiécelo y diga que está listo en Quehaceres"/>
+    <moqui.basic.LocalizedMessage original="Somebody looks at this before it is done: start it, and say that it is ready to look at" locale="es" localized="Alguien revisa esto antes de darlo por hecho: empiécelo y diga que está listo para revisar"/>
+    <moqui.basic.LocalizedMessage original="Start it first, and say this when it is ready" locale="es" localized="Empiécelo primero, y dígalo cuando esté listo"/>
+    <moqui.basic.LocalizedMessage original="Nobody looks at this one: say that it is done" locale="es" localized="Este no lo revisa nadie: diga que está hecho"/>
+    <moqui.basic.LocalizedMessage original="This waits for a look already" locale="es" localized="Esto ya espera una revisión"/>
+    <moqui.basic.LocalizedMessage original="This waits for a look. Who said that it is ready can take that back" locale="es" localized="Esto espera una revisión. Quien dijo que está listo puede deshacerlo"/>
+    <moqui.basic.LocalizedMessage original="There is one more thing to do first" locale="es" localized="Primero falta hacer una cosa"/>
+    <moqui.basic.LocalizedMessage original="Say what the one more thing is" locale="es" localized="Diga qué cosa falta"/>
+    <moqui.basic.LocalizedMessage original="Somebody else who may look over the work of others answers this, and not who did it" locale="es" localized="A esto responde otra persona que pueda revisar el trabajo de los demás, no quien lo hizo"/>
+    <moqui.basic.LocalizedMessage original="If you do this, nobody else here can look at it. Somebody else can do it, or it can be skipped this time" locale="es" localized="Si lo hace usted, nadie más aquí puede revisarlo. Puede hacerlo otra persona, o se puede omitir esta vez"/>
+    <moqui.basic.LocalizedMessage original="Nobody here who had no part in this can look at it now. It can be skipped this time, by who has it or who arranges the chores" locale="es" localized="Ahora no hay aquí nadie que pueda revisarlo sin haber participado. Lo puede omitir esta vez quien lo tiene o quien reparte los quehaceres"/>
+    <!-- what became of it -->
+    <moqui.basic.LocalizedMessage original="You have done this already" locale="es" localized="Usted ya hizo esto"/>
+    <moqui.basic.LocalizedMessage original="${personName} did this" locale="es" localized="${personName} hizo esto"/>
+    <moqui.basic.LocalizedMessage original="This is done already" locale="es" localized="Esto ya está hecho"/>
+    <moqui.basic.LocalizedMessage original="You have skipped this already" locale="es" localized="Usted ya omitió esto"/>
+    <moqui.basic.LocalizedMessage original="${personName} skipped this" locale="es" localized="${personName} omitió esto"/>
+    <moqui.basic.LocalizedMessage original="This was skipped already" locale="es" localized="Esto ya se omitió"/>
+    <moqui.basic.LocalizedMessage original="The day for this is over" locale="es" localized="El día para hacer esto ya pasó"/>
+    <moqui.basic.LocalizedMessage original="This is to do already" locale="es" localized="Esto ya está pendiente"/>
+    <moqui.basic.LocalizedMessage original="You have started this already" locale="es" localized="Usted ya empezó esto"/>
+    <moqui.basic.LocalizedMessage original="Somebody works on this already" locale="es" localized="Alguien ya está en ello"/>
+    <moqui.basic.LocalizedMessage original="${personName} does this" locale="es" localized="Lo hace ${personName}"/>
+    <moqui.basic.LocalizedMessage original="This is finished already" locale="es" localized="Esto ya está terminado"/>
+    <moqui.basic.LocalizedMessage original="This is not to do any more: the one before it was taken back, or the chore is paused or has ended" locale="es" localized="Esto ya no hay que hacerlo: se deshizo la vez anterior, o el quehacer está en pausa o terminó"/>
+    <moqui.basic.LocalizedMessage original="They say so themself. You may choose somebody who has no account" locale="es" localized="Eso lo dice la propia persona. Puede elegir a alguien que no tenga cuenta"/>
+    <moqui.basic.LocalizedMessage original="When this was pressed cannot be read as a time" locale="es" localized="No se entiende la hora en que se pulsó esto"/>
+    <moqui.basic.LocalizedMessage original="Somebody changed this at the same moment; open it again" locale="es" localized="Alguien lo cambió en el mismo momento; ábralo de nuevo"/>
+    <moqui.basic.LocalizedMessage original="This changed since you read it; open it again" locale="es" localized="Esto cambió desde que lo abrió; ábralo de nuevo"/>
+    <!-- undo -->
+    <moqui.basic.LocalizedMessage original="Who closed it, or who arranges the chores, takes it back" locale="es" localized="Lo deshace quien lo cerró o quien reparte los quehaceres"/>
+    <moqui.basic.LocalizedMessage original="This is not done, or it cannot be taken back" locale="es" localized="Esto no está hecho, o no se puede deshacer"/>
+    <moqui.basic.LocalizedMessage original="It could be taken back until the end of the next day" locale="es" localized="Se podía deshacer hasta el final del día siguiente"/>
+    <moqui.basic.LocalizedMessage original="The next one is done or skipped already" locale="es" localized="La siguiente vez ya está hecha u omitida"/>
+    <moqui.basic.LocalizedMessage original="Somebody has done something about the next one already" locale="es" localized="Alguien ya hizo algo con la siguiente vez"/>
+    <!-- questions: help, a look, a swap -->
+    <moqui.basic.LocalizedMessage original="Ask for help, a look or a swap" locale="es" localized="Pida ayuda, una revisión o un cambio de turno"/>
+    <moqui.basic.LocalizedMessage original="Who has the chore asks about it" locale="es" localized="Eso lo pide quien tiene el quehacer"/>
+    <moqui.basic.LocalizedMessage original="They do this with you already: choose somebody else" locale="es" localized="Esa persona ya lo hace con usted: elija a otra"/>
+    <moqui.basic.LocalizedMessage original="Choose whom to ask, as not everybody here sees this" locale="es" localized="Elija a quién pedírselo, porque aquí no todos ven esto"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody else of the household who can answer this" locale="es" localized="Elija a otra persona del hogar que pueda responder"/>
+    <moqui.basic.LocalizedMessage original="You have answered this already" locale="es" localized="Usted ya respondió a esto"/>
+    <moqui.basic.LocalizedMessage original="${personName} has answered this already" locale="es" localized="${personName} ya respondió a esto"/>
+    <moqui.basic.LocalizedMessage original="This is not asked any more" locale="es" localized="Esto ya no se pide"/>
+    <moqui.basic.LocalizedMessage original="Who asked does not have this any more" locale="es" localized="Quien lo pidió ya no tiene esto"/>
+</entity-facade-xml>

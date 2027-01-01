@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified Chinese for the chores of a household and the questions about them (mr-mantle service/mantle/work): their records, messages and
+    notices. A refusal is thrown as "CODE: words", and the key is the words alone. CC0 plus patent grant. -->
+<entity-facade-xml type="zh">
+    <!-- what the records are called -->
+    <moqui.basic.LocalizedMessage original="Chore" locale="zh" localized="家务"/>
+    <moqui.basic.LocalizedMessage original="A chore" locale="zh" localized="一项家务"/>
+    <moqui.basic.LocalizedMessage original="Somebody" locale="zh" localized="某人"/>
+    <moqui.basic.LocalizedMessage original="Look at a chore before it is done" locale="zh" localized="家务算完成前先看一看"/>
+    <moqui.basic.LocalizedMessage original="Chore Status" locale="zh" localized="家务状态"/>
+    <moqui.basic.LocalizedMessage original="Chore Schedule" locale="zh" localized="家务的时间安排"/>
+    <moqui.basic.LocalizedMessage original="On certain days" locale="zh" localized="在固定的日子"/>
+    <moqui.basic.LocalizedMessage original="Some time after it was last done" locale="zh" localized="上次做完后隔一段时间"/>
+    <moqui.basic.LocalizedMessage original="Whenever it needs it" locale="zh" localized="需要时再做"/>
+    <moqui.basic.LocalizedMessage original="Chore Assignment" locale="zh" localized="家务由谁做"/>
+    <moqui.basic.LocalizedMessage original="Take turns" locale="zh" localized="轮流"/>
+    <moqui.basic.LocalizedMessage original="When a date of a chore passes" locale="zh" localized="家务的日期过了以后"/>
+    <moqui.basic.LocalizedMessage original="It stays" locale="zh" localized="留着待做"/>
+    <moqui.basic.LocalizedMessage original="It moves on" locale="zh" localized="转到下一次"/>
+    <moqui.basic.LocalizedMessage original="Chore Content Type" locale="zh" localized="家务内容类型"/>
+    <moqui.basic.LocalizedMessage original="Chore Outcome" locale="zh" localized="家务的结果"/>
+    <moqui.basic.LocalizedMessage original="The day passed" locale="zh" localized="日子已过"/>
+    <moqui.basic.LocalizedMessage original="What a person of a household is asked for" locale="zh" localized="向家庭成员请求的事"/>
+    <moqui.basic.LocalizedMessage original="A look at it" locale="zh" localized="看一看"/>
+    <moqui.basic.LocalizedMessage original="A swap" locale="zh" localized="换人做"/>
+    <moqui.basic.LocalizedMessage original="Close the chores of a household whose day passed and make their next times" locale="zh" localized="结束日子已过的家务，并生成下一次"/>
+    <!-- notices -->
+    <moqui.basic.LocalizedMessage original="Somebody of your household asks you for help, a look or a swap" locale="zh" localized="家里有人请您帮忙、看一看或换您来做"/>
+    <moqui.basic.LocalizedMessage original="Somebody answered what you asked for help, a look or a swap" locale="zh" localized="您请人帮忙、看一看或换人做，已有人答复"/>
+    <moqui.basic.LocalizedMessage original="You are asked for help" locale="zh" localized="有人请您帮忙"/>
+    <moqui.basic.LocalizedMessage original="You are asked to have a look at something" locale="zh" localized="有人请您看一看"/>
+    <moqui.basic.LocalizedMessage original="You are asked to swap" locale="zh" localized="有人想换您来做"/>
+    <moqui.basic.LocalizedMessage original="What you asked has an answer" locale="zh" localized="您的请求有答复了"/>
+    <moqui.basic.LocalizedMessage original="Reminder: ${workEffortName}, ${whenText}" locale="zh" localized="提醒：${workEffortName}，${whenText}"/>
+    <!-- who may do what -->
+    <moqui.basic.LocalizedMessage original="A chore is changed in Chores" locale="zh" localized="家务请在“家务”中更改"/>
+    <moqui.basic.LocalizedMessage original="That chore is not available" locale="zh" localized="该家务不可用"/>
+    <moqui.basic.LocalizedMessage original="That is for who has the chore" locale="zh" localized="这要由负责这项家务的人来做"/>
+    <moqui.basic.LocalizedMessage original="That is for who has the chore, or for who arranges the chores" locale="zh" localized="这要由负责这项家务的人或安排家务的人来做"/>
+    <moqui.basic.LocalizedMessage original="That is for who does the chores here" locale="zh" localized="这要由在这里做家务的人来做"/>
+    <moqui.basic.LocalizedMessage original="Somebody else is on this chore: who arranges the chores changes it" locale="zh" localized="这项家务还有别人参与：请让安排家务的人来更改"/>
+    <moqui.basic.LocalizedMessage original="An organizer of the household gives leave to add chores" locale="zh" localized="添加家务须由家庭的组织者授权"/>
+    <moqui.basic.LocalizedMessage original="Add it for yourself or for anyone: who arranges the chores names other people" locale="zh" localized="请为自己或任何人添加：指定别人由安排家务的人来做"/>
+    <moqui.basic.LocalizedMessage original="Add it for anyone, or ask: a child puts no other child on a chore" locale="zh" localized="请添加给任何人，或请人安排：孩子不能把家务派给别的孩子"/>
+    <moqui.basic.LocalizedMessage original="Who arranges the chores changes the order. You may say when you are away" locale="zh" localized="顺序由安排家务的人更改。您可以说明自己何时不在"/>
+    <moqui.basic.LocalizedMessage original="Who arranges the chores says whether somebody looks at the work" locale="zh" localized="是否需要有人看一看，由安排家务的人决定"/>
+    <moqui.basic.LocalizedMessage original="You are not on this chore" locale="zh" localized="您没有参与这项家务"/>
+    <!-- a chore and its days -->
+    <moqui.basic.LocalizedMessage original="Give the chore a name" locale="zh" localized="请为这项家务取个名字"/>
+    <moqui.basic.LocalizedMessage original="That text is too long" locale="zh" localized="文字太长"/>
+    <moqui.basic.LocalizedMessage original="This chore has ended" locale="zh" localized="这项家务已结束"/>
+    <moqui.basic.LocalizedMessage original="This chore is not paused" locale="zh" localized="这项家务没有暂停"/>
+    <moqui.basic.LocalizedMessage original="This chore is paused already" locale="zh" localized="这项家务已经暂停"/>
+    <moqui.basic.LocalizedMessage original="This chore is paused or has ended" locale="zh" localized="这项家务已暂停或已结束"/>
+    <moqui.basic.LocalizedMessage original="Choose one of those offered" locale="zh" localized="请从所列选项中选择"/>
+    <moqui.basic.LocalizedMessage original="Choose a place of the household" locale="zh" localized="请选择家里的一个地点"/>
+    <moqui.basic.LocalizedMessage original="Choose a thing of the household" locale="zh" localized="请选择家里的一件物品"/>
+    <moqui.basic.LocalizedMessage original="Say on which days it comes round" locale="zh" localized="请说明在哪些日子做"/>
+    <moqui.basic.LocalizedMessage original="That is not a schedule of days" locale="zh" localized="这不是有效的日期安排"/>
+    <moqui.basic.LocalizedMessage original="That schedule has no day left" locale="zh" localized="这个安排已没有剩余的日子"/>
+    <moqui.basic.LocalizedMessage original="Say how many days, weeks, months or years after it was last done" locale="zh" localized="请说明上次做完后隔多少天、周、月或年"/>
+    <moqui.basic.LocalizedMessage original="Give the time of day as hours and minutes" locale="zh" localized="请用小时和分钟填写时间"/>
+    <moqui.basic.LocalizedMessage original="Give the first day as a date" locale="zh" localized="请用日期填写第一天"/>
+    <moqui.basic.LocalizedMessage original="Give the last day away as a date" locale="zh" localized="请用日期填写不在的最后一天"/>
+    <moqui.basic.LocalizedMessage original="Give the day as a date" locale="zh" localized="请用日期填写哪一天"/>
+    <moqui.basic.LocalizedMessage original="Give the day too" locale="zh" localized="请同时填写哪一天"/>
+    <moqui.basic.LocalizedMessage original="Choose today or a day after it" locale="zh" localized="请选择今天或之后的日子"/>
+    <moqui.basic.LocalizedMessage original="Give a time of day, or how long before" locale="zh" localized="请填写时间，或提前多久"/>
+    <moqui.basic.LocalizedMessage original="This chore has no time of day: give the time of the reminder" locale="zh" localized="这项家务没有具体时间：请填写提醒的时间"/>
+    <moqui.basic.LocalizedMessage original="A reminder is at most a week before" locale="zh" localized="提醒最多提前一周"/>
+    <!-- its people -->
+    <moqui.basic.LocalizedMessage original="Choose the one person who does it" locale="zh" localized="请选择做这项家务的那个人"/>
+    <moqui.basic.LocalizedMessage original="Choose at least two people to take turns" locale="zh" localized="轮流做至少要选两个人"/>
+    <moqui.basic.LocalizedMessage original="That is more people than a chore has" locale="zh" localized="一项家务不能有这么多人"/>
+    <!-- somebody looks at it before it counts as done -->
+    <moqui.basic.LocalizedMessage original="Say why somebody looks at the work" locale="zh" localized="请说明为什么要有人看一看"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody who may look over the work of others and sees this chore" locale="zh" localized="请选择可以查看别人做得如何、并能看到这项家务的人"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody who may look at this" locale="zh" localized="请选择可以来看的人"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody other than who does it to look at the work" locale="zh" localized="请选择做家务的人以外的人来看"/>
+    <moqui.basic.LocalizedMessage original="Nobody else here may look at what one of them does: choose other people, or leave the look out" locale="zh" localized="其中有人做完后，这里没有别人可以来看：请选择其他人，或不要求看"/>
+    <moqui.basic.LocalizedMessage original="Somebody looks at this chore before it is done. Start it and say that it is ready in Chores" locale="zh" localized="这项家务要有人看过才算完成。请在“家务”中开始，做好后说明可以来看了"/>
+    <moqui.basic.LocalizedMessage original="Somebody looks at this before it is done: start it, and say that it is ready to look at" locale="zh" localized="这要有人看过才算完成：请先开始，做好后说明可以来看了"/>
+    <moqui.basic.LocalizedMessage original="Start it first, and say this when it is ready" locale="zh" localized="请先开始，做好后再说"/>
+    <moqui.basic.LocalizedMessage original="Nobody looks at this one: say that it is done" locale="zh" localized="这项不需要有人看：直接说做完了就行"/>
+    <moqui.basic.LocalizedMessage original="This waits for a look already" locale="zh" localized="这已经在等人来看"/>
+    <moqui.basic.LocalizedMessage original="This waits for a look. Who said that it is ready can take that back" locale="zh" localized="这正在等人来看。提出可以来看的人可以撤回"/>
+    <moqui.basic.LocalizedMessage original="There is one more thing to do first" locale="zh" localized="还差一件事，要先做完"/>
+    <moqui.basic.LocalizedMessage original="Say what the one more thing is" locale="zh" localized="请说明还差哪件事"/>
+    <moqui.basic.LocalizedMessage original="Somebody else who may look over the work of others answers this, and not who did it" locale="zh" localized="这要由可以查看别人做得如何的人答复，而不是做的人自己"/>
+    <moqui.basic.LocalizedMessage original="If you do this, nobody else here can look at it. Somebody else can do it, or it can be skipped this time" locale="zh" localized="如果由您来做，这里就没有别人可以来看。可以换别人做，或这次跳过"/>
+    <moqui.basic.LocalizedMessage original="Nobody here who had no part in this can look at it now. It can be skipped this time, by who has it or who arranges the chores" locale="zh" localized="现在这里没有未参与的人可以来看。这次可以跳过，由负责的人或安排家务的人操作"/>
+    <!-- what became of it -->
+    <moqui.basic.LocalizedMessage original="You have done this already" locale="zh" localized="您已经做完了"/>
+    <moqui.basic.LocalizedMessage original="${personName} did this" locale="zh" localized="${personName} 已经做完了"/>
+    <moqui.basic.LocalizedMessage original="This is done already" locale="zh" localized="这已经做完了"/>
+    <moqui.basic.LocalizedMessage original="You have skipped this already" locale="zh" localized="您已经跳过了"/>
+    <moqui.basic.LocalizedMessage original="${personName} skipped this" locale="zh" localized="${personName} 已经跳过了"/>
+    <moqui.basic.LocalizedMessage original="This was skipped already" locale="zh" localized="这已经跳过了"/>
+    <moqui.basic.LocalizedMessage original="The day for this is over" locale="zh" localized="做这件事的日子已经过了"/>
+    <moqui.basic.LocalizedMessage original="This is to do already" locale="zh" localized="这已经在待办中了"/>
+    <moqui.basic.LocalizedMessage original="You have started this already" locale="zh" localized="您已经开始做了"/>
+    <moqui.basic.LocalizedMessage original="Somebody works on this already" locale="zh" localized="已经有人在做了"/>
+    <moqui.basic.LocalizedMessage original="${personName} does this" locale="zh" localized="这由 ${personName} 来做"/>
+    <moqui.basic.LocalizedMessage original="This is finished already" locale="zh" localized="这已经结束了"/>
+    <moqui.basic.LocalizedMessage original="This is not to do any more: the one before it was taken back, or the chore is paused or has ended" locale="zh" localized="这不用再做了：上一次已撤回，或这项家务已暂停或已结束"/>
+    <moqui.basic.LocalizedMessage original="They say so themself. You may choose somebody who has no account" locale="zh" localized="这要由对方自己说。您可以选择没有账号的人"/>
+    <moqui.basic.LocalizedMessage original="When this was pressed cannot be read as a time" locale="zh" localized="无法识别按下的时间"/>
+    <moqui.basic.LocalizedMessage original="Somebody changed this at the same moment; open it again" locale="zh" localized="刚才有人同时更改了它；请重新打开"/>
+    <moqui.basic.LocalizedMessage original="This changed since you read it; open it again" locale="zh" localized="您打开之后它有了变化；请重新打开"/>
+    <!-- undo -->
+    <moqui.basic.LocalizedMessage original="Who closed it, or who arranges the chores, takes it back" locale="zh" localized="由结束它的人或安排家务的人撤销"/>
+    <moqui.basic.LocalizedMessage original="This is not done, or it cannot be taken back" locale="zh" localized="这还没有做完，或无法撤销"/>
+    <moqui.basic.LocalizedMessage original="It could be taken back until the end of the next day" locale="zh" localized="只能在第二天结束前撤销"/>
+    <moqui.basic.LocalizedMessage original="The next one is done or skipped already" locale="zh" localized="下一次已经做完或跳过了"/>
+    <moqui.basic.LocalizedMessage original="Somebody has done something about the next one already" locale="zh" localized="已经有人动过下一次了"/>
+    <!-- questions: help, a look, a swap -->
+    <moqui.basic.LocalizedMessage original="Ask for help, a look or a swap" locale="zh" localized="请选择：请人帮忙、看一看，或换人做"/>
+    <moqui.basic.LocalizedMessage original="Who has the chore asks about it" locale="zh" localized="要由负责这项家务的人来请"/>
+    <moqui.basic.LocalizedMessage original="They do this with you already: choose somebody else" locale="zh" localized="对方已经和您一起做了：请选择别人"/>
+    <moqui.basic.LocalizedMessage original="Choose whom to ask, as not everybody here sees this" locale="zh" localized="请选择要问谁，因为这里不是人人都能看到"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody else of the household who can answer this" locale="zh" localized="请选择家里另一位可以答复的人"/>
+    <moqui.basic.LocalizedMessage original="You have answered this already" locale="zh" localized="您已经答复了"/>
+    <moqui.basic.LocalizedMessage original="${personName} has answered this already" locale="zh" localized="${personName} 已经答复了"/>
+    <moqui.basic.LocalizedMessage original="This is not asked any more" locale="zh" localized="对方已不再询问此事"/>
+    <moqui.basic.LocalizedMessage original="Who asked does not have this any more" locale="zh" localized="请求的人已不再负责这件事"/>
+</entity-facade-xml>

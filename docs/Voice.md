@@ -227,6 +227,25 @@ HOME's Media, the uploads, the player, the viewer and the reader use these. A gu
 
 Short words that have another sense elsewhere have keys of their own: `Book##Media` and `Books##Media` (the stored Book is Reservar / 预订, Books are address books), `Order##Sort`, `Day##Date`, `Camera##Photo`, `Length##Time`, `Track##Music`, `Places##Media`, `Room##Disk`, `Volume##Sound`, `Watch##Video`, `Trash##Files`; of the reader and the player `Read##Book`, `Contents##Book`, `Finished##Book`, `Where##Book`, `Words##Book`, `Go##Page`, `Fit##Page`, `Width##Fit`, `Color##Look`, `Medium##Spacing`, `Reading##Flow`, `At##Time`, `Position##Time`, `Next##Item`, `Previous##Item`, `On##Switch` and `Open##Verb`.
 
+## Household chores
+
+The chores of a household and the questions about them use these, on the pages too. They speak as people do at home; a refusal says what can be done.
+
+| English | es | zh | sense |
+| --- | --- | --- | --- |
+| Chore | quehacer | 家务, 一项家务 | never tarea / 任务, which is a task |
+| Who arranges the chores | quien reparte los quehaceres | 安排家务的人 | not an organizer of the household: organizador / 组织者 |
+| Who has the chore | quien tiene el quehacer | 负责这项家务的人 | |
+| Turn, take turns | turno, por turnos | 轮到, 轮流 | |
+| Swap | cambio de turno | 换人做 | somebody else does it this time; nothing is given in return |
+| Look (before it counts as done) | revisión, revisar | 看一看, 来看 | not aprobar / 审批, nor the look of a thing: aspecto / 外观 |
+| Ready to look at | Listo para revisar | 可以来看了 | |
+| Looks good | Está bien | 没问题 | |
+| One more thing | Falta una cosa | 还差一件事 | |
+| I can't this time | Esta vez no puedo | 这次我做不了 | |
+| Skip | omitir | 跳过 | |
+| The next one, the one before | la siguiente vez, la vez anterior | 下一次, 上一次 | one time of a chore |
+
 ## Later BOSS apps and PASS
 
 The neutral catalog `File` row is Archivo / 文件. Fichero is only the `es_ES` overlay in `EsRegional.xml`. Dashboard is Panel de control / 仪表板, never Tablero. Board is Tablero / 看板. Pipeline is Canal / 管道, not 流水线. Do not add a second row for `of` (de /) or `in` (en / 属于). Constitution is Constitución / 宪章, except the title of the agents' rules document itself, which is 共同准则 (rules people share, not a legal charter; mr-moqui's `Constitution.json`, kept Dec 2, 2026, LLM-A2A-Assist2 AS32). The accounting workbench subtitle Receipts, the Incoming, Outgoing, and Transfer chips, and Check as an output stay English. Catalog Check is the verb Comprobar / 检查. Inventory receipt is Recepción / 收货. Payment receipt is Recibo / 收据. A quote-response acknowledgement is acuse / 回执.
