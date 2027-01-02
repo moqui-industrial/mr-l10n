@@ -23,7 +23,7 @@ database.
 | [mr-mantle](https://github.com/moqui/mr-mantle) | Enumerations and statuses, states and provinces, messages and templates | |
 | [mr-marble](https://github.com/moqui/mr-marble) | Screens, email and print | |
 | [mr-boss](https://github.com/moqui/mr-boss) | All sixteen apps, and the shared screens they mount | |
-| [mr-home](https://github.com/moqui/mr-home) | Today, Chores with its ideas, Home & Auto's places and belongings, Commons, Comms, Maps, Media, Search, the Household app and Home Lab, joining by an invitation, and what HOME's roots say | |
+| [mr-home](https://github.com/moqui/mr-home) | Today, Chores with its ideas, Home & Auto's places, belongings and repairs, Commons, Comms, Maps, Media, Search, the Household app and Home Lab, joining by an invitation, and what HOME's roots say | |
 | [mr-pass](https://github.com/moqui/mr-pass) | Account, Billing, Forum, Marketing, Members, Sales, Shop, Sites, Smithy, Supplier, and Support | |
 | [mr-three](https://github.com/moqui/mr-three) | The town and its map, directory, rooms, meetings and viewers, its settings, and what Grok says of itself. The town Millrace, its houses, streets, places and characters keep their English names | |
 
