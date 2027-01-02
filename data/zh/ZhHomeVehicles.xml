@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified Chinese for the vehicles of HOME's Home & Auto (mr-home screen/HomeAndAuto/Vehicles and Settings, service/ironstone/home/Vehicle*.js, and what
+    Mantle says of them): meters and readings, fuel and charging, papers, and the settings. CC0 plus patent grant. -->
+<entity-facade-xml type="zh">
+    <!-- the vehicles and one of them -->
+    <moqui.basic.LocalizedMessage original="Vehicle" locale="zh" localized="车辆"/>
+    <moqui.basic.LocalizedMessage original="Add a vehicle" locale="zh" localized="添加车辆"/>
+    <moqui.basic.LocalizedMessage original="What you call it, such as The red car" locale="zh" localized="您怎么称呼它，例如“红色的车”"/>
+    <moqui.basic.LocalizedMessage original="License plate" locale="zh" localized="车牌号"/>
+    <moqui.basic.LocalizedMessage original="Vehicle number (VIN)" locale="zh" localized="车辆识别代号（VIN）"/>
+    <moqui.basic.LocalizedMessage original="Who drives it" locale="zh" localized="由谁驾驶"/>
+    <moqui.basic.LocalizedMessage original="Somebody of the household, who is told when a paper of it ends. It gives them nothing else" locale="zh" localized="家庭中的一位成员，证件到期前会收到提醒。这不会给予其他任何权限"/>
+    <moqui.basic.LocalizedMessage original="No vehicle is listed yet." locale="zh" localized="还没有列出任何车辆。"/>
+    <moqui.basic.LocalizedMessage original="No vehicle is listed yet. A car, a motorcycle, a bicycle, a trailer or a boat: a name and its kind are enough." locale="zh" localized="还没有列出任何车辆。汽车、摩托车、自行车、拖车或船：只要一个名称和类型就够了。"/>
+    <moqui.basic.LocalizedMessage original="Next##Vehicle" locale="zh" localized="接下来"/>
+    <moqui.basic.LocalizedMessage original="Earlier##Page" locale="zh" localized="上一页"/>
+    <moqui.basic.LocalizedMessage original="What is due" locale="zh" localized="到期的事"/>
+    <moqui.basic.LocalizedMessage original="What##Due" locale="zh" localized="事项"/>
+    <moqui.basic.LocalizedMessage original="Nothing is due, and no repair is open." locale="zh" localized="目前没有到期的事，也没有未完成的维修。"/>
+    <moqui.basic.LocalizedMessage original="Open repairs" locale="zh" localized="未完成的维修"/>
+    <moqui.basic.LocalizedMessage original="Nobody has said" locale="zh" localized="还没有人注明"/>
+    <!-- what its meter counts -->
+    <moqui.basic.LocalizedMessage original="What does its meter count?" locale="zh" localized="它的仪表计什么？"/>
+    <moqui.basic.LocalizedMessage original="As such a vehicle has it" locale="zh" localized="按这类车辆的惯例"/>
+    <moqui.basic.LocalizedMessage original="Kilometers" locale="zh" localized="公里"/>
+    <moqui.basic.LocalizedMessage original="Miles" locale="zh" localized="英里"/>
+    <moqui.basic.LocalizedMessage original="Hours of the engine" locale="zh" localized="发动机小时数"/>
+    <moqui.basic.LocalizedMessage original="Choose what it counts in" locale="zh" localized="请选择计数单位"/>
+    <moqui.basic.LocalizedMessage original="Its model says which meter it has" locale="zh" localized="仪表由它的型号决定"/>
+    <moqui.basic.LocalizedMessage original="Its readings are in the unit it has, so that stays. Take the readings away first, or leave it as it is" locale="zh" localized="现有读数使用的是当前单位，所以单位不能更改。请先移除这些读数，或保持原样"/>
+    <moqui.basic.LocalizedMessage original="It has no meter to read. Say first what it counts in" locale="zh" localized="它没有可读的仪表。请先说明用什么单位计数"/>
+    <moqui.basic.LocalizedMessage original="This has no meter to read. Say first what it counts" locale="zh" localized="它没有可读的仪表。请先说明它计什么"/>
+    <!-- readings -->
+    <moqui.basic.LocalizedMessage original="What does it read now?" locale="zh" localized="现在的读数是多少？"/>
+    <moqui.basic.LocalizedMessage original="The last time: ${reading}" locale="zh" localized="上次：${reading}"/>
+    <moqui.basic.LocalizedMessage original="It was not read yet" locale="zh" localized="还没有读过"/>
+    <moqui.basic.LocalizedMessage original="Not read yet" locale="zh" localized="还没有读数"/>
+    <moqui.basic.LocalizedMessage original="The last reading" locale="zh" localized="最近一次读数"/>
+    <moqui.basic.LocalizedMessage original="Add reading" locale="zh" localized="添加读数"/>
+    <moqui.basic.LocalizedMessage original="All readings" locale="zh" localized="全部读数"/>
+    <moqui.basic.LocalizedMessage original="Put the reading right" locale="zh" localized="更正读数"/>
+    <moqui.basic.LocalizedMessage original="Unit of the reading" locale="zh" localized="读数的单位"/>
+    <moqui.basic.LocalizedMessage original="Read at a repair or a service" locale="zh" localized="维修或保养时的读数"/>
+    <moqui.basic.LocalizedMessage original="Written down with fuel or a charge" locale="zh" localized="随加油或充电一起记录"/>
+    <moqui.basic.LocalizedMessage original="Take the reading ${valueText} away?" locale="zh" localized="要移除读数 ${valueText} 吗？"/>
+    <moqui.basic.LocalizedMessage original="It is taken away" locale="zh" localized="已移除"/>
+    <moqui.basic.LocalizedMessage original="This reading" locale="zh" localized="此读数"/>
+    <moqui.basic.LocalizedMessage original="The meter" locale="zh" localized="仪表"/>
+    <moqui.basic.LocalizedMessage original="Which meter?" locale="zh" localized="哪个仪表？"/>
+    <moqui.basic.LocalizedMessage original="Give the reading as a number" locale="zh" localized="请用数字填写读数"/>
+    <moqui.basic.LocalizedMessage original="${typed} is not clear as a number. Write it like ${example}" locale="zh" localized="“${typed}”作为数字不明确。请按 ${example} 的格式填写"/>
+    <moqui.basic.LocalizedMessage original="On ${day} it read ${value} already. If this is right, say why it is less now" locale="zh" localized="${day}的读数已经是 ${value}。如果这次没有错，请说明为什么变小了"/>
+    <moqui.basic.LocalizedMessage original="On ${day} it read ${value}, which is less than that. Look at the day and the number" locale="zh" localized="${day}的读数是 ${value}，比这个小。请检查日期和数字"/>
+    <moqui.basic.LocalizedMessage original="If it does not go on from what it read before: why?" locale="zh" localized="如果不是接着以前的读数：为什么？"/>
+    <moqui.basic.LocalizedMessage original="Why does it not go on from what it read before?" locale="zh" localized="为什么不是接着以前的读数？"/>
+    <moqui.basic.LocalizedMessage original="Say why it does not go on from what it read before" locale="zh" localized="请说明为什么不是接着以前的读数"/>
+    <moqui.basic.LocalizedMessage original="It goes on counting" locale="zh" localized="继续计数"/>
+    <moqui.basic.LocalizedMessage original="It is new, or was set back" locale="zh" localized="是新的，或已重置"/>
+    <moqui.basic.LocalizedMessage original="On that day the meter was new or was set back. It read this" locale="zh" localized="那天仪表是新的或已重置。这个读数是"/>
+    <moqui.basic.LocalizedMessage original="On a day when it was new or was set back: it read this" locale="zh" localized="在仪表是新的或已重置的那天：这个读数是"/>
+    <moqui.basic.LocalizedMessage original="Before that" locale="zh" localized="在那之前"/>
+    <moqui.basic.LocalizedMessage original="The meter was new or was set back on that day. Say whether it read this before that or after it" locale="zh" localized="那天仪表是新的或已重置。请说明这个读数是在那之前还是之后"/>
+    <moqui.basic.LocalizedMessage original="Type the number again, and the form asks for it." locale="zh" localized="请再次输入数字，表单会询问这一点。"/>
+    <moqui.basic.LocalizedMessage original="It was read as something was repaired or serviced, so it stays. Its number can be put right" locale="zh" localized="这是维修或保养时的读数，所以会保留。数字可以更正"/>
+    <moqui.basic.LocalizedMessage original="It was written down with fuel. Change it there" locale="zh" localized="它是随加油一起记录的。请在那里更改"/>
+    <!-- fuel and charging -->
+    <moqui.basic.LocalizedMessage original="Fuel" locale="zh" localized="燃料"/>
+    <moqui.basic.LocalizedMessage original="Charging##Vehicle" locale="zh" localized="充电"/>
+    <moqui.basic.LocalizedMessage original="Fuel or a charge" locale="zh" localized="加油或充电"/>
+    <moqui.basic.LocalizedMessage original="Fuel or charge" locale="zh" localized="加油或充电"/>
+    <moqui.basic.LocalizedMessage original="Add fuel" locale="zh" localized="添加加油记录"/>
+    <moqui.basic.LocalizedMessage original="Add a charge" locale="zh" localized="添加充电记录"/>
+    <moqui.basic.LocalizedMessage original="What did it get?" locale="zh" localized="加了什么？"/>
+    <moqui.basic.LocalizedMessage original="Gasoline" locale="zh" localized="汽油"/>
+    <moqui.basic.LocalizedMessage original="Diesel" locale="zh" localized="柴油"/>
+    <moqui.basic.LocalizedMessage original="Autogas (LPG)" locale="zh" localized="车用液化气（LPG）"/>
+    <moqui.basic.LocalizedMessage original="Electricity" locale="zh" localized="电"/>
+    <moqui.basic.LocalizedMessage original="How much?" locale="zh" localized="多少？"/>
+    <moqui.basic.LocalizedMessage original="In kWh, as the charger or the bill says it" locale="zh" localized="单位为 kWh，以充电桩或账单为准"/>
+    <moqui.basic.LocalizedMessage original="Liters" locale="zh" localized="升"/>
+    <moqui.basic.LocalizedMessage original="Gallons (US)" locale="zh" localized="加仑（美制）"/>
+    <moqui.basic.LocalizedMessage original="Gallons (UK)" locale="zh" localized="加仑（英制）"/>
+    <moqui.basic.LocalizedMessage original="It is full now" locale="zh" localized="现在是满的"/>
+    <moqui.basic.LocalizedMessage original="Full##Fuel" locale="zh" localized="已满"/>
+    <moqui.basic.LocalizedMessage original="Not full" locale="zh" localized="未满"/>
+    <moqui.basic.LocalizedMessage original="I missed writing down one before this" locale="zh" localized="在这之前我漏记了一次"/>
+    <moqui.basic.LocalizedMessage original="One before it was missed" locale="zh" localized="前面漏记了一次"/>
+    <moqui.basic.LocalizedMessage original="Charge before, in percent" locale="zh" localized="充电前的电量（百分比）"/>
+    <moqui.basic.LocalizedMessage original="Charge after, in percent" locale="zh" localized="充电后的电量（百分比）"/>
+    <moqui.basic.LocalizedMessage original="from ${before} to ${after}##Charge" locale="zh" localized="从 ${before} 到 ${after}"/>
+    <moqui.basic.LocalizedMessage original="from ${before}##Charge" locale="zh" localized="从 ${before} 开始"/>
+    <moqui.basic.LocalizedMessage original="to ${after}##Charge" locale="zh" localized="到 ${after}"/>
+    <moqui.basic.LocalizedMessage original="It used" locale="zh" localized="能耗"/>
+    <moqui.basic.LocalizedMessage original="over ${distance}" locale="zh" localized="行驶 ${distance}"/>
+    <moqui.basic.LocalizedMessage original="Unit of how much" locale="zh" localized="数量的单位"/>
+    <moqui.basic.LocalizedMessage original="Unit of what it used" locale="zh" localized="能耗的单位"/>
+    <moqui.basic.LocalizedMessage original="It was filled up or charged with something else too in that time" locale="zh" localized="这段时间还加过或充过别的能源"/>
+    <moqui.basic.LocalizedMessage original="Its meter counts hours, so nothing is said of what it uses." locale="zh" localized="它的仪表计的是小时，所以不显示能耗。"/>
+    <moqui.basic.LocalizedMessage original="Nothing is written down yet. From the second time that it is full, this page says how much it uses." locale="zh" localized="还没有任何记录。从第二次加满或充满起，此页面会显示能耗。"/>
+    <moqui.basic.LocalizedMessage original="Say what was filled up" locale="zh" localized="请说明加了什么"/>
+    <moqui.basic.LocalizedMessage original="Give how much it was as a number" locale="zh" localized="请用数字填写数量"/>
+    <moqui.basic.LocalizedMessage original="That is no unit of what was filled up" locale="zh" localized="这个单位不适用于所加的能源"/>
+    <moqui.basic.LocalizedMessage original="A charge in percent is of a battery alone" locale="zh" localized="只有电池才用百分比表示电量"/>
+    <moqui.basic.LocalizedMessage original="Give the charge in percent, from 0 to 100" locale="zh" localized="请用 0 到 100 的百分比填写电量"/>
+    <moqui.basic.LocalizedMessage original="The battery has less charge after than before" locale="zh" localized="充电后的电量比充电前少"/>
+    <moqui.basic.LocalizedMessage original="This entry" locale="zh" localized="此记录"/>
+    <moqui.basic.LocalizedMessage original="Take this away, with its reading?" locale="zh" localized="要移除这条记录和它的读数吗？"/>
+    <moqui.basic.LocalizedMessage original="It is taken away, with its reading" locale="zh" localized="已连同读数一起移除"/>
+    <moqui.basic.LocalizedMessage original="Fuel or Energy" locale="zh" localized="燃料或能源"/>
+    <!-- papers -->
+    <moqui.basic.LocalizedMessage original="Insurance" locale="zh" localized="保险"/>
+    <moqui.basic.LocalizedMessage original="Paper of a Thing" locale="zh" localized="物品的证件"/>
+    <moqui.basic.LocalizedMessage original="Papers" locale="zh" localized="证件"/>
+    <moqui.basic.LocalizedMessage original="Add a paper" locale="zh" localized="添加证件"/>
+    <moqui.basic.LocalizedMessage original="No paper is written down yet: the registration, an inspection, the insurance. Before one ends you are told on Today." locale="zh" localized="还没有记录任何证件：登记证、年检、保险。证件到期前，“今天”会提醒您。"/>
+    <moqui.basic.LocalizedMessage original="What you call it, if its kind is not enough" locale="zh" localized="如果只写类型还不够，您怎么称呼它"/>
+    <moqui.basic.LocalizedMessage original="With whom, of the household's contacts" locale="zh" localized="办理方（从家庭的联系人中选择）"/>
+    <moqui.basic.LocalizedMessage original="A registration needs one. Who sees the belongings of the household reads it" locale="zh" localized="登记证必须填写。能看到家庭物品的人都能看到"/>
+    <moqui.basic.LocalizedMessage original="Its first day" locale="zh" localized="第一天"/>
+    <moqui.basic.LocalizedMessage original="Its last day" locale="zh" localized="最后一天"/>
+    <moqui.basic.LocalizedMessage original="If it has no last day, leave that empty." locale="zh" localized="如果没有最后一天，请留空。"/>
+    <moqui.basic.LocalizedMessage original="A photo or a file of it" locale="zh" localized="它的照片或文件"/>
+    <moqui.basic.LocalizedMessage original="From##Day" locale="zh" localized="自"/>
+    <moqui.basic.LocalizedMessage original="Until when" locale="zh" localized="到什么时候"/>
+    <moqui.basic.LocalizedMessage original="It has no last day" locale="zh" localized="没有到期日"/>
+    <moqui.basic.LocalizedMessage original="It ends on ${day}" locale="zh" localized="${day}到期"/>
+    <moqui.basic.LocalizedMessage original="It ends on ${day}, in ${count} days" locale="zh" localized="${day}到期，还有 ${count} 天"/>
+    <moqui.basic.LocalizedMessage original="It ends today" locale="zh" localized="今天到期"/>
+    <moqui.basic.LocalizedMessage original="It ends tomorrow" locale="zh" localized="明天到期"/>
+    <moqui.basic.LocalizedMessage original="It ended on ${day}##Paper" locale="zh" localized="已于${day}到期"/>
+    <moqui.basic.LocalizedMessage original="Over##Paper" locale="zh" localized="已过期"/>
+    <moqui.basic.LocalizedMessage original="Ended##Paper" locale="zh" localized="已停用"/>
+    <moqui.basic.LocalizedMessage original="Renewed##Paper" locale="zh" localized="已续期"/>
+    <moqui.basic.LocalizedMessage original="Renew##Paper" locale="zh" localized="续期"/>
+    <moqui.basic.LocalizedMessage original="Renew: ${whatText}" locale="zh" localized="续期：${whatText}"/>
+    <moqui.basic.LocalizedMessage original="Renew: ${papers.asked.whatText}" locale="zh" localized="续期：${papers.asked.whatText}"/>
+    <moqui.basic.LocalizedMessage original="It is renewed. The old one stays below." locale="zh" localized="已续期。旧的保留在下方。"/>
+    <moqui.basic.LocalizedMessage original="Say the last day of the new one" locale="zh" localized="请填写新证件的最后一天"/>
+    <moqui.basic.LocalizedMessage original="End##Paper" locale="zh" localized="停用"/>
+    <moqui.basic.LocalizedMessage original="End: ${whatText}" locale="zh" localized="停用：${whatText}"/>
+    <moqui.basic.LocalizedMessage original="It is over and is not renewed, as an insurance that was given up. It stays in the list, and nobody is told of it any more." locale="zh" localized="它已经结束，也不再续期，例如不再续保的保险。它会保留在列表中，但不再提醒任何人。"/>
+    <moqui.basic.LocalizedMessage original="It is ended. It stays in the list, and nobody is told of it any more." locale="zh" localized="已停用。它会保留在列表中，但不再提醒任何人。"/>
+    <moqui.basic.LocalizedMessage original="Take ${whatText} away, with its files? This cannot be undone." locale="zh" localized="要移除${whatText}和它的文件吗？此操作无法撤销。"/>
+    <moqui.basic.LocalizedMessage original="It is taken away, with its files" locale="zh" localized="已连同文件一起移除"/>
+    <moqui.basic.LocalizedMessage original="Take a file away" locale="zh" localized="移除文件"/>
+    <moqui.basic.LocalizedMessage original="${paper} was written down" locale="zh" localized="已记录：${paper}"/>
+    <moqui.basic.LocalizedMessage original="${paper} was renewed" locale="zh" localized="已续期：${paper}"/>
+    <moqui.basic.LocalizedMessage original="${paper} of ${vehicle}" locale="zh" localized="“${vehicle}”的${paper}"/>
+    <moqui.basic.LocalizedMessage original="Papers that end soon" locale="zh" localized="即将到期的证件"/>
+    <moqui.basic.LocalizedMessage original="What ends soon" locale="zh" localized="即将到期"/>
+    <moqui.basic.LocalizedMessage original="Of what##Paper" locale="zh" localized="属于"/>
+    <moqui.basic.LocalizedMessage original="Say what paper it is" locale="zh" localized="请说明是什么证件"/>
+    <moqui.basic.LocalizedMessage original="Give the number of the registration" locale="zh" localized="请填写登记证的编号"/>
+    <moqui.basic.LocalizedMessage original="Give the first day of the paper as a date" locale="zh" localized="请用日期填写证件的第一天"/>
+    <moqui.basic.LocalizedMessage original="Give the last day of the paper as a date" locale="zh" localized="请用日期填写证件的最后一天"/>
+    <moqui.basic.LocalizedMessage original="It cannot end before it starts" locale="zh" localized="最后一天不能早于第一天"/>
+    <moqui.basic.LocalizedMessage original="Choose a contact that the household shares. Everybody who sees this reads who it is with" locale="zh" localized="请选择家庭共享的联系人。能看到这里的人都能看到办理方"/>
+    <moqui.basic.LocalizedMessage original="A paper renews one of its own kind alone. This is another kind" locale="zh" localized="证件只能续期同一类型的证件。这是另一类型"/>
+    <moqui.basic.LocalizedMessage original="Another one renews this, so it stays. Take that one away first" locale="zh" localized="已有另一份续期了它，所以它会保留。请先移除那一份"/>
+    <moqui.basic.LocalizedMessage original="Choose a thing, or within how many days a paper ends" locale="zh" localized="请选择物品，或证件在多少天内到期"/>
+    <moqui.basic.LocalizedMessage original="Give the days as a whole number" locale="zh" localized="请用整数填写天数"/>
+    <!-- when somebody else was first -->
+    <moqui.basic.LocalizedMessage original="Somebody has renewed this already. Look at it again" locale="zh" localized="已经有人续期了。请再看一遍"/>
+    <moqui.basic.LocalizedMessage original="Somebody has renewed it already: ${paper}" locale="zh" localized="已经有人续期了：${paper}"/>
+    <moqui.basic.LocalizedMessage original="Somebody has ended it already: ${paper}" locale="zh" localized="已经有人停用了：${paper}"/>
+    <moqui.basic.LocalizedMessage original="That paper is not there any more" locale="zh" localized="那份证件已经不在了"/>
+    <moqui.basic.LocalizedMessage original="Somebody has taken that away meanwhile" locale="zh" localized="其间有人把它移除了"/>
+    <moqui.basic.LocalizedMessage original="Somebody has changed it since you read it. This is how it is now." locale="zh" localized="您查看之后有人作了更改。现在是这样。"/>
+    <moqui.basic.LocalizedMessage original="Somebody has changed this since you read it. Open it again" locale="zh" localized="您查看之后有人作了更改。请重新打开"/>
+    <moqui.basic.LocalizedMessage original="Somebody has changed this meanwhile. It says now: ${now}." locale="zh" localized="其间有人作了更改。现在是：${now}。"/>
+    <!-- the settings -->
+    <moqui.basic.LocalizedMessage original="Settings of Home &amp; Auto" locale="zh" localized="家居与汽车的设置"/>
+    <moqui.basic.LocalizedMessage original="What a vehicle uses" locale="zh" localized="车辆的能耗"/>
+    <moqui.basic.LocalizedMessage original="How it is written" locale="zh" localized="显示方式"/>
+    <moqui.basic.LocalizedMessage original="How What a Vehicle Uses Is Written" locale="zh" localized="车辆能耗的显示方式"/>
+    <moqui.basic.LocalizedMessage original="Fuel per distance" locale="zh" localized="每段距离的燃料"/>
+    <moqui.basic.LocalizedMessage original="Distance per fuel" locale="zh" localized="每份燃料的距离"/>
+    <moqui.basic.LocalizedMessage original="As the household's units are: ${way}" locale="zh" localized="按家庭使用的单位：${way}"/>
+    <moqui.basic.LocalizedMessage original="Fuel per distance, such as liters per 100 km" locale="zh" localized="每段距离的燃料，例如每 100 公里多少升"/>
+    <moqui.basic.LocalizedMessage original="Distance per fuel, such as miles per gallon" locale="zh" localized="每份燃料的距离，例如每加仑多少英里"/>
+    <moqui.basic.LocalizedMessage original="Miles or kilometers, and gallons or liters, are the units in the settings of the household." locale="zh" localized="用英里还是公里、加仑还是升，由家庭设置中的单位决定。"/>
+    <moqui.basic.LocalizedMessage original="Days before a paper of a vehicle ends" locale="zh" localized="车辆证件到期前的天数"/>
+    <moqui.basic.LocalizedMessage original="Days before a warranty ends" locale="zh" localized="保修到期前的天数"/>
+    <moqui.basic.LocalizedMessage original="From then on it is on the start page, and a paper is on Today of who drives the vehicle, or of who may change it." locale="zh" localized="从那时起它会显示在起始页；证件还会显示在驾驶人或可以更改该车辆的人的“今天”里。"/>
+    <moqui.basic.LocalizedMessage original="Give the days as a whole number from 1 to ${most}" locale="zh" localized="请用 1 到 ${most} 的整数填写天数"/>
+    <moqui.basic.LocalizedMessage original="Who looks at a chore" locale="zh" localized="由谁来看家务"/>
+    <moqui.basic.LocalizedMessage original="Of a new chore that asks for a look" locale="zh" localized="新的家务要求有人来看时"/>
+    <moqui.basic.LocalizedMessage original="Anyone who may" locale="zh" localized="任何可以来看的人"/>
+    <moqui.basic.LocalizedMessage original="Each chore can say another. The chores that are there stay as they are." locale="zh" localized="每项家务都可以另选一人。已有的家务保持不变。"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody who may look at the chores here" locale="zh" localized="请选择可以在这里查看家务的人"/>
+    <!-- the kinds of a paper, by record, as the words mean something else for an account and for goods -->
+    <moqui.basic.LocalizedEntityField entityName="moqui.basic.Enumeration" fieldName="description" pkValue="ArtRegistration" locale="zh" localized="登记证"/>
+    <moqui.basic.LocalizedEntityField entityName="moqui.basic.Enumeration" fieldName="description" pkValue="ArtInspection" locale="zh" localized="年检"/>
+</entity-facade-xml>

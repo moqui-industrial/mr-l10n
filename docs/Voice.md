@@ -264,7 +264,7 @@ alarms and ladders is translated for its exact meaning first: nothing is left ou
 
 ## Home & Auto
 
-A household's homes, rooms, belongings and boxes use these.
+A household's homes, rooms, belongings, boxes and vehicles use these.
 
 | English | es | zh | sense |
 | --- | --- | --- | --- |
@@ -287,9 +287,22 @@ A household's homes, rooms, belongings and boxes use these.
 | Drop (a repair) | descartar | 放弃 | it will not be done; its record stays, so never eliminar / 删除. `Drop it##Repair` |
 | Service done | mantenimiento hecho | 已做的保养 | care that is over when it is written down |
 | Not working properly | no funciona bien | 不能正常使用 | it still can be used in part |
+| Vehicle | vehículo | 车辆 | a car, a bicycle, a trailer or a boat |
+| Meter | medidor | 仪表 | it counts kilometers, miles or hours, so never cuentakilómetros / 里程表 |
+| Reading (of a meter) | lectura; what it reads is ¿Cuánto marca? | 读数 | |
+| Set back (a meter) | se reinició | 已重置 | |
+| Fuel | combustible | 燃料; filling up is 加油 | |
+| Charge (a battery) | carga | 充电; how full it is is 电量 | `Charging##Vehicle`, `to ${after}##Charge` |
+| What it uses | consumo | 能耗 | of fuel or of electricity |
+| Paper (of a vehicle) | documento | 证件 | a registration, an inspection, an insurance; not a file, which is archivo / 文件 |
+| A paper ends | vence, venció; hasta su último día | 到期, 已过期 | |
+| End (a paper that is given up) | dar por terminado | 停用 | it stays in the list: `End##Paper` |
+| Renew (a paper) | renovar | 续期 | `Renew##Paper`, as 续订 is of a subscription |
+| Registration, inspection (kinds of a paper) | registro, inspección | 登记证, 年检 | by record in Chinese (`LocalizedEntityField`), as the words are of an account and of goods elsewhere |
 
 What happened to a thing is said with se, as its name may be of either gender: Se agregó Silla, Silla se movió de Cocina a Patio. In Chinese
-the name of a thing stands in “ ”, and that of a place does not. Keys of their own end in `##Belonging`, `##Place`, `##Box` or `##Repair`.
+the name of a thing stands in “ ”, and that of a place does not. Keys of their own end in `##Belonging`, `##Place`, `##Box`,
+`##Repair`, `##Vehicle` or `##Paper`.
 
 ## Later BOSS apps and PASS
 
