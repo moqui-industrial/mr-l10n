@@ -281,9 +281,15 @@ A household's homes, rooms, belongings and boxes use these.
 | Close, open again (a place) | cerrar, abrir de nuevo | 关闭, 重新打开 | it is no longer used |
 | Turn off (water, power) | cortar | 关 | |
 | Repairs and care | reparaciones y mantenimiento | 维修和保养 | |
+| Repair | reparación | 维修 | |
+| Report (that something is broken) | avisar, dar aviso | 上报 | not reportar, nor 报告, which is a written report |
+| Who has the repair | quien la tiene: Lo tiene Ana | 由 Ana 负责 | |
+| Drop (a repair) | descartar | 放弃 | it will not be done; its record stays, so never eliminar / 删除. `Drop it##Repair` |
+| Service done | mantenimiento hecho | 已做的保养 | care that is over when it is written down |
+| Not working properly | no funciona bien | 不能正常使用 | it still can be used in part |
 
 What happened to a thing is said with se, as its name may be of either gender: Se agregó Silla, Silla se movió de Cocina a Patio. In Chinese
-the name of a thing stands in “ ”, and that of a place does not. Keys of their own end in `##Belonging`, `##Place` or `##Box`.
+the name of a thing stands in “ ”, and that of a place does not. Keys of their own end in `##Belonging`, `##Place`, `##Box` or `##Repair`.
 
 ## Later BOSS apps and PASS
 

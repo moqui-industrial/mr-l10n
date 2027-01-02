@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified Chinese for the repairs of HOME's Home & Auto (mr-home screen/HomeAndAuto/Repairs, service/ironstone/home/Repairs.js and RepairPages.js, and
+    what Mantle says of them): reporting a problem, one repair to its end, service done, messages and notices. CC0 plus patent grant. -->
+<entity-facade-xml type="zh">
+    <!-- what is broken, and saying so -->
+    <moqui.basic.LocalizedMessage original="Something is broken" locale="zh" localized="有东西坏了"/>
+    <moqui.basic.LocalizedMessage original="Is something broken? Say so here, with a photo." locale="zh" localized="有东西坏了吗？在这里说明，并附上照片。"/>
+    <moqui.basic.LocalizedMessage original="What is wrong?" locale="zh" localized="哪里有问题？"/>
+    <moqui.basic.LocalizedMessage original="What's wrong" locale="zh" localized="问题"/>
+    <moqui.basic.LocalizedMessage original="What was wrong" locale="zh" localized="当时的问题"/>
+    <moqui.basic.LocalizedMessage original="What is or was wrong" locale="zh" localized="现在或当时的问题"/>
+    <moqui.basic.LocalizedMessage original="More about it" locale="zh" localized="详细说明"/>
+    <moqui.basic.LocalizedMessage original="Thing or place" locale="zh" localized="物品或地点"/>
+    <moqui.basic.LocalizedMessage original="Which thing?" locale="zh" localized="哪件物品？"/>
+    <moqui.basic.LocalizedMessage original="Or at which place?" locale="zh" localized="或者在哪个地点？"/>
+    <moqui.basic.LocalizedMessage original="Or scan its barcode or number" locale="zh" localized="或扫描它的条形码或编号"/>
+    <moqui.basic.LocalizedMessage original="How urgent is it?" locale="zh" localized="有多紧急？"/>
+    <moqui.basic.LocalizedMessage original="Now: it is not safe, or it does damage" locale="zh" localized="马上：不安全，或正在造成损坏"/>
+    <moqui.basic.LocalizedMessage original="Now##Repair" locale="zh" localized="马上"/>
+    <moqui.basic.LocalizedMessage original="Soon" locale="zh" localized="尽快"/>
+    <moqui.basic.LocalizedMessage original="Some time" locale="zh" localized="有空时"/>
+    <moqui.basic.LocalizedMessage original="What to do first" locale="zh" localized="首先要做什么"/>
+    <moqui.basic.LocalizedMessage original="I already fixed it" locale="zh" localized="我已经修好了"/>
+    <moqui.basic.LocalizedMessage original="Report it" locale="zh" localized="上报"/>
+    <moqui.basic.LocalizedMessage original="You are told when something is said about it, and when it is done" locale="zh" localized="有人留言或完成时，您会收到通知"/>
+    <moqui.basic.LocalizedMessage original="It is reported" locale="zh" localized="已上报"/>
+    <moqui.basic.LocalizedMessage original="It is reported and done. Thank you." locale="zh" localized="已上报并完成。谢谢您。"/>
+    <moqui.basic.LocalizedMessage original="You reported this already." locale="zh" localized="您已经上报过了。"/>
+    <moqui.basic.LocalizedMessage original="Say what is wrong" locale="zh" localized="请说明哪里有问题"/>
+    <moqui.basic.LocalizedMessage original="Say what it is about: a thing or a place" locale="zh" localized="请说明是哪件物品或哪个地点"/>
+    <moqui.basic.LocalizedMessage original="Say how urgent it is" locale="zh" localized="请说明有多紧急"/>
+    <moqui.basic.LocalizedMessage original="No thing of the household has that number. Choose the thing instead" locale="zh" localized="家里没有这个编号的物品。请改为选择物品"/>
+    <moqui.basic.LocalizedMessage original="More than one thing has that number. Choose the thing instead" locale="zh" localized="有多件物品使用这个编号。请改为选择物品"/>
+    <moqui.basic.LocalizedMessage original="That is no longer the household's" locale="zh" localized="那已不属于这个家庭"/>
+    <moqui.basic.LocalizedMessage original="Please write it without the signs &lt; and &gt;" locale="zh" localized="请不要使用 &lt; 和 &gt; 符号"/>
+    <moqui.basic.LocalizedMessage original="That is too long. Put the rest under More about it" locale="zh" localized="文字太长。请把其余内容写在“详细说明”里"/>
+    <moqui.basic.LocalizedMessage original="That is too long. Put the rest in the note" locale="zh" localized="文字太长。请把其余内容写在备注里"/>
+    <moqui.basic.LocalizedMessage original="You may not report a problem in this household" locale="zh" localized="您不能在这个家庭上报问题"/>
+    <moqui.basic.LocalizedMessage original="You may not do repairs here. Report it without saying that it is fixed" locale="zh" localized="您不能在这里进行维修。请只上报问题，不要勾选已修好"/>
+    <!-- the list -->
+    <moqui.basic.LocalizedMessage original="Repair##Home" locale="zh" localized="维修"/>
+    <moqui.basic.LocalizedMessage original="Repairs##Home" locale="zh" localized="维修"/>
+    <moqui.basic.LocalizedMessage original="All repairs" locale="zh" localized="全部维修"/>
+    <moqui.basic.LocalizedMessage original="What is to do" locale="zh" localized="要做的事"/>
+    <moqui.basic.LocalizedMessage original="What is still to do" locale="zh" localized="还要做的事"/>
+    <moqui.basic.LocalizedMessage original="Done or dropped" locale="zh" localized="已完成或已放弃"/>
+    <moqui.basic.LocalizedMessage original="All##Repairs" locale="zh" localized="全部"/>
+    <moqui.basic.LocalizedMessage original="Show all##Repairs" locale="zh" localized="显示全部"/>
+    <moqui.basic.LocalizedMessage original="Only mine: given to me, or reported by me" locale="zh" localized="只看我的：交给我的，或我上报的"/>
+    <moqui.basic.LocalizedMessage original="Nothing is broken, or nobody has said so." locale="zh" localized="没有东西坏了，或者还没有人上报。"/>
+    <moqui.basic.LocalizedMessage original="No repair is open here." locale="zh" localized="这里没有未完成的维修。"/>
+    <moqui.basic.LocalizedMessage original="Here is what you reported and what somebody gave you to do. There is nothing now." locale="zh" localized="这里显示您上报的问题和别人交给您的事。目前什么也没有。"/>
+    <moqui.basic.LocalizedMessage original="Only the newest ${count} are looked through. There are older ones." locale="zh" localized="只查看最新的 ${count} 条。还有更早的。"/>
+    <moqui.basic.LocalizedMessage original="${broken.moreCount} more" locale="zh" localized="还有 ${broken.moreCount} 条"/>
+    <moqui.basic.LocalizedMessage original="${open.moreCount} more" locale="zh" localized="还有 ${open.moreCount} 条"/>
+    <moqui.basic.LocalizedMessage original="Reported ${day}" locale="zh" localized="${day}上报"/>
+    <moqui.basic.LocalizedMessage original="Started ${day}" locale="zh" localized="${day}开始"/>
+    <!-- one repair: who has it and what comes next -->
+    <moqui.basic.LocalizedMessage original="Who and when" locale="zh" localized="谁做、何时做"/>
+    <moqui.basic.LocalizedMessage original="Nobody has it yet" locale="zh" localized="还没有人负责"/>
+    <moqui.basic.LocalizedMessage original="It is with ${names} now." locale="zh" localized="现在由${names}负责。"/>
+    <moqui.basic.LocalizedMessage original="It is with ${names} now. Take it over?" locale="zh" localized="现在由${names}负责。要由您接手吗？"/>
+    <moqui.basic.LocalizedMessage original="I'll do it instead of ${names}" locale="zh" localized="由我代替${names}来做"/>
+    <moqui.basic.LocalizedMessage original="It is yours now" locale="zh" localized="现在由您负责"/>
+    <moqui.basic.LocalizedMessage original="Who had it is told." locale="zh" localized="会通知原来负责的人。"/>
+    <moqui.basic.LocalizedMessage original="Give it to someone" locale="zh" localized="交给别人"/>
+    <moqui.basic.LocalizedMessage original="Choose who does it" locale="zh" localized="请选择由谁来做"/>
+    <moqui.basic.LocalizedMessage original="Somebody of us" locale="zh" localized="我们中的一位"/>
+    <moqui.basic.LocalizedMessage original="Somebody from outside" locale="zh" localized="外面的人"/>
+    <moqui.basic.LocalizedMessage original="Somebody from outside, whom you call" locale="zh" localized="外面的人，由您打电话联系"/>
+    <moqui.basic.LocalizedMessage original="Who of us?" locale="zh" localized="我们中的哪一位？"/>
+    <moqui.basic.LocalizedMessage original="Which contact of the household?" locale="zh" localized="家庭的哪位联系人？"/>
+    <moqui.basic.LocalizedMessage original="Choose a contact that the household shares" locale="zh" localized="请选择家庭共享的联系人"/>
+    <moqui.basic.LocalizedMessage original="Those who may do repairs here" locale="zh" localized="可以在这里进行维修的人"/>
+    <moqui.basic.LocalizedMessage original="It is given to them" locale="zh" localized="已交给对方"/>
+    <moqui.basic.LocalizedMessage original="It is started" locale="zh" localized="已开始"/>
+    <moqui.basic.LocalizedMessage original="It is started." locale="zh" localized="已开始。"/>
+    <moqui.basic.LocalizedMessage original="Tell me when it is done" locale="zh" localized="完成时通知我"/>
+    <moqui.basic.LocalizedMessage original="${names} has this now." locale="zh" localized="现在由${names}负责。"/>
+    <moqui.basic.LocalizedMessage original="${name}, who reported it, sees what is written and added here too." locale="zh" localized="上报问题的${name}也能看到这里写的和添加的内容。"/>
+    <moqui.basic.LocalizedMessage original="${count} more under Files" locale="zh" localized="“文件”中还有 ${count} 个"/>
+    <moqui.basic.LocalizedMessage original="Photo##Home" locale="zh" localized="照片"/>
+    <moqui.basic.LocalizedMessage original="Photo or bill" locale="zh" localized="照片或账单"/>
+    <!-- a contact who comes -->
+    <moqui.basic.LocalizedMessage original="${name} comes" locale="zh" localized="${name}上门"/>
+    <moqui.basic.LocalizedMessage original="The contact is on it now" locale="zh" localized="现在由这位联系人负责"/>
+    <moqui.basic.LocalizedMessage original="The contact is off it" locale="zh" localized="这位联系人不再负责"/>
+    <moqui.basic.LocalizedMessage original="The contact is not told: call them." locale="zh" localized="系统不会通知联系人：请打电话联系。"/>
+    <moqui.basic.LocalizedMessage original="Take ${contact.name} off this repair" locale="zh" localized="不再由${contact.name}负责这项维修"/>
+    <moqui.basic.LocalizedMessage original="That contact is not on this repair any more." locale="zh" localized="那位联系人已不再负责这项维修。"/>
+    <moqui.basic.LocalizedMessage original="Put it in the household's calendar, where everybody sees who comes" locale="zh" localized="放进家庭日历，让大家都能看到谁会来"/>
+    <moqui.basic.LocalizedMessage original="At what time?" locale="zh" localized="几点？"/>
+    <moqui.basic.LocalizedMessage original="In the calendar: ${day}" locale="zh" localized="日历中：${day}"/>
+    <moqui.basic.LocalizedMessage original="The calendar of the household says when they come" locale="zh" localized="家庭日历中写明了对方何时来"/>
+    <moqui.basic.LocalizedMessage original="It is not in the calendar any more." locale="zh" localized="已不在日历中。"/>
+    <moqui.basic.LocalizedMessage original="The day in the calendar of the household is changed" locale="zh" localized="家庭日历中的日期已更改"/>
+    <moqui.basic.LocalizedMessage original="The day when a contact was to come is out of the calendar" locale="zh" localized="联系人原定上门的日期已从日历中移除"/>
+    <moqui.basic.LocalizedMessage original="Choose the day too, to put it in the calendar" locale="zh" localized="要放进日历，还请选择日期"/>
+    <moqui.basic.LocalizedMessage original="The time goes in the calendar only. Tick that it goes there, or leave the time out" locale="zh" localized="时间只用于日历。请勾选放进日历，或不填时间"/>
+    <moqui.basic.LocalizedMessage original="You cannot put anything in the calendar of the household" locale="zh" localized="您不能在家庭日历中添加内容"/>
+    <moqui.basic.LocalizedMessage original="Somebody changed the day of the visit in the calendar. Nothing was changed." locale="zh" localized="有人在日历中更改了上门日期。您的更改没有保存。"/>
+    <!-- waiting -->
+    <moqui.basic.LocalizedMessage original="Wait for something" locale="zh" localized="等待"/>
+    <moqui.basic.LocalizedMessage original="What does it wait for?" locale="zh" localized="在等什么？"/>
+    <moqui.basic.LocalizedMessage original="Say what it waits for" locale="zh" localized="请说明在等什么"/>
+    <moqui.basic.LocalizedMessage original="A part or something to buy" locale="zh" localized="零件或要买的东西"/>
+    <moqui.basic.LocalizedMessage original="Somebody who comes to do it" locale="zh" localized="上门来做的人"/>
+    <moqui.basic.LocalizedMessage original="A time when one can get at it" locale="zh" localized="能够进行维修的时间"/>
+    <moqui.basic.LocalizedMessage original="Another reason" locale="zh" localized="其他原因"/>
+    <moqui.basic.LocalizedMessage original="Note, such as what is to buy" locale="zh" localized="备注，例如要买什么"/>
+    <moqui.basic.LocalizedMessage original="It waits now" locale="zh" localized="现在处于等待中"/>
+    <moqui.basic.LocalizedMessage original="It waits for something." locale="zh" localized="正在等待。"/>
+    <moqui.basic.LocalizedMessage original="Waits for something" locale="zh" localized="等待中"/>
+    <moqui.basic.LocalizedMessage original="Waits for a part" locale="zh" localized="等零件"/>
+    <moqui.basic.LocalizedMessage original="Waits for somebody who comes to do it" locale="zh" localized="等人上门来做"/>
+    <moqui.basic.LocalizedMessage original="Waits until one can get at it" locale="zh" localized="等到能够进行维修时"/>
+    <moqui.basic.LocalizedMessage original="It goes on" locale="zh" localized="继续进行"/>
+    <!-- done -->
+    <moqui.basic.LocalizedMessage original="How did it go?" locale="zh" localized="结果怎么样？"/>
+    <moqui.basic.LocalizedMessage original="Say how it went" locale="zh" localized="请说明结果"/>
+    <moqui.basic.LocalizedMessage original="Done: it is fixed" locale="zh" localized="完成：已修好"/>
+    <moqui.basic.LocalizedMessage original="Done, but it is not fixed" locale="zh" localized="完成，但没有修好"/>
+    <moqui.basic.LocalizedMessage original="Done: nothing was wrong" locale="zh" localized="完成：原本没有问题"/>
+    <moqui.basic.LocalizedMessage original="Not fixed" locale="zh" localized="没有修好"/>
+    <moqui.basic.LocalizedMessage original="It is not fixed" locale="zh" localized="没有修好"/>
+    <moqui.basic.LocalizedMessage original="Nothing was wrong" locale="zh" localized="原本没有问题"/>
+    <moqui.basic.LocalizedMessage original="It is done" locale="zh" localized="已完成"/>
+    <moqui.basic.LocalizedMessage original="Can it be used as it is?" locale="zh" localized="现在这样还能用吗？"/>
+    <moqui.basic.LocalizedMessage original="It can be used" locale="zh" localized="可以用"/>
+    <moqui.basic.LocalizedMessage original="It does not work properly" locale="zh" localized="不能正常使用"/>
+    <moqui.basic.LocalizedMessage original="Not working properly" locale="zh" localized="不能正常使用"/>
+    <moqui.basic.LocalizedMessage original="It works properly again" locale="zh" localized="已恢复正常"/>
+    <moqui.basic.LocalizedMessage original="It did not work after that day either. Choose the day since when it works" locale="zh" localized="那天之后它仍不能正常使用。请选择从哪天起恢复正常"/>
+    <moqui.basic.LocalizedMessage original="It was started after that day" locale="zh" localized="它是在那天之后才开始的"/>
+    <moqui.basic.LocalizedMessage original="That day is long before it was reported. Choose the day when it was done" locale="zh" localized="那天远早于上报的日期。请选择完成的日期"/>
+    <moqui.basic.LocalizedMessage original="That day is over already" locale="zh" localized="那天已经过去了"/>
+    <moqui.basic.LocalizedMessage original="That day is still to come" locale="zh" localized="那天还没有到"/>
+    <moqui.basic.LocalizedMessage original="That is not a day" locale="zh" localized="这不是有效的日期"/>
+    <moqui.basic.LocalizedMessage original="That is not a time" locale="zh" localized="这不是有效的时间"/>
+    <moqui.basic.LocalizedMessage original="What does it read now? The last time it was ${value}" locale="zh" localized="现在的读数是多少？上次是 ${value}"/>
+    <moqui.basic.LocalizedMessage original="That is less than the last reading, ${value}. If it is right, tick that below it" locale="zh" localized="这比上次的读数 ${value} 小。如果没有错，请在下方勾选确认"/>
+    <moqui.basic.LocalizedMessage original="It is right, even if it is less than the last time" locale="zh" localized="没有错，虽然比上次小"/>
+    <moqui.basic.LocalizedMessage original="This has no meter to read" locale="zh" localized="它没有可读的仪表"/>
+    <!-- dropping it -->
+    <moqui.basic.LocalizedMessage original="Drop it##Repair" locale="zh" localized="放弃"/>
+    <moqui.basic.LocalizedMessage original="Drop this repair" locale="zh" localized="放弃这项维修"/>
+    <moqui.basic.LocalizedMessage original="Why?" locale="zh" localized="为什么？"/>
+    <moqui.basic.LocalizedMessage original="It is not needed any more" locale="zh" localized="不再需要了"/>
+    <moqui.basic.LocalizedMessage original="We get a new one instead" locale="zh" localized="我们换新的"/>
+    <moqui.basic.LocalizedMessage original="We leave it as it is" locale="zh" localized="就这样不管了"/>
+    <moqui.basic.LocalizedMessage original="It was reported twice" locale="zh" localized="重复上报了"/>
+    <moqui.basic.LocalizedMessage original="Nothing is wrong with it" locale="zh" localized="它没有问题"/>
+    <moqui.basic.LocalizedMessage original="It is dropped" locale="zh" localized="已放弃"/>
+    <moqui.basic.LocalizedMessage original="This repair is dropped" locale="zh" localized="这项维修已放弃"/>
+    <moqui.basic.LocalizedMessage original="Choose the reason again." locale="zh" localized="请重新选择原因。"/>
+    <moqui.basic.LocalizedMessage original="You may not drop this repair" locale="zh" localized="您不能放弃这项维修"/>
+    <moqui.basic.LocalizedMessage original="These repairs stay open until somebody ends them:" locale="zh" localized="这些维修会一直保留，直到有人结束它们："/>
+    <moqui.basic.LocalizedMessage original="These repairs stay open until somebody ends them: ${names}" locale="zh" localized="这些维修会一直保留，直到有人结束它们：${names}"/>
+    <!-- service that is done already -->
+    <moqui.basic.LocalizedMessage original="Service done" locale="zh" localized="已做的保养"/>
+    <moqui.basic.LocalizedMessage original="What was done?" locale="zh" localized="做了什么？"/>
+    <moqui.basic.LocalizedMessage original="Say what was done" locale="zh" localized="请说明做了什么"/>
+    <moqui.basic.LocalizedMessage original="Say who did it" locale="zh" localized="请说明是谁做的"/>
+    <moqui.basic.LocalizedMessage original="I did" locale="zh" localized="我"/>
+    <moqui.basic.LocalizedMessage original="It is written down" locale="zh" localized="已记录"/>
+    <moqui.basic.LocalizedMessage original="This is written down already." locale="zh" localized="这已经记录过了。"/>
+    <moqui.basic.LocalizedMessage original="You may not write down what was done here" locale="zh" localized="您不能记录这里做过的事"/>
+    <!-- its history -->
+    <moqui.basic.LocalizedMessage original="${name} reported it" locale="zh" localized="${name}上报了问题"/>
+    <moqui.basic.LocalizedMessage original="${name} reported it · ${day}" locale="zh" localized="${name}上报 · ${day}"/>
+    <moqui.basic.LocalizedMessage original="It was reported" locale="zh" localized="问题已上报"/>
+    <moqui.basic.LocalizedMessage original="${name} has it" locale="zh" localized="由${name}负责"/>
+    <moqui.basic.LocalizedMessage original="${name} no longer has it" locale="zh" localized="不再由${name}负责"/>
+    <moqui.basic.LocalizedMessage original="${name} started" locale="zh" localized="${name}开始了"/>
+    <moqui.basic.LocalizedMessage original="${name} put it on hold" locale="zh" localized="${name}将它设为等待"/>
+    <moqui.basic.LocalizedMessage original="${name} went on with it" locale="zh" localized="${name}继续进行"/>
+    <moqui.basic.LocalizedMessage original="${name} finished it" locale="zh" localized="${name}完成了"/>
+    <moqui.basic.LocalizedMessage original="${name} dropped it" locale="zh" localized="${name}放弃了"/>
+    <moqui.basic.LocalizedMessage original="${name} wrote it down" locale="zh" localized="${name}做了记录"/>
+    <moqui.basic.LocalizedMessage original="${name}: fixed" locale="zh" localized="${name}：已修好"/>
+    <moqui.basic.LocalizedMessage original="${name}: not fixed" locale="zh" localized="${name}：没有修好"/>
+    <moqui.basic.LocalizedMessage original="${name}: nothing was wrong" locale="zh" localized="${name}：原本没有问题"/>
+    <moqui.basic.LocalizedMessage original="Since##Repair" locale="zh" localized="自"/>
+    <!-- when somebody was first, and who may do what -->
+    <moqui.basic.LocalizedMessage original="Somebody has this already. Nothing was changed." locale="zh" localized="已经有人负责了。没有作任何更改。"/>
+    <moqui.basic.LocalizedMessage original="You have this already. Nothing was changed." locale="zh" localized="已经由您负责了。没有作任何更改。"/>
+    <moqui.basic.LocalizedMessage original="This is done already. Nothing was changed." locale="zh" localized="这已经完成了。没有作任何更改。"/>
+    <moqui.basic.LocalizedMessage original="This was dropped already. Nothing was changed." locale="zh" localized="这已经放弃了。没有作任何更改。"/>
+    <moqui.basic.LocalizedMessage original="Somebody changed this in the meantime." locale="zh" localized="其间有人作了更改。"/>
+    <moqui.basic.LocalizedMessage original="Nothing was changed." locale="zh" localized="没有作任何更改。"/>
+    <moqui.basic.LocalizedMessage original="What you typed is still there. Look at it again, and send it once more if it is still right." locale="zh" localized="您输入的内容还在。请再看一遍，如果仍然正确，请重新发送。"/>
+    <moqui.basic.LocalizedMessage original="What you typed is not saved. If the others should know it, write it under Messages." locale="zh" localized="您输入的内容没有保存。如果需要让其他人知道，请写在“消息”里。"/>
+    <moqui.basic.LocalizedMessage original="Open the page again first" locale="zh" localized="请先重新打开页面"/>
+    <moqui.basic.LocalizedMessage original="Only who does this repair starts it" locale="zh" localized="只有负责这项维修的人才能开始"/>
+    <moqui.basic.LocalizedMessage original="Only who does this repair goes on with it" locale="zh" localized="只有负责这项维修的人才能继续"/>
+    <moqui.basic.LocalizedMessage original="Only who does this repair says what it waits for" locale="zh" localized="只有负责这项维修的人才能说明在等什么"/>
+    <moqui.basic.LocalizedMessage original="Only who does this repair says that it is done" locale="zh" localized="只有负责这项维修的人才能标为完成"/>
+    <moqui.basic.LocalizedMessage original="You may not say who does this repair" locale="zh" localized="您不能决定由谁来做这项维修"/>
+    <moqui.basic.LocalizedMessage original="${personName} may not do repairs here; who organizes the household can allow it" locale="zh" localized="${personName}不能在这里进行维修；家庭的组织者可以授予权限"/>
+    <moqui.basic.LocalizedMessage original="Choose somebody who lives in this household" locale="zh" localized="请选择住在这个家庭的人"/>
+    <moqui.basic.LocalizedMessage original="Work at home is given to people, not to a team" locale="zh" localized="家里的事要交给个人，而不是团队"/>
+    <moqui.basic.LocalizedMessage original="A repair is made and changed in Home &amp; Auto" locale="zh" localized="维修请在“家居与汽车”中创建和更改"/>
+    <moqui.basic.LocalizedMessage original="This is a repair or care of the household; it is changed on its own page" locale="zh" localized="这是家庭的维修或保养；请在它自己的页面上更改"/>
+    <!-- its messages -->
+    <moqui.basic.LocalizedMessage original="Message##Home" locale="zh" localized="消息"/>
+    <moqui.basic.LocalizedMessage original="Messages##Home" locale="zh" localized="消息"/>
+    <moqui.basic.LocalizedMessage original="Send##Home" locale="zh" localized="发送"/>
+    <moqui.basic.LocalizedMessage original="Write something… @ to name somebody" locale="zh" localized="写点什么… 用 @ 提到某人"/>
+    <moqui.basic.LocalizedMessage original="Everybody who sees this page reads it" locale="zh" localized="能看到此页面的人都能读到"/>
+    <moqui.basic.LocalizedMessage original="It is written there now" locale="zh" localized="已写在那里"/>
+    <moqui.basic.LocalizedMessage original="Search what is written here" locale="zh" localized="搜索这里写的内容"/>
+    <!-- notices -->
+    <moqui.basic.LocalizedMessage original="${personName} reported a problem with ${targetName}: ${problemName}" locale="zh" localized="${personName}上报了${targetName}的问题：${problemName}"/>
+    <moqui.basic.LocalizedMessage original="${personName} reported a problem: ${problemName}" locale="zh" localized="${personName}上报了一个问题：${problemName}"/>
+    <moqui.basic.LocalizedMessage original="${personName} gave you this to do: ${workName} (${targetName})" locale="zh" localized="${personName}把这件事交给您：${workName}（${targetName}）"/>
+    <moqui.basic.LocalizedMessage original="${personName} has this now instead of you: ${workName} (${targetName})" locale="zh" localized="${personName}现在代替您负责这件事：${workName}（${targetName}）"/>
+    <moqui.basic.LocalizedMessage original="It is time for this: ${workName} (${targetName})" locale="zh" localized="该做这件事了：${workName}（${targetName}）"/>
+    <moqui.basic.LocalizedMessage original="Somebody else has a repair now that was given to you" locale="zh" localized="原来交给您的一项维修现在由别人负责"/>
+    <moqui.basic.LocalizedMessage original="Somebody of your household reported a problem" locale="zh" localized="家里有人上报了问题"/>
+    <moqui.basic.LocalizedMessage original="Somebody of your household gave you a repair or care to do" locale="zh" localized="家里有人把一项维修或保养交给您"/>
+    <moqui.basic.LocalizedMessage original="Somebody of your household gave you a repair or care to do, or has one of yours now" locale="zh" localized="家里有人把一项维修或保养交给您，或接手了您的一项"/>
+    <moqui.basic.LocalizedMessage original="Planned care of something in your household is due" locale="zh" localized="您家里有计划的保养到期了"/>
+</entity-facade-xml>
